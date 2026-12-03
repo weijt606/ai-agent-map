@@ -518,8 +518,7 @@
     "vertical": null,
     "group": "framework",
     "profile": "agents/microsoft-agent-framework.md",
-    "scope": "in",
-    "tracked": false
+    "scope": "in"
   },
   "stablyai/orca": {
     "display": "Orca",
@@ -583,8 +582,7 @@
     "vertical": null,
     "group": "orchestration",
     "profile": "agents/t3-code.md",
-    "scope": "in",
-    "tracked": false
+    "scope": "in"
   },
   "getpaseo/paseo": {
     "display": "Paseo",
@@ -592,8 +590,7 @@
     "vertical": null,
     "group": "orchestration",
     "profile": "agents/paseo.md",
-    "scope": "in",
-    "tracked": false
+    "scope": "in"
   },
   "herdrdev/herdr": {
     "display": "herdr",
@@ -601,8 +598,7 @@
     "vertical": null,
     "group": "orchestration",
     "profile": "agents/herdr.md",
-    "scope": "in",
-    "tracked": false
+    "scope": "in"
   },
   "can1357/oh-my-pi": {
     "display": "oh-my-pi",
@@ -610,8 +606,7 @@
     "vertical": "coding",
     "group": null,
     "profile": "agents/oh-my-pi.md",
-    "scope": "in",
-    "tracked": false
+    "scope": "in"
   },
   "zhayujie/cowagent": {
     "display": "CowAgent",
@@ -619,8 +614,7 @@
     "vertical": "general",
     "group": null,
     "profile": "agents/cowagent.md",
-    "scope": "in",
-    "tracked": false
+    "scope": "in"
   },
   "agentscope-ai/qwenpaw": {
     "display": "QwenPaw",
@@ -628,8 +622,7 @@
     "vertical": "general",
     "group": null,
     "profile": "agents/qwenpaw.md",
-    "scope": "in",
-    "tracked": false
+    "scope": "in"
   },
   "zeroclaw-labs/zeroclaw": {
     "display": "ZeroClaw",
@@ -637,8 +630,7 @@
     "vertical": "general",
     "group": null,
     "profile": "agents/zeroclaw.md",
-    "scope": "in",
-    "tracked": false
+    "scope": "in"
   },
   "nanocoai/nanoclaw": {
     "display": "NanoClaw",
@@ -646,7 +638,6 @@
     "vertical": "general",
     "group": null,
     "profile": "agents/nanoclaw.md",
-    "scope": "in",
-    "tracked": false
+    "scope": "in"
   }
 }

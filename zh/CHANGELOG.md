@@ -4,9 +4,13 @@
 
 记录本仓库的结构性里程碑，新的在前。热度表每周三例行刷新，例行更新见 git 历史和 [agents/README.md](agents/README.md) 的"市场事件"时间线，不在此处逐条记录。
 
+## 2026-12-03 —— Gemini 4 Argon 标为已弃用；九个仓库进入跟踪；Flowise 已归档
+
+[基准与计费](comparisons/benchmarks-and-billing.md)的 Argon 一行记下 Google 12 月 1 日的弃用（12 月 15 日起 API 请求路由到 `gemini-4-carbon`）；[Gemini CLI](agents/gemini-cli.md) profile 记下 Google 把 `gemini-2.5-pro` → `gemini-3.8-flash` 的 API 路由生效日定在 12 月 1 日，而它源码里的默认仍是 `gemini-2.5-pro`。2026-11-27 新增的八个 profile 进入 star 跟踪；[Microsoft Agent Framework](agents/microsoft-agent-framework.md) 的仓库重新公开、star 从 137 重新算起，也恢复跟踪。[Flowise](agents/flowise.md) 加了带日期的说明：仓库已归档。
+
 ## 2026-11-27 —— 新增八个 profile（共 108 个）：T3 Code、Paseo、herdr、oh-my-pi、CowAgent、QwenPaw、ZeroClaw、NanoClaw
 
-按产品形态做的一次覆盖扫描，找到八个本图从未提过、且在收录范围内的开源项目。三个进工作流编排层，和 [Orca](agents/orca.md) 并列：[T3 Code](agents/t3-code.md) 与 [Paseo](agents/paseo.md) 从一个 server 驱动你已有的编码 agent，配桌面、网页和手机客户端；[herdr](agents/herdr.md) 是给 agent 用的终端工作区。[oh-my-pi](agents/oh-my-pi.md) 是 [Pi](agents/pi.md) 的 fork，进直接执行。四个进自托管 runtime，和 [nanobot](agents/nanobot.md) 并列：[CowAgent](agents/cowagent.md)、[QwenPaw](agents/qwenpaw.md)、[ZeroClaw](agents/zeroclaw.md)、[NanoClaw](agents/nanoclaw.md)。八个都已在[能力矩阵](capabilities/matrix.md)里打分；CowAgent 与 QwenPaw 加进了[记忆方式](comparisons/memory-approaches.md)。它们在 `catalog.json` 里带 `"tracked": false`，2026-12-02 那期起跟踪 star。DeepSeek-Reasonix 考虑过但没有收录：它的仓库已于 2026-11-12 归档。直接执行那组的矩阵看点里补上了此前漏掉的 CodeBuddy。
+按产品形态做的一次覆盖扫描，找到八个本图从未提过、且在收录范围内的开源项目。三个进工作流编排层，和 [Orca](agents/orca.md) 并列：[T3 Code](agents/t3-code.md) 与 [Paseo](agents/paseo.md) 从一个 server 驱动你已有的编码 agent，配桌面、网页和手机客户端；[herdr](agents/herdr.md) 是给 agent 用的终端工作区。[oh-my-pi](agents/oh-my-pi.md) 是 [Pi](agents/pi.md) 的 fork，进直接执行。四个进自托管 runtime，和 [nanobot](agents/nanobot.md) 并列：[CowAgent](agents/cowagent.md)、[QwenPaw](agents/qwenpaw.md)、[ZeroClaw](agents/zeroclaw.md)、[NanoClaw](agents/nanoclaw.md)。八个都已在[能力矩阵](capabilities/matrix.md)里打分；CowAgent 与 QwenPaw 加进了[记忆方式](comparisons/memory-approaches.md)。它们在 `catalog.json` 里带 `"tracked": false`，下一期（2026-12-03 运行）起跟踪 star。DeepSeek-Reasonix 考虑过但没有收录：它的仓库已于 2026-11-12 归档。直接执行那组的矩阵看点里补上了此前漏掉的 CodeBuddy。
 
 ## 2026-11-25 —— Gemini 4 Neon 进入基准表；记录 GPT-6.2 Sol 成为 Codex 与 Pi 的默认；DeerFlow 与 nanobot 进入跟踪
 

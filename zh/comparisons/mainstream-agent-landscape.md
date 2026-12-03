@@ -8,7 +8,7 @@
 
 每一行只回答一件事：它更适合拿来解决什么问题。
 
-这张表没有收进每一个 profile。有几条路线另有专门的对比页，就留在那边：9 月以来补进的终端编码 CLI，比如 [OpenCode](../agents/opencode.md)、[Gemini CLI](../agents/gemini-cli.md)、[Qwen Code](../agents/qwen-code.md) 和 [Google Antigravity](../agents/antigravity.md) 的 CLI，见[终端编码 CLI 对比](coding-cli-agents.md)；[Pi](../agents/pi.md)、[TrueForge](../agents/trueforge.md) 和几个元 harness 见 [agent harness 框架对比](agent-harness-frameworks.md)；消费级个人 agent 见[个人 agent 对比](personal-agents.md)；[Langfuse](../agents/langfuse.md) 见[观测与评估](observability-and-evals.md)。skills 框架、较新的编排层（[Ruflo](../agents/ruflo.md)、[Orca](../agents/orca.md)、[Paperclip](../agents/paperclip.md)）以及其余项目，按路线列在 [agents 目录](../agents/README.md)里。
+这张表没有收进每一个 profile。有几条路线另有专门的对比页，就留在那边：9 月以来补进的终端编码 CLI，比如 [OpenCode](../agents/opencode.md)、[Gemini CLI](../agents/gemini-cli.md)、[Qwen Code](../agents/qwen-code.md) 和 [Google Antigravity](../agents/antigravity.md) 的 CLI，见[终端编码 CLI 对比](coding-cli-agents.md)；[Pi](../agents/pi.md)、[TrueForge](../agents/trueforge.md) 和几个元 harness 见 [agent harness 框架对比](agent-harness-frameworks.md)；消费级个人 agent 见[个人 agent 对比](personal-agents.md)；[Langfuse](../agents/langfuse.md) 见[观测与评估](observability-and-evals.md)。skills 框架、较新的编排层（[Ruflo](../agents/ruflo.md)、[Orca](../agents/orca.md)、[Paperclip](../agents/paperclip.md)、[Paradev](../agents/paradev.md)）以及其余项目，按路线列在 [agents 目录](../agents/README.md)里。
 
 ## 一页式横向对比
 
@@ -64,6 +64,8 @@
 | [DSPy](../agents/dspy.md) | Prompt 优化框架 | 本地 Python | 编译器驱动优化 | 想在规模化场景下用算法优化 prompt | 学习曲线陡，工具链偏研究级 |
 | [Open Interpreter](../agents/open-interpreter.md) | 本地代码执行 agent | 本机 | 自然语言到代码 | 想让 LLM 直接在本机执行代码的开发者 | 无沙盒——每条命令都是真实操作 |
 | [LiteLLM](../agents/litellm.md) | LLM API 网关 | 自托管代理 | 基础设施层 | 同时用多家 LLM provider、需要统一访问的团队 | 自托管基础设施开销，高负载下延迟 |
+| [Claude Code Router](../agents/claude-code-router.md) | 面向编码 agent 的本地模型网关 | 桌面应用、npm CLI 或 Docker | 基础设施层 | 想让 Claude Code、Codex 等 agent 接自选服务商和模型、并要降级兜底的开发者 | 会改写请求；可选的 MITM 代理和 cookie 导入；主要靠一位维护者 |
+| [CC Switch](../agents/cc-switch.md) | 编码 CLI 的供应商切换器和本地路由 | 本地桌面应用（Tauri） | 配置管理，可选本地代理 | 同时把几个编码 CLI 接到多家供应商或中转的开发者 | 会改写各 agent 的配置文件；不是团队网关；供应商列表里赞助商很多 |
 | [Pydantic AI](../agents/pydantic-ai.md) | 类型安全 agent 框架 | 本地 Python | 类型驱动开发 | 想要类型安全和结构化输出的 Python 团队 | 生态比 LangChain 小 |
 | [Flowise](../agents/flowise.md) | 可视化 LLM 应用构建器 | 自托管或 Flowise Cloud | 拖拽可视化 | 想不写代码搭 RAG chatbot 和 agent 流程的团队 | 复杂流程在规模化时变脆弱 |
 | [Froge Code](../agents/froge-code.md) | review-first 自动化平台 | 自托管平台 | 多尝试 + 人工挑选 | 想把 coding automation 做成任务板流程 | 名称仍待进一步确认 |

@@ -12,7 +12,7 @@
 
 本地图的其他部分用 GitHub star 给开源项目排名，这是任何人都能核对的公开数字。闭源消费级产品没有对应的东西：下载量、月活和应用商店排名要么是二手转述，要么口径不一，要么根本不公布。用它们拼出来的排名看着精确，实际上是编的。所以本页只做**收录和比较**，变化体现在页面底部的"最近变化"记录里。
 
-你自己运行的自托管个人 agent——[Hermes Agent](../agents/hermes-agent.md)、[OpenClaw](../agents/openclaw.md)、[OpenHuman](../agents/openhuman.md)、[Goose](../agents/goose.md)——以及桌面知识工作 agent [Kimi Work](../agents/kimi-work.md) 和 [WorkBuddy](../agents/workbuddy.md)，见[能力矩阵](../capabilities/matrix.md)和热度榜。
+你自己运行的自托管个人 agent——[Hermes Agent](../agents/hermes-agent.md)、[OpenClaw](../agents/openclaw.md)、[OpenHuman](../agents/openhuman.md)、[Goose](../agents/goose.md)、[Rakazo](../agents/rakazo.md)（Grok Bot 的开源对应物，每个 bot 在你的服务器上有自己的电脑、用你自己的模型）、[Nod](../agents/nod.md)（n8n 团队出的跑腿 agent，自带电脑和浏览器，替你出手前先问你）——以及桌面知识工作 agent [Kimi Work](../agents/kimi-work.md) 和 [WorkBuddy](../agents/workbuddy.md)，见[能力矩阵](../capabilities/matrix.md)和热度榜。
 
 ## 全景一览
 

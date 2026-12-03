@@ -15,10 +15,10 @@
 | 自编辑托管记忆 | agent 在上下文窗口内编辑自己的 core / archival / recall 存储 | [Letta (MemGPT)](../agents/memgpt.md) | 由 agent 自己策展的长期对话状态 |
 | 被动语义召回 | 自动采集活动（jcode 每轮嵌入成向量；claude-mem 由 hooks 采集、模型压缩成观察记录），相关历史自动注入 | [jcode](../agents/jcode.md), [claude-mem](../agents/claude-mem.md) | 不用手动调记忆工具的跨会话连续性 |
 | 文件 / 关键词项目记忆 | 人类可读文件（`MEMORY.md`、checkpoint），关键词检索取回 | [MiMoCode](../agents/mimocode.md)、Claude Code（`CLAUDE.md`） | 跨运行留存、且可查看的项目理解 |
-| 预索引代码知识图谱 | 代码库解析成可查询的图/库，按需查询 | [CodeGraph](../agents/codegraph.md), [Graphify](../agents/graphify.md) | 架构级代码上下文，不是对话 |
+| 预索引代码知识图谱 | 代码库解析成可查询的图/库，按需查询 | [CodeGraph](../agents/codegraph.md), [Graphify](../agents/graphify.md), [Understand Anything](../agents/understand-anything.md) | 架构级代码上下文，不是对话 |
 | 写成文件的代码图谱 | 代码库解析成互相链接的 markdown，agent 用普通文件工具就能读 | [Graft](../agents/graft.md) | 同一种代码上下文，但产物是人能读、能审的 |
 | 个人数据记忆树 | 连接器把你的工具同步进分层摘要存储 | [OpenHuman](../agents/openhuman.md) | agent 关于*你*知道什么——邮件、笔记、日历 |
-| 长驻运行时记忆 | 记忆是常驻自托管环境里的一个子系统 | [Hermes Agent](../agents/hermes-agent.md)、[Mercury Agent](../agents/mercury-agent.md)、[nanobot](../agents/nanobot.md)、[CowAgent](../agents/cowagent.md)、[QwenPaw](../agents/qwenpaw.md) | 跨渠道、跨设备、跨时间的持久状态 |
+| 长驻运行时记忆 | 记忆是常驻自托管环境里的一个子系统 | [Hermes Agent](../agents/hermes-agent.md)、[Mercury Agent](../agents/mercury-agent.md)、[nanobot](../agents/nanobot.md)、[CowAgent](../agents/cowagent.md)、[QwenPaw](../agents/qwenpaw.md), [Rakazo](../agents/rakazo.md), [Nod](../agents/nod.md) | 跨渠道、跨设备、跨时间的持久状态 |
 
 ## 自编辑托管记忆 —— [Letta (MemGPT)](../agents/memgpt.md)
 
@@ -38,6 +38,8 @@ jcode 把每一轮嵌入成语义向量，用余弦相似度查一张**记忆图
 
 另一种记忆：不是对话，是**代码库**。CodeGraph 把仓库（Tree-sitter + SQLite + FTS5）解析成本地可查询的知识图谱，通过 MCP 提供，让 Claude Code、Cursor、Codex 这类 agent 用少得多的工具调用和 token 回答架构问题。它是你挂到别的 agent 上的上下文基础设施，在从头扫描代价很高的中大型仓库上回本。
 
+**偏入职教程的一种——[Understand Anything](../agents/understand-anything.md)。** Tree-sitter 抽结构，再由宿主 agent 自己的模型给每个节点写白话摘要、分层和导览位置，存成团队可以提交的 `.ua/knowledge-graph.json`。好处是有一个能让人读懂代码库的本地 dashboard，agent 也能通过 skill 或 MCP server 读同一张图；代价是首次建图要让 LLM 过一遍每个文件。
+
 ## 写成文件的代码图谱 —— [Graft](../agents/graft.md)
 
 目标和 CodeGraph 一样，存储决定恰好相反。[Graft](../agents/graft.md) 把代码库写成 `graft/*.md`——每个子系统一个节点，各自带一段大白话摘要、真正承载逻辑的那几行、带内容哈希的源引用，以及带类型的 `[[wikilink]]`——agent 用它本来就有的文件工具去读。MCP 也提供，但不是唯一一道门，这就消掉了所有“只能查询”型上下文层共有的失败形态：agent 不主动调就看不见索引。结构那一遍是确定性的 tree-sitter（不调模型、不要 key），所以每次查询都能负担得起先重新核一遍工作区再回答。代价是 `graft/` 被有意 gitignore——每个同事重新生成自己那份，所以这是带共享约定的“每人一份”记忆，不是共享产物。
@@ -52,7 +54,7 @@ jcode 把每一轮嵌入成语义向量，用余弦相似度查一张**记忆图
 
 ## 长驻运行时记忆 —— [Hermes Agent](../agents/hermes-agent.md)、[Mercury Agent](../agents/mercury-agent.md)
 
-这里记忆是常驻、自托管环境里的一个子系统，而不是整个产品。[Hermes Agent](../agents/hermes-agent.md) 把记忆和 skills、delegation、channels 配在一起；[Mercury Agent](../agents/mercury-agent.md) 把持久记忆和权限硬化的常驻守护进程、审批流配在一起；[nanobot](../agents/nanobot.md) 在会话变长时做摘要，并运行默认开启、每两小时一次的 **Dream**，把长期记忆整理进 `USER.md`、`memory/MEMORY.md` 这类可读可改的工作区文件；[CowAgent](../agents/cowagent.md) 按天写记忆文件，每天 23:55 做一次总结，并在夜间运行 **Deep Dream** 把它们提炼进 `MEMORY.md`，这个文件会注入每一次对话；[QwenPaw](../agents/qwenpaw.md) 分三层：工作上下文、完整的原文历史和基于 ReMe 的个人知识库，**Auto-Memory** 默认每五轮用户对话写一次 Markdown 笔记。你得到跨渠道跨时间的持久状态，但你也要自己扛守护进程、运维和策展。
+这里记忆是常驻、自托管环境里的一个子系统，而不是整个产品。[Hermes Agent](../agents/hermes-agent.md) 把记忆和 skills、delegation、channels 配在一起；[Mercury Agent](../agents/mercury-agent.md) 把持久记忆和权限硬化的常驻守护进程、审批流配在一起；[nanobot](../agents/nanobot.md) 在会话变长时做摘要，并运行默认开启、每两小时一次的 **Dream**，把长期记忆整理进 `USER.md`、`memory/MEMORY.md` 这类可读可改的工作区文件；[CowAgent](../agents/cowagent.md) 按天写记忆文件，每天 23:55 做一次总结，并在夜间运行 **Deep Dream** 把它们提炼进 `MEMORY.md`，这个文件会注入每一次对话；[QwenPaw](../agents/qwenpaw.md) 分三层：工作上下文、完整的原文历史和基于 ReMe 的个人知识库，**Auto-Memory** 默认每五轮用户对话写一次 Markdown 笔记；[Rakazo](../agents/rakazo.md) 给每个 bot 一份索引在 `MEMORY.md` 里的简短笔记（默认 4 KB，改写而不是追加），一份空间共享记忆，以及可选的外部记忆服务做语义召回；[Nod](../agents/nod.md) 只保留一份私有笔记文档，只从主人自己的消息里写入，绝不来自网页或邮件，每条都能看到出处，每小时的任务归档而不删除。你得到跨渠道跨时间的持久状态，但你也要自己扛守护进程、运维和策展。
 
 ## 怎么选
 

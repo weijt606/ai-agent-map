@@ -28,7 +28,7 @@
 | **GPT-6.1 Sol**（OpenAI） | — | — | **2026-09-29。**同日起成为 [Codex CLI](../agents/codex.md) `rust-v0.159.1` 的打包默认，替掉 Astra；`rust-v0.171.0`（11 月 20 日）起被 GPT-6.2 Sol 替换 |
 | **Claude Sonnet 5.5**（Anthropic） | — | **Terminal-Bench 4.0 70.6%** | **2026-09-28。**比 Sonnet 5 快 30% 以上。它的 Terminal-Bench 4.0 **高于 Opus 5.5 的 66.4%**；在其他共有基准上都落后于 Opus 5.5。同日成为 [Claude Code](../agents/claude-code.md) `2.1.284` 的默认 Sonnet 模型，1M 上下文 |
 | **Gemini 4 Carbon**（Google） | — | — | **2026-10-28 发布，11 月 10 日在 Gemini API 正式可用**（`gemini-4-carbon`）；本图晚了一期才记（11-04 那期漏了）。Google 称它是自家最强模型；发布时只通过 Fairwind 计划给一部分网安防御者。Google 报告它在 Artificial Analysis *Intelligence* Index v5.0 排第一（59），这不是本表跟踪的 Coding Agent Index；它的编码基准表是图片，本图读不到。正在向 Google AI Ultra 用户的 Antigravity 和 Gemini 应用推送 |
-| **Gemini 4 Argon**（Google） | — | DeepSWE v1.1 77.9%；AutomationBench 51.3% | **2026-10-13 开放付费 API**（`gemini-4-argon`），9 月 30 日发布时还在网安防御者闸门之后；无防护版本仍留在 Google 的 Fairwind 计划里。只有隐式缓存；不对免费层开放；输出上限 1M。Google 的基准表不是和其他厂商同场跑的 |
+| **Gemini 4 Argon**（Google） | — | DeepSWE v1.1 77.9%；AutomationBench 51.3% | **2026-10-13 开放付费 API**（`gemini-4-argon`），9 月 30 日发布时还在网安防御者闸门之后；无防护版本仍留在 Google 的 Fairwind 计划里。只有隐式缓存；不对免费层开放；输出上限 1M。**2026-12-01 已弃用：**12 月 15 日起发往 `gemini-4-argon` 的 API 请求路由到 `gemini-4-carbon`。Google 的基准表不是和其他厂商同场跑的 |
 | **GPT-6 Sol**（OpenAI） | — | — | **2026-09-22。**GPT-6 的中档。**它不是 GPT-5.6 Sol** —— 两代同名，写在配置文件里是实打实的坑 |
 | **GPT-5.6 Sol**（OpenAI） | **80** | — | 最近一次测得的指数第一 |
 | **Claude Fable 5**（Anthropic） | **77.2** | — | 9 月 1 日被 5.1 接棒；作为指数参照点保留 |

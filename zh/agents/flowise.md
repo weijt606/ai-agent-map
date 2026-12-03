@@ -4,6 +4,8 @@
 [![EN](https://img.shields.io/badge/EN-English-2563eb?style=for-the-badge&labelColor=1d4ed8)](../../agents/flowise.md)
 [![主页](https://img.shields.io/badge/%E8%BF%94%E5%9B%9E-%E4%B8%BB%E9%A1%B5-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
+> *2026-12-03：* 本图 12 月 3 日抓取时，`FlowiseAI/Flowise` 已归档（只读）。它最后一次推送在 2026-08-13，GitHub 不显示归档日期；本图没找到公告。新项目要用它，先看项目自己的渠道。
+
 一句话：Flowise 是开源的拖拽式可视化构建器，用来搭 LLM 应用和 AI agent——本质上是 LangChain 的 no-code UI。
 
 ## 一眼判断

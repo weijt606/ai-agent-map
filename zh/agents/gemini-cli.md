@@ -8,7 +8,7 @@
 
 > **更正（2026-10-30）：** 本 profile 原先以面向个人的免费额度开头，而这一点从 2026-06-18 起已经不成立。谷歌的配额页面顶部现在写着："Unpaid tier and Google One users: Gemini CLI was replaced by Antigravity CLI on June 18th, 2026." 谷歌开发者博客（2026 年 5 月 19 日）说，自该日起 Gemini CLI 不再服务 Google AI Pro 和 Ultra 订阅用户、Gemini Code Assist 个人版的免费用户以及 Code Assist IDE 扩展；Code Assist Standard / Enterprise 组织和付费的 Gemini、Gemini Enterprise Agent Platform API key 继续可用，Antigravity CLI 则"对所有人开放"。"每分钟 60 次"这个数字也一并撤回：谷歌页面上没有给出每分钟的具体数字。下文已就地改正。来源：[Gemini CLI 配额](https://geminicli.com/docs/resources/quota-and-pricing)、[谷歌开发者博客](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/)。
 
-> **注（2026-11-11）：** Gemini CLI 的文档现在多了第二条横幅："Gemini CLI has not been optimized for Gemini 4 Argon. To use Gemini 4 Argon, please use Antigravity." 它源码里的默认仍是 `gemini-2.5-pro`（`v0.68.0`，11 月 10 日），Google 将从 2026-12-01 起把它路由到 `gemini-3.8-flash`。
+> **注（2026-11-11）：** Gemini CLI 的文档现在多了第二条横幅："Gemini CLI has not been optimized for Gemini 4 Argon. To use Gemini 4 Argon, please use Antigravity." 它源码里的默认仍是 `gemini-2.5-pro`（`v0.68.0`，11 月 10 日），Google 将从 2026-12-01 起把它路由到 `gemini-3.8-flash`。*2026-12-03：* Google 的 changelog 把这条路由的生效日定在 12 月 1 日，而源码默认仍是 `gemini-2.5-pro`（`v0.72.0`，12 月 2 日），所以按 Google 的公告，用 Gemini API key 走这个默认的用户现在应该会落到 `gemini-3.8-flash`；公告说的是 API 请求，本图没法从客户端确认路由。Google 也在 12 月 1 日弃用了 Gemini 4 Argon，12 月 15 日起发往它的 API 请求会路由到 `gemini-4-carbon`。
 
 ## 一眼判断
 

@@ -69,3 +69,12 @@ thedotmack/claude-mem
 Graphify-Labs/graphify
 bytedance/deer-flow
 HKUDS/nanobot
+pingdotgg/t3code
+getpaseo/paseo
+herdrdev/herdr
+can1357/oh-my-pi
+zhayujie/CowAgent
+agentscope-ai/QwenPaw
+zeroclaw-labs/zeroclaw
+nanocoai/nanoclaw
+microsoft/agent-framework

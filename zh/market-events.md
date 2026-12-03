@@ -4,6 +4,22 @@
 
 重塑 agent 选型格局的结构性事件——模型发布、产品合并、浪潮——新的在前。每周的逐窗口记录在 [agents/README.md](agents/README.md) 的"市场事件"时间线里；本页保存长期有效的档案。
 
+## 2026-11-25 → 12-03 —— 老模型下线，Gemini 4 Argon 被弃用，没有编码 agent 换默认
+
+**Google 12 月 1 日弃用 Gemini 4 Argon。** Gemini API changelog 原文："Effective December 15, 2026, Gemini 4 Argon will no longer be available to select in Google AI Studio." 从那天起，发往 `gemini-4-argon` 的 API 请求 "will automatically route to" `gemini-4-carbon`，两者 API 结构与限流相同。同一天的条目把 `gemini-2.5-pro` 路由到 `gemini-3.8-flash`、`gemini-2.5-flash` 路由到 `gemini-3.5-flash-lite` 的生效日期定在 12 月 1 日。[Gemini CLI](agents/gemini-cli.md) 源码里仍是 `DEFAULT_GEMINI_MODEL = 'gemini-2.5-pro'`（该文件最后一次改动在 11 月 5 日），所以按 Google 的公告，用 Gemini API key 走这个默认的用户现在应该会落到 `gemini-3.8-flash`；公告说的是 API 请求，本图没法从客户端核实路由是否已生效。12 月 2 日 Google 在 Live API 上发布 **Gemini 4 Live**（`gemini-4-live`）和 Gemini 4 Live Translate。它们是实时语音模型，不是编码模型，changelog 也没给基准分数。
+
+**Anthropic 11 月 30 日在 API 上下线 Claude Sonnet 4.5**："All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5." 同日移除了 Claude Opus 4.8 的 fast 模式（模型本身仍可用），GitHub Copilot 也在 "across all GitHub Copilot experiences" 弃用 Claude Opus 4.8 (fast)。12 月 1 日 Anthropic 在 Amazon Bedrock 上线 Claude Managed Agents beta，"AWS operates it and bills your usage"。没有新的 Claude 模型。OpenAI 的 API changelog 本窗口没有模型条目。
+
+**被跟踪的编码 agent 没有一个在正式版里换主默认。** [Codex CLI](agents/codex.md) `rust-v0.173.0`（12 月 2 日）、[Claude Code](agents/claude-code.md) `v2.1.333`–`v2.1.335`、[OpenCode](agents/opencode.md) `v2.4.2`–`v2.4.4` 都没有换默认。[Pi](agents/pi.md) `v1.7.0`（11 月 27 日）因为上游下线换了两个 provider 的默认：Cloudflare Workers AI 与 AI Gateway 换成 `@cf/zai-org/glm-5.3`，原因是 "Cloudflare deprecated Workers AI Kimi K2.6 and K2.7 Code"；`ant-ling` 从已下线的 `Ring-2.6-1T` 换成 `Ling-3.1-flash`。
+
+**安全公告。** [Goose](agents/goose.md) 11 月 26 日发布三条 High 级公告，都在同日发布的 `1.61.1` 修复：GHSA-422j-768j-jmgx（ACP 会话加载时 recipe 参数模板注入会执行 shell 命令，`1.55.0`–`1.61.0`）、GHSA-5pvv-4hwj-j3mj（导入会话里伪造的工具审批会在打开时执行 shell 命令，`1.61.1` 之前）、GHSA-48cx-gcc2-3hmh（Goose Desktop 从当前工作目录加载 `.env`，克隆下来的仓库可以在启动时执行代码，`1.0.0`–`1.61.0`）。[Hermes Agent](agents/hermes-agent.md) 发布 GHSA-8hwc-9vw4-p6q9（High，12 月 2 日）：`0.20.1` 起、`0.21.1` 之前，消息网关上任何被允许的聊天用户都能通过 `/goal gate add` 在宿主机执行 shell 命令，`0.21.1` 已修复。
+
+**本窗口还有：** 11 月 18 日和 25 日两次抓取都返回 404 的 `microsoft/agent-framework` 重新能打开，创建日期不变，但只有 137 个 star（11 月 11 日抓取时是 14,627）；本图没找到公告，恢复跟踪。`FlowiseAI/Flowise` 已归档，最后一次推送在 8 月 13 日，GitHub 不显示归档日期。
+
+**对选型的影响：** 如果你还在直接调用 `gemini-4-argon`、`gemini-2.5-pro` 或 `gemini-2.5-flash`，或者用默认设置跑 Gemini CLI，先确认现在实际回答你的是哪个模型。Claude API 上调用 Claude Sonnet 4.5 现在会失败。用 Goose 的请升级到 `1.61.1`。
+
+来源：[Gemini API changelog](https://aistudio.google.com/docs/changelog)、[google-gemini/gemini-cli models.ts](https://github.com/google-gemini/gemini-cli/blob/main/packages/core/src/config/models.ts)、[Claude 平台发布说明](https://platform.claude.com/docs/en/release-notes/overview)、[Copilot 弃用 Claude Opus 4.8 (fast)](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/)、[OpenAI API changelog](https://developers.openai.com/api/docs/changelog)、[Pi v1.7.0](https://github.com/earendil-works/pi/releases/tag/v1.7.0)、[Goose v1.61.1](https://github.com/aaif-goose/goose/releases/tag/v1.61.1)、[Goose 安全公告](https://github.com/aaif-goose/goose/security/advisories)、[GHSA-8hwc-9vw4-p6q9](https://github.com/NousResearch/hermes-agent/security/advisories/GHSA-8hwc-9vw4-p6q9)。
+
 ## 2026-11-18 → 11-25 —— GPT-6.2 Sol 成为正式版默认，Gemini 4 Neon 发布，Anthropic 上市
 
 **GPT-6.2 Sol 以默认身份进了正式版。** [Codex CLI](agents/codex.md) `rust-v0.171.0` 于 11 月 20 日发布，未标为预发布，release note 原文："Added GPT-6.2 Sol and Astra to model catalogs, with Sol as the default catalog selection. (#62106)"。这就是上期只在 `rust-v0.171.0-alpha.13` 里出现的那个 PR；`rust-v0.172.0`（11 月 24 日）沿用它，`0.171.0-alpha.13.x` 与 `0.172.0-alpha.2.1` 是同一改动的回移，所以本图只算一次换默认。同一天 [Pi](agents/pi.md) `v1.6.0` 把 GPT-6.2 Sol 设为"the default model for the `openai`, `azure`, and `openai-codex` providers … instead of GPT-6.1 Sol"；它的 release note 给出 Codex 上 GPT-6.2 Sol 的上下文为 500K、GPT-6.2 Astra 为 272K。Pi `v1.6.1`（11 月 25 日）把 Mistral 的默认从 `devstral-medium-latest` 换成 `mistral-medium-latest`，原因是"Mistral retired Devstral"。11 月 9 日之后没有正式版换默认的这段时间就此结束。

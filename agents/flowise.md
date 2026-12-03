@@ -4,6 +4,8 @@
 [![EN](https://img.shields.io/badge/EN-CURRENT-2563eb?style=for-the-badge&labelColor=1d4ed8)](flowise.md)
 [![Home](https://img.shields.io/badge/HOME-README-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
+> *2026-12-03:* `FlowiseAI/Flowise` is archived (read-only) at this map's Dec 3 fetch. Its last push was 2026-08-13, and GitHub does not show when it was archived; this map found no announcement. Check the project's own channels before starting something new on it.
+
 One-line take: Flowise is an open-source drag-and-drop visual builder for LLM apps and AI agents — essentially a no-code UI on top of LangChain.
 
 ## Quick Read

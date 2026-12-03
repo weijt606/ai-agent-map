@@ -702,5 +702,14 @@
     "profile": "agents/nod.md",
     "scope": "in",
     "tracked": false
+  },
+  "nanmicoder/cc-haha": {
+    "display": "cc-haha",
+    "category": "agent",
+    "vertical": "coding",
+    "group": null,
+    "profile": "agents/cc-haha.md",
+    "scope": "in",
+    "tracked": false
   }
 }

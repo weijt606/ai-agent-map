@@ -12,7 +12,7 @@
 
 | 路线 | 代表项目 | 适合谁 |
 | --- | --- | --- |
-| 直接执行 | [Claude Code](claude-code.md), [Aider](aider.md), [Codex](codex.md), [Kimi Code](kimi-code.md), [MiMoCode](mimocode.md), [CodeWhale](codewhale.md), [ZCode](zcode.md), [CodeBuddy](codebuddy.md), [OpenCode](opencode.md), [Gemini CLI](gemini-cli.md), [Qwen Code](qwen-code.md), [Grok Build](grok-build.md), [Devin](devin.md), [Jules](jules.md), [oh-my-pi](oh-my-pi.md) | 想直接把 coding 任务交给 agent（在[终端编码 CLI agent](../comparisons/coding-cli-agents.md) 里对比） |
+| 直接执行 | [Claude Code](claude-code.md), [Aider](aider.md), [Codex](codex.md), [Kimi Code](kimi-code.md), [MiMoCode](mimocode.md), [CodeWhale](codewhale.md), [ZCode](zcode.md), [CodeBuddy](codebuddy.md), [OpenCode](opencode.md), [Gemini CLI](gemini-cli.md), [Qwen Code](qwen-code.md), [Grok Build](grok-build.md), [Devin](devin.md), [Jules](jules.md), [oh-my-pi](oh-my-pi.md), [cc-haha](cc-haha.md) | 想直接把 coding 任务交给 agent（在[终端编码 CLI agent](../comparisons/coding-cli-agents.md) 里对比） |
 | Agent harness 框架 | [DeepSeek Harness](deepseek-harness.md), [Pi](pi.md), [jcode](jcode.md), [OpenHands](openhands.md), [SWE-agent](swe-agent.md), [mini-swe-agent](mini-swe-agent.md), [OpenHarness](openharness.md), [QM](qm.md), [Omnigent](omnigent.md), [TrueForge](trueforge.md) | 想自己掌控 loop、工具表面和权限，不直接接受厂商成品（QM 和 Omnigent 在一层之下同时跑多个 harness） |
 | 前沿 agentic 模型 | [Claude Fable 5.2](claude-fable-5.md)、[Claude Opus 5](claude-opus-5.md)、[GPT-6 Astra](gpt-6-astra.md)、[GPT-5.5](gpt-5.5.md) | 在选要接入自己 agent 系统的模型，或在评估 Anthropic / OpenAI 系 agent 能力上限——天花板与其下的默认档是两个独立决策（Claude Code 的默认 Opus 已于 9 月 22 日从 Opus 5 换成 Opus 5.5） |
 | 开放权重 agentic 模型 | [Kimi K3](kimi-k3.md)、[GLM-5.3](glm-5.md)、[DeepSeek V4](deepseek-v4.md)、[Qwen3-Coder](qwen3-coder.md) | 想在自己托管、自己承担许可的权重上拿到前沿级能力的人；这几个之间，许可的差别比 benchmark 的差别更大 |
@@ -132,6 +132,7 @@
 | [Qwen3-Coder](qwen3-coder.md) | model / 开放权重 | 权重开放，许可按 checkpoint 而异 | 效率首选——Next 在 80B 里激活约 3B | 已按仓库 README 核验；许可不代为断言 |
 | [OpenCode](opencode.md) | execution | 是 | 厂商中立的开源编码 agent，22.2 万 star（2026-10-28） | 已按仓库核验；注意 sst → anomalyco 的迁移 |
 | [oh-my-pi](oh-my-pi.md) | execution | 是 | Stencil Labs 基于 [Pi](pi.md) 的 fork：内置 LSP、调试器、subagent、60+ provider 和 ACP 的终端编码 agent；审批默认 `yolo` | 已对照仓库 README、文档、源码默认值和最新发布核实 |
+| [cc-haha](cc-haha.md) | execution（桌面） | 否（自定义非商用源码可用许可） | 引擎由 Claude Code 泄露源码改出来的桌面加手机端编码 agent，依据是仓库自己最早的 README 和 LICENSE | 已对照 README、LICENSE、LICENSING.md、NOTICE、仓库历史、仓库内文档、源码默认值和 v0.9.3 核验 |
 | [Gemini CLI](gemini-cli.md) | execution | 是 | 谷歌的开源终端 agent，内置搜索接地；2026-06-18 起只服务 Code Assist 标准版/企业版与付费 API key，个人用户已转到 Antigravity CLI | 已按仓库 README 核验 |
 | [Qwen Code](qwen-code.md) | execution | 是 | 客户端与权重都开放；多协议且可运行时切换 | 已按仓库 README 核验 |
 | [Browser Use](browser-use.md) | browser | 是 | 把真浏览器交给 agent——浏览器 agent 路线的第一个条目 | 已按仓库 README 核验 |

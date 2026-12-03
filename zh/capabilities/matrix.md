@@ -41,11 +41,12 @@
 | [CodeBuddy](../agents/codebuddy.md) | ● | ● | ◐ | ◐ | ◐ | ◐ | ◐ | ● | ● |
 | [OpenCode](../agents/opencode.md) | ● | ● | ○ | ◐ | ○ | ◐ | — | ◐ | ● |
 | [oh-my-pi](../agents/oh-my-pi.md) | ● | ● | ◐ | ◐ | ● | ◐ | ○ | ◐ | ● |
+| [cc-haha](../agents/cc-haha.md) | ● | ● | ◐ | ◐ | ◐ | ◐ | ◐ | ● | ○ |
 | [Gemini CLI](../agents/gemini-cli.md) | ● | ● | ○ | ○ | — | ◐ | — | ◐ | ◐ |
 | [Qwen Code](../agents/qwen-code.md) | ● | ● | ◐ | ◐ | ◐ | ◐ | — | ● | ● |
 | [ZCode](../agents/zcode.md) | ● | ● | ◐ | ◐ | ◐ | ◐ | ○ | ● | ○ |
 
-看点：Claude Code、Codex、[CodeBuddy](../agents/codebuddy.md)、Qwen Code 和 ZCode 在**交互面**上拿 ● *（2026-11-27：此前这里漏了 CodeBuddy）*；Codex（并行云端 agent）和 [oh-my-pi](../agents/oh-my-pi.md)（`task` 工具默认最多同时跑 32 个 subagent）是这组里**多 agent** 的两个 ●；oh-my-pi 的审批是 ◐，因为默认模式是 `yolo`；MiMoCode 是唯一把**记忆**当招牌的（●）；Aider 在显式 diff 的**人工审批**上领先。Grok Build 是最新加入的一个，在厂商 CLI 里**工具调用** + **代码执行**这对组合最强（MCP、skills、插件、hooks、沙箱、工作区 checkpoint），但注意它的**部署控制**分数对应的是一棵源码可见、却不接受贡献的树。
+看点：Claude Code、Codex、[CodeBuddy](../agents/codebuddy.md)、Qwen Code 和 ZCode 在**交互面**上拿 ● *（2026-11-27：此前这里漏了 CodeBuddy）*；Codex（并行云端 agent）和 [oh-my-pi](../agents/oh-my-pi.md)（`task` 工具默认最多同时跑 32 个 subagent）是这组里**多 agent** 的两个 ●；oh-my-pi 的审批是 ◐，因为默认模式是 `yolo`；MiMoCode 是唯一把**记忆**当招牌的（●）；Aider 在显式 diff 的**人工审批**上领先。Grok Build 是最新加入的一个，在厂商 CLI 里**工具调用** + **代码执行**这对组合最强（MCP、skills、插件、hooks、沙箱、工作区 checkpoint），但注意它的**部署控制**分数对应的是一棵源码可见、却不接受贡献的树。2026-12-03 加入的 [cc-haha](../agents/cc-haha.md) 在循环上的分数和 Claude Code 一样，因为它的引擎就是用 Claude Code 泄露源码改的；它多了**交互面** ●（桌面、手机和八个 IM）和**调度** ◐，**部署控制**是 ○，因为上游代码属于 Anthropic，当前许可也是非商用——考虑它之前先读它的 profile。
 
 2026-09-06 新增四行，而真正把它们分开的那一列是**部署控制**。[OpenCode](../agents/opencode.md) 拿 ●，因为它是 MIT、且不属于任何模型厂商——这也正是别的 harness 愿意架在它上面的原因。[Qwen Code](../agents/qwen-code.md) 同样是 ●，并且是这一组里**交互面**最宽的一行（终端、IDE 插件、桌面、daemon 模式、SDK，以及四个 IM 平台），因为它的客户端*和*权重都开放，还能在运行时换厂商。[Gemini CLI](../agents/gemini-cli.md) 是 ◐：Apache-2.0 的客户端，但绑死一家的模型；2026-06-18 起它不再服务免费用户和 Google AI Pro/Ultra 订阅用户，谷歌把这批人迁到了 [Antigravity](../agents/antigravity.md) 的 CLI。[ZCode](../agents/zcode.md) 是 ○——一个要对厂商服务做认证的桌面客户端（它的源码自 2026-09-20 起已是 Apache-2.0，本矩阵此前把它写成闭源；分数不变，因为一次源码发布本身并不给你一套可自托管的部署）——它也是这一组里**唯一不是终端 CLI** 的条目：它的主对象是一个长跑的 "Goal"，你从微信、飞书或 Telegram 上去看它，这也是为什么在**调度**上它是 ○，而多数终端循环干脆是 —。
 

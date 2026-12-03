@@ -4,9 +4,9 @@
 
 记录本仓库的结构性里程碑，新的在前。热度表每周三例行刷新，例行更新见 git 历史和 [agents/README.md](agents/README.md) 的"市场事件"时间线，不在此处逐条记录。
 
-## 2026-12-03 —— 新增七个 profile（共 115 个）：gstack、CC Switch、Understand Anything、Claude Code Router、Paradev、Rakazo、Nod
+## 2026-12-03 —— 新增八个 profile（共 116 个）：gstack、CC Switch、Understand Anything、Claude Code Router、Paradev、Rakazo、Nod、cc-haha
 
-本周刷新时的覆盖扫描找到八个本图从未提过的仓库，这里收录其中七个。[gstack](agents/gstack.md) 加入 agentic skills 框架，和 Superpowers、ECC 并列，并写进 [agent skills 对比](comparisons/agent-skills.md)，在[能力矩阵](capabilities/matrix.md)里列为刻意不打分的一类。[Paradev](agents/paradev.md)（原名 Superset）加入工作流编排层。[Understand Anything](agents/understand-anything.md)、[Claude Code Router](agents/claude-code-router.md) 和 [CC Switch](agents/cc-switch.md) 加入运行时 & 工具；Understand Anything 写进[记忆方案对比](comparisons/memory-approaches.md)，两个网关写进[全景表](comparisons/mainstream-agent-landscape.md)，排在 LiteLLM 后面。[Rakazo](agents/rakazo.md) 和 [Nod](agents/nod.md) 加入自托管 runtime，并写进[个人 agent 对比](comparisons/personal-agents.md)和记忆方案对比。六个在能力矩阵里打了分；自托管那组的看点里原写"人工审批仅有的两个 ●"，加入 Rakazo 和 Nod 后不再成立，已在原文更正。七个都以 `"tracked": false` 写进 `catalog.json`，下次刷新起进入 star 跟踪。
+本周刷新时的覆盖扫描找到八个本图从未提过的仓库，八个都在这里收录。[gstack](agents/gstack.md) 加入 agentic skills 框架，和 Superpowers、ECC 并列，并写进 [agent skills 对比](comparisons/agent-skills.md)，在[能力矩阵](capabilities/matrix.md)里列为刻意不打分的一类。[Paradev](agents/paradev.md)（原名 Superset）加入工作流编排层。[Understand Anything](agents/understand-anything.md)、[Claude Code Router](agents/claude-code-router.md) 和 [CC Switch](agents/cc-switch.md) 加入运行时 & 工具；Understand Anything 写进[记忆方案对比](comparisons/memory-approaches.md)，两个网关写进[全景表](comparisons/mainstream-agent-landscape.md)，排在 LiteLLM 后面。[Rakazo](agents/rakazo.md) 和 [Nod](agents/nod.md) 加入自托管 runtime，并写进[个人 agent 对比](comparisons/personal-agents.md)和记忆方案对比。七个在能力矩阵里打了分；自托管那组的看点里原写"人工审批仅有的两个 ●"，加入 Rakazo 和 Nod 后不再成立，已在原文更正。[cc-haha](agents/cc-haha.md) 加入直接执行型，profile 开头先写来源：按它自己最早的 README 和 LICENSE，引擎由 2026-03-31 泄露的 Claude Code 源码改成，当前许可是自定义的非商用许可。八个都以 `"tracked": false` 写进 `catalog.json`，下次刷新起进入 star 跟踪。
 
 ## 2026-12-03 —— Gemini 4 Argon 标为已弃用；九个仓库进入跟踪；Flowise 已归档
 

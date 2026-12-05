@@ -71,6 +71,7 @@ Anthropic 自己的页面有一处不一致：帮助中心说 Free、Pro、Max�
 | [mattpocock/skills](https://github.com/mattpocock/skills) | 个人集合 | 一组小 skill，你手动调用或 agent 自己挑：`/grill-me`、`/tdd`、`/to-spec`、`/diagnosing-bugs` 等，分成用户调用和模型调用两类 | 39（README 列出的工程与效率两组共 27） | Claude Code、Codex、GitHub Copilot（CLI 和 VS Code）、Gemini CLI；其他 agent 用 `npx skills` | 插件（自动更新）或可编辑的副本，二选一 | Matt Pocock | MIT | 327.0k |
 | [Superpowers](../agents/superpowers.md) | 框架 + 方法论 | 一套自动触发、必须遵守的流程：头脑风暴 → git worktree → 计划 → 子 agent 或当前会话执行 → TDD → 代码评审 → 收尾分支 | 15 | 16 个安装目标，包括 Claude Code、Codex 应用与 CLI、Cursor、Gemini CLI、GitHub Copilot CLI、OpenCode、Antigravity、Kimi Code、Qwen Code、Pi、Hermes Agent | 每个 harness 装一个插件；会话开始时注入引导 | Jesse Vincent 与 Prime Radiant | MIT | 319.6k |
 | [ECC](../agents/ecc.md) | 框架 + 运行时层 | 一整套工程体系：子 agent、拦截命令的 hook、本地记忆库、AgentShield 配置扫描 | 327 个 skill、72 个 agent（README） | Claude Code 稳定；Codex 与 Qoder 原生；Cursor、OpenCode、Copilot CLI 为 beta；其余实验性，包括 Antigravity 原生插件 | 体量大；README 建议在意上下文时用 `--profile minimal` | Affaan Mustafa（README 自称"a single maintainer"） | MIT（托管的 Pro 档收费） | 305.9k |
+| [gstack](../agents/gstack.md) | 框架 + 审查层 | 审查、QA、上线类 skill，背后有 hook（破坏性命令拦截、skill 约定）和另一家厂商的模型做复核；公开 A/B 测评，输掉的 skill 直接删 | 默认 Core-10 加 `/gstack-upgrade`；另有 52 个在可选包里 | Claude Code 与 Codex CLI 完整支持；OpenCode、Cursor、Factory Droid、Kiro、Copilot CLI、Antigravity CLI、Gemini CLI、OpenClaw、Hermes 为 experimental | 默认约 2.2k token 的 frontmatter；安装会往 `~/.claude/settings.json` 写 hook | Garry Tan | MIT | 143.4k（2026-12-03） |
 | [anthropics/skills](https://github.com/anthropics/skills) | 官方参考示例 | 演示这种模式：创意与设计、开发、企业沟通，以及 Claude 文件生成背后的文档类 skill | 20（含一个模板） | Claude Code（插件市场）、claude.ai、Claude API | 按插件挑（`document-skills`、`example-skills`） | Anthropic | Apache-2.0；`docx` / `pdf` / `pptx` / `xlsx` 于 2026-11-06 从源码可见改为 Apache-2.0（PR #2146） | 196.9k |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 按开发生命周期组织的集合 | 从 `/spec` 到 `/ship` 的十个命令（定义 → 计划 → 构建 → 验证 → 评审 → 上线），skill 也会自己触发 | 26 | Claude Code（推荐）、Codex、Cursor、Antigravity CLI、Gemini CLI、OpenCode、GitHub Copilot、Windsurf、Kiro、Command Code | 整包安装，或用 `npx skills` 一次装一个 | Addy Osmani | MIT | 118.8k |
 
@@ -91,7 +92,7 @@ Anthropic 自己的页面有一处不一致：帮助中心说 Free、Pro、Max�
 
 1. **你只想让 Claude 做文档。** claude.ai 上已经有预置的 Word、Excel、PowerPoint、PDF skill，不用装任何东西。
 2. **你想搞懂这个格式。** 读 [anthropics/skills](https://github.com/anthropics/skills) 里的一个 skill 和 agentskills.io 的规范，然后在 `~/.claude/skills/` 或 `.agents/skills/` 里自己写一个 `SKILL.md`。自己写的十行 skill，比装一个 300 个 skill 的包学到的多。
-3. **你用编码 agent，想要一整套方法。** 想要流程、不想多一层运行时，选 [Superpowers](../agents/superpowers.md)；主要用 Claude Code，还想要 hook、记忆和配置扫描，选 [ECC](../agents/ecc.md)。两者只装一个：各自都会强加自己的开发循环。
+3. **你用编码 agent，想要一整套方法。** 想要流程、不想多一层运行时，选 [Superpowers](../agents/superpowers.md)；主要用 Claude Code，还想要 hook、记忆和配置扫描，选 [ECC](../agents/ecc.md)。两者只装一个：各自都会强加自己的开发循环。如果只想加强审查和上线这一步，选 [gstack](../agents/gstack.md)；注意它默认开启的外部复核会把你的 diff 发给另一家厂商的模型。
 4. **你只想借几个好习惯。** 从 [mattpocock/skills](https://github.com/mattpocock/skills)（对齐需求、TDD）或 [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)（从定义到上线的生命周期）里挑单个 skill。先装在项目范围，不触发的就删掉。
 
 不管选哪个，上限还是由宿主 agent 决定。skill 告诉一个有能力的 agent 该怎么做，但不会让一个能力弱的 agent 变强。agent 本身的比较见[终端编码 CLI 对比](coding-cli-agents.md)。

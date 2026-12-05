@@ -12,7 +12,7 @@ Agents you hand your day to — errands, inboxes, bookings, documents, your phon
 
 The rest of this map ranks open-source projects by GitHub stars, a public number anyone can check. Closed consumer products have no equivalent: downloads, monthly users and app-store ranks are reported second-hand, on different definitions, if at all. A ranked list built on them would look precise and be made up. So this page **lists and compares** instead, and the "Recent changes" log at the bottom is where movement shows up.
 
-For self-hosted personal agents you run yourself — [Hermes Agent](../agents/hermes-agent.md), [OpenClaw](../agents/openclaw.md), [OpenHuman](../agents/openhuman.md), [Goose](../agents/goose.md) — and the desktop knowledge-work agents [Kimi Work](../agents/kimi-work.md) and [WorkBuddy](../agents/workbuddy.md), see the [capability matrix](../capabilities/matrix.md) and the heat ranking.
+For self-hosted personal agents you run yourself — [Hermes Agent](../agents/hermes-agent.md), [OpenClaw](../agents/openclaw.md), [OpenHuman](../agents/openhuman.md), [Goose](../agents/goose.md), [Rakazo](../agents/rakazo.md), an open-source answer to Grok Bot that gives each bot its own computer on your server and your model, and [Nod](../agents/nod.md), the n8n team's errand agent with its own computer and browser, which asks before acting for you — and the desktop knowledge-work agents [Kimi Work](../agents/kimi-work.md) and [WorkBuddy](../agents/workbuddy.md), see the [capability matrix](../capabilities/matrix.md) and the heat ranking.
 
 ## The Field At A Glance
 

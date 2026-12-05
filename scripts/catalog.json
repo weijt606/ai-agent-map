@@ -639,5 +639,77 @@
     "group": null,
     "profile": "agents/nanoclaw.md",
     "scope": "in"
+  },
+  "garrytan/gstack": {
+    "display": "gstack",
+    "category": "skill",
+    "vertical": "collections",
+    "group": null,
+    "profile": "agents/gstack.md",
+    "scope": "in",
+    "tracked": false
+  },
+  "farion1231/cc-switch": {
+    "display": "CC Switch",
+    "category": "infra",
+    "vertical": null,
+    "group": "gateway-runtime",
+    "profile": "agents/cc-switch.md",
+    "scope": "in",
+    "tracked": false
+  },
+  "egonex-ai/understand-anything": {
+    "display": "Understand Anything",
+    "category": "infra",
+    "vertical": null,
+    "group": "memory-context",
+    "profile": "agents/understand-anything.md",
+    "scope": "in",
+    "tracked": false
+  },
+  "musistudio/claude-code-router": {
+    "display": "Claude Code Router",
+    "category": "infra",
+    "vertical": null,
+    "group": "gateway-runtime",
+    "profile": "agents/claude-code-router.md",
+    "scope": "in",
+    "tracked": false
+  },
+  "paradevai/paradev": {
+    "display": "Paradev",
+    "category": "infra",
+    "vertical": null,
+    "group": "orchestration",
+    "profile": "agents/paradev.md",
+    "scope": "in",
+    "tracked": false
+  },
+  "elie222/rakazo": {
+    "display": "Rakazo",
+    "category": "agent",
+    "vertical": "general",
+    "group": null,
+    "profile": "agents/rakazo.md",
+    "scope": "in",
+    "tracked": false
+  },
+  "n8n-io/nod": {
+    "display": "Nod",
+    "category": "agent",
+    "vertical": "general",
+    "group": null,
+    "profile": "agents/nod.md",
+    "scope": "in",
+    "tracked": false
+  },
+  "nanmicoder/cc-haha": {
+    "display": "cc-haha",
+    "category": "agent",
+    "vertical": "coding",
+    "group": null,
+    "profile": "agents/cc-haha.md",
+    "scope": "in",
+    "tracked": false
   }
 }

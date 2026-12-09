@@ -646,8 +646,7 @@
     "vertical": "collections",
     "group": null,
     "profile": "agents/gstack.md",
-    "scope": "in",
-    "tracked": false
+    "scope": "in"
   },
   "farion1231/cc-switch": {
     "display": "CC Switch",
@@ -655,8 +654,7 @@
     "vertical": null,
     "group": "gateway-runtime",
     "profile": "agents/cc-switch.md",
-    "scope": "in",
-    "tracked": false
+    "scope": "in"
   },
   "egonex-ai/understand-anything": {
     "display": "Understand Anything",
@@ -664,8 +662,7 @@
     "vertical": null,
     "group": "memory-context",
     "profile": "agents/understand-anything.md",
-    "scope": "in",
-    "tracked": false
+    "scope": "in"
   },
   "musistudio/claude-code-router": {
     "display": "Claude Code Router",
@@ -673,8 +670,7 @@
     "vertical": null,
     "group": "gateway-runtime",
     "profile": "agents/claude-code-router.md",
-    "scope": "in",
-    "tracked": false
+    "scope": "in"
   },
   "paradevai/paradev": {
     "display": "Paradev",
@@ -682,8 +678,7 @@
     "vertical": null,
     "group": "orchestration",
     "profile": "agents/paradev.md",
-    "scope": "in",
-    "tracked": false
+    "scope": "in"
   },
   "elie222/rakazo": {
     "display": "Rakazo",
@@ -691,8 +686,7 @@
     "vertical": "general",
     "group": null,
     "profile": "agents/rakazo.md",
-    "scope": "in",
-    "tracked": false
+    "scope": "in"
   },
   "n8n-io/nod": {
     "display": "Nod",
@@ -700,8 +694,7 @@
     "vertical": "general",
     "group": null,
     "profile": "agents/nod.md",
-    "scope": "in",
-    "tracked": false
+    "scope": "in"
   },
   "nanmicoder/cc-haha": {
     "display": "cc-haha",
@@ -709,7 +702,6 @@
     "vertical": "coding",
     "group": null,
     "profile": "agents/cc-haha.md",
-    "scope": "in",
-    "tracked": false
+    "scope": "in"
   }
 }

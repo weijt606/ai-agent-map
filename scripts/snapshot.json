@@ -1,293 +1,325 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-09",
   "repos": {
     "nousresearch/hermes-agent": {
       "full_name": "NousResearch/hermes-agent",
-      "stars": 267989
+      "stars": 269467
     },
     "mattpocock/skills": {
       "full_name": "mattpocock/skills",
-      "stars": 338397
+      "stars": 343176
     },
     "colbymchenry/codegraph": {
       "full_name": "colbymchenry/codegraph",
-      "stars": 79487
+      "stars": 79896
     },
     "obra/superpowers": {
       "full_name": "obra/superpowers",
-      "stars": 332021
+      "stars": 335176
     },
     "addyosmani/agent-skills": {
       "full_name": "addyosmani/agent-skills",
-      "stars": 122350
+      "stars": 123641
     },
     "imbad0202/academic-research-skills": {
       "full_name": "Imbad0202/academic-research-skills",
-      "stars": 59531
+      "stars": 60161
     },
     "anthropics/skills": {
       "full_name": "anthropics/skills",
-      "stars": 203931
+      "stars": 206094
     },
     "tauricresearch/tradingagents": {
       "full_name": "TauricResearch/TradingAgents",
-      "stars": 124558
+      "stars": 125870
     },
     "earendil-works/pi": {
       "full_name": "earendil-works/pi",
-      "stars": 125438
+      "stars": 126337
     },
     "openai/codex": {
       "full_name": "openai/codex",
-      "stars": 137230
+      "stars": 137717
     },
     "rohitg00/agentmemory": {
       "full_name": "rohitg00/agentmemory",
-      "stars": 30753
+      "stars": 30839
     },
     "anthropics/financial-services": {
       "full_name": "anthropics/financial-services",
-      "stars": 41657
+      "stars": 41756
     },
     "codewhale-hq/codewhale": {
       "full_name": "codewhale-hq/Codewhale",
-      "stars": 41209
+      "stars": 41232
     },
     "tinyhumansai/openhuman": {
       "full_name": "tinyhumansai/openhuman",
-      "stars": 43017
+      "stars": 43095
     },
     "k-dense-ai/scientific-agent-skills": {
       "full_name": "K-Dense-AI/scientific-agent-skills",
-      "stars": 59439
+      "stars": 60036
     },
     "hkuds/cli-anything": {
       "full_name": "HKUDS/CLI-Anything",
-      "stars": 70348
+      "stars": 72085
     },
     "humanlayer/12-factor-agents": {
       "full_name": "humanlayer/12-factor-agents",
-      "stars": 27538
+      "stars": 27622
     },
     "1jehuang/jcode": {
       "full_name": "1jehuang/jcode",
-      "stars": 22280
+      "stars": 22415
     },
     "moonshotai/kimi-code": {
       "full_name": "MoonshotAI/kimi-code",
-      "stars": 8352
+      "stars": 8389
     },
     "xai-org/grok-build": {
       "full_name": "xai-org/grok-build",
-      "stars": 28093
+      "stars": 28215
     },
     "xiaomimimo/mimo-code": {
       "full_name": "XiaomiMiMo/MiMo-Code",
-      "stars": 13804
+      "stars": 13809
     },
     "zgsm-ai/costrict": {
       "full_name": "zgsm-ai/costrict",
-      "stars": 4464
+      "stars": 4468
     },
     "openclaw/openclaw": {
       "full_name": "openclaw/openclaw",
-      "stars": 395611
+      "stars": 395895
     },
     "ruvnet/ruflo": {
       "full_name": "ruvnet/ruflo",
-      "stars": 82819
+      "stars": 83563
     },
     "anthropics/claude-code": {
       "full_name": "anthropics/claude-code",
-      "stars": 157978
+      "stars": 158581
     },
     "aider-ai/aider": {
       "full_name": "Aider-AI/aider",
-      "stars": 50346
+      "stars": 50406
     },
     "cline/cline": {
       "full_name": "cline/cline",
-      "stars": 72046
+      "stars": 72137
     },
     "continuedev/continue": {
       "full_name": "continuedev/continue",
-      "stars": 36613
+      "stars": 36639
     },
     "openhands/openhands": {
       "full_name": "OpenHands/OpenHands",
-      "stars": 94817
+      "stars": 95192
     },
     "swe-agent/swe-agent": {
       "full_name": "SWE-agent/SWE-agent",
-      "stars": 20914
+      "stars": 20951
     },
     "swe-agent/mini-swe-agent": {
       "full_name": "SWE-agent/mini-swe-agent",
-      "stars": 10286
+      "stars": 10439
     },
     "hkuds/openharness": {
       "full_name": "HKUDS/OpenHarness",
-      "stars": 16269
+      "stars": 16300
     },
     "aaif-goose/goose": {
       "full_name": "aaif-goose/goose",
-      "stars": 57270
+      "stars": 57465
     },
     "significant-gravitas/autogpt": {
       "full_name": "Significant-Gravitas/AutoGPT",
-      "stars": 188260
+      "stars": 188381
     },
     "langchain-ai/langchain": {
       "full_name": "langchain-ai/langchain",
-      "stars": 150347
+      "stars": 150576
     },
     "langchain-ai/langgraph": {
       "full_name": "langchain-ai/langgraph",
-      "stars": 45770
+      "stars": 46035
     },
     "crewaiinc/crewai": {
       "full_name": "crewAIInc/crewAI",
-      "stars": 61471
+      "stars": 61647
     },
     "run-llama/llama_index": {
       "full_name": "run-llama/llama_index",
-      "stars": 53122
+      "stars": 53203
     },
     "n8n-io/n8n": {
       "full_name": "n8n-io/n8n",
-      "stars": 213000
+      "stars": 213594
     },
     "letta-ai/letta": {
       "full_name": "letta-ai/letta",
-      "stars": 25635
+      "stars": 25688
     },
     "openinterpreter/openinterpreter": {
       "full_name": "openinterpreter/openinterpreter",
-      "stars": 69019
+      "stars": 69045
     },
     "berriai/litellm": {
       "full_name": "BerriAI/litellm",
-      "stars": 64420
+      "stars": 64798
     },
     "flowiseai/flowise": {
       "full_name": "FlowiseAI/Flowise",
-      "stars": 55609
+      "stars": 55611
     },
     "langfuse/langfuse": {
       "full_name": "langfuse/langfuse",
-      "stars": 38171
+      "stars": 38387
     },
     "yc-software/qm": {
       "full_name": "yc-software/qm",
-      "stars": 16201
+      "stars": 16556
     },
     "alibaba/open-code-review": {
       "full_name": "alibaba/open-code-review",
-      "stars": 58004
+      "stars": 59013
     },
     "omnigent-ai/omnigent": {
       "full_name": "omnigent-ai/omnigent",
-      "stars": 11666
+      "stars": 11730
     },
     "vercel/eve": {
       "full_name": "vercel/eve",
-      "stars": 6200
+      "stars": 6232
     },
     "truefoundry/trueforge": {
       "full_name": "truefoundry/trueforge",
-      "stars": 6679
+      "stars": 6712
     },
     "deepseek-ai/deepseek-harness": {
       "full_name": "deepseek-ai/deepseek-harness",
-      "stars": 290521
+      "stars": 292527
     },
     "anomalyco/opencode": {
       "full_name": "anomalyco/opencode",
-      "stars": 230830
+      "stars": 231927
     },
     "google-gemini/gemini-cli": {
       "full_name": "google-gemini/gemini-cli",
-      "stars": 109553
+      "stars": 109809
     },
     "qwenlm/qwen-code": {
       "full_name": "QwenLM/qwen-code",
-      "stars": 31103
+      "stars": 31232
     },
     "browser-use/browser-use": {
       "full_name": "browser-use/browser-use",
-      "stars": 122670
+      "stars": 123101
     },
     "trailhq/trail-code": {
       "full_name": "trailhq/Trail-Code",
-      "stars": 11586
+      "stars": 11724
     },
     "zai-org/zcode": {
       "full_name": "zai-org/ZCode",
-      "stars": 9049
+      "stars": 9121
     },
     "stablyai/orca": {
       "full_name": "stablyai/orca",
-      "stars": 153696
+      "stars": 167794
     },
     "paperclipai/paperclip": {
       "full_name": "paperclipai/paperclip",
-      "stars": 119154
+      "stars": 120595
     },
     "affaan-m/ecc": {
       "full_name": "affaan-m/ECC",
-      "stars": 315687
+      "stars": 319776
     },
     "thedotmack/claude-mem": {
       "full_name": "thedotmack/claude-mem",
-      "stars": 121529
+      "stars": 122293
     },
     "graphify-labs/graphify": {
       "full_name": "Graphify-Labs/graphify",
-      "stars": 156558
+      "stars": 158807
     },
     "bytedance/deer-flow": {
       "full_name": "bytedance/deer-flow",
-      "stars": 86100
+      "stars": 86294
     },
     "hkuds/nanobot": {
       "full_name": "HKUDS/nanobot",
-      "stars": 50527
+      "stars": 50648
     },
     "pingdotgg/t3code": {
       "full_name": "pingdotgg/t3code",
-      "stars": 88209
+      "stars": 93932
     },
     "getpaseo/paseo": {
       "full_name": "getpaseo/paseo",
-      "stars": 26928
+      "stars": 27582
     },
     "herdrdev/herdr": {
       "full_name": "herdrdev/herdr",
-      "stars": 54056
+      "stars": 54906
     },
     "can1357/oh-my-pi": {
       "full_name": "can1357/oh-my-pi",
-      "stars": 40448
+      "stars": 40798
     },
     "zhayujie/cowagent": {
       "full_name": "zhayujie/CowAgent",
-      "stars": 48201
+      "stars": 48287
     },
     "agentscope-ai/qwenpaw": {
       "full_name": "agentscope-ai/QwenPaw",
-      "stars": 38455
+      "stars": 38616
     },
     "zeroclaw-labs/zeroclaw": {
       "full_name": "zeroclaw-labs/zeroclaw",
-      "stars": 33673
+      "stars": 33720
     },
     "nanocoai/nanoclaw": {
       "full_name": "nanocoai/nanoclaw",
-      "stars": 31209
+      "stars": 31241
     },
     "microsoft/agent-framework": {
       "full_name": "microsoft/agent-framework",
-      "stars": 137
+      "stars": 245
+    },
+    "garrytan/gstack": {
+      "full_name": "garrytan/gstack",
+      "stars": 142980
+    },
+    "farion1231/cc-switch": {
+      "full_name": "farion1231/cc-switch",
+      "stars": 160067
+    },
+    "egonex-ai/understand-anything": {
+      "full_name": "Egonex-AI/Understand-Anything",
+      "stars": 95947
+    },
+    "musistudio/claude-code-router": {
+      "full_name": "musistudio/claude-code-router",
+      "stars": 38543
+    },
+    "paradevai/paradev": {
+      "full_name": "ParadevAI/Paradev",
+      "stars": 17318
+    },
+    "elie222/rakazo": {
+      "full_name": "elie222/rakazo",
+      "stars": 11446
+    },
+    "n8n-io/nod": {
+      "full_name": "n8n-io/nod",
+      "stars": 7236
+    },
+    "nanmicoder/cc-haha": {
+      "full_name": "NanmiCoder/cc-haha",
+      "stars": 15786
     }
   }
 }

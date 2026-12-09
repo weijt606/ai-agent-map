@@ -59,6 +59,7 @@ Muse Code **没有公开仓库**，所以不进本地图的榜单。
 | [DeepSeek V4-Pro](../agents/deepseek-v4.md) | **MIT** | 1.6T / 49B | 100 万 | SWE-bench Verified **80.6**、Terminal-Bench 2.0 67.9 |
 | DeepSeek V4-Flash | **MIT** | 284B / 13B | 100 万 | 给更大思考预算时推理接近 Pro。小版本更新 **V4.1-Flash-1017**（2026-10-17）：按 DeepSeek 的说法，比 V4.1-Flash 输出更短、benchmark 更好 |
 | Muse Spark Open（Meta） | **Muse Model License**（自定义，"有限商用条款"） | 816B / 42B | 100 万 | 2026-10-15。Meta 称其为"迄今最强的美国开放权重模型"；针对 Mac Studio M5 Ultra 上的 MLX 做了优化 |
+| Qwen4-35B-A3B | **Apache-2.0** | 35B / 3B（另有 20B n-gram embedding 和 2B MTP 模块） | 1M（原生） | 2026-12-03 发布；模型卡说 Qwen4 开放模型系列"is now on its way"（正在陆续发布）。基准结果只以图片形式给出，所以本页不记分数 |
 | [Qwen3-Coder-Next](../agents/qwen3-coder.md) | 按 checkpoint 而异 | 80B / 约 3B | 256K → 100 万（Yarn） | 在开源模型的 agentic 编码上与 Claude Sonnet 相当 |
 
 这一档改变的四件事：

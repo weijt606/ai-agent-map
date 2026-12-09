@@ -8,15 +8,15 @@
 
 **Codex CLI 改的是审批默认值，不是模型默认值。**`rust-v0.175.0`（12 月 9 日）在没有设置 `approvals_reviewer` 时，对使用 OpenAI 模型提供方、有工作区写权限、审批策略是 `on-request` 或 granular 的会话，默认用 `auto_review`（PR 65236）。它依赖的 `guardian_approval` 功能已是正式功能，默认开启。其他会话默认仍然问你；显式设置 `approvals_reviewer = "user"` 就能让每次审批都由人来看。打包模型仍是 GPT-6.2 Sol。`rust-v0.174.0`（12 月 4 日）把 OpenAI 模型的自动推理摘要设成了终端里的默认。
 
-**[Hermes Agent](agents/hermes-agent.md) 发布 `v1.0.0`**（"The Olympus Release"，12 月 8 日），汇总了 `v0.23.1`–`v0.23.6`。发布说明的重点：重新设计的桌面端和网页端，默认启用，登录后 Hermes Cloud 机器会自动出现；登录即启动、崩溃后能接回 subagent 的常驻 agent；远程或 Cloud 上的 agent 可以在打开桌面应用的那台电脑上执行命令、编辑文件、操作屏幕，"only when you allow it"（需要你允许）。12 月 7 日它发布了 GHSA-rfch-f32v-386j（Medium）：用 `--no-enable` 安装的插件，只要自称是某个已启用插件的名字就能运行，这是对之前一条公告修复不完整；影响 `0.23.3` 及更早版本，`0.23.4` 已修复。
+**[Hermes Agent](agents/hermes-agent.md) 发布 `v1.0.0`**（"The Olympus Release"，12 月 8 日），汇总了 `v0.23.1`–`v0.23.6`。发布说明的重点：重新设计的桌面端和网页端，默认启用，登录后 Hermes Cloud 机器会自动出现；新安装默认登录即启动；subagent 崩溃后可以接着跑（开启后自动接回）；还有一个默认关闭的选项，让远程或 Cloud 上的 agent 可以在打开桌面应用的那台电脑上执行命令、编辑文件、操作屏幕，"only when you allow it"（需要你允许）。12 月 7 日它发布了 GHSA-rfch-f32v-386j（Medium）：用 `--no-enable` 安装的插件，只要自称是某个已启用插件的名字就能运行，这是对之前一条公告修复不完整；影响 `0.23.3` 及更早版本，`0.23.4` 已修复。
 
 **Qwen 12 月 3 日发布 Qwen4-35B-A3B**（Apache-2.0）：开放权重，总参数 35B、激活 3B，线性注意力与稀疏注意力混合的结构，原生 100 万 token 上下文；模型卡说 Qwen4 开放模型系列"is now on its way"（正在陆续发布）。它比上一期抓取早约 13 小时上线，上一期漏记了。
 
 **没有被跟踪的编码 agent 在正式版里换主默认模型。**[Claude Code](agents/claude-code.md) `v2.1.336`–`v2.1.340` 在 Bedrock、Vertex 和 Foundry 的 `/model` 里加了 Haiku 5.5；[OpenCode](agents/opencode.md) `v2.4.5`–`v2.5.0` 在没有配置默认模型时，让 `opencode run` 用你最近一次会话的模型；[Gemini CLI](agents/gemini-cli.md) `v0.72.1` 和 `v0.73.0` 的源码默认仍是 `gemini-2.5-pro`；[Goose](agents/goose.md) `v1.62.0` 只是在 Groq 下线一批模型后，把 Groq 提供方的默认改成 `gpt-oss-120b`；[Pi](agents/pi.md) 窗口内没有发版。Anthropic、OpenAI、Google 和 xAI 都没有发布新的编码模型。
 
-**接下来：**GitHub Copilot 12 月 14 日下线 Claude Fable 5、Claude Haiku 4.5、Gemini 3.8 Flash、Gemini 4 Argon、Grok 4.6 和 Kimi K3（11 月 13 日公告），12 月 18 日下线 MAI-Code-1.1-Flash 云端模型。12 月 15 日起，Gemini API 对 `gemini-4-argon` 的请求会路由到 `gemini-4-carbon`。
+**接下来：**GitHub Copilot 12 月 14 日下线 Claude Fable 5、Claude Haiku 4.5（个人年付订阅保留）、Gemini 3.8 Flash、Gemini 4 Argon、Grok 4.6 和 Kimi K3（11 月 13 日公告），12 月 18 日下线 MAI-Code-1.1-Flash 云端模型。12 月 15 日起，Gemini API 对 `gemini-4-argon` 的请求会路由到 `gemini-4-carbon`。
 
-**对选型的影响：**如果你在 OpenAI 提供方上用工作区写权限和 on-request 审批跑 Codex CLI，先决定要不要让自动审查替你回答审批提示，然后无论选哪种都显式设置 `approvals_reviewer`。如果你用 Hermes Agent 的插件，升级到 `0.23.3` 之后的版本。如果你的 Copilot 工作流钉死了上面六个模型中的任何一个，12 月 14 日前换掉。
+**对选型的影响：**如果你在 OpenAI 提供方上用工作区写权限和 on-request 审批跑 Codex CLI，先决定要不要让自动审查替你回答审批提示，然后无论选哪种都显式设置 `approvals_reviewer`。如果你用 Hermes Agent 的插件，升级到 `0.23.3` 之后的版本。如果你的 Copilot 工作流钉死了上面任何一个模型，12 月 14 日前换掉。
 
 来源：[openai/codex rust-v0.175.0](https://github.com/openai/codex/releases/tag/rust-v0.175.0)、[openai/codex PR 65236](https://github.com/openai/codex/pull/65236)、[openai/codex rust-v0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0)、[Hermes Agent v1.0.0](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0)、[GHSA-rfch-f32v-386j](https://github.com/NousResearch/hermes-agent/security/advisories/GHSA-rfch-f32v-386j)、[Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)、[Copilot model deprecations in December](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)、[MAI-Code-1.1-Flash deprecation](https://blog.github.com/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december/)、[Gemini API changelog](https://aistudio.google.com/docs/changelog)、[google-gemini/gemini-cli models.ts at v0.73.0](https://github.com/google-gemini/gemini-cli/blob/v0.73.0/packages/core/src/config/models.ts)、[Goose v1.62.0](https://github.com/aaif-goose/goose/releases/tag/v1.62.0)、[Claude Code changelog](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)。
 
@@ -56,7 +56,7 @@
 
 **Google 于 11 月 12 日发布 Gemini 4 Hydrogen**（`gemini-4-hydrogen`），定位"with speed and efficiency for everyday coding and agentic workflows"，Gemini API 免费档和付费档都可用，1M 上下文，在 `low`、`medium` 和默认的 `high` 之上新增第四档 `xhigh` 思考强度。它是 Gemini Managed Agents 里 Antigravity agent 的默认模型。Google 的 Antigravity 博文报告它在 Terminal-Bench 4.1 上得 57%。在 [Antigravity](agents/antigravity.md) 里它面向付费 Google AI Pro、Ultra 和企业版；新的 Orchestrator 选项由 Carbon 或 Argon 负责规划，Hydrogen 负责实现。
 
-**GitHub Copilot 加入两个家族，并下线旧模型。** GPT-6.2 Astra 和 Sol（11 月 17 日）、Gemini 4 Hydrogen（11 月 13 日）进入 [Copilot](agents/github-copilot.md)。11 月 16 日 Copilot 下线 Claude Opus 4.8（按年付费的个人订阅仍可用）、Claude Opus 5 和 GPT-5.6 Terra；12 月 14 日还将下线 Claude Fable 5、Claude Haiku 4.5、Gemini 3.8 Flash、Gemini 4 Argon、Grok 4.6 和 Kimi K3。
+**GitHub Copilot 加入两个家族，并下线旧模型。** GPT-6.2 Astra 和 Sol（11 月 17 日）、Gemini 4 Hydrogen（11 月 13 日）进入 [Copilot](agents/github-copilot.md)。11 月 16 日 Copilot 下线 Claude Opus 4.8（按年付费的个人订阅仍可用）、Claude Opus 5 和 GPT-5.6 Terra；12 月 14 日还将下线 Claude Fable 5、Claude Haiku 4.5（个人年付订阅保留）、Gemini 3.8 Flash、Gemini 4 Argon、Grok 4.6 和 Kimi K3。
 
 **窗口内另有：** Anthropic 推出自托管的 Claude Managed Agents（11 月 12 日）和测试版 Linked billing（11 月 17 日）。Antigravity 的模型页现在写 Claude 4.6 和 GPT-OSS-120b 于 11 月 18 日下线，而不是 11 月 2 日。ChatGPT dots 的文档仍写 11 月 18 日起对符合条件的工作区默认开启；本图没找到说明它已生效的带日期记录。
 

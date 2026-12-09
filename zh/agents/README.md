@@ -41,7 +41,7 @@
 
 | 排名 | 项目 | 当前 stars | 快照增量 | 目录状态 | 备注 |
 | --- | --- | --- | --- | --- | --- |
-| #1&#8288;（=） | [Orca](https://github.com/stablyai/orca) | 167.8k | +14,098 | [profile](orca.md) | **连续第四个窗口坐 #1**，涨 **23%**，是 4 月 Hermes Agent 之后本榜最快的速度；追平 Hermes Agent 的四连；**越过 16.5 万** |
+| #1&#8288;（=） | [Orca](https://github.com/stablyai/orca) | 167.8k | +14,098 | [profile](orca.md) | **连续第四个窗口坐 #1**，涨 **23%**，是它迄今最快的速度；追平 Hermes Agent 的四连；**越过 16.5 万** |
 | #2&#8288;（新） | [T3 Code](https://github.com/pingdotgg/t3code) | 93.9k | +5,723 | [profile](t3-code.md) | 12 月 3 日进入跟踪后的**第一个可测增量**，按覆盖缺口补上读；**越过 9.3 万** |
 | #3&#8288;（↓） | [mattpocock/skills](https://github.com/mattpocock/skills) | 343.2k | +4,779 | 候补（Skills 浪潮） | 涨 **17%**；领先 Superpowers 正好 8,000；**越过 34 万** |
 | #4&#8288;（=） | [ECC](https://github.com/affaan-m/ECC) | 319.8k | +4,089 | [profile](ecc.md) | 涨 **12%**，11 月 20 日以来没有提交；差 224 到 32 万 |

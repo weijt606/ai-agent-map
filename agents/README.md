@@ -41,7 +41,7 @@ Project names link to the upstream GitHub repo. When a profile exists in this di
 
 | Rank | Project | Current stars | Snapshot gain | Directory status | Note |
 | --- | --- | --- | --- | --- | --- |
-| #1&nbsp;(=) | [Orca](https://github.com/stablyai/orca) | 167.8k | +14,098 | [Profile](orca.md) | **Holds #1 for a fourth window**, up **23%**, the fastest pace on the board since Hermes Agent in April; ties Hermes Agent's four straight #1s; **past 165k** |
+| #1&nbsp;(=) | [Orca](https://github.com/stablyai/orca) | 167.8k | +14,098 | [Profile](orca.md) | **Holds #1 for a fourth window**, up **23%** to its fastest pace yet; ties Hermes Agent's four straight #1s; **past 165k** |
 | #2&nbsp;(new) | [T3 Code](https://github.com/pingdotgg/t3code) | 93.9k | +5,723 | [Profile](t3-code.md) | **First measured gain** since tracking began Dec 3, read as a coverage gap closing; **past 93k** |
 | #3&nbsp;(↓) | [mattpocock/skills](https://github.com/mattpocock/skills) | 343.2k | +4,779 | Watchlist (Skills Wave) | Up **17%**; leads Superpowers by exactly 8,000; **past 340k** |
 | #4&nbsp;(=) | [ECC](https://github.com/affaan-m/ECC) | 319.8k | +4,089 | [Profile](ecc.md) | Up **12%** with no commit since Nov 20; 224 short of 320k |

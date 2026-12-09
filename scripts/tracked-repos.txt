@@ -78,3 +78,11 @@ agentscope-ai/QwenPaw
 zeroclaw-labs/zeroclaw
 nanocoai/nanoclaw
 microsoft/agent-framework
+garrytan/gstack
+farion1231/cc-switch
+Egonex-AI/Understand-Anything
+musistudio/claude-code-router
+ParadevAI/Paradev
+elie222/rakazo
+n8n-io/nod
+NanmiCoder/cc-haha

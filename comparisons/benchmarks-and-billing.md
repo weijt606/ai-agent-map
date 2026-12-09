@@ -59,6 +59,7 @@ These models are self-hosted, so hardware and licence terms decide whether you c
 | [DeepSeek V4-Pro](../agents/deepseek-v4.md) | **MIT** | 1.6T / 49B | 1M | SWE-bench Verified **80.6**, Terminal-Bench 2.0 67.9 |
 | DeepSeek V4-Flash | **MIT** | 284B / 13B | 1M | Reasoning approaching Pro with a larger thinking budget. Point update **V4.1-Flash-1017** (Oct 17 2026): shorter outputs and better benchmarks than V4.1-Flash, per DeepSeek |
 | Muse Spark Open (Meta) | **Muse Model License** (custom, "limited commercial terms") | 816B / 42B | 1M | Oct 15 2026. Meta calls it "the most capable US open-weight model to date"; optimized to run through MLX on Mac Studio M5 Ultra |
+| Qwen4-35B-A3B | **Apache-2.0** | 35B / 3B (plus a 20B n-gram embedding and a 2B MTP module) | 1M (native) | Dec 3 2026; its model card says the Qwen4 open model series "is now on its way". Its benchmark results are published only as an image, so this page records no score |
 | [Qwen3-Coder-Next](../agents/qwen3-coder.md) | Varies by checkpoint | 80B / ~3B | 256K → 1M (Yarn) | Comparable to Claude Sonnet among open models on agentic coding |
 
 Four things this tier changes:

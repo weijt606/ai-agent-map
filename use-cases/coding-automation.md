@@ -65,6 +65,17 @@ That question is no longer the useful one. The better question is: which operati
 | Meta-harness over several loops | [Omnigent](../agents/omnigent.md), [QM](../agents/qm.md) | You already run more than one harness and want one place for approval, spend, sandboxing, and session continuity |
 | Build / self-host | [OpenHands](../agents/openhands.md), [Goose](../agents/goose.md), [Hermes Agent](../agents/hermes-agent.md), [LangChain](../agents/langchain.md), [LangGraph](../agents/langgraph.md) | More flexibility, more environment and operations cost |
 
+## Interactive worktrees versus an issue-to-PR pipeline
+
+Both approaches can run several coding agents in parallel. The deciding question is where people do the handoff and review: in a workbench or on the repository's issues and pull requests.
+
+| If the operator needs… | Start here | Trade-off |
+| --- | --- | --- |
+| To prompt and steer separate agents, inspect their worktrees, and comment on diffs in one interactive workspace | [Orca](../agents/orca.md) | Its terminal, editor, and diff review are useful during a live session. It also supports remote runs, so local versus remote execution is not the key distinction. See [Orca's execution modes](https://www.onorca.dev/docs/ways-to-run). |
+| A team queue in GitHub, with reviewers staying in the PR rather than each one managing a worktree session | [ProPR](https://github.com/integry/propr) | A labeled issue starts work in a separate Docker container and Git worktree; the result and follow-up comments stay on the PR. This assumes GitHub and an administered [Docker host](https://docs.propr.dev/docs/tutorials/setup#system-requirements) for self-hosting. It is not a replacement for an interactive editor. [A public PR](https://github.com/integry/propr/pull/2952) shows the optional visual preview alongside code review. |
+
+Choose the workbench if a developer expects to steer changes as they are made. Choose the pipeline if a reviewer primarily wants a PR to arrive from the issue queue and evaluate it there.
+
 ## Key Trade-Offs
 
 | Project | Biggest upside | Burden you must accept |

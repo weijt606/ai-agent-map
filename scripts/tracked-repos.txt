@@ -80,7 +80,7 @@ nanocoai/nanoclaw
 microsoft/agent-framework
 garrytan/gstack
 farion1231/cc-switch
-Egonex-AI/Understand-Anything
+KnowifyLab/Understand-Anything
 musistudio/claude-code-router
 ParadevAI/Paradev
 elie222/rakazo

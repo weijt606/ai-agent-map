@@ -10,9 +10,9 @@
 
 | 项目 | 结论 |
 | --- | --- |
-| 厂商 | Egonex（GitHub 组织 `Egonex-AI`；官网 [understand-anything.com](https://understand-anything.com)）。LICENSE 里的版权方是 Yuxiang Lin 和 Infinite Universe, Inc.。README 里还在推团队的另一款产品 Ego |
+| 厂商 | Egonex（仓库已从 GitHub 组织 `Egonex-AI` 移到 `KnowifyLab`，该组织 2026-12-15 创建，自称 Understand Anything 的作者；旧地址会跳转；官网 [understand-anything.com](https://understand-anything.com)）。LICENSE 里的版权方是 Yuxiang Lin 和 Infinite Universe, Inc.。README 里还在推团队的另一款产品 Ego |
 | 路线 | 运行时与工具：代码知识图谱 / agent 上下文层，外加一个给人看的 dashboard |
-| 仓库 | [`Egonex-AI/Understand-Anything`](https://github.com/Egonex-AI/Understand-Anything)：MIT，TypeScript，截至 2026-12-03 共 95,304 star（仓库创建于 2026-03-15） |
+| 仓库 | [`KnowifyLab/Understand-Anything`](https://github.com/KnowifyLab/Understand-Anything)：MIT，TypeScript，截至 2026-12-03 共 95,304 star（仓库创建于 2026-03-15） |
 | 是否开源 | 是（MIT）。一个账号（`Lum1104`）贡献了 622 个 commit，第二名是 52 个 |
 | 形态 | Claude Code 插件（`/plugin install understand-anything`），外加一个安装脚本，把同一批 skill 软链接进其他 agent；监听 `127.0.0.1` 的 dashboard；用 `npx` 运行的独立 viewer；需要从仓库自己构建的 stdio MCP server |
 | 接入的 agent | Claude Code（原生插件）、Cursor 和 VS Code + GitHub Copilot（自动发现）、Copilot CLI、Devin（插件或 skill），以及通过 `install.sh` 接入的 Codex、OpenCode、OpenClaw、Antigravity、Gemini CLI、Pi、Mistral Vibe CLI、Hermes、Cline、Kimi CLI、Trae、Nanobot 和 Kiro |
@@ -21,7 +21,7 @@
 | 默认安全姿态 | SECURITY.md：它是"a **local-only** static-analysis tool"，"does not phone home"。dashboard 绑定 `127.0.0.1`，打印一个带 token 的 URL；它的文件内容接口只放行从图谱推出的白名单路径。源码里没找到遥测。但源码仍会发给宿主 agent 配置的那家模型服务商 |
 | 最适合 | 人或 agent 要上手一个大型或陌生的代码库，目标是一张能浏览、带白话摘要的地图 |
 | 主要代价 | 大仓库的首次完整运行很费 token（README 自己提醒了）；图谱是快照，要自己保持新鲜；发版节奏不均（7 月 v2.9.0，之后到 11 月才是 v2.9.8） |
-| 文档 | [README](https://github.com/Egonex-AI/Understand-Anything#readme) · [MCP server README](https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/packages/mcp/README.md) · [在线 demo](https://understand-anything.com/demo/) |
+| 文档 | [README](https://github.com/KnowifyLab/Understand-Anything#readme) · [MCP server README](https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/packages/mcp/README.md) · [在线 demo](https://understand-anything.com/demo/) |
 
 ## 它是什么
 
@@ -77,6 +77,6 @@ README 的说法是："a Claude Code Plugin that analyzes your project with a mu
 
 ## 来源
 
-- [Egonex-AI/Understand-Anything README](https://github.com/Egonex-AI/Understand-Anything) · [LICENSE](https://github.com/Egonex-AI/Understand-Anything/blob/main/LICENSE) · [SECURITY.md](https://github.com/Egonex-AI/Understand-Anything/blob/main/SECURITY.md) · [Releases（v2.9.8，2026-11-15）](https://github.com/Egonex-AI/Understand-Anything/releases/tag/v2.9.8) · [understand-anything.com](https://understand-anything.com)
-- 仓库内文档与源码：[MCP server README](https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/packages/mcp/README.md) · [`/understand` skill](https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/skills/understand/SKILL.md) · [`/understand-dashboard` skill](https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-dashboard/SKILL.md) · [`hooks/hooks.json`](https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/hooks/hooks.json) · [dashboard `store.ts`](https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/packages/dashboard/src/store.ts) · [`install.sh`](https://github.com/Egonex-AI/Understand-Anything/blob/main/install.sh)
+- [KnowifyLab/Understand-Anything README](https://github.com/KnowifyLab/Understand-Anything) · [LICENSE](https://github.com/KnowifyLab/Understand-Anything/blob/main/LICENSE) · [SECURITY.md](https://github.com/KnowifyLab/Understand-Anything/blob/main/SECURITY.md) · [Releases（v2.10.1，2026-12-15）](https://github.com/KnowifyLab/Understand-Anything/releases/tag/v2.10.1) · [understand-anything.com](https://understand-anything.com)
+- 仓库内文档与源码：[MCP server README](https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/packages/mcp/README.md) · [`/understand` skill](https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand/SKILL.md) · [`/understand-dashboard` skill](https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-dashboard/SKILL.md) · [`hooks/hooks.json`](https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/hooks/hooks.json) · [dashboard `store.ts`](https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/packages/dashboard/src/store.ts) · [`install.sh`](https://github.com/KnowifyLab/Understand-Anything/blob/main/install.sh)
 - 仓库元数据（star、许可证、创建日期、贡献者）：GitHub API，2026-12-03 读取

@@ -4,9 +4,9 @@
 
 The `.claude/skills` wave, split by focus area — each vertical ranked by current total stars with the weekly gain for reference. Background on the wave itself is on the [home page](../market-events.md#may-2026-ongoing--the-claudeskills-wave).
 
-> **Last updated:** 2026-12-09
+> **Last updated:** 2026-12-16
 
-> **Note on this edition's "Weekly gain" column:** the figures below cover **2026-12-03 → 2026-12-09**: 6 calendar days, about 5.70 by fetch time against 8.00 in the previous edition (which put its own window at about 7.71, a timezone error), so raw gains understate any speed-up by about 29%; compare on gain per elapsed day. Eight repos entered tracking at this fetch and have no gain this edition: gstack, CC Switch, Understand Anything, Claude Code Router, Paradev, cc-haha, Rakazo and Nod.
+> **Note on this edition's "Weekly gain" column:** the figures below cover **2026-12-09 → 2026-12-16**: 7 calendar days, about 7.31 by fetch time against 5.70 in the previous edition, so raw gains overstate any speed-up by about 28%; compare on gain per elapsed day. The eight repos that entered tracking on 2026-12-09 (gstack, CC Switch, Understand Anything, Claude Code Router, Paradev, cc-haha, Rakazo and Nod) show their first gain this edition, so they have no earlier pace to compare against.
 
 ## Curated Collections
 
@@ -15,12 +15,12 @@ General-purpose curated skill directories and the framework anchor. The collecti
 <!-- auto:vertical:skill:collections -->
 | Rank | Project | Stars | Weekly gain | Map status |
 | --- | --- | --- | --- | --- |
-| #1 | [mattpocock/skills](https://github.com/mattpocock/skills) | 343.2k | +4,779 | Watchlist |
-| #2 | [Superpowers](https://github.com/obra/superpowers) | 335.2k | +3,155 | In scope · [profile](../agents/superpowers.md) |
-| #3 | [ECC](https://github.com/affaan-m/ecc) | 319.8k | +4,089 | In scope · [profile](../agents/ecc.md) |
-| #4 | [anthropics/skills](https://github.com/anthropics/skills) | 206.1k | +2,163 | Watchlist |
-| #5 | [gstack](https://github.com/garrytan/gstack) | 143.0k | — | In scope · [profile](../agents/gstack.md) |
-| #6 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 123.6k | +1,291 | Watchlist |
+| #1 | [mattpocock/skills](https://github.com/mattpocock/skills) | 349.2k | +6,060 | Watchlist |
+| #2 | [Superpowers](https://github.com/obra/superpowers) | 339.0k | +3,865 | In scope · [profile](../agents/superpowers.md) |
+| #3 | [ECC](https://github.com/affaan-m/ecc) | 323.8k | +4,027 | In scope · [profile](../agents/ecc.md) |
+| #4 | [anthropics/skills](https://github.com/anthropics/skills) | 208.6k | +2,546 | Watchlist |
+| #5 | [gstack](https://github.com/garrytan/gstack) | 144.3k | +1,334 | In scope · [profile](../agents/gstack.md) |
+| #6 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 125.2k | +1,593 | Watchlist |
 <!-- /auto:vertical:skill:collections -->
 
 ## Academic & Scientific Research
@@ -30,8 +30,8 @@ Skill pipelines built for research work — literature, experiments, writing, an
 <!-- auto:vertical:skill:research -->
 | Rank | Project | Stars | Weekly gain | Map status |
 | --- | --- | --- | --- | --- |
-| #1 | [academic-research-skills](https://github.com/imbad0202/academic-research-skills) | 60.2k | +630 | Watchlist |
-| #2 | [scientific-agent-skills](https://github.com/k-dense-ai/scientific-agent-skills) | 60.0k | +597 | Watchlist |
+| #1 | [academic-research-skills](https://github.com/imbad0202/academic-research-skills) | 60.9k | +776 | Watchlist |
+| #2 | [scientific-agent-skills](https://github.com/k-dense-ai/scientific-agent-skills) | 60.7k | +690 | Watchlist |
 <!-- /auto:vertical:skill:research -->
 
 ## Finance
@@ -41,7 +41,7 @@ Industry-vertical skill and SDK collections. Tracked for heat context, out of sc
 <!-- auto:vertical:skill:finance -->
 | Rank | Project | Stars | Weekly gain | Map status |
 | --- | --- | --- | --- | --- |
-| #1 | [anthropics/financial-services](https://github.com/anthropics/financial-services) | 41.8k | +99 | Out of scope |
+| #1 | [anthropics/financial-services](https://github.com/anthropics/financial-services) | 41.9k | +159 | Out of scope |
 <!-- /auto:vertical:skill:finance -->
 
 ## Methodology
@@ -51,5 +51,5 @@ Principles and methodology documents for building agents — influential reading
 <!-- auto:vertical:skill:methodology -->
 | Rank | Project | Stars | Weekly gain | Map status |
 | --- | --- | --- | --- | --- |
-| #1 | [12-factor-agents](https://github.com/humanlayer/12-factor-agents) | 27.6k | +84 | Out of scope |
+| #1 | [12-factor-agents](https://github.com/humanlayer/12-factor-agents) | 27.7k | +102 | Out of scope |
 <!-- /auto:vertical:skill:methodology -->

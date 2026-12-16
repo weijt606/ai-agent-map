@@ -656,7 +656,7 @@
     "profile": "agents/cc-switch.md",
     "scope": "in"
   },
-  "egonex-ai/understand-anything": {
+  "knowifylab/understand-anything": {
     "display": "Understand Anything",
     "category": "infra",
     "vertical": null,

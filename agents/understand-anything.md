@@ -10,9 +10,9 @@ One-line take: Understand Anything is a plugin and skill pack for the coding age
 
 | Item | Conclusion |
 | --- | --- |
-| Vendor | Egonex (GitHub org `Egonex-AI`; site [understand-anything.com](https://understand-anything.com)). The LICENSE names Yuxiang Lin and Infinite Universe, Inc. as copyright holders. The README also promotes the team's separate product, Ego |
+| Vendor | Egonex (the repo moved from the GitHub org `Egonex-AI` to `KnowifyLab`, an org created Dec 15 2026 that calls itself the makers of Understand Anything; the old URL redirects; site [understand-anything.com](https://understand-anything.com)). The LICENSE names Yuxiang Lin and Infinite Universe, Inc. as copyright holders. The README also promotes the team's separate product, Ego |
 | Route | Runtime and tools: code knowledge graph / agent context layer, with a human-facing dashboard |
-| Repository | [`Egonex-AI/Understand-Anything`](https://github.com/Egonex-AI/Understand-Anything): MIT, TypeScript, 95,304 stars as of 2026-12-03 (repo created 2026-03-15) |
+| Repository | [`KnowifyLab/Understand-Anything`](https://github.com/KnowifyLab/Understand-Anything): MIT, TypeScript, 95,304 stars as of 2026-12-03 (repo created 2026-03-15) |
 | Open source | Yes (MIT). One account (`Lum1104`) has 622 commits; the next contributor has 52 |
 | Form factor | A Claude Code plugin (`/plugin install understand-anything`), plus an installer that symlinks the same skills into other agents; a dashboard served on `127.0.0.1`; a standalone viewer you run with `npx`; a stdio MCP server you build from the repo |
 | Agents wired | Claude Code (native plugin), Cursor and VS Code + GitHub Copilot (auto-discovery), Copilot CLI, Devin (plugin or skills), and through `install.sh`: Codex, OpenCode, OpenClaw, Antigravity, Gemini CLI, Pi, Mistral Vibe CLI, Hermes, Cline, Kimi CLI, Trae, Nanobot and Kiro |
@@ -21,7 +21,7 @@ One-line take: Understand Anything is a plugin and skill pack for the coding age
 | Default safety posture | SECURITY.md: "a **local-only** static-analysis tool" that "does not phone home". The dashboard binds to `127.0.0.1` and prints a tokenized URL; its file-content endpoint is limited to an allowlist derived from the graph. No telemetry found in the source. Source code still reaches whichever model provider the host agent is configured for |
 | Best for | Onboarding onto a large or unfamiliar codebase, by a person or an agent, where a browsable map with plain-English summaries is the goal |
 | Main cost | The first full run spends a lot of tokens on a large repo (the README warns about this); the graph is a snapshot you keep fresh; release cadence is uneven (v2.9.0 in July, then v2.9.8 in November) |
-| Docs | [README](https://github.com/Egonex-AI/Understand-Anything#readme) · [MCP server README](https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/packages/mcp/README.md) · [live demo](https://understand-anything.com/demo/) |
+| Docs | [README](https://github.com/KnowifyLab/Understand-Anything#readme) · [MCP server README](https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/packages/mcp/README.md) · [live demo](https://understand-anything.com/demo/) |
 
 ## What It Is
 
@@ -77,6 +77,6 @@ Understand Anything is the pick when the point is understanding: a newcomer, a r
 
 ## Sources
 
-- [Egonex-AI/Understand-Anything README](https://github.com/Egonex-AI/Understand-Anything) · [LICENSE](https://github.com/Egonex-AI/Understand-Anything/blob/main/LICENSE) · [SECURITY.md](https://github.com/Egonex-AI/Understand-Anything/blob/main/SECURITY.md) · [Releases (v2.9.8, 2026-11-15)](https://github.com/Egonex-AI/Understand-Anything/releases/tag/v2.9.8) · [understand-anything.com](https://understand-anything.com)
-- In-repo docs and source: [MCP server README](https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/packages/mcp/README.md) · [`/understand` skill](https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/skills/understand/SKILL.md) · [`/understand-dashboard` skill](https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-dashboard/SKILL.md) · [`hooks/hooks.json`](https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/hooks/hooks.json) · [dashboard `store.ts`](https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/packages/dashboard/src/store.ts) · [`install.sh`](https://github.com/Egonex-AI/Understand-Anything/blob/main/install.sh)
+- [KnowifyLab/Understand-Anything README](https://github.com/KnowifyLab/Understand-Anything) · [LICENSE](https://github.com/KnowifyLab/Understand-Anything/blob/main/LICENSE) · [SECURITY.md](https://github.com/KnowifyLab/Understand-Anything/blob/main/SECURITY.md) · [Releases (v2.9.8, 2026-11-15)](https://github.com/KnowifyLab/Understand-Anything/releases/tag/v2.9.8) · [understand-anything.com](https://understand-anything.com)
+- In-repo docs and source: [MCP server README](https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/packages/mcp/README.md) · [`/understand` skill](https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand/SKILL.md) · [`/understand-dashboard` skill](https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-dashboard/SKILL.md) · [`hooks/hooks.json`](https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/hooks/hooks.json) · [dashboard `store.ts`](https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/packages/dashboard/src/store.ts) · [`install.sh`](https://github.com/KnowifyLab/Understand-Anything/blob/main/install.sh)
 - Repository metadata (stars, license, creation date, contributors): GitHub API, read 2026-12-03

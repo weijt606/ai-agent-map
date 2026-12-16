@@ -4,6 +4,10 @@
 
 Structural milestones of the map, newest first. The heat tables are refreshed every Wednesday; those routine updates are recorded in the git history and in the "Market events" timeline in [agents/README.md](agents/README.md), not here.
 
+## 2026-12-16 — Codex's new default recorded; Understand Anything's move followed
+
+The [Codex](agents/codex.md) profile, the [coding CLI comparison](comparisons/coding-cli-agents.md) and the [GPT-6 Astra](agents/gpt-6-astra.md) profile record that `rust-v0.177.3` (Dec 11) made GPT-6.3 Astra the bundled default, replacing GPT-6.2 Sol. The [benchmarks & billing](comparisons/benchmarks-and-billing.md) page adds a GPT-6.3 Astra row (no benchmark figure) and DeepSeek's V4.1-Flash-1214 point update to the open-weights table. [Understand Anything](agents/understand-anything.md) moved from `Egonex-AI` to `KnowifyLab`; its profile links and its star tracking moved with it. The 2026-12-09 market-events entry now notes that GitHub moved Kimi K3's Copilot retirement to December 18.
+
 ## 2026-12-09 — Codex approval default recorded; eight repos enter tracking; last window's length corrected
 
 The [Codex](agents/codex.md) profile records that `rust-v0.175.0` sends approval prompts in eligible OpenAI-provider sessions to an automatic reviewer unless `approvals_reviewer` is set. The [benchmarks & billing](comparisons/benchmarks-and-billing.md) open-weights table adds Qwen4-35B-A3B (Apache-2.0), with no score because its card publishes results only as an image. The eight repos profiled on 2026-12-03 enter star tracking. The 2026-12-03 window note in the [agents index](agents/README.md) and the [rankings](rankings/README.md) read-out are corrected in place: that window ran 8.00 days, not about 7.71, so its elapsed-time comparisons were recomputed.

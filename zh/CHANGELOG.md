@@ -4,6 +4,10 @@
 
 记录本仓库的结构性里程碑，新的在前。热度表每周三例行刷新，例行更新见 git 历史和 [agents/README.md](agents/README.md) 的"市场事件"时间线，不在此处逐条记录。
 
+## 2026-12-16 —— 记录 Codex 的新默认模型；跟进 Understand Anything 搬家
+
+[Codex](agents/codex.md) profile、[编码 CLI 对比](comparisons/coding-cli-agents.md)和 [GPT-6 Astra](agents/gpt-6-astra.md) profile 记下 `rust-v0.177.3`（12 月 11 日）把打包默认换成 GPT-6.3 Astra，替掉 GPT-6.2 Sol。[基准与计费](comparisons/benchmarks-and-billing.md)页加了 GPT-6.3 Astra 一行（没有基准分），开放权重表记下 DeepSeek 的 V4.1-Flash-1214 小版本更新。[Understand Anything](agents/understand-anything.md) 从 `Egonex-AI` 搬到 `KnowifyLab`，profile 链接和 star 跟踪一并迁移。2026-12-09 的市场事件条目补注：GitHub 把 Copilot 下线 Kimi K3 的日期改到 12 月 18 日。
+
 ## 2026-12-09 —— 记录 Codex 审批默认值变化；八个仓库进入跟踪；更正上一期窗口长度
 
 [Codex](agents/codex.md) profile 记下 `rust-v0.175.0` 的变化：符合条件的 OpenAI 提供方会话，除非设置了 `approvals_reviewer`，审批提示会交给自动审查。[基准与计费](comparisons/benchmarks-and-billing.md)页的开放权重表加入 Qwen4-35B-A3B（Apache-2.0），因为模型卡只以图片形式给出结果，所以不记分数。2026-12-03 收录的八个仓库进入 star 跟踪。[agents 索引](agents/README.md)里 2026-12-03 那条窗口笔记和 [rankings](rankings/README.md) 的趋势解读已就地更正：那个窗口实际是 8.00 天，不是约 7.71 天，按实际时长的比较已重算。

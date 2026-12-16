@@ -207,7 +207,7 @@
 | [Omnigent](omnigent.md) | harness 框架 / 元 harness | 是（Apache-2.0） | 元 harness，在一个会话里混用 Claude Code、Codex、Cursor、OpenCode、Hermes、Pi，带策略与云沙箱 | 已按仓库核验 |
 | [Langfuse](langfuse.md) | 观测 / 评估 | 开放内核（核心 MIT，`ee/` 为商业许可） | 开源的 agent 观测、评估与 prompt 管理（观察 agent，不运行 agent） | 已按仓库核验 |
 | [ChatGPT dots](chatgpt-dots.md) | 个人 agent | 否 | OpenAI 放在 ChatGPT 里的常驻 agent——GPT-6 Astra、自己的云电脑，可在 Slack、Teams 和电话里找到；仅限 Pro，欧洲不可用 | 2026-10-21 按一手页面核验 |
-| [Skydive](openai-skydive.md) | 个人 agent | 否 | OpenAI 在 macOS 版 ChatGPT 桌面应用里的实时电脑操作——当着你的面操作你自己的 Mac，可用语音或文字随时纠正；欧洲以外的 Pro 和 Business Premium | 2026-12-16 按一手页面核验 |
+| [Skydive](openai-skydive.md) | 个人 agent | 否 | OpenAI 在 macOS 版 ChatGPT 桌面应用里的实时电脑操作——当着你的面操作你自己的 Mac，可用语音或文字随时纠正；欧洲经济区、英国、瑞士以外的 Pro，以及 Business Premium | 2026-12-16 按一手页面核验 |
 | [Gemini Task](gemini-task.md) | 个人 agent | 否 | Gemini 应用的 agent 模式（原 Spark）——在 Google Workspace 与 Chrome 里定时干活，公开列出确认清单 | 2026-10-21 按一手页面核验 |
 | [Claude（Cowork）](claude-cowork.md) | 个人 agent | 否 | Cowork 已并入 Claude 应用——任务可定时、在隔离的云端会话里持续运行，三种命名清楚的审批模式 | 2026-10-21 按一手页面核验 |
 | [Claude Duet](claude-duet.md) | 个人 agent | 否 | Anthropic 独立的主动型 agent 应用：早间简报、每隔几小时查一次你的账号、自己的虚拟机，发送、付款、签字、删除前都要你批准；美国候补名单 | 2026-10-28 按一手页面核验 |

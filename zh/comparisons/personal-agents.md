@@ -19,7 +19,7 @@
 | Agent | 厂商 | 形态 | 状态（日期） | 在哪里干活 | 模型 | 地区 |
 | --- | --- | --- | --- | --- | --- | --- |
 | [ChatGPT dots](../agents/chatgpt-dots.md) | OpenAI | ChatGPT 应用；Slack、Teams、电话；短信（美国 Pro，测试版） | 逐步推出（2026-09-29）；符合条件的 Enterprise、Edu、Healthcare 工作区已正式可用，2026-11-18 起默认开启 | 自己的云端电脑和浏览器；一台已连接的个人电脑 | GPT-6 Astra，外加 GPT-6.1 Terra | Pro 不含欧洲经济区、英国、瑞士 |
-| [Skydive](../agents/openai-skydive.md) | OpenAI | macOS 版 ChatGPT 桌面应用里的模式；语音或文字 | 2026-12-14 发布 | 你自己的 Mac，实时、当着你的面 | "the GPT-6 model family"（拿 GPT-6.1 Terra 对比） | Pro：不含欧洲经济区、英国、瑞士；Business Premium：全球 |
+| [Skydive](../agents/openai-skydive.md) | OpenAI | macOS 版 ChatGPT 桌面应用里的模式；语音或文字 | 2026-12-14 发布 | 你自己的 Mac，实时、当着你的面 | GPT-6.1 Terra（"the GPT-6 model family"） | Pro：不含欧洲经济区、英国、瑞士；Business Premium：全球 |
 | [Gemini Task](../agents/gemini-task.md) | Google | Gemini 应用里的 Chat/Task 切换；短信和邮件转发（美国） | 已上线，原名 Spark（2026-05-19）；2026-11-17 起在美国、日本、韩国、加拿大、澳大利亚、印度免费 | 远程浏览器/电脑；你的 Chrome | 无套餐和 AI Plus：Hydrogen；Pro：Hydrogen 或 Neon；Ultra：Hydrogen、Neon 或 Carbon；付费套餐可手动选（帮助页） | 不含欧洲经济区、英国、瑞士、尼日利亚 |
 | [Claude（Cowork）](../agents/claude-cowork.md) | Anthropic | Claude 应用；Claude in Chrome | 已并入 Claude（2026-09-16） | 隔离的云端会话；你的电脑；Chrome | Anthropic 当前模型 | ? |
 | [Claude Duet](../agents/claude-duet.md) | Anthropic | 独立应用（iOS、Android）与 claude.ai | 研究预览，候补名单（2026-10-21） | 自己的虚拟机，带浏览器 | Claude Opus 5.5 | 仅限美国（预览期） |
@@ -39,7 +39,7 @@
 | Agent | 网上跑腿 | 交付成品 | 定时 | 你的设备 | 记忆 | 多 agent | 审批控制 | 能自己跑 |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [ChatGPT dots](../agents/chatgpt-dots.md) | ● | ● | ● | ◐ | ● | ● | ● | — |
-| [Skydive](../agents/openai-skydive.md) | ◐ | ◐ | — | ● | ? | ? | ◐ | — |
+| [Skydive](../agents/openai-skydive.md) | ◐ | ? | ? | ● | ? | ? | ◐ | — |
 | [Gemini Task](../agents/gemini-task.md) | ● | ◐ | ● | ◐ | ◐ | ○ | ● | — |
 | [Claude（Cowork）](../agents/claude-cowork.md) | ◐ | ● | ● | ◐ | ● | ? | ● | — |
 | [Claude Duet](../agents/claude-duet.md) | ◐ | ● | ● | ○ | ● | ? | ● | — |
@@ -64,7 +64,7 @@
 
 新的在前。本记录随每周更新刷新；已注明日期的条目不改写。
 
-- **2026-12-16** —— **[Skydive](../agents/openai-skydive.md) 写成 profile**，本页第十三个 agent：OpenAI 在 macOS 版 ChatGPT 桌面应用里的实时电脑操作模式（12 月 14 日），面向欧洲经济区、英国、瑞士以外的 Pro 用户和全球的 Business Premium 用户。和本页的云端 agent 不同，它是在你自己的 Mac 上当着你的面干活。**Google 12 月 14 日推出新的 Gemini agent**：一个"Agent"标签页、同一段持续对话，在美国、加拿大、澳大利亚和韩国免费，Google 说 Chat 与 Tasks 会逐步"come together"（合到这里）；见 [Gemini Task](../agents/gemini-task.md)。本周只重读了这两条，页面其余部分的复核日仍是 2026-11-19。
+- **2026-12-16** —— **[Skydive](../agents/openai-skydive.md) 写成 profile**，本页第十三个 agent：OpenAI 在 macOS 版 ChatGPT 桌面应用里的实时电脑操作模式（12 月 14 日），面向欧洲经济区、英国、瑞士以外的 Pro 用户和全球的 Business Premium 用户。和本页的云端 agent 不同，它是在你自己的 Mac 上当着你的面干活。**Google 12 月 14 日推出新的 Gemini agent**：一个"Agent"标签页、同一段持续对话，在美国、加拿大、澳大利亚和韩国面向符合条件的用户免费推出；Google 还说 Chat 与 Tasks 会逐步在单独的聊天里"come together"（合并），聊天里的 Chat/Task 切换就会消失；见 [Gemini Task](../agents/gemini-task.md)。本周只重读了这两条，页面其余部分的复核日仍是 2026-11-19。
 - **2026-11-25** —— **Gemini Task 的前提条件改叫 History。** 谷歌帮助页写"Have History on."，不再提 Keep Activity。**Gemini 4 Neon**（11 月 18 日）正向 Gemini 应用的 Pro 与 Ultra 用户推送。ChatGPT dots 的文档对 11 月 18 日起工作区默认开启仍用将来时，没有带日期的生效说明。
 - **2026-11-19** —— **Gemini 的 Task 于 11 月 17 日免费开放**，覆盖美国、日本、韩国、加拿大、澳大利亚和印度，跑在 Gemini 4 Hydrogen 上；其他地区仍需 AI Pro 或 Ultra，欧洲经济区、英国、瑞士和尼日利亚仍不可用。同一天美国用户还拿到了 Google Pay 结账（"Nothing is purchased without your go-ahead"）、给 Gemini 发短信、把邮件转发到 gemini@google.com，以及在你批准通话计划后由 Gemini 给美国商家打电话。谷歌的模型帮助页现在把 Task 模型列为：无套餐和 AI Plus 是 Hydrogen，Pro 是 Hydrogen 或 Neon，Ultra 是 Hydrogen、Neon 或 Carbon；Flash 和 Argon 已从页面上消失。Gemini 4 Neon 于 11 月 18 日发布，面向 Gemini 应用里的 Pro 和 Ultra 用户。模型、状态和形态三格随之更新。**Muse 于 11 月 17 日在澳大利亚开放**，覆盖 iOS、Android 和 muse.ai，connector 逐步推出；11 月 18 日加拿大用户拿到了语音、spaces，以及首个加拿大零售 connector Loblaw。以下是更正，不是本周的变化：Meta 的[日本文章](https://about.fb.com/ja/news/2026/10/muse-personal-ai-agent-launches-in-japan/)（10 月 23 日）说 Muse 9 月先在北美上线，日本是北美以外的第一个地区，[11 月 18 日关于 Loblaw 的文章](https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse/)也确认了加拿大用户，所以原写"美国、新加坡"的地区格改为美国、加拿大、日本、新加坡、澳大利亚。Muse 为付费用户给美国商家打电话（11 月 12 日）只见于一位高管的 X 帖子和*媒体*报道，所以不改格子。**ChatGPT dots** 加了自定义指令（11 月 9–13 日）。GPT-6.2 Astra 和 Sol（11 月 17 日）上线的是 ChatGPT Work、Codex 和 API，dots 页面仍只写 GPT-6 Astra 和 GPT-6.1 Terra，所以模型格不变。dots 页面和管理员指南仍写 Enterprise、Edu、Healthcare "starting November 18, 2026"默认开启，也仍在描述预览阶段，所以本图暂不写已经切换。**Cue** 的网站现在能读到了，写明支持网页、macOS、Windows、iOS 和 Android，也能通过 Apple Messages 和 WhatsApp 使用；App Store 页面仍要求邀请码。上周漏记：Claude Duet 的 App Store v1.261108.0（11 月 6 日）把 Claude Code 会话带到了手机上，不影响任何格子。Cowork、Grok Bot、豆包、千问、AutoGLM、元宝、Today 除修 bug 和版本号外没找到变化。候补：MiniMax Code v4.24.3（11 月 17 日）和灵光 v2.0.90（11 月 16 日）的更新说明重复旧内容；支付宝 v12.12.56（11 月 16 日）上线了蚂蚁集团的"蚂蚁阿宝"。help.openai.com 和 x.ai/news 返回 403。
 

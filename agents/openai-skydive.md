@@ -16,14 +16,14 @@ One-line take: Skydive is OpenAI's real-time computer-use agent in the ChatGPT d
 | Form factor | A mode of the **ChatGPT desktop app for macOS**: an icon next to your profile, the same icon in the dock, or a keyboard shortcut. Voice and text can be mixed in one session. It can draw on an overlay on top of your screen (text, drawings, annotations) |
 | Status | Launched **Dec 14 2026**, "rolling out today". Windows and the excluded regions are "soon" |
 | Where it runs | **Your own Mac.** The app streams a live video feed of the whole desktop to the model instead of taking screenshots in a loop; your voice goes in as audio tokens |
-| Model | OpenAI credits "the GPT-6 model family" and benchmarks it against GPT-6.1 Terra; its safety details are in "the Skydive appendix of the GPT-6.1 Terra system card" ([GPT-6 Astra profile](gpt-6-astra.md) for the family) |
+| Model | **GPT-6.1 Terra**, from "the GPT-6 model family": OpenAI compares Skydive with "the same model" in ChatGPT's existing computer use (GPT-6.1 Terra on the Fast tier), and its safety details are in "the Skydive appendix of the GPT-6.1 Terra system card" ([GPT-6 Astra profile](gpt-6-astra.md) for the family) |
 | Access | **Pro** (all Pro plans) and **Business Premium**. Use draws on your existing ChatGPT and Codex usage limits; Pro 500 adds a "Fastest" speed tier |
 | Regions | Pro: **not in the EEA, the UK or Switzerland**; Business Premium: worldwide |
 | Official page | https://openai.com/index/meet-skydive/ |
 
 ## How It Differs From ChatGPT dots
 
-Both are OpenAI agents inside ChatGPT, but they sit at opposite ends. A [dot](chatgpt-dots.md) works on its own computer in the cloud, keeps track of a responsibility over days and follows up when it decides to. Skydive works **on your Mac, now, while you watch**: it is a faster way to operate the software you already have, including teaching you, since it can circle where to click. It may start on the first step "while you're still describing the full request".
+Both are OpenAI agents inside ChatGPT, but they sit at opposite ends. A [dot](chatgpt-dots.md) works on its own computer in the cloud, keeps track of a responsibility over days and follows up when it decides to. Skydive works **on your Mac, now, while you watch**: it is a faster way to operate the software you already have, including teaching you, since it can circle where to click. It "will often start working on the first step of a task while you're still describing the full request".
 
 On speed, OpenAI reports response time 17 times faster at the Default tier and 26 times at Fastest than the same model in ChatGPT's existing computer use (GPT-6.1 Terra on the Fast tier), and on OSWorld 2.1 "around 2 minutes per task compared to 11 minutes before", with accuracy "similar". Vendor-reported.
 
@@ -31,7 +31,7 @@ On speed, OpenAI reports response time 17 times faster at the Default tier and 2
 
 - You do repetitive work across desktop apps on a Mac and want to describe it rather than click through it, while keeping your eyes on it.
 - You are learning unfamiliar software and want an agent that shows you on screen where things are.
-- You are already on Pro or Business Premium outside Europe.
+- You are already on Business Premium, or on Pro outside the EEA, the UK and Switzerland.
 
 ## When Not To Pick It
 
@@ -41,11 +41,11 @@ On speed, OpenAI reports response time 17 times faster at the Default tier and 2
 
 ## Permissions And Data
 
-The agent sees your whole desktop for as long as a session runs. OpenAI says it does not save images or video of your screen or audio from your microphone during use of the Skydive app "for any reason", but may retain a transcript of what was said, a text summary of what was on screen and a record of Skydive's actions **if its safety checks flag a concern**. Safeguards check what Skydive is about to say or do in real time and can block an action before it happens. It "will always prioritize user inputs over agent inputs", so moving your mouse takes control, and it will "ask for your review and pause for a few seconds before taking certain actions, like sending a message or permanently deleting files". You stop it with the on-screen button, by pressing Escape twice, or with the start shortcut.
+The agent sees your whole desktop for as long as a session runs. OpenAI says it does not save images or video of your screen or audio from your microphone during use of the Skydive app "for any reason", but may retain a transcript of what was prompted or said, a text summary of what was on screen and a record of Skydive's actions **if its safety checks flag a concern**. Safeguards check what Skydive is about to say or do in real time and can block an action before it happens. It "will always prioritize user inputs over agent inputs", so moving your mouse takes control, and it will "ask for your review and pause for a few seconds before taking certain actions, like sending a message or permanently deleting files". You stop it with the on-screen button, by pressing Escape twice, or with the start shortcut.
 
 ## Bottom Line
 
-The first big-vendor agent built to operate your own desktop at conversational speed, with you watching rather than waiting. The ceiling is set by your apps: OpenAI notes it "still has to wait for apps and websites to respond". Evaluate it if you are on a Mac with Pro outside Europe or on Business Premium; for anything you want done while you are away, the cloud agents on the [personal agents](../comparisons/personal-agents.md) page are the better fit.
+OpenAI calls it "the fastest way for AI to operate a computer": an agent that works your own desktop while you watch, rather than one you wait on. The ceiling is set by your apps: OpenAI notes it "still has to wait for apps and websites to respond". Evaluate it if you are on a Mac with Business Premium, or with Pro outside the EEA, the UK and Switzerland; for anything you want done while you are away, the cloud agents on the [personal agents](../comparisons/personal-agents.md) page are the better fit.
 
 ## Sources
 

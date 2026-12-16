@@ -6,7 +6,7 @@
 
 ## 2026-12-16 —— 收录 Skydive（117 个）；记录 Codex 的新默认模型；跟进 Understand Anything 搬家
 
-OpenAI 的 **[Skydive](agents/openai-skydive.md)**（12 月 14 日），即 macOS 版 ChatGPT 桌面应用里的实时电脑操作，进入**消费级个人 agent**路线，成为[个人 agent 对比](comparisons/personal-agents.md)页第十三个 agent，116 → 117。[Gemini Task](agents/gemini-task.md) profile 记下新的 Gemini agent（12 月 14 日）：Google 说 Chat 与 Tasks 会逐步合到这个"Agent"标签页里。
+OpenAI 的 **[Skydive](agents/openai-skydive.md)**（12 月 14 日），即 macOS 版 ChatGPT 桌面应用里的实时电脑操作，进入**消费级个人 agent**路线，成为[个人 agent 对比](comparisons/personal-agents.md)页第十三个 agent，116 → 117。[Gemini Task](agents/gemini-task.md) profile 记下新的 Gemini agent（12 月 14 日）：即 Gemini 应用里的"Agent"标签页。
 
 [Codex](agents/codex.md) profile、[编码 CLI 对比](comparisons/coding-cli-agents.md)和 [GPT-6 Astra](agents/gpt-6-astra.md) profile 记下 `rust-v0.177.3`（12 月 11 日）把打包默认换成 GPT-6.3 Astra，替掉 GPT-6.2 Sol。[基准与计费](comparisons/benchmarks-and-billing.md)页加了 GPT-6.3 Astra 一行（没有基准分），开放权重表记下 DeepSeek 的 V4.1-Flash-1214 小版本更新。[Understand Anything](agents/understand-anything.md) 从 `Egonex-AI` 搬到 `KnowifyLab`，profile 链接和 star 跟踪一并迁移。2026-12-09 的市场事件条目补注：GitHub 把 Copilot 下线 Kimi K3 的日期改到 12 月 18 日。
 

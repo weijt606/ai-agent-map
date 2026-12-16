@@ -22,6 +22,8 @@ One-line take: Task is the agent mode of the Gemini app — introduced at I/O as
 | Regions | Wherever Gemini Apps are supported **except the EEA, Nigeria, Switzerland and the UK** |
 | Official page | https://support.google.com/gemini/answer/17094507 |
 
+**Gemini agent (Dec 14 2026).** Google introduced the new Gemini agent, an "Agent" tab in the Gemini app that keeps quick questions, ongoing plans and background errands in "one continuous conversation". It is rolling out at no cost in the US, Canada, Australia and South Korea on Android, iOS, web, macOS and Windows, "expanding to more countries early next year". It sends a morning rundown from your inbox and calendar, stays quiet "unless something is worth the nudge", and asks for "a quick voice or 1-tap approval" before important actions such as sending messages or completing purchases; background web work runs in "hardware-isolated virtual machines" on Google Cloud's Agent Compute Engine. Google says "Chat and Tasks will come together there too" over time, so this is where Task is heading; the Task details below still describe the Task mode ([Google, Dec 14 2026](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/)).
+
 ## When To Pick It
 
 - Your life already runs on **Gmail, Docs, Slides and the rest of Google Workspace**: Google built it to integrate with those tools first-party.

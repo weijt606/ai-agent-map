@@ -22,6 +22,8 @@
 | 地区 | Gemini 应用支持的地区均可，**欧洲经济区、尼日利亚、瑞士和英国除外** |
 | 官方页面 | https://support.google.com/gemini/answer/17094507 |
 
+**Gemini agent（2026-12-14）。**Google 推出新的 Gemini agent：Gemini 应用里的"Agent"标签页，把随口的问题、进行中的计划和后台跑腿放进"one continuous conversation"（同一段持续的对话）。它在美国、加拿大、澳大利亚和韩国免费推出，覆盖 Android、iOS、网页、macOS 和 Windows，"expanding to more countries early next year"（明年初扩展到更多国家）。它每天早上根据收件箱和日历给你一份简报，平时"unless something is worth the nudge"不打扰你；发送消息、完成购买等重要操作前会请你"a quick voice or 1-tap approval"（语音或一键确认）；后台网页任务跑在 Google Cloud Agent Compute Engine 提供的"hardware-isolated virtual machines"（硬件隔离虚拟机）里。Google 说"Chat and Tasks will come together there too"（Chat 与 Tasks 也会逐步合到这里），所以这是 Task 的去向；下面的 Task 信息仍描述 Task 模式（[Google，2026-12-14](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/)）。
+
 ## 什么时候选它
 
 - 你的生活已经跑在 **Gmail、Docs、Slides 和 Google Workspace 的其他工具**上：Google 把它做成了与这些工具第一方集成。

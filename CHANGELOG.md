@@ -4,7 +4,9 @@
 
 Structural milestones of the map, newest first. The heat tables are refreshed every Wednesday; those routine updates are recorded in the git history and in the "Market events" timeline in [agents/README.md](agents/README.md), not here.
 
-## 2026-12-16 — Codex's new default recorded; Understand Anything's move followed
+## 2026-12-16 — Skydive profiled (117 profiles); Codex's new default recorded; Understand Anything's move followed
+
+OpenAI's **[Skydive](agents/openai-skydive.md)** (Dec 14), real-time computer use in the ChatGPT desktop app for macOS, joins the **consumer personal agent** route as the thirteenth agent on the [personal agents](comparisons/personal-agents.md) page, 116 → 117. The [Gemini Task](agents/gemini-task.md) profile records the new Gemini agent (Dec 14), the "Agent" tab that Google says Chat and Tasks will come together in.
 
 The [Codex](agents/codex.md) profile, the [coding CLI comparison](comparisons/coding-cli-agents.md) and the [GPT-6 Astra](agents/gpt-6-astra.md) profile record that `rust-v0.177.3` (Dec 11) made GPT-6.3 Astra the bundled default, replacing GPT-6.2 Sol. The [benchmarks & billing](comparisons/benchmarks-and-billing.md) page adds a GPT-6.3 Astra row (no benchmark figure) and DeepSeek's V4.1-Flash-1214 point update to the open-weights table. [Understand Anything](agents/understand-anything.md) moved from `Egonex-AI` to `KnowifyLab`; its profile links and its star tracking moved with it. The 2026-12-09 market-events entry now notes that GitHub moved Kimi K3's Copilot retirement to December 18.
 

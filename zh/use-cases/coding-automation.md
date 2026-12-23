@@ -23,7 +23,7 @@
 | 我要把明确任务异步丢到云端跑 | [Codex](../agents/codex.md) |
 | 我要当前最强的 OpenAI agentic coding 模型 | [GPT-6 Astra](../agents/gpt-6-astra.md) |
 | 我要最强的 Claude 模型，做那些值得按量计费的任务 | [Claude Fable 5.2](../agents/claude-fable-5.md) |
-| 我要一个 Claude 模型把 agent 跑一整天、不用盯额度（Claude Code 的默认 Opus 自 9 月 22 日起已是 Opus 5.5，Opus 5 是上一任默认） | [Claude Opus 5](../agents/claude-opus-5.md) |
+| 我要一个 Claude 模型把 agent 跑一整天、不用盯额度（Claude Code 多数方案的默认 Opus 自 12 月 21 日起是 Opus 5.6，Opus 5 是 9 月 22 日之前的默认） | [Claude Opus 5](../agents/claude-opus-5.md) |
 | 我已经在用 Claude Code，只是想补强 teams、skills 和 orchestration | [oh-my-claudecode](../agents/oh-my-claudecode.md) |
 | 我已经在用 Codex CLI，只是想补上 teams、hooks 和持久 workflow state | [oh-my-codex](../agents/oh-my-codex.md) |
 | 我要 Google 托管、GitHub 连接的云端委派 | [Jules](../agents/jules.md) |
@@ -75,7 +75,7 @@
 | Codex | 云端隔离、日志和测试证据很清楚 | 更偏异步，不如编辑器内 agent 即时 |
 | GPT-6 Astra | OpenAI 当前天花板；agentic 执行、计算机与浏览器操作 | 公开版本会拒绝一部分网安能力 |
 | Claude Fable 5.1 | SWE-bench Pro 81.2 | 按额度计费而非订阅内含 |
-| Claude Opus 5 | 1M 上下文既是默认也是上限；9 月 22 日之前是 Claude Code 的默认 Opus，此后由 Opus 5.5 接替 | 网安上落后于 Mythos；完全闭源 |
+| Claude Opus 5 | 1M 上下文既是默认也是上限；9 月 22 日之前是 Claude Code 的默认 Opus（12 月 21 日起多数方案是 Opus 5.6） | 网安上落后于 Mythos；完全闭源 |
 | GPT-5.5 | 2026 年 4 月发布时 agentic coding benchmark 最高、百万 token 上下文 | 2026-10-14 起从 Codex 与 ChatGPT 下线（限 ChatGPT 账号登录）；作血统参照保留 |
 | oh-my-claudecode | 给 Claude Code 补上 teams、可复用 skills 和更强运行控制 | 你会多背一层工作流，而且仍然依赖 Claude Code |
 | oh-my-codex | 给 Codex 带来更清晰的 clarify-plan-execute operating model | 配置更多、流程更重，而且最佳路径通常离不开 tmux |

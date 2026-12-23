@@ -42,26 +42,24 @@ Also shipped: a Plugin Marketplace (announced 2026-10-29, rolling out gradually)
 
 Where the IDE stands: when 2.0 shipped, existing IDE users were moved to the app automatically but could keep the IDE, which Google still recommended to developers, and Google said an upcoming release would remove the Agent Manager from the IDE. The IDE went from v2.5.5 (2026-08-13) to v2.6.0 (2026-10-26) with nothing in between, while the app shipped more than ten releases over the same stretch. Enterprise sign-in does not work in the standalone IDE, and Google's enterprise docs say it is not supported for enterprise deployments. The extensions are where Google points organisations that want Antigravity inside an editor.
 
-## Models (as of 2026-11-18)
+## Models (as of 2026-12-23)
 
-From Google's "Choose a model" page, re-read 2026-11-18. Models have Low, Medium or High thinking levels; Gemini 4 Hydrogen adds a fourth, Extra (`xhigh` in the CLI).
+From Google's "Choose a model" page, re-read 2026-12-23. Most adjustable Gemini models have Low, Medium (default) and High thinking levels. Gemini 4 Neon and Gemini Helium default to High, and they and Gemini 4 Hydrogen add a fourth, Extra (`xhigh` in the CLI).
 
 | Model | Free and Google AI Plus | Google AI Pro | Google AI Ultra | Enterprise |
 | --- | --- | --- | --- | --- |
-| Gemini 4 Carbon | No | No | Yes | Yes |
-| Gemini 4 Argon | No | Yes (paid plans, or trial on eligible devices) | Yes | Yes |
-| Gemini 4 Hydrogen | No | Yes (paid, not trial) | Yes | Yes |
-| Orchestrator (Carbon plans, Hydrogen implements) | No | No | Yes | No |
-| Orchestrator (Argon plans, Hydrogen implements) | No | Yes (paid plans, or trial on eligible devices) | Yes | No |
-| Gemini 3.8 Flash | Yes | Yes | Yes | Yes |
-| Gemini 3.7 Flash, 3.6 Flash, 3.1 Pro | No | No | No | Yes |
-| Claude Sonnet 5.5 and Opus 5.5 (thinking) | No | Yes (paid, not trial) | Yes | Yes (admin opt-in, billed by token) |
-| Claude Sonnet 4.6 and Opus 4.6 (thinking) | Yes, removed 2026-11-18 | Yes, removed 2026-11-18 | No | No |
-| GPT-OSS-120b | Yes, removed 2026-11-18 | Yes, removed 2026-11-18 | Yes, removed 2026-11-18 | No |
+| Gemini 4 Neon | No | Yes (paid plans, or trial on eligible devices) | Yes | Yes |
+| Gemini 4 Carbon | No | Yes (paid plans, or trial on eligible devices) | Yes | Yes |
+| Gemini Helium | Yes | Yes | Yes | Yes |
+| Gemini 4 Hydrogen | Yes | Yes | Yes | Yes |
+| Orchestrator | No | Yes (paid plans, or trial on eligible devices) | Yes | Yes (models come from the admin-enabled catalog) |
+| Gemini 4 Argon | No | No | No | Yes |
+| Gemini 3.8 Flash, 3.7 Flash, 3.6 Flash, 3.1 Pro | No | No | No | Yes |
+| Claude Sonnet 5.5 and Opus 5.5 (thinking) | No | Yes (paid, not trial) | Yes | Yes |
 
-**Update (2026-11-18):** the table was re-read against the Choose a model page. Gemini 4 Carbon is listed for Ultra and Enterprise. [Gemini 4 Hydrogen](https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity) (Nov 12) is listed for paid Pro, Ultra and Enterprise, and the two Orchestrator options pair a Carbon or Argon planner with Hydrogen doing the implementation. The page now gives **Nov 18** as the removal date for Claude 4.6 and GPT-OSS-120b; on 10-30 this map recorded Nov 2.
+**Update (2026-12-23):** [Gemini Helium](https://aistudio.google.com/docs/whats-new-gemini-helium) (Dec 18) is on every plan and is the default for free, Google AI Plus and standard AI Pro trial accounts. Where Neon is included, it is the default for new conversations if you have not chosen a model. Against the 2026-11-18 reading, Carbon is now listed for paid Pro, Hydrogen for every plan, and Argon and the Gemini 3 models only for Enterprise. Orchestrator defaults to Neon as planner and Helium as executor. The page does not list Claude Opus 5.6 or Sonnet 5.6 yet.
 
-Reading the table: after 2026-11-18 the free tier's only reasoning model is Gemini 3.8 Flash, and Claude stays only on paid Pro, Ultra and Enterprise. Gemini and the third-party models draw on separate quotas, each with a weekly limit and a five-hour limit. Image generation uses Nano Banana 2 and cannot be changed. Automations default to Flash (v2.24.0). When signed in with Google Cloud Application Default Credentials, the app and CLI can also offer Claude Opus 5.5 and Sonnet 5.5 if your Vertex AI project has access.
+Reading the table: the free tier now runs on Helium and Hydrogen, and Claude stays only on paid Pro, Ultra and Enterprise. Gemini and Claude models draw on separate quotas, each with a weekly limit and a five-hour limit. As read on 2026-11-18, image generation used Nano Banana 2 and could not be changed, Automations defaulted to Flash (v2.24.0), and with Google Cloud Application Default Credentials the app and CLI could also offer Claude Opus 5.5 and Sonnet 5.5 if your Vertex AI project had access.
 
 ## Plans And Limits (as of 2026-10-30)
 
@@ -130,7 +128,7 @@ Antigravity is Google's answer on the editor-centric route, and since May 2026 i
 
 ## Sources
 
-All read 2026-10-30, except Choose a model and the Gemini 4 Hydrogen post, read 2026-11-18.
+All read 2026-10-30, except the Gemini 4 Hydrogen post, read 2026-11-18, and Choose a model, re-read 2026-12-23.
 
 - Product: [antigravity.google](https://antigravity.google/) · [Antigravity IDE](https://antigravity.google/product/antigravity-ide) · [Download (versions and requirements)](https://antigravity.google/download) · [Releases (update modes)](https://antigravity.google/releases)
 - Docs: [Overview](https://antigravity.google/docs/overview/) · [Choose a model](https://antigravity.google/docs/models/) · [Plans](https://antigravity.google/docs/plans/) · [FAQ (regions, age, third-party use)](https://antigravity.google/docs/faq/) · [Enterprise](https://antigravity.google/docs/enterprise/) · [Authenticate](https://antigravity.google/docs/install/) · [IDE extensions](https://antigravity.google/docs/ide/extensions/) · [IDE browser](https://antigravity.google/docs/ide/browser/) · [Migrating from Gemini CLI](https://antigravity.google/docs/cli/gcli-migration/) · [Changelog (App v2.28.1, CLI v1.4.0, IDE v2.6.0, extensions v1.10.0, SDK v0.1.22)](https://antigravity.google/docs/changelog/)

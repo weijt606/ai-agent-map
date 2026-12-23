@@ -4,9 +4,9 @@
 
 `.claude/skills` 浪潮按方向细分——每个垂类按当前 star 总量排序，本周增量仅作参考。浪潮本身的背景见[主页](../market-events.md#2026-05持续中-claudeskills-浪潮)。
 
-> **最后更新：** 2026-12-16
+> **最后更新：** 2026-12-23
 
-> **本期"周增量"列的说明：** 下面的数字覆盖 **2026-12-09 → 2026-12-16**：日历 7 天，按抓取时间约 7.31 天，上一期 5.70 天，所以原始增量会把提速多算约 28%，请按每天实际增量比较。2026-12-09 进入跟踪的八个仓库（gstack、CC Switch、Understand Anything、Claude Code Router、Paradev、cc-haha、Rakazo 和 Nod）本期第一次有增量，没有更早的速度可比。
+> **本期"周增量"列的说明：** 下面的数字覆盖 **2026-12-16 → 2026-12-23**：日历 7 天，按抓取时间约 6.84 天，上一期 7.31 天，所以和上期比，原始增量会把速度少算约 6%，请按每天实际增量比较。
 
 ## 通用技能集
 
@@ -15,12 +15,12 @@
 <!-- auto:vertical:skill:collections -->
 | 排名 | 项目 | Stars | 本周增量 | 状态 |
 | --- | --- | --- | --- | --- |
-| #1 | [mattpocock/skills](https://github.com/mattpocock/skills) | 349.2k | +6,060 | 候补 |
-| #2 | [Superpowers](https://github.com/obra/superpowers) | 339.0k | +3,865 | 已收录 · [profile](../agents/superpowers.md) |
-| #3 | [ECC](https://github.com/affaan-m/ecc) | 323.8k | +4,027 | 已收录 · [profile](../agents/ecc.md) |
-| #4 | [anthropics/skills](https://github.com/anthropics/skills) | 208.6k | +2,546 | 候补 |
-| #5 | [gstack](https://github.com/garrytan/gstack) | 144.3k | +1,334 | 已收录 · [profile](../agents/gstack.md) |
-| #6 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 125.2k | +1,593 | 候补 |
+| #1 | [mattpocock/skills](https://github.com/mattpocock/skills) | 355.8k | +6,612 | 候补 |
+| #2 | [Superpowers](https://github.com/obra/superpowers) | 342.6k | +3,597 | 已收录 · [profile](../agents/superpowers.md) |
+| #3 | [ECC](https://github.com/affaan-m/ecc) | 327.2k | +3,371 | 已收录 · [profile](../agents/ecc.md) |
+| #4 | [anthropics/skills](https://github.com/anthropics/skills) | 211.1k | +2,485 | 候补 |
+| #5 | [gstack](https://github.com/garrytan/gstack) | 145.5k | +1,181 | 已收录 · [profile](../agents/gstack.md) |
+| #6 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 126.4k | +1,149 | 候补 |
 <!-- /auto:vertical:skill:collections -->
 
 ## 学术科研
@@ -30,8 +30,8 @@
 <!-- auto:vertical:skill:research -->
 | 排名 | 项目 | Stars | 本周增量 | 状态 |
 | --- | --- | --- | --- | --- |
-| #1 | [academic-research-skills](https://github.com/imbad0202/academic-research-skills) | 60.9k | +776 | 候补 |
-| #2 | [scientific-agent-skills](https://github.com/k-dense-ai/scientific-agent-skills) | 60.7k | +690 | 候补 |
+| #1 | [academic-research-skills](https://github.com/imbad0202/academic-research-skills) | 61.6k | +633 | 候补 |
+| #2 | [scientific-agent-skills](https://github.com/k-dense-ai/scientific-agent-skills) | 61.5k | +750 | 候补 |
 <!-- /auto:vertical:skill:research -->
 
 ## 金融
@@ -41,7 +41,7 @@
 <!-- auto:vertical:skill:finance -->
 | 排名 | 项目 | Stars | 本周增量 | 状态 |
 | --- | --- | --- | --- | --- |
-| #1 | [anthropics/financial-services](https://github.com/anthropics/financial-services) | 41.9k | +159 | 不收录 |
+| #1 | [anthropics/financial-services](https://github.com/anthropics/financial-services) | 42.2k | +269 | 不收录 |
 <!-- /auto:vertical:skill:finance -->
 
 ## 方法论
@@ -51,5 +51,5 @@
 <!-- auto:vertical:skill:methodology -->
 | 排名 | 项目 | Stars | 本周增量 | 状态 |
 | --- | --- | --- | --- | --- |
-| #1 | [12-factor-agents](https://github.com/humanlayer/12-factor-agents) | 27.7k | +102 | 不收录 |
+| #1 | [12-factor-agents](https://github.com/humanlayer/12-factor-agents) | 27.8k | +63 | 不收录 |
 <!-- /auto:vertical:skill:methodology -->

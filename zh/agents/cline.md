@@ -6,11 +6,13 @@
 
 一句话：Cline 适合那种想让 agent 很能干，但又不想把控制权完全交出去的人。
 
+> **已被 Replit 收购（2026-12-16）：** Replit 宣布收购 Cline，团队全员加入 Replit。Cline 说代码继续以 Apache 2.0 开源。Cline 账号当天停止新注册，订阅不再续费，Cline 额度和 ClinePass 只能用到 **2027 年 1 月 15 日**。公告没提到用自己的 provider key 跑 Cline 会有变化。来源：[Replit](https://replit.com/news/replit-acquires-cline)、[Cline](https://cline.bot/announcement)。
+
 ## 一眼判断
 
 | 项目 | 结论 |
 | --- | --- |
-| 厂商 | Cline |
+| 厂商 | Cline（2026-12-16 起归 Replit） |
 | 路线 | approval-first 编辑器内 coding agent |
 | 是否开源 | 是 |
 | 最适合 | 强控制、本地编辑器工作流 |

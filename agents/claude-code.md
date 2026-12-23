@@ -54,11 +54,12 @@ The model layer under Claude Code moved a lot in mid-2026; the product's selecti
 - **September 28 2026 — Sonnet 5.5**: `2.1.284` made Sonnet 5.5 the default Sonnet model (1M context); its Terminal-Bench 4.0 score (70.6%) is above Opus 5.5's 66.4%.
 - **October 7 2026 — Haiku 5.5**: `v2.1.293` added Haiku 5.5 without changing the Opus or Sonnet defaults.
 - **November 9 2026 — [Fable 5.2](claude-fable-5.md)**: `2.1.321` made Fable 5.2 the default Fable model (1M context) and moved saved Fable 5.1 picks to the `fable` alias, at once on Pro and Max and on Team and Enterprise once the organization allows it; `/model claude-fable-5-1` switches back. The Opus and Sonnet defaults did not change.
+- **December 21 2026 — Opus 5.6 and Sonnet 5.6**: `v2.1.354` made them the default Opus and Sonnet "on most plans and providers" (1M context) and moved 5.5 picks saved to your account; model ids in settings stay. Both start at medium effort. Enterprise plans stay on Opus 5.5 until an admin turns the new models on. Opus 5.6 requires data retention unless your organization is confirmed for zero data retention; `ANTHROPIC_DEFAULT_OPUS_MODEL` or `/model claude-opus-5-5` keeps you on Opus 5.5.
 
 ## Operating Cost
 
-Complexity is Medium. Starting is straightforward, but good long-term use depends on clean project instructions, permission design, and disciplined tool setup. Since July 2026, budgeting [Fable](claude-fable-5.md) credits (5.2 since Nov 9) versus staying on the default Opus 5.5 (it replaced [Opus 5](claude-opus-5.md) on Sept 22) is part of the operating decision.
+Complexity is Medium. Starting is straightforward, but good long-term use depends on clean project instructions, permission design, and disciplined tool setup. Since July 2026, budgeting [Fable](claude-fable-5.md) credits (5.2 since Nov 9) versus staying on the default Opus (5.6 on most plans since Dec 21) is part of the operating decision.
 
 ## Bottom Line
 
-Claude Code behaves more like a durable development augmentation layer than a one-shot task inbox — and since mid-2026, one whose capability ceiling is a per-task model choice ([Fable 5.2](claude-fable-5.md) on credits, Opus 5.5 as the default Opus, Sonnet 5.5 as the default Sonnet) rather than a fixed property.
+Claude Code behaves more like a durable development augmentation layer than a one-shot task inbox — and since mid-2026, one whose capability ceiling is a per-task model choice ([Fable 5.2](claude-fable-5.md) on credits, Opus 5.6 as the default Opus and Sonnet 5.6 as the default Sonnet on most plans) rather than a fixed property.

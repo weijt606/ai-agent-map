@@ -6,7 +6,7 @@
 
 一句话：Claude Opus 5 是 2026 年 7 月到 9 月间大多数 Claude 系 agent 真正在跑的那个模型——它把 Opus 档的能力推到接近 Fable 5，于是"上不上天花板"重新变成一个要专门决定的选择，而不是默认选项。
 
-> **已不再是默认（2026-09-22）：** 2026 年 9 月 22 日，Claude Code `v2.1.280` 把 **Claude Opus 5.5** 设为默认 Opus 模型。Anthropic 称它在多数工作上达到 Fable 5.1 的水平。9 月 28 日 Sonnet 5.5 又成为默认 Sonnet。Opus 5 仍可使用（`claude-opus-5`）；下文说的"默认"指 2026 年 7 月 24 日到 9 月 22 日这段时间。见[基准与计费](../comparisons/benchmarks-and-billing.md)。
+> **已不再是默认（2026-09-22）：** 2026 年 9 月 22 日，Claude Code `v2.1.280` 把 **Claude Opus 5.5** 设为默认 Opus 模型。Anthropic 称它在多数工作上达到 Fable 5.1 的水平。9 月 28 日 Sonnet 5.5 又成为默认 Sonnet。*（2026-12-21 更新：多数方案上两者又由 Opus 5.6 和 Sonnet 5.6 接替。）* Opus 5 仍可使用（`claude-opus-5`）；下文说的"默认"指 2026 年 7 月 24 日到 9 月 22 日这段时间。见[基准与计费](../comparisons/benchmarks-and-billing.md)。
 
 ## 一眼判断
 
@@ -21,7 +21,7 @@
 
 ## 为什么要收录
 
-这条路线原本只有天花板（[Claude Fable 5](claude-fable-5.md)）和一个参照点（[GPT-5.5](gpt-5.5.md)），唯独缺了"你实际会把 agent 接到哪个模型上"——而从 **2026-07-24** 起，那个模型就是 Opus 5：Claude Max 上的默认模型，Claude Pro 上能用到的最强模型。9 月 22 日起这个位置换成了 Opus 5.5。
+这条路线原本只有天花板（[Claude Fable 5](claude-fable-5.md)）和一个参照点（[GPT-5.5](gpt-5.5.md)），唯独缺了"你实际会把 agent 接到哪个模型上"——而从 **2026-07-24** 起，那个模型就是 Opus 5：Claude Max 上的默认模型，Claude Pro 上能用到的最强模型。9 月 22 日起这个位置换成了 Opus 5.5，12 月 21 日起在多数方案上是 Opus 5.6。
 
 这个缺口有实际后果。Anthropic 侧真正的选型问题从来不是"前沿是不是更强"（是），而是"你的活里有多少真的需要前沿"。Opus 5 就是回答后半句的那个条目。
 
@@ -59,9 +59,11 @@ Anthropic 主打的头条数字是 Frontier-Bench v0.1：SOTA，且达到 Opus 4
 | 模型 | 位置 |
 | --- | --- |
 | [Claude Fable 5.2](claude-fable-5.md) | Mythos 级天花板 |
-| Claude Opus 5.5 | 2026-09-22 起 Claude Code 的默认 Opus |
+| Claude Opus 5.6 | 2026-12-21 起 Claude Code 多数方案的默认 Opus |
+| Claude Opus 5.5 | 2026-09-22 至 12-21 的默认档；Enterprise 在管理员开启 5.6 之前仍默认用它 |
 | **Claude Opus 5** | 2026-07-24 至 09-22 的默认档，现在仍可用 |
-| Claude Sonnet 5.5 | 2026-09-28 起 Claude Code 的默认 Sonnet |
+| Claude Sonnet 5.6 | 2026-12-21 起 Claude Code 多数方案的默认 Sonnet |
+| Claude Sonnet 5.5 | 2026-09-28 至 12-21 的默认 Sonnet |
 | Claude Sonnet 5 | 走量档 |
 | Claude Haiku 5.5 | 底档，2026-10-07 发布 |
 
@@ -74,7 +76,7 @@ Anthropic 主打的头条数字是 Frontier-Bench v0.1：SOTA，且达到 Opus 4
 
 ## 与 Claude Code、Fable 5.1 的关系
 
-大多数读者是在 [Claude Code](claude-code.md) 里遇到这个模型的；本 profile 面向的是"你要把什么接进自己的系统"。2026 年 7 月到 9 月的实际分工是：**跑的时候用 Opus 5，硬骨头才花 Fable 5.1 的额度**，高频常规活再往下落到 Sonnet 5。9 月下旬起，同样的分工换成了 Opus 5.5 和 Sonnet 5.5。这是逐任务的决定，也正是这条路线存在的意义。
+大多数读者是在 [Claude Code](claude-code.md) 里遇到这个模型的；本 profile 面向的是"你要把什么接进自己的系统"。2026 年 7 月到 9 月的实际分工是：**跑的时候用 Opus 5，硬骨头才花 Fable 5.1 的额度**，高频常规活再往下落到 Sonnet 5。9 月下旬起，同样的分工换成了 Opus 5.5 和 Sonnet 5.5，12 月 21 日起又换成 Opus 5.6 和 Sonnet 5.6。这是逐任务的决定，也正是这条路线存在的意义。
 
 ## 结论
 

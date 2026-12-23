@@ -6,11 +6,13 @@
 
 One-line take: Cline is for people who want the agent to be powerful, but do not want to give up control.
 
+> **Acquired by Replit (2026-12-16):** Replit announced it has acquired Cline, and the whole team joins Replit. Cline says the code stays open source under Apache 2.0. New Cline account sign-ups closed the same day, subscriptions will not renew, and Cline credits and ClinePass can be used only until **January 15, 2027**. The announcement mentions no change to running Cline on your own provider keys. Sources: [Replit](https://replit.com/news/replit-acquires-cline), [Cline](https://cline.bot/announcement).
+
 ## Quick Read
 
 | Item | Conclusion |
 | --- | --- |
-| Vendor | Cline |
+| Vendor | Cline (owned by Replit since Dec 16 2026) |
 | Route | Approval-first editor-native coding agent |
 | Open source | Yes |
 | Best for | High-control local editor workflows |

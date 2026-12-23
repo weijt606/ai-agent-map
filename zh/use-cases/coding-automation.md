@@ -65,6 +65,22 @@
 | 跨多个循环的元 harness | [Omnigent](../agents/omnigent.md), [QM](../agents/qm.md) | 你本来就在跑不止一个 harness，想要一个统一管审批、花费、沙箱和会话连续性的地方 |
 | 自建 / 自托管 | [OpenHands](../agents/openhands.md), [Goose](../agents/goose.md), [Hermes Agent](../agents/hermes-agent.md), [LangChain](../agents/langchain.md), [LangGraph](../agents/langgraph.md) | 灵活，但要自己承担环境和运维 |
 
+## 在工作台里盯着改，还是等 PR 送上门？
+
+现在好几种工具都能并行跑多个编码 agent，单看这一点选不出来。先问团队想在哪里下指令、在哪里做审查。
+
+| 如果你想…… | 先看 | 先知道这些 |
+| --- | --- | --- |
+| 看着几个 agent 同时干活，比较各自的 worktree，会话进行中就在 diff 行上留言 | [Orca](../agents/orca.md) | agent 和订阅都要自带，而且得有人守在工作台前。[行内留言会发回给 agent](https://orca.dev/docs/review/annotate-ai-diff) |
+| 把一个 GitHub issue 交出去，收回一个 PR | [Jules](../agents/jules.md)、[GitHub Copilot](../agents/github-copilot.md)、[OpenHands](../agents/openhands.md) Cloud | Jules 靠[加 `jules` 标签](https://jules.google/docs/running-tasks/)启动；Copilot 靠[把 issue 指派给它](https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/kick-off-a-task)；OpenHands Cloud 靠[加 `openhands` 标签或提及 `@openhands`](https://docs.openhands.dev/openhands/usage/cloud/github-installation)。三者都需要仓库访问权限 |
+| 把一个开着的 PR 交给 agent 接手 | [Devin](../agents/devin.md) | 在 PR 里发一条以 [`/devin`](https://docs.devin.ai/integrations/gh) 开头的评论，就会以这个 PR 为上下文开一个会话 |
+
+两条路线的界线并不严格。[Orca Bots](https://orca.dev/bots) 也能从 GitHub、Slack 或 Linear 接任务并交回 PR，但它跑在你自己的电脑上，电脑醒着才会工作。
+
+开发者打算边做边纠正 agent，就选工作台。任务能写清楚、审查的人只需要判断结果，就走 issue 路线。issue 写得含糊，收回来的 PR 往往得重做。
+
+以上于 2026-12-23 对照厂商文档核对。
+
 ## 关键取舍
 
 | 项目 | 最值得看的优点 | 最需要接受的负担 |

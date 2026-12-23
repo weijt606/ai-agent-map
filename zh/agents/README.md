@@ -180,7 +180,7 @@
 | [gstack](gstack.md) | skills 框架 / 审查层 | 是 | 给 Claude Code 和 Codex CLI 用的审查、QA、破坏性命令拦截和自带检查记录的 PR，skill 加 hook 形态 | 已对照 README、文档、LICENSE 和 v1.106.5.0 核验 |
 | [CodeWhale](codewhale.md) | execution（provider 中立） | 是 | provider 中立的 Rust 终端 coding agent，40 多条 provider 路线，默认仍是 DeepSeek（原 DeepSeek-TUI） | 已在 2026-05 飙升期核验；2026-10-14 搬到 `codewhale-hq` 后复核 |
 | [Ruflo](ruflo.md) | 多 agent 编排 | 是 | 跨机器联邦的 Claude 编排平台（前身 Claude Flow） | 改名后已核验 |
-| [Orca](orca.md) | 多 agent 编排 | 是 | 开源桌面应用：把任意 CLI coding agent 放进各自的 git worktree 并排跑，带评审、浏览器、远程服务器和手机端 | 2026-10-28 对仓库 README、文档与 GitHub 元数据核验 |
+| [Orca](orca.md) | 多 agent 编排 | 是 | 开源桌面应用：把任意 CLI coding agent 放进各自的 git worktree 并排跑，带评审、浏览器、远程服务器和手机端，还有能从聊天、Slack 或 GitHub 接活的 bot | 2026-10-28 对仓库 README、文档与 GitHub 元数据核验；bot、评估与引语于 2026-12-23 复核 |
 | [T3 Code](t3-code.md) | 多 agent 编排 | 是 | 开源控制面：一个 server 驱动 Claude Code、Codex 等十个 agent（外加任何 ACP agent），桌面、网页、手机三端共用 thread；新 thread 默认 Full access | 已对照仓库 README、文档、源码默认值和最新发布核实 |
 | [Paseo](paseo.md) | 多 agent 编排 | 是 | "agentic development environment"：一个 daemon 把你已有的编程 agent 放进各自的 worktree 并行跑，桌面、手机、网页、CLI 四端接入，agent 之间可跨 provider 互相委派 | 已对照仓库 README、文档、源码默认值和最新发布核实 |
 | [herdr](herdr.md) | 终端编排 | 是 | 一个 Rust 单文件的类 tmux 终端工作区，追踪每个 pane 里的 agent 是在工作、被卡住还是空闲，并提供 CLI 和 socket API 来启动、发 prompt、等待 agent | 已对照仓库 README、文档、源码默认值和最新发布核实 |

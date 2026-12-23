@@ -65,6 +65,22 @@ That question is no longer the useful one. The better question is: which operati
 | Meta-harness over several loops | [Omnigent](../agents/omnigent.md), [QM](../agents/qm.md) | You already run more than one harness and want one place for approval, spend, sandboxing, and session continuity |
 | Build / self-host | [OpenHands](../agents/openhands.md), [Goose](../agents/goose.md), [Hermes Agent](../agents/hermes-agent.md), [LangChain](../agents/langchain.md), [LangGraph](../agents/langgraph.md) | More flexibility, more environment and operations cost |
 
+## Steer In A Workbench, Or Wait For A Pull Request?
+
+Several tools can now run coding agents in parallel, so that alone does not decide much. Ask where your team wants to give direction and do the review.
+
+| If you want to... | Start with | What to know first |
+| --- | --- | --- |
+| Watch several agents work, compare their worktrees, and comment on a diff line while the session is live | [Orca](../agents/orca.md) | You bring your own agents and subscriptions, and someone has to be at the workbench. [Line comments go back to the agent](https://orca.dev/docs/review/annotate-ai-diff) |
+| Hand over a GitHub issue and get a pull request back | [Jules](../agents/jules.md), [GitHub Copilot](../agents/github-copilot.md), [OpenHands](../agents/openhands.md) Cloud | Jules starts when you [add the `jules` label](https://jules.google/docs/running-tasks/); Copilot when you [assign it the issue](https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/kick-off-a-task); OpenHands Cloud when you [add the `openhands` label or mention `@openhands`](https://docs.openhands.dev/openhands/usage/cloud/github-installation). Each needs access to the repository |
+| Pass an open pull request to an agent | [Devin](../agents/devin.md) | A PR comment that starts with [`/devin`](https://docs.devin.ai/integrations/gh) starts a session with that PR as context |
+
+The line is not strict. [Orca Bots](https://orca.dev/bots) can also take a task from GitHub, Slack or Linear and return a pull request, but they run on your own computer or a server you have paired, and only while that machine is awake.
+
+Choose the workbench if a developer expects to correct the agent along the way. Choose the issue route if the task can be written down clearly and the reviewer only needs to judge the result. Vague issues tend to come back as pull requests you have to redo.
+
+Checked against vendor docs on 2026-12-23.
+
 ## Key Trade-Offs
 
 | Project | Biggest upside | Burden you must accept |

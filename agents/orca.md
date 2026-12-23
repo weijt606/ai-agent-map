@@ -19,7 +19,7 @@ One-line take: Orca is an open-source desktop app for running several coding age
 | Models and billing | Your own agent subscriptions or keys: "Plug in the subscriptions you already have and run them side by side." Account switching and Claude/Codex usage tracking are built in |
 | Access | The site says "Free and open source". An Enterprise page offers rollout guidance via "Get in touch"; bots reached from Slack, Discord, GitHub, Linear or webhooks need an Orca sign-in and go through Orca Cloud; the docs say Orca "does **not** sell managed VPS hosting" |
 | Best for | A developer who already runs two or more coding agents and wants them in parallel worktrees, with review, a browser and phone alerts in one place |
-| Main cost | One more app between you and your agents, shipping a release almost every day; orchestration, Cloud VM and remote servers are labelled experimental or beta; new bots start with full access to your computer unless you change it |
+| Main cost | One more app between you and your agents, shipping a release almost every day; orchestration, Cloud VM and remote servers are labelled experimental or beta; agents and bots start without permission prompts unless you change it |
 
 ## What It Is
 
@@ -38,10 +38,10 @@ Orca Bots shipped in `v1.4.265` on November 19 2026, labelled beta at the time; 
 - **Where jobs come from**: Orca's own chat, Slack, Discord, Telegram, Feishu/Lark, iMessage, GitHub and Linear, a schedule (presets, cron or RRULE), or an event such as a new pull request, a new email or a webhook call.
 - **How code gets done**: the bot hands work to a worker session in a new git worktree. The changes reach your repository as a branch and a pull request, not in your checkout.
 - **Memory**: plain Markdown files you can read and edit. On Claude Code or Codex the bot tidies them at night by default; you can review the changes and usually undo the one to `MEMORY.md`.
-- **Where it runs**: on the computer you pick, or a server you have paired with Orca, and only while that machine is awake and online. Requests from Slack, GitHub and Linear wait up to a day.
+- **Where it runs**: on the computer you pick, or a server you have paired with Orca, and only while that machine is awake and online. Requests from Slack, Discord, GitHub and Linear wait up to a day.
 - **What runs unasked**: on Claude Code or Codex, a read-only look around, every four hours from 8 AM to 8 PM on weekdays by default, plus the nightly memory tidy-up. Both use your plan, and both can be turned off.
 
-Read the [security page](https://orca.dev/docs/bots/security) before you connect one to anything. Orca's default chat permission is Full access, so a new bot starts there. By default only you can ask a bot, but anyone you add uses your access, and whoever asked can also approve the bot's request. Some rules, such as merging a pull request only when asked, are instructions to the model, not limits Orca enforces. For a bot that others can ask, or that reads outside mail or issues, the docs advise switching to Ask for approval.
+Read the [security page](https://orca.dev/docs/bots/security) before you connect one to anything. Orca's default chat permission is Full access, so a new bot starts there. By default only you can ask a bot, but anyone you add uses your access, and whoever asked can usually approve the bot's request too (on Telegram and Discord, only the owner can). Event rules and webhooks sit outside that list: other people's messages, or anyone with an unsigned webhook's URL, can start those. Some rules, such as merging a pull request only when asked, are instructions to the model, not limits Orca enforces. For a bot that others can ask, or that reads outside mail or issues, the docs advise switching to Ask for approval, if its agent supports it; some agents always run in Full access.
 
 ## How It Runs Agents
 
@@ -72,7 +72,7 @@ The **mobile companion** is a remote control, not an editor: it shows every work
 ## When Not To Pick It
 
 - You use one agent in one terminal and are happy. Run [Claude Code](claude-code.md), [Codex](codex.md) or [OpenCode](opencode.md) directly.
-- You want a policy layer that enforces approvals and spend limits across agents. Orca leaves permissions to each agent's own settings; [Omnigent](omnigent.md) puts approval and spend policies in front of every harness.
+- You want a policy layer that enforces approvals and spend limits across agents. Orca does the opposite by default: it [launches supported agents with their permission-bypass flags](https://orca.dev/docs/agents/supported) unless you choose Manual under Settings → Agents → Agent Permissions. [Omnigent](omnigent.md) puts approval and spend policies in front of every harness.
 - You want to manage agents as a team with goals, budgets and an org chart rather than as worktrees. That is [Paperclip](paperclip.md).
 - You need stable interfaces. Releases land most days (`v1.4.239` to `v1.4.242` shipped Oct 24 to Oct 27, 2026), and the multi-agent orchestration, Cloud VM and Remote Orca Server features carry experimental or beta labels.
 - You want to stay inside your existing editor. Orca is a separate desktop app; see [Cline](cline.md) (inside VS Code) or [Cursor](cursor.md) (an AI-first editor).
@@ -88,7 +88,7 @@ The **mobile companion** is a remote control, not an editor: it shows every work
 | Coordinated multi-agent | Medium | Bots hand work to workers and to each other in group chats; the separate coordinator/worker protocol is still experimental |
 | Scheduling | Strong | Preset, cron and RRULE automations, plus event triggers for bots; they need the computer to be awake |
 | Memory | Medium | Each bot keeps its own Markdown memory; ordinary worktree sessions still leave `CLAUDE.md` and `AGENTS.md` to the agents |
-| Governance | Weak | Review points exist (diff annotations sent back to the agent, "waiting on you" notifications), but no cross-agent approval or budget policy; each agent keeps its own permission mode, and bots start in Full access by default |
+| Governance | Weak | Review points exist (diff annotations sent back to the agent, "waiting on you" notifications), but no cross-agent approval or budget policy; new agent launches skip permission prompts and bots start in Full access unless you change it |
 
 ## Operating Cost
 
@@ -96,7 +96,7 @@ Low to start: download a desktop build or `brew install --cask stablyai/orca/orc
 
 ## Bottom Line
 
-Orca is a cockpit for agents you already have, not another agent. It covers the work that piles up once you run several agents at once: isolated worktrees, a status board, review, a browser, and a phone that tells you when something finished. The app is MIT and the agents run on machines you control, though bots reached from Slack, Discord, GitHub or Linear depend on Orca Cloud. Bots now make it more than a cockpit: they can take a job while you are away. Treat them as a new employee with your keys, and pick Orca for running agents side by side or for a personal bot, not for a team that needs enforced approvals. For the same "many harnesses, one layer" idea with a policy engine, see [Omnigent](omnigent.md); for managing agents as an organization with goals and budgets, see [Paperclip](paperclip.md).
+Orca is a cockpit for agents you already have, not another agent. It covers the work that piles up once you run several agents at once: isolated worktrees, a status board, review, a browser, and a phone that tells you when something finished. The app is MIT and the agents run on machines you control, though bots reached from Slack, Discord, GitHub, Linear or webhooks depend on Orca Cloud. Bots now make it more than a cockpit: they can take a job while you are away. Treat them as a new employee with your keys, and pick Orca for running agents side by side or for a personal bot, not for a team that needs enforced approvals. For the same "many harnesses, one layer" idea with a policy engine, see [Omnigent](omnigent.md); for managing agents as an organization with goals and budgets, see [Paperclip](paperclip.md).
 
 ## Sources
 

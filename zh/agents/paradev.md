@@ -74,7 +74,7 @@ README 的说法是"The open-source workspace for Claude Code, Codex, and any co
 
 ## 和本地图其他条目的关系
 
-Paradev 和 [Orca](orca.md)、[T3 Code](t3-code.md)、[Paseo](paseo.md) 在同一条赛道上：一个桌面工作台，在并行 worktree 里跑你已经付费的 CLI agent，自己不带模型。和这三个比，Paradev 独有的是事件驱动的自动化和每个工作区一台云端机器（都在付费套餐里），还有一张 22 个 agent 的支持表，逐个写明集成到什么程度（Orca 的 README 点名的 agent 更多，超过三十个）。它的默认值也偏宽松：Orca 把权限交给每个 agent 自己的设置，Paseo 让 Claude Code 和 Codex 以各自的 `auto` 模式启动，T3 Code 让新 thread 默认 Full access，而 Paradev 启动 Claude Code 和 Codex 时直接带上它们的 dangerous 绕过参数。[herdr](herdr.md) 在终端层面做并行 agent 这件事，不带桌面应用。想把 agent 当成一个有目标、预算和审计日志的组织来管，看 [Paperclip](paperclip.md)。
+Paradev 和 [Orca](orca.md)、[T3 Code](t3-code.md)、[Paseo](paseo.md) 在同一条赛道上：一个桌面工作台，在并行 worktree 里跑你已经付费的 CLI agent，自己不带模型。和这三个比，Paradev 独有的是付费套餐里每个工作区一台的云端机器，还有一张 22 个 agent 的支持表，逐个写明集成到什么程度（Orca 的 README 点名的 agent 更多，超过三十个）。它的默认值也偏宽松，和 Orca 一样：两者启动 Claude Code 和 Codex 时都直接带上它们的 dangerous 绕过参数，T3 Code 让新 thread 默认 Full access，Paseo 让 Claude Code 和 Codex 以各自的 `auto` 模式启动。[herdr](herdr.md) 在终端层面做并行 agent 这件事，不带桌面应用。想把 agent 当成一个有目标、预算和审计日志的组织来管，看 [Paperclip](paperclip.md)。
 
 ## 结论
 

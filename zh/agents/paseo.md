@@ -73,7 +73,7 @@ README 把 Paseo 描述为"an open source agentic development environment for de
 
 ## 和本地图其他条目的关系
 
-Paseo 和 [Orca](orca.md) 在同一条赛道上：一个运行你已有 agent 的工作台，每个 agent 一个 worktree，带桌面和手机客户端。Orca 内置的协调者/工作者编排标注为实验性、默认关闭；Paseo 把 agent 之间的委派写成核心功能，不过它的工具注入同样默认关闭。Orca 把权限交给每个 agent 自己的设置；Paseo 也依赖 provider 的模式，但会把待处理的权限请求转到它的客户端、CLI 和 MCP 工具上。对 [Paperclip](paperclip.md)，Paseo 是以工作区和对话来管理 agent，而不是一个带目标、预算和审计日志的组织。
+Paseo 和 [Orca](orca.md) 在同一条赛道上：一个运行你已有 agent 的工作台，每个 agent 一个 worktree，带桌面和手机客户端。Orca 内置的协调者/工作者编排标注为实验性；Paseo 把 agent 之间的委派写成核心功能，不过它的工具注入默认关闭。Orca 启动受支持的 agent 时带着跳过权限的参数，除非改成 Manual；Paseo 依赖 provider 的模式，并会把待处理的权限请求转到它的客户端、CLI 和 MCP 工具上。对 [Paperclip](paperclip.md)，Paseo 是以工作区和对话来管理 agent，而不是一个带目标、预算和审计日志的组织。
 
 ## 结论
 

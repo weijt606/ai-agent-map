@@ -73,7 +73,7 @@ Low to start: download the desktop app and "the daemon starts automatically", wi
 
 ## Relationship To The Rest Of This Map
 
-Paseo sits in the same lane as [Orca](orca.md): a workbench that runs agents you already have, one worktree each, with desktop and phone clients. Orca's built-in coordinator/worker orchestration is labelled experimental and off by default; Paseo documents agent-to-agent delegation as a core feature, though its tool injection is also off by default. Orca leaves permissions to each agent's own settings; Paseo also relies on provider modes but routes pending permission requests to its clients, CLI and MCP tools. Against [Paperclip](paperclip.md), Paseo manages agents as workspaces and conversations, not as an organization with goals, budgets and an audit log.
+Paseo sits in the same lane as [Orca](orca.md): a workbench that runs agents you already have, one worktree each, with desktop and phone clients. Orca's built-in coordinator/worker orchestration is labelled experimental; Paseo documents agent-to-agent delegation as a core feature, though its tool injection is off by default. Orca launches supported agents with their permission-bypass flags unless you switch to Manual; Paseo relies on provider modes and routes pending permission requests to its clients, CLI and MCP tools. Against [Paperclip](paperclip.md), Paseo manages agents as workspaces and conversations, not as an organization with goals, budgets and an audit log.
 
 ## Bottom Line
 

@@ -76,7 +76,7 @@ FAQ 划清了它和 harness 的界线："A harness turns an LLM into an agent (t
 
 ## 和本地图其他条目的关系
 
-T3 Code 和 [Orca](orca.md) 在同一条赛道上：MIT 的桌面应用加手机伴侣，在并行 worktree 里跑你已经付费的 CLI agent，自己不带 agent。Orca 的条目把它描述成一个编辑器形态的工作台，其 coordinator/worker 编排是实验性的、默认关闭；T3 Code 是 client/server 结构的控制面，agent 之间的委派在文档里是常规功能，持久的 workflow 引擎才是 Labs 那一块。在审批上两者路子不同：Orca 把权限交给每个 agent 自己的设置，T3 Code 则按 thread 设一个权限模式并映射到各个 provider，默认是 Full access。想把 agent 当成一个有目标、预算和审计日志的组织来管，看 [Paperclip](paperclip.md)；想在每个 harness 前面加审批和花费策略，看 [Omnigent](omnigent.md)。
+T3 Code 和 [Orca](orca.md) 在同一条赛道上：MIT 的桌面应用加手机伴侣，在并行 worktree 里跑你已经付费的 CLI agent，自己不带 agent。Orca 的条目把它描述成一个编辑器形态的工作台，其 coordinator/worker 编排是实验性的；T3 Code 是 client/server 结构的控制面，agent 之间的委派在文档里是常规功能，持久的 workflow 引擎才是 Labs 那一块。在审批上两者默认都偏宽松：Orca 启动受支持的 agent 时带着跳过权限的参数，除非改成 Manual；T3 Code 则按 thread 设一个权限模式并映射到各个 provider，默认是 Full access。想把 agent 当成一个有目标、预算和审计日志的组织来管，看 [Paperclip](paperclip.md)；想在每个 harness 前面加审批和花费策略，看 [Omnigent](omnigent.md)。
 
 ## 结论
 

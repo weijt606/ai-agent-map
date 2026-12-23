@@ -19,7 +19,7 @@
 | 模型与计费 | 用你自己的 agent 订阅或 key："Plug in the subscriptions you already have and run them side by side." 内置账号切换和 Claude / Codex 用量追踪 |
 | 使用条件 | 官网写"Free and open source"。Enterprise 页面提供落地指导，只有"Get in touch"联系入口；从 Slack、Discord、GitHub、Linear 或 webhook 找 bot 需要登录 Orca，并经过 Orca Cloud；文档明确说 Orca "does **not** sell managed VPS hosting" |
 | 适合谁 | 已经在跑两个以上 coding agent、想把它们放进并行 worktree，并在一个地方完成评审、浏览器调试和手机提醒的开发者 |
-| 主要代价 | 你和 agent 之间又多一个应用，而且几乎每天发版；编排、Cloud VM 和远程服务器都标着 experimental 或 beta；新建的 bot 默认对你的电脑有完全权限，要自己改 |
+| 主要代价 | 你和 agent 之间又多一个应用，而且几乎每天发版；编排、Cloud VM 和远程服务器都标着 experimental 或 beta；agent 和 bot 默认都跳过权限确认，要自己改 |
 
 ## 它是什么
 
@@ -38,10 +38,10 @@ Orca Bots 随 `v1.4.265` 在 2026 年 11 月 19 日推出，当时标着 beta；
 - **任务从哪来**：Orca 自己的聊天、Slack、Discord、Telegram、飞书/Lark、iMessage、GitHub 和 Linear；定时（预设、cron 或 RRULE）；或者事件，比如新 PR、新邮件、webhook 调用。
 - **代码怎么改**：bot 把活交给一个 worker 会话，在新的 git worktree 里做。改动以分支和 PR 的形式进仓库，不会动你的工作目录。
 - **记忆**：普通的 Markdown 文件，可以读也可以改。用 Claude Code 或 Codex 的 bot 默认每晚整理一次；改动可以查看，`MEMORY.md` 的改动一般可以撤销。
-- **跑在哪**：你选定的电脑，或者一台和 Orca 配对的服务器，而且机器要醒着并联网。来自 Slack、GitHub 和 Linear 的请求最多等一天。
+- **跑在哪**：你选定的电脑，或者一台和 Orca 配对的服务器，而且机器要醒着并联网。来自 Slack、Discord、GitHub 和 Linear 的请求最多等一天。
 - **没人叫也会跑的**：用 Claude Code 或 Codex 的 bot 会做只读巡视（默认工作日早 8 点到晚 8 点每四小时一次）和夜间记忆整理。两者都消耗你的方案用量，都可以关掉。
 
-接任何东西之前，先读它的[安全页](https://orca.dev/docs/bots/security)。Orca 默认的聊天权限是 Full access，新 bot 也从这一档开始。默认只有你能给 bot 派活，但你加进来的人用的是你的权限，而且谁提的要求，谁就能批准 bot 的审批请求。有些规则只是写给模型的指示，不是 Orca 强制执行的限制，比如"没让它合并就别合并 PR"。如果别人也能给 bot 派活，或者它会读外部邮件和 issue，文档建议改成 Ask for approval。
+接任何东西之前，先读它的[安全页](https://orca.dev/docs/bots/security)。Orca 默认的聊天权限是 Full access，新 bot 也从这一档开始。默认只有你能给 bot 派活，但你加进来的人用的是你的权限，而且提要求的人一般也能批准 bot 的审批请求（Telegram 和 Discord 上只有主人能批）。事件规则和 webhook 不受这个名单限制：别人的消息，或者拿到未签名 webhook 地址的人，都能触发。有些规则只是写给模型的指示，不是 Orca 强制执行的限制，比如"没让它合并就别合并 PR"。如果别人也能给 bot 派活，或者它会读外部邮件和 issue，文档建议改成 Ask for approval，前提是所用的 agent 支持；有些 agent 只能以 Full access 运行。
 
 ## 它怎么跑 agent
 
@@ -72,7 +72,7 @@ Orca Bots 随 `v1.4.265` 在 2026 年 11 月 19 日推出，当时标着 beta；
 ## 什么时候不选它
 
 - 你只在一个终端里用一个 agent，而且很满意。直接用 [Claude Code](claude-code.md)、[Codex](codex.md) 或 [OpenCode](opencode.md)。
-- 你需要一层策略，在所有 agent 前面统一执行审批和花费上限。Orca 把权限交给每个 agent 自己的设置；[Omnigent](omnigent.md) 才是在每个 harness 前面加审批和花费策略的那种。
+- 你需要一层策略，在所有 agent 前面统一执行审批和花费上限。Orca 的默认做法正相反：除非在 Settings → Agents → Agent Permissions 里选 Manual，它会[带着跳过权限的参数启动受支持的 agent](https://orca.dev/docs/agents/supported)。[Omnigent](omnigent.md) 才是在每个 harness 前面加审批和花费策略的那种。
 - 你想按团队来管 agent，有目标、预算和组织架构，而不是按 worktree 管。那是 [Paperclip](paperclip.md)。
 - 你需要稳定的接口。它几乎每天发版（`v1.4.239` 到 `v1.4.242` 在 2026 年 10 月 24 日到 27 日之间发布），多 agent 编排、Cloud VM 和 Remote Orca Server 都标着 experimental 或 beta。
 - 你想留在现有的编辑器里。Orca 是独立的桌面应用；想在编辑器里直接用 agent，看 [Cline](cline.md)（装在 VS Code 里）或 [Cursor](cursor.md)（AI 优先的编辑器）。
@@ -88,7 +88,7 @@ Orca Bots 随 `v1.4.265` 在 2026 年 11 月 19 日推出，当时标着 beta；
 | 多 agent 协同 | 中 | bot 会把活交给 worker，也能在群聊里互相交接；另一套协调者 / worker 协议仍是 experimental |
 | 调度 | 强 | 预设、cron 和 RRULE 自动化，bot 还支持事件触发；前提是电脑醒着 |
 | 记忆 | 中 | 每个 bot 有自己的 Markdown 记忆；普通 worktree 会话仍把 `CLAUDE.md` 和 `AGENTS.md` 交给 agent 自己管 |
-| 治理 | 弱 | 有评审节点（把 diff 批注发回给 agent、"等你处理"的通知），但没有跨 agent 的审批或预算策略；每个 agent 沿用自己的权限模式，bot 默认从 Full access 开始 |
+| 治理 | 弱 | 有评审节点（把 diff 批注发回给 agent、"等你处理"的通知），但没有跨 agent 的审批或预算策略；新启动的 agent 默认跳过权限确认，bot 默认从 Full access 开始，都要自己改 |
 
 ## 使用成本
 
@@ -96,7 +96,7 @@ Orca Bots 随 `v1.4.265` 在 2026 年 11 月 19 日推出，当时标着 beta；
 
 ## 结论
 
-Orca 是给你已有 agent 用的驾驶舱，不是又一个 agent。同时跑好几个 agent 之后会冒出来的那堆活，它都接住了：隔离的 worktree、状态面板、评审、浏览器，还有一部会告诉你哪个跑完了的手机。应用是 MIT，agent 跑在你控制的机器上，不过从 Slack、Discord、GitHub 或 Linear 找 bot 要依赖 Orca Cloud。有了 Bots，它不再只是驾驶舱：你不在时它也能接活。把 bot 当成拿着你钥匙的新员工来管。选 Orca 是为了把 agent 并排跑起来，或者养一个自己的 bot；需要强制审批的团队不适合。同样是"多个 harness、一层统一"但带策略引擎的，看 [Omnigent](omnigent.md)；想按组织来管 agent、有目标和预算的，看 [Paperclip](paperclip.md)。
+Orca 是给你已有 agent 用的驾驶舱，不是又一个 agent。同时跑好几个 agent 之后会冒出来的那堆活，它都接住了：隔离的 worktree、状态面板、评审、浏览器，还有一部会告诉你哪个跑完了的手机。应用是 MIT，agent 跑在你控制的机器上，不过从 Slack、Discord、GitHub、Linear 或 webhook 找 bot 要依赖 Orca Cloud。有了 Bots，它不再只是驾驶舱：你不在时它也能接活。把 bot 当成拿着你钥匙的新员工来管。选 Orca 是为了把 agent 并排跑起来，或者养一个自己的 bot；需要强制审批的团队不适合。同样是"多个 harness、一层统一"但带策略引擎的，看 [Omnigent](omnigent.md)；想按组织来管 agent、有目标和预算的，看 [Paperclip](paperclip.md)。
 
 ## 来源
 

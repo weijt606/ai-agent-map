@@ -73,7 +73,7 @@ def fmt_stars(n):
 
 
 def fmt_gain(g):
-    return f"+{g:,}" if isinstance(g, int) else "—"
+    return f"{g:+,}" if isinstance(g, int) else "—"
 
 
 def load_inputs():

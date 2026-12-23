@@ -75,7 +75,9 @@ Codex CLI (the open-source terminal companion at github.com/openai/codex) also m
 
 Complexity is Medium. It reduces local ops burden, but it also pushes the team into a more asynchronous delegate-and-review rhythm. The more accurate 2026 framing is: Codex is the proprietary cloud agent product, while Codex CLI is a related local companion surface.
 
-**Approval default (December 9 2026).** Since Codex CLI `rust-v0.175.0`, approval prompts in some sessions go to an automatic reviewer instead of to you. When `approvals_reviewer` is unset, the CLI now defaults it to `auto_review` for sessions on the OpenAI model provider with workspace-write permissions and an `on-request` or granular approval policy (PR 65236); the `guardian_approval` feature this needs is on by default. Other sessions still ask you. If you want every approval in front of a person, set `approvals_reviewer = "user"` explicitly.
+**Approval default (updated December 23 2026).** This changed three times in December. `rust-v0.175.0` (Dec 9, PR 65236) sent approval prompts in some sessions to an automatic reviewer; `rust-v0.176.0` (Dec 10) went back to asking you; `rust-v0.180.0` (Dec 23, PR 68884) turned the automatic reviewer on by default again. When `approvals_reviewer` is unset, it now applies to sessions that use the OpenAI provider on its default endpoint or a recognized OpenAI API URL, have workspace-write permissions, use an approval policy that supports it, and have Guardian approval enabled. Other sessions still ask you. If you want every approval in front of a person, set `approvals_reviewer = "user"` explicitly.
+
+**Intel Macs.** OpenAI ends support for the Codex CLI, the IDE extension and the ChatGPT desktop app on Intel-based Macs on January 15, 2027; existing installs will not be disabled.
 
 ## Model Layer
 

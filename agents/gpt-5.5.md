@@ -90,7 +90,7 @@ The frontier moved fast after GPT-5.5's April launch, and has now moved through 
 | **GPT-6.1 Sol** (OpenAI) | September 29 2026 | Became the bundled Codex default in `rust-v0.159.1`, replacing Astra, and has since been replaced itself; the model OpenAI points GPT-5.5 users to |
 | **Claude Haiku 5.5** (Anthropic) | October 7 2026 | The Anthropic floor |
 | **GPT-6.1 Terra** (OpenAI) | October 26 2026 | Selectable in Codex, not a default |
-| **GPT-6.3 Astra** (OpenAI) | December 2026 | Current OpenAI ceiling and the bundled Codex default; see [benchmarks & billing](../comparisons/benchmarks-and-billing.md) |
+| **GPT-6.3 Astra** (OpenAI) | December 11 2026 | OpenAI's generally available ceiling (GPT-Ada is limited access) and the bundled Codex default; see [benchmarks & billing](../comparisons/benchmarks-and-billing.md) |
 | **Claude Opus 5.6** and **Sonnet 5.6** (Anthropic) | December 21 2026 | Terminal-Bench 4.1 73.0% and 67.9%, vendor-reported; default Opus and Sonnet in Claude Code `v2.1.354` on most plans |
 
 Practical read: GPT-5.5 is a legacy choice for new work, and since 2026-10-14 it is API-only for anyone signed in with ChatGPT. At the ceiling the decision is still **GPT-6.3 Astra (the successor to [GPT-6 Astra](gpt-6-astra.md)) versus [Fable 5.2](claude-fable-5.md)**. Below it sit GPT-6.2 Sol, GPT-6.1 Terra and GPT-6 Luna on one side, and Opus 5.6, Sonnet 5.6 and Haiku 5.5 on the other. Claude Code defaults to that middle layer; Codex CLI now defaults to the ceiling model, GPT-6.3 Astra.

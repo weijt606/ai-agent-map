@@ -75,7 +75,9 @@ Codex CLI（开源终端伴侣，github.com/openai/codex）也走得很快：202
 
 复杂度是 Medium。它帮你减轻本地运维负担，但也会把团队带进"远程委派 + 回来看结果"的异步节奏。当前更准确的理解方式是：主产品是闭源云端 agent，Codex CLI 是相关但独立的本地 companion surface。
 
-**审批默认值（2026 年 12 月 9 日）。** 从 Codex CLI `rust-v0.175.0` 起，一部分会话的审批提示会交给自动审查，不再先问你。没有设置 `approvals_reviewer` 时，CLI 现在对这类会话默认用 `auto_review`：使用 OpenAI 模型提供方、有工作区写权限、审批策略是 `on-request` 或 granular（PR 65236）；它依赖的 `guardian_approval` 功能默认开启。其他会话仍然问你。想让每次审批都由人来看，就显式设置 `approvals_reviewer = "user"`。
+**审批默认值（2026 年 12 月 23 日更新）。** 12 月里变了三次。`rust-v0.175.0`（12 月 9 日，PR 65236）把一部分会话的审批提示交给自动审查；`rust-v0.176.0`（12 月 10 日）改回由你审批；`rust-v0.180.0`（12 月 23 日，PR 68884）又默认开启自动审查。没有设置 `approvals_reviewer` 时，它现在适用于这样的会话：使用 OpenAI 提供方的默认端点或可识别的 OpenAI API 地址、有工作区写权限、审批策略支持、并且 Guardian 审批已启用。其他会话仍然问你。想让每次审批都由人来看，就显式设置 `approvals_reviewer = "user"`。
+
+**Intel 芯片 Mac。** OpenAI 将在 2027 年 1 月 15 日结束对 Intel Mac 上 Codex CLI、IDE 扩展和 ChatGPT 桌面应用的支持，已安装的不会被停用。
 
 ## 模型层
 

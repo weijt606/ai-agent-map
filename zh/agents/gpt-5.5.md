@@ -90,7 +90,7 @@ GPT-5.5 4 月发布后前沿迭代得很快，如今两侧各自又走了两代�
 | **GPT-6.1 Sol**（OpenAI） | 2026-09-29 | `rust-v0.159.1` 起成为 Codex 内置默认，接替 Astra，后来自己也被换下；也是 OpenAI 让 GPT-5.5 用户改用的模型 |
 | **Claude Haiku 5.5**（Anthropic） | 2026-10-07 | Anthropic 的底档 |
 | **GPT-6.1 Terra**（OpenAI） | 2026-10-26 | 在 Codex 里可选，但不是默认 |
-| **GPT-6.3 Astra**（OpenAI） | 2026 年 12 月 | OpenAI 当前的天花板，也是 Codex 内置默认；见[基准与计费](../comparisons/benchmarks-and-billing.md) |
+| **GPT-6.3 Astra**（OpenAI） | 2026-12-11 | OpenAI 公开可用的天花板（GPT-Ada 仅限受邀），也是 Codex 内置默认；见[基准与计费](../comparisons/benchmarks-and-billing.md) |
 | **Claude Opus 5.6** 与 **Sonnet 5.6**（Anthropic） | 2026-12-21 | Terminal-Bench 4.1 73.0% 与 67.9%，厂商自报；Claude Code `v2.1.354` 多数方案的默认 Opus 与 Sonnet |
 
 务实的读法：新项目里 GPT-5.5 已是遗留选择，而且 2026-10-14 起对用 ChatGPT 登录的人来说只剩 API 能用。天花板那一层的决策仍是 **GPT-6.3 Astra（[GPT-6 Astra](gpt-6-astra.md) 的后继）对 [Fable 5.2](claude-fable-5.md)**。再往下，一侧是 GPT-6.2 Sol、GPT-6.1 Terra 和 GPT-6 Luna，另一侧是 Opus 5.6、Sonnet 5.6 和 Haiku 5.5。Claude Code 默认落在这一中间层；Codex CLI 现在默认就是天花板模型 GPT-6.3 Astra。

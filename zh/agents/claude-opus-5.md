@@ -60,7 +60,7 @@ Anthropic 主打的头条数字是 Frontier-Bench v0.1：SOTA，且达到 Opus 4
 | --- | --- |
 | [Claude Fable 5.2](claude-fable-5.md) | Mythos 级天花板 |
 | Claude Opus 5.6 | 2026-12-21 起 Claude Code 多数方案的默认 Opus |
-| Claude Opus 5.5 | 2026-09-22 至 12-21 的默认档；Enterprise 在管理员开启 5.6 之前仍默认用它 |
+| Claude Opus 5.5 | 2026-09-22 至 12-21 的默认档；Enterprise 方案目前仍默认用它 |
 | **Claude Opus 5** | 2026-07-24 至 09-22 的默认档，现在仍可用 |
 | Claude Sonnet 5.6 | 2026-12-21 起 Claude Code 多数方案的默认 Sonnet |
 | Claude Sonnet 5.5 | 2026-09-28 至 12-21 的默认 Sonnet |

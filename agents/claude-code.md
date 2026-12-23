@@ -54,7 +54,7 @@ The model layer under Claude Code moved a lot in mid-2026; the product's selecti
 - **September 28 2026 — Sonnet 5.5**: `2.1.284` made Sonnet 5.5 the default Sonnet model (1M context); its Terminal-Bench 4.0 score (70.6%) is above Opus 5.5's 66.4%.
 - **October 7 2026 — Haiku 5.5**: `v2.1.293` added Haiku 5.5 without changing the Opus or Sonnet defaults.
 - **November 9 2026 — [Fable 5.2](claude-fable-5.md)**: `2.1.321` made Fable 5.2 the default Fable model (1M context) and moved saved Fable 5.1 picks to the `fable` alias, at once on Pro and Max and on Team and Enterprise once the organization allows it; `/model claude-fable-5-1` switches back. The Opus and Sonnet defaults did not change.
-- **December 21 2026 — Opus 5.6 and Sonnet 5.6**: `v2.1.354` made them the default Opus and Sonnet "on most plans and providers" (1M context) and moved 5.5 picks saved to your account; model ids in settings stay. Both start at medium effort. Enterprise plans stay on Opus 5.5 until an admin turns the new models on. Opus 5.6 requires data retention unless your organization is confirmed for zero data retention; `ANTHROPIC_DEFAULT_OPUS_MODEL` or `/model claude-opus-5-5` keeps you on Opus 5.5.
+- **December 21 2026 — Opus 5.6 and Sonnet 5.6**: `v2.1.354` made them the default Opus and Sonnet "on most plans and providers" (1M context) and moved 5.5 picks saved to your account; model ids in settings stay. Both start at medium effort. On Enterprise plans the default stays Opus 5.5 for now, and an admin has to turn 5.6 on before anyone can select it. Opus 5.6 requires data retention unless your organization is confirmed for zero data retention; `ANTHROPIC_DEFAULT_OPUS_MODEL` or `/model claude-opus-5-5` keeps you on Opus 5.5.
 
 ## Operating Cost
 

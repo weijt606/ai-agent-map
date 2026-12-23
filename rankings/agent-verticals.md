@@ -34,7 +34,7 @@ The deepest vertical by far — terminal CLIs, IDE-native agents, and SWE-bench-
 | #17 | [SWE-agent](https://github.com/swe-agent/swe-agent) | 21.0k | +25 | In scope · [profile](../agents/swe-agent.md) |
 | #18 | [OpenHarness](https://github.com/hkuds/openharness) | 16.3k | +13 | In scope · [profile](../agents/openharness.md) |
 | #19 | [cc-haha](https://github.com/nanmicoder/cc-haha) | 15.9k | +57 | In scope · [profile](../agents/cc-haha.md) |
-| #20 | [MiMoCode](https://github.com/xiaomimimo/mimo-code) | 13.8k | +-5 | In scope · [profile](../agents/mimocode.md) |
+| #20 | [MiMoCode](https://github.com/xiaomimimo/mimo-code) | 13.8k | -5 | In scope · [profile](../agents/mimocode.md) |
 | #21 | [Omnigent](https://github.com/omnigent-ai/omnigent) | 11.9k | +90 | In scope · [profile](../agents/omnigent.md) |
 | #22 | [mini-swe-agent](https://github.com/swe-agent/mini-swe-agent) | 10.8k | +197 | In scope · [profile](../agents/mini-swe-agent.md) |
 | #23 | [ZCode](https://github.com/zai-org/zcode) | 9.3k | +60 | In scope · [profile](../agents/zcode.md) |

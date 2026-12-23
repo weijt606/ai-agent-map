@@ -21,7 +21,7 @@ One-line take: Claude Opus 5 was the model most Claude-based agents actually ran
 
 ## Why This Entry Exists
 
-This route already had the ceiling ([Claude Fable 5](claude-fable-5.md)) and the reference point ([GPT-5.5](gpt-5.5.md)). It did not have the model you actually point an agent at, which from **July 24 2026** was Opus 5 — the default model on Claude Max and the strongest model available on Claude Pro — until Opus 5.5 took that place on September 22.
+This route already had the ceiling ([Claude Fable 5](claude-fable-5.md)) and the reference point ([GPT-5.5](gpt-5.5.md)). It did not have the model you actually point an agent at, which from **July 24 2026** was Opus 5 — the default model on Claude Max and the strongest model available on Claude Pro — until Opus 5.5 took that place on September 22, followed on most plans by Opus 5.6 on December 21.
 
 That gap mattered, because the selection question on the Anthropic side is not "is the frontier better" (it is) but "how much of your work genuinely needs it". Opus 5 is the entry that answers the second half.
 
@@ -60,7 +60,7 @@ Frontier-Bench v0.1 is the headline number Anthropic leads with — state of the
 | --- | --- |
 | [Claude Fable 5.2](claude-fable-5.md) | Mythos-class ceiling |
 | Claude Opus 5.6 | Default Opus in Claude Code on most plans since Dec 21 2026 |
-| Claude Opus 5.5 | The default from Sept 22 to Dec 21 2026; still the Enterprise default until an admin turns 5.6 on |
+| Claude Opus 5.5 | The default from Sept 22 to Dec 21 2026; still the default on Enterprise plans |
 | **Claude Opus 5** | The default from July 24 to Sept 22 2026, still available |
 | Claude Sonnet 5.6 | Default Sonnet in Claude Code on most plans since Dec 21 2026 |
 | Claude Sonnet 5.5 | The default Sonnet from Sept 28 to Dec 21 2026 |

@@ -75,7 +75,7 @@
 | 把一个 GitHub issue 交出去，收回一个 PR | [Jules](../agents/jules.md)、[GitHub Copilot](../agents/github-copilot.md)、[OpenHands](../agents/openhands.md) Cloud | Jules 靠[加 `jules` 标签](https://jules.google/docs/running-tasks/)启动；Copilot 靠[把 issue 指派给它](https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/kick-off-a-task)；OpenHands Cloud 靠[加 `openhands` 标签或提及 `@openhands`](https://docs.openhands.dev/openhands/usage/cloud/github-installation)。三者都需要仓库访问权限 |
 | 把一个开着的 PR 交给 agent 接手 | [Devin](../agents/devin.md) | 在 PR 里发一条以 [`/devin`](https://docs.devin.ai/integrations/gh) 开头的评论，就会以这个 PR 为上下文开一个会话 |
 
-两条路线的界线并不严格。[Orca Bots](https://orca.dev/bots) 也能从 GitHub、Slack 或 Linear 接任务并交回 PR，但它跑在你自己的电脑上，电脑醒着才会工作。
+两条路线的界线并不严格。[Orca Bots](https://orca.dev/bots) 也能从 GitHub、Slack 或 Linear 接任务并交回 PR，但它跑在你自己的电脑或配对的服务器上，机器醒着才会工作。
 
 开发者打算边做边纠正 agent，就选工作台。任务能写清楚、审查的人只需要判断结果，就走 issue 路线。issue 写得含糊，收回来的 PR 往往得重做。
 

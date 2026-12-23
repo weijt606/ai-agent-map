@@ -33,7 +33,7 @@ Fable and **Mythos** share the same underlying model at each version; the differ
 
 ## When Not To Pick It
 
-- Your workload does not need Mythos-class capability. **Opus 5.5 has been the default under it since Sept 22**, and Anthropic's own 5.2 announcement says to start most coding and knowledge work there; [Opus 5](claude-opus-5.md) is still available, and Sonnet 5.5 sits under them.
+- Your workload does not need Mythos-class capability. **Opus 5.6 has been the default under it on most plans since Dec 21**, and Anthropic's models page says to start there for most workloads. In Anthropic's Dec 21 table Opus 5.6 also scores above Fable 5.2 on Terminal-Bench 4.1 (73.0% vs 68.0%) and FrontierCode 2.0 (57.6% vs 50.2%). Sonnet 5.6 sits under it.
 - You need an open-source or self-hosted model.
 - You want a finished agent product, not a model — look at [Claude Code](claude-code.md) instead.
 
@@ -61,10 +61,11 @@ Fable and **Mythos** share the same underlying model at each version; the differ
 - **September 1** — **Fable 5.1 and Mythos 5.1** released. Benchmark gains above, ~60% fewer cybersecurity false positives in Claude Code, and invisible watermarking of Claude-generated text with a detection API in private preview for eligible organizations under EU law.
 - **September 22** — Claude Opus 5.5 shipped and became the default Opus in Claude Code `v2.1.280`. Anthropic says it performs at Fable 5.1's level on most work, and it scores above Fable 5.1 on Terminal-Bench 4.0 (66.4% vs 55.8%).
 - **November 9** — **Fable 5.2 and Mythos 5.2** released (`claude-fable-5-2`): 1M context (Claude Code changelog), 128K output (Pi release notes), outputs up to 30% faster than 5.1, an optional fast mode, and the scores above. [Claude Code](claude-code.md) `2.1.321` made it the default Fable model the same day and moved saved Fable 5.1 picks to the `fable` alias (at once on Pro and Max; on Team and Enterprise once the organization allows it); `/model claude-fable-5-1` switches back. Blocked requests are answered by Opus 4.8 for cybersecurity and Opus 5 for biology.
+- **December 21** — Claude Opus 5.6 and Sonnet 5.6 shipped and became [Claude Code](claude-code.md)'s defaults on most plans. Fable 5.2 stays the current Fable; Anthropic now points to it "for demanding reasoning and long-horizon agentic work", or when Opus 5.6 at higher effort falls short.
 
 ## Relationship To Claude Code
 
-This profile covers the model. [Claude Code](claude-code.md) covers the product where most readers will actually meet it. The practical question inside Claude Code is per-task: **spend Fable 5.2 credits on the hardest work, stay on Opus 5.5 (the default since Sept 22, replacing [Opus 5](claude-opus-5.md)) for everything else.**
+This profile covers the model. [Claude Code](claude-code.md) covers the product where most readers will actually meet it. The practical question inside Claude Code is per-task: **spend Fable 5.2 credits on the hardest work, stay on Opus 5.6 (the default on most plans since Dec 21) for everything else.**
 
 ## Bottom Line
 

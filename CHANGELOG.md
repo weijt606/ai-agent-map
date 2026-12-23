@@ -4,6 +4,10 @@
 
 Structural milestones of the map, newest first. The heat tables are refreshed every Wednesday; those routine updates are recorded in the git history and in the "Market events" timeline in [agents/README.md](agents/README.md), not here.
 
+## 2026-12-23 — Claude 5.6 defaults, Cline's new owner and Antigravity's model table recorded
+
+The [Claude Code](agents/claude-code.md) profile and every page that names its current defaults now say Opus 5.6 and Sonnet 5.6 (Dec 21, on most plans). [Benchmarks & billing](comparisons/benchmarks-and-billing.md) adds rows for Claude Opus 5.6, Claude Sonnet 5.6 and Gemini Helium, records the GPT-6.3 Astra scores Anthropic published, and adds Mistral 5 Flash Preview to the open-weights table. The [Cline](agents/cline.md) profile records its acquisition by Replit and the January 15, 2027 end of Cline credits and ClinePass. The [Antigravity](agents/antigravity.md) model table was re-read. Correction: the [Codex](agents/codex.md) profile and the home page missed that `rust-v0.176.0` (Dec 10) reversed the automatic-approval default recorded on Dec 9; both now give the full sequence, including its return in `rust-v0.180.0` (Dec 23). Profile count unchanged at 117.
+
 ## 2026-12-16 — Skydive profiled (117 profiles); Codex's new default recorded; Understand Anything's move followed
 
 OpenAI's **[Skydive](agents/openai-skydive.md)** (Dec 14), real-time computer use in the ChatGPT desktop app for macOS, joins the **consumer personal agent** route as the thirteenth agent on the [personal agents](comparisons/personal-agents.md) page, 116 → 117. The [Gemini Task](agents/gemini-task.md) profile records the new Gemini agent (Dec 14), an "Agent" tab in the Gemini app.

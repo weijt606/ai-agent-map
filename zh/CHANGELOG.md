@@ -4,6 +4,10 @@
 
 记录本仓库的结构性里程碑，新的在前。热度表每周三例行刷新，例行更新见 git 历史和 [agents/README.md](agents/README.md) 的"市场事件"时间线，不在此处逐条记录。
 
+## 2026-12-23 —— 记录 Claude 5.6 成为默认、Cline 易主、Antigravity 模型表更新
+
+[Claude Code](agents/claude-code.md) profile，以及各页提到它当前默认模型的地方，都改为 Opus 5.6 和 Sonnet 5.6（12 月 21 日起，多数方案）。[基准与计费](comparisons/benchmarks-and-billing.md)页新增 Claude Opus 5.6、Claude Sonnet 5.6 和 Gemini Helium 三行，补记 Anthropic 公布的 GPT-6.3 Astra 分数，开放权重表加入 Mistral 5 Flash Preview。[Cline](agents/cline.md) profile 记下它被 Replit 收购，以及 Cline 额度和 ClinePass 到 2027 年 1 月 15 日为止。[Antigravity](agents/antigravity.md) 的模型表重读了一遍。更正：[Codex](agents/codex.md) profile 和主页漏记了 `rust-v0.176.0`（12 月 10 日）撤回 12 月 9 日的自动审批默认；两处现已写明完整过程，包括它在 `rust-v0.180.0`（12 月 23 日）恢复。profile 总数不变，仍是 117 个。
+
 ## 2026-12-16 —— 收录 Skydive（117 个）；记录 Codex 的新默认模型；跟进 Understand Anything 搬家
 
 OpenAI 的 **[Skydive](agents/openai-skydive.md)**（12 月 14 日），即 macOS 版 ChatGPT 桌面应用里的实时电脑操作，进入**消费级个人 agent**路线，成为[个人 agent 对比](comparisons/personal-agents.md)页第十三个 agent，116 → 117。[Gemini Task](agents/gemini-task.md) profile 记下新的 Gemini agent（12 月 14 日）：即 Gemini 应用里的"Agent"标签页。

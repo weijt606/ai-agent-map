@@ -6,7 +6,7 @@
 
 One-line take: Claude Opus 5 was the model most Claude-based agents actually ran on from July to September 2026 — it moved the Opus tier close to Fable 5's capability, which makes the frontier tier a deliberate choice rather than the obvious one.
 
-> **Superseded as default (2026-09-22):** Claude Code `v2.1.280` made **Claude Opus 5.5** the default Opus model on September 22 2026. Anthropic says it performs at Fable 5.1's level on most work. Sonnet 5.5 became the default Sonnet on September 28. Opus 5 remains available (`claude-opus-5`); the "default" wording below describes July 24 to September 22 2026. See [benchmarks & billing](../comparisons/benchmarks-and-billing.md).
+> **Superseded as default (2026-09-22):** Claude Code `v2.1.280` made **Claude Opus 5.5** the default Opus model on September 22 2026. Anthropic says it performs at Fable 5.1's level on most work. Sonnet 5.5 became the default Sonnet on September 28. *(Update, December 21 2026: Opus 5.6 and Sonnet 5.6 replaced both on most plans.)* Opus 5 remains available (`claude-opus-5`); the "default" wording below describes July 24 to September 22 2026. See [benchmarks & billing](../comparisons/benchmarks-and-billing.md).
 
 ## Quick Read
 
@@ -21,7 +21,7 @@ One-line take: Claude Opus 5 was the model most Claude-based agents actually ran
 
 ## Why This Entry Exists
 
-This route already had the ceiling ([Claude Fable 5](claude-fable-5.md)) and the reference point ([GPT-5.5](gpt-5.5.md)). It did not have the model you actually point an agent at, which from **July 24 2026** was Opus 5 — the default model on Claude Max and the strongest model available on Claude Pro — until Opus 5.5 took that place on September 22.
+This route already had the ceiling ([Claude Fable 5](claude-fable-5.md)) and the reference point ([GPT-5.5](gpt-5.5.md)). It did not have the model you actually point an agent at, which from **July 24 2026** was Opus 5 — the default model on Claude Max and the strongest model available on Claude Pro — until Opus 5.5 took that place on September 22, followed on most plans by Opus 5.6 on December 21.
 
 That gap mattered, because the selection question on the Anthropic side is not "is the frontier better" (it is) but "how much of your work genuinely needs it". Opus 5 is the entry that answers the second half.
 
@@ -59,9 +59,11 @@ Frontier-Bench v0.1 is the headline number Anthropic leads with — state of the
 | Model | Where it sits |
 | --- | --- |
 | [Claude Fable 5.2](claude-fable-5.md) | Mythos-class ceiling |
-| Claude Opus 5.5 | Default Opus in Claude Code since Sept 22 2026 |
+| Claude Opus 5.6 | Default Opus in Claude Code on most plans since Dec 21 2026 |
+| Claude Opus 5.5 | The default from Sept 22 to Dec 21 2026; still the default on Enterprise plans |
 | **Claude Opus 5** | The default from July 24 to Sept 22 2026, still available |
-| Claude Sonnet 5.5 | Default Sonnet in Claude Code since Sept 28 2026 |
+| Claude Sonnet 5.6 | Default Sonnet in Claude Code on most plans since Dec 21 2026 |
+| Claude Sonnet 5.5 | The default Sonnet from Sept 28 to Dec 21 2026 |
 | Claude Sonnet 5 | The volume tier |
 | Claude Haiku 5.5 | The floor, Oct 7 2026 |
 
@@ -74,7 +76,7 @@ Frontier-Bench v0.1 is the headline number Anthropic leads with — state of the
 
 ## Relationship To Claude Code And Fable 5.1
 
-[Claude Code](claude-code.md) is where most readers meet this model; this profile is for the case where you are choosing what to wire into your own system. The practical split from July to September 2026 was **Opus 5 for the run, Fable 5.1 credits for the hard part**, and Sonnet 5 underneath when the work is high-volume and routine. Since late September the same split runs on Opus 5.5 and Sonnet 5.5. That is a per-task decision, and it is the decision this route exists to support.
+[Claude Code](claude-code.md) is where most readers meet this model; this profile is for the case where you are choosing what to wire into your own system. The practical split from July to September 2026 was **Opus 5 for the run, Fable 5.1 credits for the hard part**, and Sonnet 5 underneath when the work is high-volume and routine. From late September the same split ran on Opus 5.5 and Sonnet 5.5, and since December 21 on Opus 5.6 and Sonnet 5.6. That is a per-task decision, and it is the decision this route exists to support.
 
 ## Bottom Line
 

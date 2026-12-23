@@ -33,7 +33,7 @@ Fable 与 **Mythos** 在每个版本上共享同一底层模型，区别在安�
 
 ## 什么时候别选
 
-- 你的工作负载用不到 Mythos 级能力。**9 月 22 日起，它下面的默认档是 Opus 5.5**，Anthropic 在 5.2 的公告里也建议大多数编码与知识工作先从它开始；[Opus 5](claude-opus-5.md) 仍可使用，再往下还有 Sonnet 5.5。
+- 你的工作负载用不到 Mythos 级能力。**12 月 21 日起，多数方案里它下面的默认档是 Opus 5.6**，Anthropic 的模型页也建议大多数工作先从它开始。Anthropic 12 月 21 日的表里，Opus 5.6 在 Terminal-Bench 4.1（73.0% 对 68.0%）和 FrontierCode 2.0（57.6% 对 50.2%）上的得分还高于 Fable 5.2。再往下是 Sonnet 5.6。
 - 你需要开源或自托管模型。
 - 你要的是成品 agent 产品而不是模型——请看 [Claude Code](claude-code.md)。
 
@@ -61,10 +61,11 @@ Fable 与 **Mythos** 在每个版本上共享同一底层模型，区别在安�
 - **9 月 1 日** —— **Fable 5.1 与 Mythos 5.1** 发布。上表的 benchmark 提升、Claude Code 网安误报少约 60%，以及对 Claude 生成文本的隐形水印——按欧盟法规要求，配套检测 API 面向符合条件的组织私有预览。
 - **9 月 22 日**：Claude Opus 5.5 发布，并在 Claude Code `v2.1.280` 中成为默认 Opus。Anthropic 称它在多数工作上达到 Fable 5.1 的水平；它在 Terminal-Bench 4.0 上的得分也高于 Fable 5.1（66.4% 对 55.8%）。
 - **11 月 9 日** —— **Fable 5.2 与 Mythos 5.2** 发布（`claude-fable-5-2`）：1M 上下文（Claude Code changelog）、输出上限 128K（Pi 发布说明）、输出比 5.1 快最多 30%、可选 fast mode，以及上面的分数。[Claude Code](claude-code.md) `2.1.321` 同日把它设为默认 Fable 模型，并把已保存的 Fable 5.1 选择迁到 `fable` 别名（Pro、Max 立即生效；Team、Enterprise 在组织允许后生效），用 `/model claude-fable-5-1` 可切回。被拦截的请求，网安类由 Opus 4.8 回答，生物类由 Opus 5 回答。
+- **12 月 21 日** —— Claude Opus 5.6 与 Sonnet 5.6 发布，成为 [Claude Code](claude-code.md) 多数方案的默认。Fable 5.2 仍是当前的 Fable；Anthropic 现在建议把它用在高难推理和长周期 agentic 工作上，或在 Opus 5.6 调高推理强度仍不够时使用。
 
 ## 和 Claude Code 的关系
 
-本页讲的是模型。多数读者实际接触它的地方是 [Claude Code](claude-code.md)。现实问题是按任务决策：**最难的活花 Fable 5.2 额度，其余留在 Opus 5.5（9 月 22 日起的默认档，接替了 [Opus 5](claude-opus-5.md)）。**
+本页讲的是模型。多数读者实际接触它的地方是 [Claude Code](claude-code.md)。现实问题是按任务决策：**最难的活花 Fable 5.2 额度，其余留在 Opus 5.6（12 月 21 日起多数方案的默认档）。**
 
 ## 最后一句
 

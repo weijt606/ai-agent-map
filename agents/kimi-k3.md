@@ -35,7 +35,7 @@ It is also the model under [Kimi Work](kimi-work.md) and adjacent to [Kimi Code]
 
 ## When Not To Pick It
 
-- **The licence is bespoke.** It is the "Kimi K3 License", not Apache-2.0 or MIT. If your requirement is a standard permissive licence, [DeepSeek V4](deepseek-v4.md) (MIT) and [GLM-5.3](glm-5.md) (Apache-2.0) are the entries to compare against.
+- **The licence is bespoke.** It is the "Kimi K3 License", not Apache-2.0 or MIT. If your requirement is a standard permissive licence, compare [DeepSeek V4](deepseek-v4.md) (MIT) and the MIT versions of [GLM](glm-5.md) (5.2 and 5.3-Flash; GLM-5.3 itself is custom).
 - **You cannot serve it.** 2.8T total parameters with 16 of 896 experts active per token is a serious deployment; if the point of open weights was to run locally, look at [Qwen3-Coder-Next](qwen3-coder.md) instead.
 - You want a hosted product with support — this is a weights release.
 - You need a vendor-neutral benchmark story: the comparison below is Moonshot's own.

@@ -155,7 +155,7 @@
 | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [n8n](../agents/n8n.md) | ● | ◐ | ○ | ● | ◐ | ◐ | ● | ◐ | ● |
 | [Letta (MemGPT)](../agents/memgpt.md) | ◐ | ○ | ● | ◐ | ◐ | ○ | ○ | — | ● |
-| [Open Interpreter](../agents/open-interpreter.md) | ● | ● | ○ | ○ | — | ◐ | ○ | ◐ | ● |
+| [Open Interpreter](../agents/open-interpreter.md) | ● | ● | ○ | ○ | ◐ | ◐ | ○ | ◐ | ● |
 | [Flowise](../agents/flowise.md) | ● | ◐ | ◐ | ● | ◐ | ○ | ◐ | ◐ | ● |
 | [LiteLLM](../agents/litellm.md) | — | — | — | ○ | — | — | — | — | ● |
 | [Claude Code Router](../agents/claude-code-router.md) | ◐ | — | — | ○ | ○ | ○ | — | ◐ | ● |

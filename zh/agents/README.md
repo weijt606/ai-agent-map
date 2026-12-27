@@ -130,9 +130,9 @@
 | [GPT-6 Astra](gpt-6-astra.md) | model / agentic | 否 | OpenAI 当前的前沿模型；公开版本在网安上受限 | 已按一手价格页与 Codex release note 核验；官方发布页无法直接抓取 |
 | [GPT-5.5](gpt-5.5.md) | model / agentic | 否 | OpenAI 2026 年春季的前沿 agentic 模型；2026-10-14 起从 Codex 与 ChatGPT 下线（限 ChatGPT 账号登录），API 仍可用 | 已按发布材料核验 |
 | [Kimi K3](kimi-k3.md) | model / 开放权重 | 权重开放，自定义许可 | 首个开放的 3T 级模型；原生多模态，100 万上下文 | 已按仓库 README 与模型卡核验 |
-| [GLM-5.3](glm-5.md) | model / 开放权重 | 是（Apache-2.0） | 按厂商数字最强的开放权重编码模型；网安能力不设闸 | 已按仓库 README 与 Z.ai 博客核验 |
+| [GLM-5.3](glm-5.md) | model / 开放权重 | 权重开放，自定义许可（5.3-Flash 为 MIT） | 按厂商数字最强的开放权重编码模型；网安能力不设闸 | 已按仓库 README 与 Z.ai 博客核验 |
 | [DeepSeek V4](deepseek-v4.md) | model / 开放权重 | 是（MIT） | 1.6T / 激活 49B，100 万上下文，SWE-bench Verified 80.6 | 已按 Hugging Face 模型卡与 DeepSeek API 公告核验 |
-| [Qwen3-Coder](qwen3-coder.md) | model / 开放权重 | 权重开放，许可按 checkpoint 而异 | 效率首选——Next 在 80B 里激活约 3B | 已按仓库 README 核验；许可不代为断言 |
+| [Qwen3-Coder](qwen3-coder.md) | model / 开放权重 | 是（Apache-2.0） | 效率首选——Next 在 80B 里激活约 3B | 已按仓库 README 核验；许可按 Hugging Face 模型卡核验 |
 | [OpenCode](opencode.md) | execution | 是 | 厂商中立的开源编码 agent，22.2 万 star（2026-10-28） | 已按仓库核验；注意 sst → anomalyco 的迁移 |
 | [oh-my-pi](oh-my-pi.md) | execution | 是 | Stencil Labs 基于 [Pi](pi.md) 的 fork：内置 LSP、调试器、subagent、60+ provider 和 ACP 的终端编码 agent；审批默认 `yolo` | 已对照仓库 README、文档、源码默认值和最新发布核实 |
 | [cc-haha](cc-haha.md) | execution（桌面） | 否（自定义非商用源码可用许可） | 引擎由 Claude Code 泄露源码改出来的桌面加手机端编码 agent，依据是仓库自己最早的 README 和 LICENSE | 已对照 README、LICENSE、LICENSING.md、NOTICE、仓库历史、仓库内文档、源码默认值和 v0.9.3 核验 |
@@ -146,7 +146,7 @@
 | [WorkBuddy](workbuddy.md) | autonomous | 否 | 腾讯的桌面办公 agent，产出文档、幻灯片与表格 | 已按官方产品页核验；市场数字为二手 |
 | [Kimi Work](kimi-work.md) | autonomous | 否 | 月之暗面的桌面知识工作 agent，把 Kimi Code 的循环跑在你的文件和浏览器上 | 已按官方产品页核验 |
 | [DeerFlow](deer-flow.md) | autonomous | 是 | 字节跳动的自托管"super agent harness"：主 agent 带 sub-agent、长期记忆、沙箱执行、聊天应用渠道和定时任务 | 已按仓库 README、指南、配置代码与 v2.2.0 发布说明核验 |
-| [AutoGPT](autogpt.md) | autonomous | 是 | 可视化 agent 搭建平台，带工作流和市场 | 已核验 |
+| [AutoGPT](autogpt.md) | autonomous | 部分（平台为 Polyform Shield，其余 MIT） | 可视化 agent 搭建平台，带工作流和市场 | 已核验 |
 | [CrewAI](crewai.md) | multi-agent | 是 | 角色型多 agent 编排框架 | 已核验 |
 | [LlamaIndex](llamaindex.md) | platform | 是 | 数据优先的 RAG 与 agent 框架 | 已核验 |
 | [n8n](n8n.md) | runtime / tools | Fair-code | 带原生 AI agent 节点的可视化工作流自动化 | 已核验 |
@@ -157,12 +157,12 @@
 | [Haystack](haystack.md) | platform | 是 | deepset 的生产导向 RAG 和 agent 框架 | 已核验 |
 | [Semantic Kernel](semantic-kernel.md) | platform | 是 | 微软 AI 编排 SDK，.NET / Python / Java | 已核验 |
 | [DSPy](dspy.md) | platform | 是 | 程序化 prompt 优化框架 | 已核验 |
-| [Open Interpreter](open-interpreter.md) | runtime / tools | 是 | 自然语言到本地代码执行 | 已核验 |
-| [LiteLLM](litellm.md) | infrastructure | 是 | 100+ LLM provider 的统一 API 网关 | 已核验 |
+| [Open Interpreter](open-interpreter.md) | runtime / tools | 是（Apache-2.0） | 从 Codex 分出来的编码 agent，面向低成本模型和开放模型 | 2026-12-27 按仓库 README 核验 |
+| [LiteLLM](litellm.md) | infrastructure | MIT，企业版目录除外 | 100+ LLM provider 的统一 API 网关 | 已核验 |
 | [Claude Code Router](claude-code-router.md) | infrastructure / 网关 | 是 | 带桌面控制面板的本地模型网关，把 Claude Code、Codex 等 agent 的请求在你的服务商之间路由；独立项目，不是 Anthropic 的 | 已对照 README、仓库内文档、默认配置源码和 v3.1.6 核验 |
 | [CC Switch](cc-switch.md) | infrastructure / 配置切换 | 是 | 给编码 CLI 切换供应商的桌面应用，可选本地代理，统一管理 MCP、skill 和提示词 | 已对照 README、SECURITY.md、CHANGELOG、源码和 v4.0.47 核验 |
 | [Pydantic AI](pydantic-ai.md) | platform | 是 | 类型安全 Python agent 框架，结构化输出 | 已核验 |
-| [Flowise](flowise.md) | runtime / tools | 是 | 拖拽式 LLM 应用和 agent 可视化构建器 | 已核验 |
+| [Flowise](flowise.md) | runtime / tools | Apache-2.0，企业版代码除外；仓库已归档 | 拖拽式 LLM 应用和 agent 可视化构建器 | 已核验 |
 | [Froge Code](froge-code.md) | automation | 是 | 当前映射为 Automagik Genie | 对外命名仍在演进 |
 | [Mercury Agent](mercury-agent.md) | multi-channel runtime | 是 | 权限硬化的 CLI + Telegram 自托管 agent，带 token 预算 | 已按当前仓库核验 |
 | [nanobot](nanobot.md) | multi-channel runtime | 是 | 小内核自托管个人 agent：一个 gateway 接 WebUI、TUI 和 18 个聊天渠道，带 Dream 记忆与 cron 自动化 | 已按仓库 README、文档与配置 schema 核验 |
@@ -173,7 +173,7 @@
 | [Rakazo](rakazo.md) | 多渠道 runtime | 是 | 自托管的 bot 团队，每个 bot 有自己的 Linux 电脑、记忆和 routine；用你自己模型的开源 Grok Bot 替代品 | 已对照 README、仓库内文档、审批默认值源码和 v0.19.0 核验 |
 | [Nod](nod.md) | 个人 runtime | 是（研究预览） | n8n 团队出的单主人个人 agent，自带沙箱电脑和浏览器，服务端做信任检查 | 已对照 README、nod.n8n.io 文档、`delegate` 工具源码和 nod-v0.10.8 核验 |
 | [Pi](pi.md) | execution / toolkit | 是 | 极简终端 coding agent harness，多 LLM provider 支持 | 2026-04 被 Earendil 收购后已核验 |
-| [ml-intern](ml-intern.md) | autonomous（垂直领域） | 是 | 基于 Hugging Face 生态的自主 ML 工程 agent | 已核验 |
+| [ml-intern](ml-intern.md) | autonomous（垂直领域） | 是（Apache-2.0）；仓库已归档 | 基于 Hugging Face 生态的自主 ML 工程 agent | 已核验 |
 | [GenericAgent](generic-agent.md) | autonomous（自演进） | 是 | 从小种子起步、每完成任务长 skill tree 的自主 agent | 候补 2 周后已核验 |
 | [Superpowers](superpowers.md) | skills 框架 / 方法论 | 是 | 可组合 agentic skills 框架，集成 Claude Code、Codex、Cursor、Copilot、Gemini | 已按 v5.1（2026-05）核验 |
 | [ECC](ecc.md) | skills 框架 / 插件 | 是 | 跨 harness 插件：327 个 skill、72 个 subagent、强制 hooks、记忆库和 AgentShield 配置扫描，Claude Code 优先 | 2026-10-28 对仓库 README、文档与 GitHub 元数据核验；数字于 2026-11-19 复核 |

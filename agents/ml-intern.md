@@ -4,6 +4,8 @@
 [![EN](https://img.shields.io/badge/EN-CURRENT-2563eb?style=for-the-badge&labelColor=1d4ed8)](ml-intern.md)
 [![Home](https://img.shields.io/badge/HOME-README-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
+> *2026-12-27:* `huggingface/ml-intern` was archived (read-only) on 2026-10-22. The README says ML Intern has moved into [HuggingChat](https://github.com/huggingface/chat-ui), where it runs at https://hf.co/chat/?mode=ml-intern. The rest of this page describes the standalone version before that.
+
 One-line take: ml-intern is an autonomous "ML engineer" agent — give it a task, it researches papers, writes code, and ships ML work using the Hugging Face ecosystem.
 
 ## Quick Read

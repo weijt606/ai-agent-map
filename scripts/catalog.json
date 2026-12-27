@@ -332,7 +332,7 @@
   "openinterpreter/openinterpreter": {
     "display": "Open Interpreter",
     "category": "agent",
-    "vertical": "general",
+    "vertical": "coding",
     "group": null,
     "profile": "agents/open-interpreter.md",
     "scope": "in"

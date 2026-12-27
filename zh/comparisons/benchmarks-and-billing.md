@@ -59,18 +59,18 @@ Muse Code **没有公开仓库**，所以不进本地图的榜单。
 | --- | --- | --- | --- | --- |
 | Kimi K3.1 Pro | **Kimi K3.1 Pro License**（自定义：MIT 式，但营收超过门槛的模型即服务业务需另签协议） | 2.8T / 104B | 100 万 | Terminal-Bench 4.0 **65.7**，对比 Claude Opus 5.5 66.4、GPT-6 Astra 58.2。权重最晚 2026-11-05 已在 Hugging Face 公开 |
 | [Kimi K3](../agents/kimi-k3.md) | **Kimi K3 License**（自定义） | 2.8T / 896 选 16 | 100 万 | Terminal-Bench 2.1 **88.3**，对比 GPT-5.6 Sol 88.8、Fable 5 88.0 |
-| [GLM-5.3](../agents/glm-5.md) | **Apache-2.0** | 未按变体公布 | 100 万（自 5.2 起"扎实"） | Terminal Bench 3.0 开源 SOTA；GLM-5.2 的 Terminal-Bench 2.1 **81.0**、SWE-bench Pro **62.1** |
+| [GLM-5.3](../agents/glm-5.md) | **GLM-5.3 License**（自定义；5.3-Flash 与 5.2 为 MIT） | 未按变体公布 | 100 万（自 5.2 起"扎实"） | Terminal Bench 3.0 开源 SOTA；GLM-5.2 的 Terminal-Bench 2.1 **81.0**、SWE-bench Pro **62.1** |
 | [DeepSeek V4-Pro](../agents/deepseek-v4.md) | **MIT** | 1.6T / 49B | 100 万 | SWE-bench Verified **80.6**、Terminal-Bench 2.0 67.9 |
 | DeepSeek V4-Flash | **MIT** | 284B / 13B | 100 万 | 给更大思考预算时推理接近 Pro。小版本更新 **V4.1-Flash-1017**（2026-10-17）：按 DeepSeek 的说法，比 V4.1-Flash 输出更短、benchmark 更好。小版本更新 **V4.1-Flash-1214**（2026-12-12，MIT）：按 DeepSeek 的说法，Terminal-Bench 4.1 为 61.1，1017 版是 39.2；编码 agent 类基准是在 Claude Code harness 里跑的 |
 | Muse Spark Open（Meta） | **Muse Model License**（自定义，"有限商用条款"） | 816B / 42B | 100 万 | 2026-10-15。Meta 称其为"迄今最强的美国开放权重模型"；针对 Mac Studio M5 Ultra 上的 MLX 做了优化 |
 | Qwen4-35B-A3B | **Apache-2.0** | 35B / 3B（另有 20B n-gram embedding 和 2B MTP 模块） | 1M（原生） | 2026-12-03 发布；模型卡说 Qwen4 开放模型系列"is now on its way"（正在陆续发布）。基准结果只以图片形式给出，所以本页不记分数 |
 | Mistral 5 Flash Preview | **Mistral 5 Ecosystem Open-Weight License**（自定义） | 422.1B / 24.1B | 1M | 预览版，仓库建于 2026-12-16；主打 agentic 与编码，与 NVIDIA 联合预训练。本页不记它的分数。旁边还有更小的 Nano 预览版（95B / 7B） |
-| [Qwen3-Coder-Next](../agents/qwen3-coder.md) | 按 checkpoint 而异 | 80B / 约 3B | 256K → 100 万（Yarn） | 在开源模型的 agentic 编码上与 Claude Sonnet 相当 |
+| [Qwen3-Coder-Next](../agents/qwen3-coder.md) | **Apache-2.0** | 80B / 约 3B | 256K → 100 万（Yarn） | 在开源模型的 agentic 编码上与 Claude Sonnet 相当 |
 
 这一档改变的四件事：
 
 1. **顶端的差距已经小到可以争论了。** 月之暗面自己的对照把 K3 的 Terminal-Bench 2.1 放在 88.3，对 Sol 的 88.8、Fable 5 的 88.0。厂商自测当作主张看待——但这个主张*站得住*本身就是新情况。
-2. **真正的分界轴是许可，不是能力。** MIT（DeepSeek）、Apache-2.0（GLM）、自定义（Kimi，以及 10 月 15 日起 Meta 的 Muse Model License）、按 checkpoint 而异（Qwen），在能力大体相当的情况下是四种实质不同的法律位置。先看许可，再看 benchmark。
+2. **真正的分界轴是许可，不是能力。** MIT（DeepSeek，以及 GLM-5.2 和 5.3-Flash）、Apache-2.0（Qwen3-Coder）、自定义（Kimi、GLM-5.3，以及 10 月 15 日起 Meta 的 Muse Model License），在能力大体相当的情况下是三种实质不同的法律位置。先看许可，再看 benchmark。
 3. **参数量是部署级别，不是规格表上的数字。** 2.8T 和 1.6T 是集群；Qwen3-Coder-Next 的"80B 里激活约 3B"是一台工作站。这个差别决定的真实部署，比它上面任何一行都多。
 4. **不存在同口径的 benchmark 行，本页也不会伪造一个。** DeepSeek 报 SWE-bench Verified，Anthropic 报 SWE-bench Pro，OpenAI 报 DeepSWE，智谱报自家 bench。它们是不同的测量；把它们排进同一列排序，是本页能做的最误导的一件事。
 

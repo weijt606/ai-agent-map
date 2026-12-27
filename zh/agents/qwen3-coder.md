@@ -37,7 +37,7 @@
 
 - 你要开放档的能力上限——那是 [Kimi K3](kimi-k3.md) 或 [GLM-5.3](glm-5.md)，取决于看哪个 benchmark。
 - 你需要模型内原生视觉。
-- 你想从本页拿到许可保证：GitHub 仓库没有暴露标准 license 字段，所以**请在你打算用的那个 Hugging Face checkpoint 上核对许可**——Qwen 这条线历史上对不同尺寸给过不同条款，本地图不替你断言。
+- 你打算用这里没列出的 checkpoint。[Next](https://huggingface.co/Qwen/Qwen3-Coder-Next)、[480B-A35B](https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct) 和 [30B-A3B](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) 的 Hugging Face 模型卡都写明 **Apache-2.0**（2026-12-27 读取）。GitHub 仓库没有许可文件，其他 checkpoint 请看它自己的模型卡。
 - 你要的是成品 agent——那是 [Qwen Code](qwen-code.md)，一个独立项目。
 
 ## 能力形状
@@ -50,7 +50,7 @@
 | harness 兼容性 | 很强 | Qwen Code、Cline、Claude Code；SGLang 与 vLLM 里有专用 tool parser |
 | 语言广度 | 很强 | 358 种编程语言 |
 | 能力上限 | 中 | 有意不去争开放档的顶端 |
-| 许可清晰度 | **按 checkpoint 自行核对** | 本页不断言；部署前请在具体 checkpoint 上确认 |
+| 许可清晰度 | 强 | Next、480B、30B 的模型卡都是 Apache-2.0；其他 checkpoint 另行确认 |
 
 ## 部署注意
 

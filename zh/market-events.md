@@ -70,7 +70,7 @@
 
 **安全公告。** [Goose](agents/goose.md) 11 月 26 日发布三条 High 级公告，都在同日发布的 `1.61.1` 修复：GHSA-422j-768j-jmgx（ACP 会话加载时 recipe 参数模板注入会执行 shell 命令，`1.55.0`–`1.61.0`）、GHSA-5pvv-4hwj-j3mj（导入会话里伪造的工具审批会在打开时执行 shell 命令，`1.61.1` 之前）、GHSA-48cx-gcc2-3hmh（Goose Desktop 从当前工作目录加载 `.env`，克隆下来的仓库可以在启动时执行代码，`1.0.0`–`1.61.0`）。[Hermes Agent](agents/hermes-agent.md) 发布 GHSA-8hwc-9vw4-p6q9（High，12 月 2 日）：`0.20.1` 起、`0.21.1` 之前，消息网关上任何被允许的聊天用户都能通过 `/goal gate add` 在宿主机执行 shell 命令，`0.21.1` 已修复。
 
-**本窗口还有：** 11 月 18 日和 25 日两次抓取都返回 404 的 `microsoft/agent-framework` 重新能打开，创建日期不变，但只有 137 个 star（11 月 11 日抓取时是 14,627）；本图没找到公告，恢复跟踪。`FlowiseAI/Flowise` 已归档，最后一次推送在 8 月 13 日，GitHub 不显示归档日期。
+**本窗口还有：** 11 月 18 日和 25 日两次抓取都返回 404 的 `microsoft/agent-framework` 重新能打开，创建日期不变，但只有 137 个 star（11 月 11 日抓取时是 14,627）；本图没找到公告，恢复跟踪。`FlowiseAI/Flowise` 已归档，最后一次推送在 8 月 13 日，团队当天[公告](https://github.com/FlowiseAI/Flowise/discussions/6727)关停（2026-12-27 补记）。
 
 **对选型的影响：** 如果你还在直接调用 `gemini-4-argon`、`gemini-2.5-pro` 或 `gemini-2.5-flash`，或者用默认设置跑 Gemini CLI，先确认现在实际回答你的是哪个模型。Claude API 上调用 Claude Sonnet 4.5 现在会失败。用 Goose 的请升级到 `1.61.1`。
 
@@ -290,15 +290,15 @@ agent 层这次不是等下一个版本，而是当天就动了：**[Claude Code
 
 ## 2026-04 → 09 —— 开放权重这一档追到了前沿，并且交付了闭源那边设闸的东西（补录）
 
-四次发布，第一次在本地图上被放在一起读。**[DeepSeek V4](agents/deepseek-v4.md)** 4 月以 **MIT** 到来——1.6T 参数、激活 49B、100 万上下文、SWE-bench Verified 80.6——旁边还有一个 284B/13B 的 Flash 变体。**[Kimi K3](agents/kimi-k3.md)** 7 月跟上：2.8T 参数，首个开放的 3T 级模型，原生多模态（MoonViT-V2 编码器做进模型里），100 万上下文，许可是自定义的 *Kimi K3 License*。**[GLM-5.3](agents/glm-5.md)** 以 **Apache-2.0** 发布，被智谱定位为最强的开放权重编码模型。而 **[Qwen3-Coder-Next](agents/qwen3-coder.md)** 走了完全相反的方向——80B 里只激活约 3B，256K 上下文可扩到 100 万，目标是跑在开发者已经在的那台机器上。
+四次发布，第一次在本地图上被放在一起读。**[DeepSeek V4](agents/deepseek-v4.md)** 4 月以 **MIT** 到来——1.6T 参数、激活 49B、100 万上下文、SWE-bench Verified 80.6——旁边还有一个 284B/13B 的 Flash 变体。**[Kimi K3](agents/kimi-k3.md)** 7 月跟上：2.8T 参数，首个开放的 3T 级模型，原生多模态（MoonViT-V2 编码器做进模型里），100 万上下文，许可是自定义的 *Kimi K3 License*。**[GLM-5.3](agents/glm-5.md)** 以自定义的 *GLM-5.3 License* 发布（更正，2026-12-27：此前误写为 Apache-2.0；5.3-Flash 与 5.2 是 MIT），被智谱定位为最强的开放权重编码模型。而 **[Qwen3-Coder-Next](agents/qwen3-coder.md)** 走了完全相反的方向——80B 里只激活约 3B，256K 上下文可扩到 100 万，目标是跑在开发者已经在的那台机器上。
 
 按月之暗面自己公布的对照，K3 的 **Terminal-Bench 2.1 是 88.3，对 GPT-5.6 Sol 的 88.8、Claude Fable 5 的 88.0**，并在 SWE-Marathon 与 ProgramBench 上领先两者，在 DeepSWE 上落后。这些是厂商数字。重点不在于它们定下了谁第一，而在于它们已经接近到值得争论——一年前还不是这样。
 
 **对选型的影响：** 两个后果，第二个才是重点。
 
-第一，**开放档真正的分界轴是许可，不是能力**。MIT、Apache-2.0、自定义模型许可、按 checkpoint 而异，在能力大体相当的情况下是四种实质不同的法律位置——所以在这条路线上，许可那一列比 benchmark 那一列决定得更多。其次才是部署级别：2.8T 与 1.6T 是集群，激活约 3B 是一台工作站。
+第一，**开放档真正的分界轴是许可，不是能力**。MIT、Apache-2.0、自定义模型许可，在能力大体相当的情况下是三种实质不同的法律位置——所以在这条路线上，许可那一列比 benchmark 那一列决定得更多。其次才是部署级别：2.8T 与 1.6T 是集群，激活约 3B 是一台工作站。
 
-第二，之所以记在这里，是因为本地图在同一时间窗看到闭源那侧做了完全相反的事：**智谱声明 GLM-5.3 在 CyberGym 的漏洞发现上是 SOTA，而且增益最大处在利用链更上游，比 GLM-5.2 翻倍还多。** 就在同几周里，[GPT-6 Astra](agents/gpt-6-astra.md) 正式开放的版本**拒绝自己一部分网安能力**、更多能力在 Daybreak Blue 审批之后，而 Anthropic 的 Mythos 档仍通过 Project Glasswing 只对经审核机构开放。闭源厂商正在设闸的那种能力，在 Apache-2.0 下可以直接下载。
+第二，之所以记在这里，是因为本地图在同一时间窗看到闭源那侧做了完全相反的事：**智谱声明 GLM-5.3 在 CyberGym 的漏洞发现上是 SOTA，而且增益最大处在利用链更上游，比 GLM-5.2 翻倍还多。** 就在同几周里，[GPT-6 Astra](agents/gpt-6-astra.md) 正式开放的版本**拒绝自己一部分网安能力**、更多能力在 Daybreak Blue 审批之后，而 Anthropic 的 Mythos 档仍通过 Project Glasswing 只对经审核机构开放。闭源厂商正在设闸的那种能力，可以直接下载。
 
 本地图不对"这样是否应该"表态。选型上的后果是具体的，也应当写进这条路线上的每一次评估：**在开放档，闸门是你的政策而不是厂商的**，这把实打实的工作挪进了你 harness 的审批设计里——见[观测与评估](comparisons/observability-and-evals.md)与[能力矩阵](capabilities/matrix.md)里的审批列。同时它也意味着评估这些模型的防守方，拥有和攻击方完全一样的访问权限——这正是开放那一侧为自己辩护的论点。两件事同时为真；一张只报其中一件的选型地图，做的是宣传而不是记录。
 

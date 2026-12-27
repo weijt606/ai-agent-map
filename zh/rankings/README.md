@@ -39,7 +39,7 @@
 | #12 | [OpenHands](https://github.com/openhands/openhands) | 编程开发 | 96.2k | +500 | 已收录 · [profile](../agents/openhands.md) |
 | #13 | [DeerFlow](https://github.com/bytedance/deer-flow) | 通用助理 | 86.7k | +203 | 已收录 · [profile](../agents/deer-flow.md) |
 | #14 | [Cline](https://github.com/cline/cline) | 编程开发 | 72.3k | +106 | 已收录 · [profile](../agents/cline.md) |
-| #15 | [Open Interpreter](https://github.com/openinterpreter/openinterpreter) | 通用助理 | 69.1k | +32 | 已收录 · [profile](../agents/open-interpreter.md) |
+| #15 | [Open Interpreter](https://github.com/openinterpreter/openinterpreter) | 编程开发 | 69.1k | +32 | 已收录 · [profile](../agents/open-interpreter.md) |
 | #16 | [Open Code Review](https://github.com/alibaba/open-code-review) | 编程开发 | 60.2k | +692 | 已收录 · [profile](../agents/open-code-review.md) |
 | #17 | [Goose](https://github.com/aaif-goose/goose) | 通用助理 | 58.1k | +355 | 已收录 · [profile](../agents/goose.md) |
 | #18 | [nanobot](https://github.com/hkuds/nanobot) | 通用助理 | 50.9k | +154 | 已收录 · [profile](../agents/nanobot.md) |

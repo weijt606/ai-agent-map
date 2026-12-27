@@ -35,7 +35,7 @@
 
 ## 什么时候不选它
 
-- **许可是自定义的。** 它是 "Kimi K3 License"，不是 Apache-2.0 或 MIT。如果你的硬要求是标准宽松许可，要对比的是 [DeepSeek V4](deepseek-v4.md)（MIT）和 [GLM-5.3](glm-5.md)（Apache-2.0）。
+- **许可是自定义的。** 它是 "Kimi K3 License"，不是 Apache-2.0 或 MIT。如果你的硬要求是标准宽松许可，要对比的是 [DeepSeek V4](deepseek-v4.md)（MIT）和 [GLM](glm-5.md) 里用 MIT 的版本（5.2 与 5.3-Flash；GLM-5.3 本身是自定义许可）。
 - **你部署不起。** 2.8T 总参数、每 token 从 896 个专家里激活 16 个，是一次严肃的部署；如果开放权重的意义本来是本地跑，请看 [Qwen3-Coder-Next](qwen3-coder.md)。
 - 你要的是带支持的托管产品——这是一次权重发布。
 - 你需要第三方中立的 benchmark 叙述：下面那张表是月之暗面自己做的。

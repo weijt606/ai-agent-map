@@ -287,8 +287,24 @@ def check_rendered():
                 with open(os.path.join(ROOT, rel), encoding="utf-8") as fh:
                     if fh.read() != mod.render(lang):
                         errors.append(f"[svg] {rel} is stale: rerun scripts/{script}")
+            if stem == "capability-heatmap":
+                check_approval_sentence(mod.parse())
         except (Exception, SystemExit) as e:
             errors.append(f"[svg] {script} failed: {e}")
+
+
+def check_approval_sentence(groups):
+    """Both home pages say human approval is the scarcest core strength, with counts."""
+    rows = [r for _, _, group_rows in groups for r in group_rows]
+    counts = {c: sum(r[k] == "●" for r in rows) for k, c in enumerate(groups[0][1])}
+    n, total = counts["Appr"], len(rows)
+    if n != min(counts.values()):
+        errors.append(f"[capability] human approval is no longer the scarcest core strength: {counts}")
+    for rel, want in [("README.md", f"{n} of {total} scored projects"),
+                      ("zh/README.md", f"{total} 个打分项目里只有 {n} 个")]:
+        with open(os.path.join(ROOT, rel), encoding="utf-8") as fh:
+            if want not in fh.read():
+                errors.append(f"[capability] {rel} should say '{want}' above the heatmap")
 
 
 PLACEHOLDER_RE = re.compile(r"\b(TODO|FIXME|PLACEHOLDER|XXX|TBD)\b")

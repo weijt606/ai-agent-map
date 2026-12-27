@@ -47,6 +47,9 @@ def render(lang):
     with open(os.path.join(HERE, "catalog.json"), encoding="utf-8") as fh:
         catalog = json.load(fh)
     rows = latest["entries"]
+    missing = [e["slug"] for e in rows if e["slug"] not in catalog]
+    if missing:
+        raise SystemExit(f"missing from catalog.json: {', '.join(missing)}")
     height = TOP + ROW * len(rows) + 18
     scale = (X1 - X0 - 60) / max(e["gain"] for e in rows)
     p = [
@@ -72,7 +75,8 @@ def render(lang):
         color = CAT_COLORS.get(meta.get("category"), CAT_COLORS["agent"])
         name = meta["display"] if lang == "en" else meta.get("display_zh", meta["display"])
         p.append(f'<text x="26" y="{base}" font-size="12.5" fill="{INK_SOFT}">{e["rank"]}</text>')
-        p.append(f'<text x="{X0 - 10}" y="{base}" font-size="13" font-weight="600" fill="{INK}" '
+        size = min(13, round(150 / (0.57 * len(name)), 1))   # shrink long names clear of the rank
+        p.append(f'<text x="{X0 - 10}" y="{base}" font-size="{size}" font-weight="600" fill="{INK}" '
                  f'text-anchor="end">{escape(name)}</text>')
         p.append(f'<path d="M{X0} {y}h{w - 4:.1f}q4 0 4 4v{BAR - 8}q0 4 -4 4h-{w - 4:.1f}z" fill="{color}"/>')
         p.append(f'<text x="{X0 + w + 8:.1f}" y="{base}" font-size="13" font-weight="600" fill="{INK}">'

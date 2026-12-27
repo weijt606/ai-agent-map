@@ -110,9 +110,10 @@ changes actually touch them — see step 5.
      the data block in `scripts/render-route-map.py` (names, "+N" counts — they
      must keep summing to the home page's profile total). `publish` regenerates
      the route map and the banner from it; a new route also needs a short station
-     name in `STATIONS` in `scripts/render-banner.py`.
-   - **Matrix marks changed** → `publish` redraws the capability heatmap. Recheck
-     the "13 of 92" sentence above it in both home pages by hand.
+     name in `STATIONS` and a stop in `LINES` in `scripts/render-banner.py`.
+   - **Matrix marks changed** → `publish` redraws the capability heatmap. If
+     the human-approval count changes, update the "13 of 92" sentence above it in
+     both home pages; validation fails until it matches.
    - Keep the rule from the profiles: only numbers already established
      elsewhere in the map (vendor profiles, market-events) go into
      benchmarks-and-billing — never invent a figure during a routine refresh.

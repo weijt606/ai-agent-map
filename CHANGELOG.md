@@ -6,7 +6,7 @@ Structural milestones of the map, newest first. The heat tables are refreshed ev
 
 ## 2026-12-27 — New banner and two new charts
 
-The home page banner is redrawn as a transit map: five lines for the five decisions, one station per route, and the week's top star gains on a departure board. It replaces an April illustration that still showed four regions. Two charts are new: this week's star gains as bars, and a heatmap that counts core strengths per group from the [capability matrix](capabilities/matrix.md). All of them are drawn from the repo's own data, regenerate with each weekly refresh, and fail validation if they fall behind. The route map now names Claude Fable 5.2 instead of 5.1.
+The home page banner is redrawn as a transit map: five lines radiate from the center for the five decisions, with one station per route, its profile count and two sample projects, and the week's top star gains on a departure board. It replaces an April illustration that still showed four regions. Two charts are new: this week's star gains as bars, and a heatmap that counts core strengths per group from the [capability matrix](capabilities/matrix.md). All of them are drawn from the repo's own data, regenerate with each weekly refresh, and fail validation if they fall behind. The route map now names Claude Fable 5.2 instead of 5.1.
 
 ## 2026-12-23 — Claude 5.6 defaults, Cline's new owner and Antigravity's model table recorded
 

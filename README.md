@@ -6,7 +6,7 @@
 [![Agent](https://img.shields.io/badge/AGENT-MAP-d97706?style=for-the-badge&labelColor=92400e)](agents/README.md)
 
 <p align="center">
-	<img src="assets/ai-agent-map-pixel-en.png" alt="Pixel-art style AI Agent Map banner showing four regions — daily coding agents, general autonomous agents, frameworks and platforms, and runtimes and tools — with agent icons placed on an illustrated treasure-map landscape" width="100%" />
+	<img src="assets/banner-en.svg" alt="AI Agent Map drawn as a transit diagram: five colored lines, one per decision, radiate from a central title; each station is a route with its profile count and up to two sample projects, beside a board of this week's top star gains" width="100%" />
 </p>
 
 AI Agent Map is a practical, visual-first guide for comparing mainstream AI agents, agent platforms, runtimes, and orchestration tools.
@@ -42,6 +42,10 @@ Popularity is not fit.
 This table tracks projects that showed up as especially hot in the latest weekly GitHub snapshot. The rank follows the 7-day gain. The total star counts below were checked when this repo was updated.
 
 > **Last updated:** 2026-12-23 · **Snapshot window:** 2026-12-16 → 2026-12-23 (gain since last update: **7 calendar days**, about 6.84 by fetch time against 7.31 last window, so comparisons below use elapsed time) · **Star counts:** checked at update time
+
+<p align="center">
+  <img src="assets/heat-gain-en.svg" alt="Stars gained this week by the top 10 repos, colored by layer (horizontal bars)" width="100%" />
+</p>
 
 Project names link to the upstream GitHub repo. When this map has a written profile, it is linked separately in the "Map status" column.
 
@@ -87,13 +91,13 @@ Project names link to the upstream GitHub repo. When this map has a written prof
 
 ### Ranking Trend
 
-How the weekly top 10 has shifted since tracking began — each line is one project, breaks mean it fell off the board that week:
+How the weekly top 10 has shifted over the last 12 windows. Each line is one project; a break means it fell off the board that week:
 
 <p align="center">
   <img src="assets/heat-trend-en.svg" alt="Weekly heat ranking trend (bump chart)" width="100%" />
 </p>
 
-And the same windows read as seats per layer — the quantitative version of the skills-wave story the bullets tell in prose:
+And every window since tracking began, read as seats per layer — the quantitative version of the skills-wave story the bullets tell in prose:
 
 <p align="center">
   <img src="assets/heat-composition-en.svg" alt="Weekly top-10 composition by layer (stacked bars)" width="100%" />
@@ -102,6 +106,12 @@ And the same windows read as seats per layer — the quantitative version of the
 Full stock rankings by category — agents, agent infra, skills, and their verticals, sorted by total stars — live in [rankings/](rankings/README.md).
 
 ## Beyond The Rank
+
+How many projects in each group treat a capability as a core strength, counted from the matrix. **Human approval** is the scarcest: 13 of 92 scored projects.
+
+<p align="center">
+  <img src="assets/capability-heatmap-en.svg" alt="Core strengths by agent group and capability dimension (heatmap)" width="100%" />
+</p>
 
 Popularity tells you what to look at. These six pages tell you what to pick:
 

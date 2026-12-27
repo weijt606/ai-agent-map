@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="668" viewBox="0 0 1280 668" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+<title>AI Agent Map</title>
+<style>@media (prefers-reduced-motion:reduce){.train{display:none}}</style>
+<rect width="1280" height="668" rx="14" fill="#fcfcfb"/>
+<rect x="200" y="90" width="880" height="488" rx="90" fill="#f3f5f7"/>
+<rect x="350" y="170" width="580" height="328" rx="90" fill="#e9edf1"/>
+<rect x="0.5" y="0.5" width="1279" height="667" rx="14" fill="none" stroke="rgba(11,11,11,0.10)"/>
+<path d="M590 330L590.0 262.0Q590 244 577.3 231.3L482.7 136.7Q470 124 452.0 124.0L82.0 124.0Q64 124 64.0 142.0L64 336" fill="none" stroke="#2a78d6" stroke-width="12" stroke-linecap="round"/>
+<path d="M690 330L690.0 262.0Q690 244 702.7 231.3L797.3 136.7Q810 124 828.0 124.0L1126 124" fill="none" stroke="#eb6834" stroke-width="12" stroke-linecap="round"/>
+<path d="M690 330L690.0 398.0Q690 416 702.7 428.7L797.3 523.3Q810 536 828.0 536.0L1198.0 536.0Q1216 536 1216.0 518.0L1216 430" fill="none" stroke="#1baf7a" stroke-width="12" stroke-linecap="round"/>
+<path d="M590 330L590.0 398.0Q590 416 577.3 428.7L482.7 523.3Q470 536 452.0 536.0L154 536" fill="none" stroke="#4a3aa7" stroke-width="12" stroke-linecap="round"/>
+<path d="M640 330L640 536" fill="none" stroke="#c0367a" stroke-width="12" stroke-linecap="round"/>
+<g class="train"><rect x="-15" y="-5" width="30" height="10" rx="4" fill="#fff" stroke="#0b0b0b" stroke-width="2"/><animateMotion dur="23s" begin="-3.0s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1;0;0" keyTimes="0;0.46;0.5;0.96;1" path="M590 330L590.0 262.0Q590 244 577.3 231.3L482.7 136.7Q470 124 452.0 124.0L82.0 124.0Q64 124 64.0 142.0L64 336"/></g>
+<g class="train"><rect x="-15" y="-5" width="30" height="10" rx="4" fill="#fff" stroke="#0b0b0b" stroke-width="2"/><animateMotion dur="17s" begin="-4.7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1;0;0" keyTimes="0;0.46;0.5;0.96;1" path="M690 330L690.0 262.0Q690 244 702.7 231.3L797.3 136.7Q810 124 828.0 124.0L1126 124"/></g>
+<g class="train"><rect x="-15" y="-5" width="30" height="10" rx="4" fill="#fff" stroke="#0b0b0b" stroke-width="2"/><animateMotion dur="20s" begin="-6.4s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1;0;0" keyTimes="0;0.46;0.5;0.96;1" path="M690 330L690.0 398.0Q690 416 702.7 428.7L797.3 523.3Q810 536 828.0 536.0L1198.0 536.0Q1216 536 1216.0 518.0L1216 430"/></g>
+<g class="train"><rect x="-15" y="-5" width="30" height="10" rx="4" fill="#fff" stroke="#0b0b0b" stroke-width="2"/><animateMotion dur="17s" begin="-8.1s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1;0;0" keyTimes="0;0.46;0.5;0.96;1" path="M590 330L590.0 398.0Q590 416 577.3 428.7L482.7 523.3Q470 536 452.0 536.0L154 536"/></g>
+<g class="train"><rect x="-15" y="-5" width="30" height="10" rx="4" fill="#fff" stroke="#0b0b0b" stroke-width="2"/><animateMotion dur="11s" begin="-9.8s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1;0;0" keyTimes="0;0.46;0.5;0.96;1" path="M640 330L640 536"/></g>
+<text x="462" y="162" font-size="18" font-weight="700" fill="#1e569a" text-anchor="end">让 agent 直接上手你的代码</text>
+<circle cx="462" cy="124" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="462" y="130" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">16</text>
+<text x="462" y="56" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">直接执行</text>
+<text x="462" y="75" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">Claude Code</text>
+<text x="462" y="94" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">Codex</text>
+<circle cx="308" cy="124" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="308" y="130" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">5</text>
+<text x="308" y="56" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">编辑器中心</text>
+<text x="308" y="75" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">Cursor</text>
+<text x="308" y="94" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">Windsurf</text>
+<circle cx="154" cy="124" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="154" y="130" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">5</text>
+<text x="154" y="56" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">评审优先</text>
+<text x="154" y="75" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">Cline</text>
+<text x="154" y="94" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">GitHub Copilot</text>
+<circle cx="64" cy="226" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="64" y="232" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">9</text>
+<text x="94" y="213" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="start">工作流编排</text>
+<text x="94" y="232" font-size="15" font-weight="400" fill="#4a4946" text-anchor="start">oh-my-claudecode</text>
+<text x="94" y="251" font-size="15" font-weight="400" fill="#4a4946" text-anchor="start">oh-my-codex</text>
+<circle cx="64" cy="336" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="64" y="342" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">1</text>
+<text x="94" y="332.5" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="start">管理式后台</text>
+<text x="94" y="351.5" font-size="15" font-weight="400" fill="#4a4946" text-anchor="start">Claude Managed Agents</text>
+<text x="818" y="162" font-size="18" font-weight="700" fill="#a94a25" text-anchor="start">自己掌控循环</text>
+<circle cx="818" cy="124" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="818" y="130" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">10</text>
+<text x="818" y="56" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Harness 框架</text>
+<text x="818" y="75" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">DeepSeek Harness</text>
+<text x="818" y="94" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">Pi</text>
+<circle cx="972" cy="124" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="972" y="130" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">13</text>
+<text x="972" y="56" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">自托管</text>
+<text x="972" y="75" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">Hermes Agent</text>
+<text x="972" y="94" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">OpenClaw</text>
+<circle cx="1126" cy="124" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="1126" y="130" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">9</text>
+<text x="1126" y="56" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">通用自主</text>
+<text x="1126" y="75" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">AutoGPT</text>
+<text x="1126" y="94" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">WorkBuddy</text>
+<text x="818" y="508" font-size="18" font-weight="700" fill="#137e57" text-anchor="start">自建与基础设施</text>
+<circle cx="818" cy="536" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="818" y="542" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">10</text>
+<text x="818" y="578" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">自建框架</text>
+<text x="818" y="597" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">LangChain</text>
+<text x="818" y="616" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">LangGraph</text>
+<circle cx="972" cy="536" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="972" y="542" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">13</text>
+<text x="972" y="578" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">运行时与工具</text>
+<text x="972" y="597" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">n8n</text>
+<text x="972" y="616" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">Letta</text>
+<circle cx="1126" cy="536" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="1126" y="542" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">1</text>
+<text x="1126" y="578" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">观测与评估</text>
+<text x="1126" y="597" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">Langfuse</text>
+<circle cx="1216" cy="430" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="1216" y="436" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">1</text>
+<text x="1186" y="426.5" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="end">浏览器</text>
+<text x="1186" y="445.5" font-size="15" font-weight="400" fill="#4a4946" text-anchor="end">Browser Use</text>
+<text x="462" y="508" font-size="18" font-weight="700" fill="#352978" text-anchor="end">模型与技能层</text>
+<circle cx="462" cy="536" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="462" y="542" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">4</text>
+<text x="462" y="578" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">前沿模型</text>
+<text x="462" y="597" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">Claude Fable 5.2</text>
+<text x="462" y="616" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">GPT-6 Astra</text>
+<circle cx="308" cy="536" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="308" y="542" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">4</text>
+<text x="308" y="578" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">开放权重</text>
+<text x="308" y="597" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">Kimi K3</text>
+<text x="308" y="616" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">GLM-5.3</text>
+<circle cx="154" cy="536" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="154" y="542" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">3</text>
+<text x="154" y="578" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Skills 框架</text>
+<text x="154" y="597" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">Superpowers</text>
+<text x="154" y="616" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">ECC</text>
+<text x="640" y="641" font-size="18" font-weight="700" fill="#8a2657" text-anchor="middle">把日常交给 agent</text>
+<circle cx="640" cy="536" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="640" y="542" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">13</text>
+<text x="640" y="578" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">个人 agent</text>
+<text x="640" y="597" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">ChatGPT dots</text>
+<text x="640" y="616" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">Gemini Task</text>
+<rect x="456" y="262" width="368" height="136" rx="26" fill="#0b0b0b" stroke="#fff" stroke-width="6"/>
+<text x="640" y="334" font-size="54" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="-1.5">AI Agent Map</text>
+<text x="640" y="369" font-size="18" font-weight="500" fill="#d5d7dc" text-anchor="middle">从这里出发，找到适合你的那个</text>
+<text x="46" y="418" font-size="18" font-weight="700" fill="#0b0b0b" text-anchor="start">117 个项目 · 16 条路线 · 5 类决策</text>
+<text x="46" y="444" font-size="15" font-weight="400" fill="#4a4946" text-anchor="start">站内数字 = 收录项目数</text>
+<text x="46" y="467" font-size="15" font-weight="400" fill="#4a4946" text-anchor="start">更新于 2026-12-23</text>
+<rect x="972" y="200" width="268" height="166" rx="10" fill="#16181d"/>
+<text x="990" y="230" font-size="16" font-weight="600" fill="#c9ccd3" text-anchor="start">本周涨星最快</text>
+<line x1="990" x2="1222" y1="243" y2="243" stroke="#343841"/>
+<text x="990" y="267" font-size="16" font-weight="600" fill="#ffffff" text-anchor="start">Orca</text>
+<text x="1222" y="267" font-size="16" font-weight="700" fill="#ffc53d" text-anchor="end">+18,559</text>
+<line x1="990" x2="1222" y1="279" y2="279" stroke="#343841"/>
+<text x="990" y="303" font-size="16" font-weight="600" fill="#ffffff" text-anchor="start">T3 Code</text>
+<text x="1222" y="303" font-size="16" font-weight="700" fill="#ffc53d" text-anchor="end">+6,720</text>
+<line x1="990" x2="1222" y1="315" y2="315" stroke="#343841"/>
+<text x="990" y="339" font-size="16" font-weight="600" fill="#ffffff" text-anchor="start">mattpocock/skills</text>
+<text x="1222" y="339" font-size="16" font-weight="700" fill="#ffc53d" text-anchor="end">+6,612</text>
+</svg>

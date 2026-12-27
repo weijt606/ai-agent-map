@@ -10,7 +10,7 @@
 
 ## 排名趋势
 
-每周热度 Top 10 自开始追踪以来的名次变化——一条折线一个项目，越靠上名次越好，折线中断表示该周掉出榜单：
+每周热度 Top 10 最近 12 个窗口的名次变化：一条折线一个项目，越靠上名次越好，折线中断表示该周掉出榜单。4 月以来的完整记录见 [history.json](../../scripts/history.json)：
 
 <p align="center">
   <img src="../../assets/heat-trend-zh.svg" alt="每周热度排行趋势图（bump chart）" width="100%" />

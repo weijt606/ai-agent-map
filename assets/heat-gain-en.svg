@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="374" viewBox="0 0 920 374" font-family="system-ui, -apple-system, sans-serif">
+<rect width="920" height="374" rx="10" fill="#fcfcfb" stroke="rgba(11,11,11,0.10)"/>
+<text x="26" y="28" font-size="16" font-weight="700" fill="#0b0b0b">Stars gained this week — top 10</text>
+<text x="26" y="47" font-size="12" fill="#52514e">Window 2026-12-16 → 2026-12-23 · bar = stars gained · right column = total stars</text>
+<text x="894" y="60" font-size="12" fill="#52514e" text-anchor="end">total</text>
+<rect x="700" y="18" width="12" height="12" rx="2" fill="#2a78d6"/><text x="717" y="28.5" font-size="12.5" fill="#0b0b0b">agent</text>
+<rect x="766" y="18" width="12" height="12" rx="2" fill="#898781"/><text x="783" y="28.5" font-size="12.5" fill="#0b0b0b">infra</text>
+<rect x="832" y="18" width="12" height="12" rx="2" fill="#eda100"/><text x="849" y="28.5" font-size="12.5" fill="#0b0b0b">skill</text>
+<line x1="206" y1="66" x2="206" y2="356" stroke="#e1e0d9"/>
+<text x="26" y="85.0" font-size="12.5" fill="#52514e">1</text>
+<text x="196" y="85.0" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="end">Orca</text>
+<path d="M206 72.5h520.0q4 0 4 4v8q0 4 -4 4h-520.0z" fill="#898781"/>
+<text x="738.0" y="85.0" font-size="13" font-weight="600" fill="#0b0b0b">+18,559</text>
+<text x="894" y="85.0" font-size="12.5" fill="#52514e" text-anchor="end">206.8k</text>
+<text x="26" y="114.0" font-size="12.5" fill="#52514e">2</text>
+<text x="196" y="114.0" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="end">T3 Code</text>
+<path d="M206 101.5h185.7q4 0 4 4v8q0 4 -4 4h-185.7z" fill="#898781"/>
+<text x="403.7" y="114.0" font-size="13" font-weight="600" fill="#0b0b0b">+6,720</text>
+<text x="894" y="114.0" font-size="12.5" fill="#52514e" text-anchor="end">109.3k</text>
+<text x="26" y="143.0" font-size="12.5" fill="#52514e">3</text>
+<text x="196" y="143.0" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="end">mattpocock/skills</text>
+<path d="M206 130.5h182.7q4 0 4 4v8q0 4 -4 4h-182.7z" fill="#eda100"/>
+<text x="400.7" y="143.0" font-size="13" font-weight="600" fill="#0b0b0b">+6,612</text>
+<text x="894" y="143.0" font-size="12.5" fill="#52514e" text-anchor="end">355.8k</text>
+<text x="26" y="172.0" font-size="12.5" fill="#52514e">4</text>
+<text x="196" y="172.0" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="end">Superpowers</text>
+<path d="M206 159.5h97.6q4 0 4 4v8q0 4 -4 4h-97.6z" fill="#eda100"/>
+<text x="315.6" y="172.0" font-size="13" font-weight="600" fill="#0b0b0b">+3,597</text>
+<text x="894" y="172.0" font-size="12.5" fill="#52514e" text-anchor="end">342.6k</text>
+<text x="26" y="201.0" font-size="12.5" fill="#52514e">5</text>
+<text x="196" y="201.0" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="end">ECC</text>
+<path d="M206 188.5h91.2q4 0 4 4v8q0 4 -4 4h-91.2z" fill="#eda100"/>
+<text x="309.2" y="201.0" font-size="13" font-weight="600" fill="#0b0b0b">+3,371</text>
+<text x="894" y="201.0" font-size="12.5" fill="#52514e" text-anchor="end">327.2k</text>
+<text x="26" y="230.0" font-size="12.5" fill="#52514e">6</text>
+<text x="196" y="230.0" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="end">DeepSeek Harness</text>
+<path d="M206 217.5h84.1q4 0 4 4v8q0 4 -4 4h-84.1z" fill="#2a78d6"/>
+<text x="302.1" y="230.0" font-size="13" font-weight="600" fill="#0b0b0b">+3,119</text>
+<text x="894" y="230.0" font-size="12.5" fill="#52514e" text-anchor="end">299.1k</text>
+<text x="26" y="259.0" font-size="12.5" fill="#52514e">7</text>
+<text x="196" y="259.0" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="end">Graphify</text>
+<path d="M206 246.5h68.4q4 0 4 4v8q0 4 -4 4h-68.4z" fill="#898781"/>
+<text x="286.4" y="259.0" font-size="13" font-weight="600" fill="#0b0b0b">+2,563</text>
+<text x="894" y="259.0" font-size="12.5" fill="#52514e" text-anchor="end">164.2k</text>
+<text x="26" y="288.0" font-size="12.5" fill="#52514e">8</text>
+<text x="196" y="288.0" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="end">anthropics/skills</text>
+<path d="M206 275.5h66.2q4 0 4 4v8q0 4 -4 4h-66.2z" fill="#eda100"/>
+<text x="284.2" y="288.0" font-size="13" font-weight="600" fill="#0b0b0b">+2,485</text>
+<text x="894" y="288.0" font-size="12.5" fill="#52514e" text-anchor="end">211.1k</text>
+<text x="26" y="317.0" font-size="12.5" fill="#52514e">9</text>
+<text x="196" y="317.0" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="end">Hermes Agent</text>
+<path d="M206 304.5h57.7q4 0 4 4v8q0 4 -4 4h-57.7z" fill="#2a78d6"/>
+<text x="275.7" y="317.0" font-size="13" font-weight="600" fill="#0b0b0b">+2,184</text>
+<text x="894" y="317.0" font-size="12.5" fill="#52514e" text-anchor="end">275.6k</text>
+<text x="26" y="346.0" font-size="12.5" fill="#52514e">10</text>
+<text x="196" y="346.0" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="end">OpenCode</text>
+<path d="M206 333.5h51.8q4 0 4 4v8q0 4 -4 4h-51.8z" fill="#2a78d6"/>
+<text x="269.8" y="346.0" font-size="13" font-weight="600" fill="#0b0b0b">+1,978</text>
+<text x="894" y="346.0" font-size="12.5" fill="#52514e" text-anchor="end">235.5k</text>
+</svg>

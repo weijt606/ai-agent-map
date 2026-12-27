@@ -57,6 +57,12 @@ case "$cmd" in
     echo "==> Rerendering composition charts…"
     python3 scripts/render-composition.py
 
+    echo "==> Rerendering gain bars, capability heatmap, route map and banner…"
+    python3 scripts/render-gain.py
+    python3 scripts/render-capability.py
+    python3 scripts/render-route-map.py
+    python3 scripts/render-banner.py
+
     echo "==> Running full validation (gate)…"
     if ! python3 scripts/validate.py; then
       echo "==> Validation FAILED — aborting, nothing committed or pushed." >&2

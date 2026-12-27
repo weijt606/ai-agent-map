@@ -1,2 +1,3 @@
 .DS_Store
 scripts/.fetch-cache.json
+__pycache__/

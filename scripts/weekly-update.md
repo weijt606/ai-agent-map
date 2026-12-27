@@ -108,9 +108,12 @@ changes actually touch them — see step 5.
      `comparisons/benchmarks-and-billing.md` ×2.
    - **Route or profile-count change** (new profile, new/renamed route) → update
      the data block in `scripts/render-route-map.py` (names, "+N" counts — they
-     must keep summing to the home page's profile total) and rerun it to refresh
-     `assets/route-map-{en,zh}.svg`. The route map is a manual asset; `publish`
-     does not regenerate it.
+     must keep summing to the home page's profile total). `publish` regenerates
+     the route map and the banner from it; a new route also needs a short station
+     name in `STATIONS` and a stop in `LINES` in `scripts/render-banner.py`.
+   - **Matrix marks changed** → `publish` redraws the capability heatmap. If
+     the human-approval count changes, update the "N of N scored projects" sentence above it in
+     both home pages; validation fails until it matches.
    - Keep the rule from the profiles: only numbers already established
      elsewhere in the map (vendor profiles, market-events) go into
      benchmarks-and-billing — never invent a figure during a routine refresh.
@@ -156,6 +159,9 @@ changes actually touch them — see step 5.
 - `history.json` cross-check: the latest window matches the README heat table
   row for row (slug / stars / gain), window dates strictly increase, every slug
   has a catalog.json entry, and both trend SVGs carry the latest window date.
+- All six chart families in assets/ match what their scripts would render now.
+- Route counts in `render-route-map.py` equal the profiles linked in the home
+  pages' route tables; EN and zh capability matrices carry the same marks.
 - No leftover TODO/FIXME/PLACEHOLDER markers (warning only).
 
 ## Commit message convention

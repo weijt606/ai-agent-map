@@ -10,7 +10,7 @@ The home-page [heat ranking](../README.md#recent-heat-ranking) sorts by **weekly
 
 ## Ranking Trend
 
-How the weekly heat top 10 has shifted since tracking began — each line is one project, higher is a better rank, breaks mean the project fell off the board that week:
+How the weekly heat top 10 has shifted over the last 12 windows. Each line is one project, higher is a better rank, and a break means it fell off the board that week. The full record since April is in [history.json](../scripts/history.json):
 
 <p align="center">
   <img src="../assets/heat-trend-en.svg" alt="Weekly heat ranking trend (bump chart)" width="100%" />

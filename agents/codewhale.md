@@ -32,7 +32,7 @@ One-line take: CodeWhale (formerly DeepSeek-TUI) is an open-source Rust terminal
 ## When Not To Pick It
 
 - You want a vendor-maintained client with a stability promise — [Claude Code](claude-code.md), [Codex](codex.md) or [Gemini CLI](gemini-cli.md) are maintained by the model's own vendor.
-- You want a harness to build on rather than a finished agent — [Pi](pi.md) or [Aider](aider.md) expose more of the loop.
+- You want a harness to build on rather than a finished agent — [Pi](pi.md) exposes more of the loop.
 - You need cloud delegation, parallel agents, or background runs — that is [Codex](codex.md) or [Devin](devin.md) territory.
 
 ## Capability Shape

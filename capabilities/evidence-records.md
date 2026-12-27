@@ -73,9 +73,9 @@ The template every other memory cell should follow. This record also shows why r
 | `what_may_be_stored` | Project and global memories, in local files. |
 | `what_may_enter_active_context` | Memories the remote model scores above a threshold; results of an explicit list or keyword search. |
 | `how_a_record_is_selected` | The remote model returns a probability for each candidate, in batches of up to 24. Embeddings are no longer used. |
-| `can_be_superseded_or_removed` | **[needs verification]**: not checked for this record. |
+| `can_be_superseded_or_removed` | Yes, per the project's document: `forget` works locally, and superseded entries are kept but inactive. |
 
-Note how the sub-schema *surfaces an unknown* (`can_be_superseded_or_removed`) that the single word "memory" would have buried. That is the whole point.
+Note how the sub-schema shows where a memory goes and how it is chosen, which the single word "memory" would have buried. That is the whole point.
 
 ## Staged Rollout
 

@@ -108,6 +108,8 @@ Standouts: Cline and CoStrict make **human approval** the whole point; CoStrict 
 | [Jules](../agents/jules.md) | ● | ● | ○ | ◐ | ◐ | ◐ | ◐ | ◐ | — |
 | [Claude Managed Agents](../agents/claude-managed-agents.md) | ● | ● | ◐ | ● | ◐ | ◐ | ● | ◐ | — |
 
+*Jules shuts down on December 31, 2026; its row is kept for reference.*
+
 Standouts: the trade of this route is on the last column — you give up **deployment control** in exchange for **scheduling** and background execution that the foreground CLIs do not offer.
 
 ## Orchestration Layers On Top

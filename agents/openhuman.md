@@ -22,10 +22,10 @@ One-line take: OpenHuman is an early-beta open-source assistant that connects to
 
 ## Before You Connect Your Accounts
 
-- **Your memory leaves your machine.** The [privacy page](https://github.com/tinyhumansai/openhuman/blob/main/docs/gitbooks/en/features/privacy-and-security.md) says workspace files, settings and audio stay local, but "Your memory does not". It is stored in CortexDB, hosted by the vendor or at an address you choose, and "the hosted service can read what it stores". Without either, memory is off.
+- **Your memory leaves your machine.** The [privacy page](https://github.com/tinyhumansai/openhuman/blob/main/docs/gitbooks/en/features/privacy-and-security.md) says workspace files and settings stay local, but "Your memory does not". It is stored in CortexDB, hosted by the vendor or at an address you choose, and "the hosted service can read what it stores". Without either, memory is off. Voice input is also sent to an online service to be turned into text.
 - **Approvals are off by default.** [Actions run without a prompt](https://github.com/tinyhumansai/openhuman/blob/main/docs/gitbooks/en/features/approval-gate.md), apart from a few forced cases, until you set `[autonomy] enabled = true`.
-- **Local-only mode exists.** It blocks cloud models, web tools and app connections, and [needs your own model server](https://github.com/tinyhumansai/openhuman/blob/main/docs/gitbooks/en/features/privacy-mode.md), plus your own CortexDB if you want memory.
-- **Keep it updated.** The project published 12 [security advisories](https://github.com/tinyhumansai/openhuman/security/advisories) in October 2026, two of them critical.
+- **Local-only mode exists.** It blocks cloud models, web tools and app connections, and [needs your own model server](https://github.com/tinyhumansai/openhuman/blob/main/docs/gitbooks/en/features/privacy-mode.md), plus your own CortexDB on the same computer if you want memory. Voice input is the exception: it still goes to an online speech-to-text service, so turn voice off if that matters to you.
+- **Keep it updated.** The project published 12 [security advisories](https://github.com/tinyhumansai/openhuman/security/advisories) in October 2026, two of them critical. All are fixed in the current release.
 
 ## When To Pick It
 

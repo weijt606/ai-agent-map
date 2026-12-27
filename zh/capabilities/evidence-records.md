@@ -73,9 +73,9 @@ documentation  <  source  <  demo  ≈  benchmark
 | `what_may_be_stored` | 项目级和全局记忆，存在本地文件里。 |
 | `what_may_enter_active_context` | 远程模型评分超过阈值的记忆；主动列出或关键词搜索的结果。 |
 | `how_a_record_is_selected` | 远程模型分批给每条候选记忆打出概率，每批最多 24 条。不再使用 embedding。 |
-| `can_be_superseded_or_removed` | **[待验证]**：本条记录没有核查这一项。 |
+| `can_be_superseded_or_removed` | 可以（依据项目文档）：本地可用 `forget`；被取代的条目会保留，但不再生效。 |
 
-注意子 schema 如何*把一个未知项浮出水面*（`can_be_superseded_or_removed`）——而"记忆"这一个词会把它埋掉。这正是全部意义所在。
+注意子 schema 写清了记忆存在哪里、怎么被选中，而"记忆"这一个词会把这些埋掉。这正是全部意义所在。
 
 ## 分阶段推进
 

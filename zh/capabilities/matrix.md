@@ -71,7 +71,7 @@
 | [TrueForge](../agents/trueforge.md) | ● | ● | ○ | ● | ◐ | ● | — | ◐ | ● |
 | [DeepSeek Harness](../agents/deepseek-harness.md) | ● | ● | ○ | ● | ◐ | ● | — | ● | ● |
 
-看点：整条路线由**部署控制**定义（你拥有循环）。jcode 的**记忆**从 ● 改为 ◐*（2026-12-27）*，因为自动召回现在依赖远程服务（见[记忆方案](../comparisons/memory-approaches.md)）；单循环 harness 里，OpenHands 和 OpenHarness 的**编排**最重。
+看点：整条路线由**部署控制**定义（你拥有循环）。jcode 的**记忆**从 ● 改为 ◐ *（2026-12-27）* ，因为自动召回现在依赖远程服务（见[记忆方案](../comparisons/memory-approaches.md)）；单循环 harness 里，OpenHands 和 OpenHarness 的**编排**最重。
 
 两个元 harness 打分面很宽，因为它们补的正是单循环 harness 刻意不做的那一层——而且两者分得很干净。[QM](../agents/qm.md) 是这条路线上唯一把**记忆**、**调度**和**交付表面**同时做成核心的，因为每个作用域自带记忆、cron 以及 Slack/web 的存在感；它的**工具使用**故意只给 ◐（工具面小而固定，靠 skill 扩展而不是靠铺广度）。[Omnigent](../agents/omnigent.md) 则在**多 agent** 上领先——在一个会话里混用多个 harness，包括让一个去评审另一个——而两者都靠策略引擎（而不是逐次编辑弹窗）把**人工审批**做成核心。读这两行时请带上成熟度：QM 才几天大，Omnigent 自标 alpha，所以这些分反映的是它们声明的设计重心，不是实战验证过的行为。
 
@@ -108,6 +108,8 @@
 | [Jules](../agents/jules.md) | ● | ● | ○ | ◐ | ◐ | ◐ | ◐ | ◐ | — |
 | [Claude Managed Agents](../agents/claude-managed-agents.md) | ● | ● | ◐ | ● | ◐ | ◐ | ● | ◐ | — |
 
+*Jules 将于 2026 年 12 月 31 日关闭，这一行仅供参考。*
+
 看点：这条路线的取舍全在最后一列——你放弃**部署控制**，换来前台 CLI 给不了的**调度**和后台执行。
 
 ## 叠在基座之上的编排层
@@ -143,7 +145,7 @@
 
 看点：库这一批里，LangGraph 在持久**记忆**和**多 agent**状态上最强；LlamaIndex 的记忆是数据/检索，不是对话。
 
-[eve](../agents/eve.md) 是打破这一组形态的那一行，值得当作对照来读。它上面的每一个在**交互面**上都是 **—**，因为库不决定 agent 最后出现在哪里；eve 自带八个以上渠道适配器，所以它是这里唯一一个**交互面**、**定时**、**人工审批**同时为核心的条目（在工具上设置 `approval`，运行就会停下来等人确认；默认关闭）。它的**代码执行** ● 指的是每个 agent 一个沙箱，不是一个辅助工具；**记忆**是 ◐：持久会话能扛过重新部署，跨会话记忆则是可选配置。**部署控制**是 ●*（2026-12-27：原为 ◐）*，因为官方文档现在除了 Vercel，也写明了怎么在自己的 Node 服务器上自托管。
+[eve](../agents/eve.md) 是打破这一组形态的那一行，值得当作对照来读。它上面的每一个在**交互面**上都是 **—**，因为库不决定 agent 最后出现在哪里；eve 自带八个以上渠道适配器，所以它是这里唯一一个**交互面**、**定时**、**人工审批**同时为核心的条目（在工具上设置 `approval`，运行就会停下来等人确认；默认关闭）。它的**代码执行** ● 指的是每个 agent 一个沙箱，不是一个辅助工具；**记忆**是 ◐：持久会话能扛过重新部署，跨会话记忆则是可选配置。**部署控制**是 ● *（2026-12-27：原为 ◐）* ，因为官方文档现在除了 Vercel，也写明了怎么在自己的 Node 服务器上自托管。
 
 [Microsoft Agent Framework](../agents/microsoft-agent-framework.md) 归在库这一边而不是 eve 那一边：**交互面**空着的理由和 LangChain 一样——它给你的是 SDK，不是渠道。在组内把它区分开的是**编排**与**多 agent**：跨 Python、.NET、Go 的具名图模式（顺序、并发、交接、群体协作），外加把**人工审批**当作一等生产关切而不是事后补丁。它的**调度** ○ 反映的是持久性与可重启，那和一个调度器不是一回事。注意这里的继承关系：这一行替代的是本矩阵从来没有过的 AutoGen 行——因为 AutoGen 已进入维护模式。
 
@@ -198,7 +200,7 @@
 
 看点：[eve](../agents/eve.md) 现在是全图覆盖面最广的单个 profile（八个 ●；2026-12-27 按自托管文档把部署控制改为 ●）。其次是 Hermes、[QM](../agents/qm.md)、[Omnigent](../agents/omnigent.md)、[DeerFlow](../agents/deer-flow.md)、[Rakazo](../agents/rakazo.md)（各有七个 ●），几乎每个维度都强。*（2026-11-18：这句此前漏了 Omnigent；DeerFlow 是新加的，打分与 Hermes 完全相同，审批和调度要运营者手动开启。）* 另一个新行 [nanobot](../agents/nanobot.md)：**调度**和**记忆**是 ●，因为它的 heartbeat 和 Dream 整理默认开启；审批是 ○，因为它只有访问配对，没有逐个动作的审批。2026-11-27 新加的四行里，[ZeroClaw](../agents/zeroclaw.md) 和 Mercury 一样在**人工审批**上拿 ● *（2026-12-03：这里原写"仅有的两个 ●"，加入 Rakazo 和 Nod 后已不成立）*（默认 `supervised` autonomy，中风险操作会在发起对话的渠道里等批准）；[CowAgent](../agents/cowagent.md) 和 [QwenPaw](../agents/qwenpaw.md) 在**记忆**上拿 ●，CowAgent 的审批是 ○，因为源码和 Docker 安装默认 `full-access`。两者的**调度**是 ◐ 而不是 nanobot 那样的 ●：夜间的记忆任务默认会跑，但面向用户的调度在 CowAgent 里只是一个工具，QwenPaw 的 heartbeat 默认关闭；[NanoClaw](../agents/nanoclaw.md) 把每个 agent 会话放进独立的 Docker 容器。Mercury 把招牌级**人工审批**和**调度**配在一起（权限硬化、常驻）；OpenHuman 把**记忆** + **调度**做成了生活集成的闭环。 2026-12-03 新加的两行里，[Rakazo](../agents/rakazo.md) 给每个 bot 一台自己的 Linux 电脑，群聊里的 bot 可以互相委派，每个空间默认 Auto 审批，上面再叠审批卡片、拦截规则和花费上限；记忆是 ◐，因为按语义召回要接外部记忆服务。[Nod](../agents/nod.md) 在**人工审批**和**记忆**上拿 ● 是同一个原因：服务端信任检查会拦下你原话没覆盖的任何操作，笔记也只从主人自己的消息里写入。
 
-[WorkBuddy](../agents/workbuddy.md) 与 [Kimi Work](../agents/kimi-work.md) 是本矩阵里第一批桌面知识工作 agent，两行打分几乎一致，是有原因的：它们就是同一套循环，只不过指向文档而不是代码仓库。两者在**编排**、**多 agent**、**调度**上都是 ●——多个专职 agent 并行处理同一个目标，按 cron 或在厂商云里全天候跑——而两者在**部署控制**上都是 ○，这才是诚实的代价。它们是闭源客户端，握着对你文件系统的授权访问，在 Kimi Work 的情形里还握着一个你已经登录的浏览器。**人工审批**上 Kimi Work 是 ◐*（2026-12-27：原为 ○）*：默认会在改文件或运行代码前询问，全自动档则从不询问。WorkBuddy 仍是 ○。
+[WorkBuddy](../agents/workbuddy.md) 与 [Kimi Work](../agents/kimi-work.md) 是本矩阵里第一批桌面知识工作 agent，两行打分几乎一致，是有原因的：它们就是同一套循环，只不过指向文档而不是代码仓库。两者在**编排**、**多 agent**、**调度**上都是 ●——多个专职 agent 并行处理同一个目标，按 cron 或在厂商云里全天候跑——而两者在**部署控制**上都是 ○，这才是诚实的代价。它们是闭源客户端，握着对你文件系统的授权访问，在 Kimi Work 的情形里还握着一个你已经登录的浏览器。**人工审批**上 Kimi Work 是 ◐ *（2026-12-27：原为 ○）* ：默认会在改文件或运行代码前询问，全自动档则从不询问。WorkBuddy 仍是 ○。
 
 2026-09-06 补进来的四个分成两种形态。[Agent Zero](../agents/agent-zero.md) 与 [GenericAgent](../agents/generic-agent.md) 的**记忆**都是 ●，理由不常见——它们是真的在*学*：Agent Zero 跨会话记住，GenericAgent 把每个解决过的任务结晶成一个可复用的 skill，这比一份会话日志更接近这一列的本意。[ml-intern](../agents/ml-intern.md) 打得像一个窄口径的自主编码 agent（工具与执行 ●，多 agent —），读它要连着它自己的定位读：整个设计是为 ML 工程，不是通用工作。[Julep](../agents/julep.md) 是最奇怪也最有用的一行——它是 Temporal 支撑的工作流引擎，所以**调度**与**记忆**核心到这一组里没有第二个能做到，代价是交互面 ○，以及一个**已经不存在的托管选项**。
 

@@ -30,7 +30,7 @@
 
 ## 什么时候不选
 
-- 你是单人开发或想要最快的循环——严格流程和评审关卡是 [Aider](aider.md) 或 [Claude Code](claude-code.md) 这类终端 CLI 避开的负担。
+- 你是单人开发或想要最快的循环——严格流程和评审关卡是 [OpenCode](opencode.md) 或 [Claude Code](claude-code.md) 这类终端 CLI 避开的负担。
 - 你想要终端原生的单进程 agent——CoStrict 主要是 IDE 插件；CLI 那一档看[终端编码 CLI 对比](../comparisons/coding-cli-agents.md)。
 - 你已经在用 [Cline](cline.md)，不需要这层企业管控。
 
@@ -51,4 +51,4 @@
 
 ## 底线
 
-CoStrict 是本仓库 coding agent 集合里"企业管控层"这一档：一个基于 Roo Code 的 IDE agent，用自由发挥的速度换取标准化、可评审、可私有部署的 AI 开发。如果你的卡点是治理——可审计的生成、循环内代码评审、本地隔离——它是个强力的开源选项。如果你想要快速的个人循环，终端 CLI（[Aider](aider.md)、[Claude Code](claude-code.md)，或[这里](../comparisons/coding-cli-agents.md)对比的厂商 CLI）更合适；如果你想要不带企业脚手架的基础编辑器 agent，可以看 [Cline](cline.md)。
+CoStrict 是本仓库 coding agent 集合里"企业管控层"这一档：一个基于 Roo Code 的 IDE agent，用自由发挥的速度换取标准化、可评审、可私有部署的 AI 开发。如果你的卡点是治理——可审计的生成、循环内代码评审、本地隔离——它是个强力的开源选项。如果你想要快速的个人循环，终端 CLI（[OpenCode](opencode.md)、[Claude Code](claude-code.md)，或[这里](../comparisons/coding-cli-agents.md)对比的厂商 CLI）更合适；如果你想要不带企业脚手架的基础编辑器 agent，可以看 [Cline](cline.md)。

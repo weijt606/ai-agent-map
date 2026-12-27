@@ -6,7 +6,7 @@
 
 一句话：Automagik Genie 是一组 skill 加一个小型 CLI，在 Claude Code 或 Codex 里把一个任务从规划、写代码、独立评审一路做到 PR，合并由你来做。
 
-> **本页在 2026-12-27 之前叫 “Froge Code”。** 没有查到叫这个名字的产品。旧页面还把 Genie 和 Automagik Forge 混在一起；后者是另一个任务板产品，[仓库已归档](https://github.com/automagik-si/forge)，最后更新在 2025 年 12 月。现在本页只介绍 Genie。
+> **本页在 2026-12-27 之前叫 “Froge Code”。** 没有查到叫这个名字的产品。旧页面还把 Genie 和 Automagik Forge 混在一起；后者是另一个任务板产品，[仓库已归档](https://github.com/automagik-si/forge)（最后更新在 2025 年 12 月，2026 年 10 月归档）。现在本页只介绍 Genie。
 
 ## 一眼判断
 
@@ -47,7 +47,7 @@
 
 复杂度是 Medium。以前用来拦截危险操作（例如直接推送到 main）的 hook [已经移除](https://docs.automagik.si/genie/commands-and-hooks-genie-removed)，所以请在 GitHub 上给主分支加保护。
 
-**不要安装旧的 npm 版本。** 2026 年 4 月有几个版本[被植入了窃取凭据的代码](https://github.com/automagik-si/genie/blob/main/SECURITY.md)，项目现已不再通过 npm 分发。请用文档里的安装方式。
+**不要从 npm 安装。** 2026 年 4 月，攻击者[发布了几个会窃取凭据的 npm 版本](https://github.com/automagik-si/genie/blob/main/SECURITY.md)，现已下架，项目也不再通过 npm 分发。请用文档里的安装方式。
 
 ## 最后一句
 

@@ -44,7 +44,7 @@ One-line take: OpenHarness is HKUDS's open agent harness — 10 subsystems, 43+ 
 
 ## Operating Cost
 
-Complexity is Medium. The PyPI version dates from May 7, 2026, and later fixes are only on the main branch. A sandbox exists but is off by default, and project skills load by default, so turn those off before opening a repository you do not trust. Installation via `pip install openharness-ai` is straightforward; the cost is conceptual rather than operational — you take on responsibility for choosing which subsystems to activate, which providers to wire up, and how to manage permissions. The harness is not opinionated; you are.
+Complexity is Medium. The PyPI version dates from May 7, 2026, and later fixes are only on the main branch. A sandbox exists but is off by default. Project skills load by default, so turn project skills off before opening a repository you do not trust. Installation via `pip install openharness-ai` is straightforward; the cost is conceptual rather than operational — you take on responsibility for choosing which subsystems to activate, which providers to wire up, and how to manage permissions. The harness is not opinionated; you are.
 
 ## Bottom Line
 

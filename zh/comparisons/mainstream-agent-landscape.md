@@ -46,7 +46,7 @@
 | [AI Edge Gallery](../agents/ai-edge-gallery.md) | 端侧 assistant 沙盒 | 移动设备 | 本地试验型 | 想要私有本地模型、mobile actions 和 edge-agent skills | 不是 coding-first agent，也不是通用 orchestration 平台 |
 | [Goose](../agents/goose.md) | 可扩展本地 agent | desktop、CLI、API、本机 | 本地优先、可扩展 | 想要开源本地 agent，加上 extensions、MCP 和共享配置 | 产品边界不只在 coding 上 |
 | [Hermes Agent](../agents/hermes-agent.md) | 自托管多 agent 环境 | CLI + gateway | 长期经营型 | 想要 memory、skills、delegation 和消息渠道 | 需要持续整理权限与环境 |
-| [Mercury Agent](../agents/mercury-agent.md) | 权限硬化多通道 agent | 自托管 daemon，CLI + Telegram | 常驻 + 显式审批 | 想要长期常驻、严格审批、有 token 预算和持久记忆的个人或团队 | 你自己负责 daemon、权限策略和通道表面 |
+| [Mercury Agent](../agents/mercury-agent.md) | 权限硬化多通道 agent | 自托管服务；桌面、终端、网页和聊天应用 | 常驻 + 显式审批 | 想要长期常驻、严格审批、有 token 预算和持久记忆的个人或团队 | 你自己负责 daemon、权限策略和通道表面 |
 | [OpenClaw](../agents/openclaw.md) | runtime / gateway | 本地优先 self-hosted | 常驻运行型 | 需要渠道、设备、工具和 runtime 控制面 | 对纯 coding 工作偏重 |
 | [LangChain](../agents/langchain.md) | 高层框架 | 开源库 | 快速搭建型 | 想快速做自定义 agent 原型 | 精细状态控制不如更底层框架 |
 | [LangGraph](../agents/langgraph.md) | 底层 orchestration 框架 | 开源库 | 平台建设型 | 需要持久化、有状态、可恢复 workflow | 设计和运维成本最高 |
@@ -74,7 +74,7 @@
 | [Graft](../agents/graft.md) | Agent 上下文基础设施 | 仓库里互链的 markdown + 可选 MCP | 每次查询先重建，没动过约 3ms | 跨 Claude Code、Codex、Cursor、Gemini CLI 等八家一条命令接入的可读代码上下文 | 0.x 且换名换到一半；图谱被 gitignore，每个同事各自重建 |
 | [CLI-Anything](../agents/cli-anything.md) | Agent-native 软件桥接 | 生成 Click PyPI CLI 的 pipeline | 一次生成、持续维护 | 让 agent 驱动那些没有 API 的软件（Blender、GIMP、LibreOffice 等） | 上游应用演进后生成的 CLI 需要重新验证 |
 | [jcode](../agents/jcode.md) | 性能优先的 coding harness | 本地终端（Rust） | 多会话、自己掌控循环 | 用自己的模型账号并行跑很多会话 | 变化快；没有内置沙箱；记忆召回要用远程服务 |
-| [SWE-agent](../agents/swe-agent.md) | 研究级 SWE harness | 本地 Python | single-YAML 实验循环 | 复现 SWE-bench 数字、做攻击型安全 CTF 研究 | 上游开发精力已经大部分转移到 mini-swe-agent |
+| [SWE-agent](../agents/swe-agent.md) | 研究级 SWE harness | 本地 Python | single-YAML 实验循环 | 复现已发表的 SWE-agent 结果；CTF 只支持 v0.7 | 已被 mini-swe-agent 取代 |
 | [mini-swe-agent](../agents/mini-swe-agent.md) | 极简 SWE harness | 本地 Python | fork-and-modify | 一次看完整个 agent loop、改任何想改的部分 | 故意做得很轻——工具、UI 和可运维性自己补 |
 | [OpenHarness](../agents/openharness.md) | 生产形态开源 harness | 本地 CLI / TUI | 按子系统逐个可审计 | 自托管一个带权限、skills、MCP 的生产级 harness | 比 mini-swe-agent 重；价值取决于你是否真的用上更宽的功能 |
 | [Grok Build](../agents/grok-build.md) | 厂商官方终端 coding agent | 本地终端（Rust TUI）、headless CI、ACP 编辑器 | 高交互；一个二进制三种模式 | 在用 Grok 模型、想要一方 TUI 并要 CI 和编辑器触达的人 | Apache-2.0，但仓库是 monorepo 导出，不接受外部贡献 |

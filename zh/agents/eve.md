@@ -8,7 +8,7 @@
 
 > **文件系统就是 API。** Vercel 自己的说法是"agent 的 Next.js"：你只在约定位置声明这个 agent 做什么，剩下的交给框架。好处是一个 eve 项目异常可读——agent 的能力变更可以在 pull request 里直接 diff 出来；代价是重启、审批、隔离这些事由框架负责，不再由你的胶水代码负责。
 
-> **开源，官方文档给出两条部署路径。** Vercel 集成度最高；也可以[自托管 Node 服务](https://eve.dev/docs/guides/deployment/self-hosting)，状态存本地或 Postgres，沙箱用 Docker，模型用自己的 key，但存储、代理、沙箱和升级都要自己运维。**用本地 Workflow world 自托管时，必须用 0.83.0 或更高版本：**旧版本有[严重漏洞，任何人不用登录就能在服务器上执行代码](https://github.com/vercel/eve/security/advisories/GHSA-jhmh-wq24-gp3p)。
+> **开源，官方文档给出两条部署路径。** Vercel 集成度最高；也可以[自托管 Node 服务](https://eve.dev/docs/guides/deployment/self-hosting)，状态存本地或 Postgres，沙箱用 Docker，模型用自己的 key，但存储、代理、沙箱和升级都要自己运维。**用本地 Workflow world 自托管时，必须用 0.83.0 或更高版本**：旧版本有[严重漏洞，任何人不用登录就能在服务器上执行代码](https://github.com/vercel/eve/security/advisories/GHSA-jhmh-wq24-gp3p)。
 
 ## 快速判断
 

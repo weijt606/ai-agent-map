@@ -8,7 +8,7 @@ Structural milestones of the map, newest first. The heat tables are refreshed ev
 
 Thirty profiles that had not been updated for more than two months were compared with their projects' own sources; one, LangGraph, needed no change.
 
-- **Shut down or inactive:** [Jules](agents/jules.md) closes on December 31, 2026 and is no longer recommended anywhere on this map. [Aider](agents/aider.md) has had no commits since May 2026, so terminal recommendations now point to [OpenCode](agents/opencode.md).
+- **Shut down or inactive:** [Jules](agents/jules.md) closes on December 31, 2026 and has been taken out of the recommendations. [Aider](agents/aider.md) has had no commits since May 2026, so terminal recommendations now point to [OpenCode](agents/opencode.md).
 - **Rewritten because the product changed:** [OpenHands](agents/openhands.md), [Julep](agents/julep.md), [OpenHuman](agents/openhuman.md), [jcode](agents/jcode.md) and [Mercury Agent](agents/mercury-agent.md).
 - **Renamed:** the page called "Froge Code" is now [Automagik Genie](agents/froge-code.md). No product named Froge Code was found, and the old page mixed two different projects. The address is unchanged.
 - **Safety defaults added** where a tool acts without asking or without a sandbox: [OpenClaw](agents/openclaw.md), [Goose](agents/goose.md), [eve](agents/eve.md) and others.

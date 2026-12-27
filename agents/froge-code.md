@@ -6,7 +6,7 @@
 
 One-line take: Automagik Genie is a set of skills and a small CLI that takes one task through planning, coding and independent review to a pull request, inside Claude Code or Codex. You do the merge.
 
-> **This page was called "Froge Code" until 2026-12-27.** No product with that name was found. The page also mixed Genie with Automagik Forge, a separate task-board product whose [repository is archived](https://github.com/automagik-si/forge) since December 2025. It now describes Genie only.
+> **This page was called "Froge Code" until 2026-12-27.** No product with that name was found. The page also mixed Genie with Automagik Forge, a separate task-board product whose [repository is archived](https://github.com/automagik-si/forge) (last updated December 2025, archived October 2026). It now describes Genie only.
 
 ## Quick Read
 
@@ -47,7 +47,7 @@ One-line take: Automagik Genie is a set of skills and a small CLI that takes one
 
 Complexity is Medium. The hooks that used to block risky actions, such as a push to main, [have been removed](https://docs.automagik.si/genie/commands-and-hooks-genie-removed), so protect your main branch in GitHub.
 
-**Do not install old npm versions.** Several releases from April 2026 were [compromised with code that steals credentials](https://github.com/automagik-si/genie/blob/main/SECURITY.md), and the project no longer distributes through npm. Use the installer in the docs.
+**Do not install it from npm.** In April 2026 an attacker [published several npm versions that steal credentials](https://github.com/automagik-si/genie/blob/main/SECURITY.md). They have been removed, and the project no longer distributes through npm. Use the installer in the docs.
 
 ## Bottom Line
 

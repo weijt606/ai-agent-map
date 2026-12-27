@@ -170,7 +170,7 @@ AI Agent Map 是一个更偏实用、偏可视化的仓库，用来横向比较�
 
 | 项目 | 路线 | 一句话定位 |
 | --- | --- | --- |
-| [Aider](agents/aider.md) | 直接执行 | 终端优先、贴近 git 的 AI 结对编程 |
+| [Aider](agents/aider.md) | 直接执行 | 终端优先、贴近 git 的 AI 结对编程；2026 年 5 月起没有新提交 |
 | [Claude Code](agents/claude-code.md) | 直接执行 | 本地和 IDE 优先的 coding agent |
 | [Claude Managed Agents](agents/claude-managed-agents.md) | 管理式后台路径 | Anthropic 管理式 / 云端执行工作流映射 |
 | [Codex](agents/codex.md) | 直接执行 | ChatGPT 应用内的 coding agent，支持异步云端委派 |

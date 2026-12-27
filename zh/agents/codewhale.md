@@ -32,7 +32,7 @@
 ## 什么时候不选
 
 - 你想要厂商自己维护、带稳定承诺的客户端——[Claude Code](claude-code.md)、[Codex](codex.md)、[Gemini CLI](gemini-cli.md) 都由模型厂商自己维护。
-- 你想要一个可以往上搭的 harness，而不是一个成品 agent——[Pi](pi.md) 或 [Aider](aider.md) 把循环暴露得更多。
+- 你想要一个可以往上搭的 harness，而不是一个成品 agent——[Pi](pi.md) 把循环暴露得更多。
 - 你需要云端委派、并行 agent 或后台运行——那是 [Codex](codex.md) 或 [Devin](devin.md) 的领地。
 
 ## 能力轮廓

@@ -41,7 +41,7 @@
 - **你想要一个编码 agent。** TrueForge 是用来**跑** agent 的，它不待在你的仓库里改文件。那种需求请看 [Claude Code](claude-code.md)、[Codex](codex.md) 或 [Pi](pi.md)。
 - **你想要能读完的最小那个东西。** 它在这条路线上和 [mini-swe-agent](mini-swe-agent.md) 是两个极端。如果目标是一口气读懂一个完整循环，从那边开始。
 - **你需要生产成熟度。** 2026 年 7 月底才公开，版本号是 `0.x`，当前 tag 还是 release candidate。README 自己就写明：本地模式默认没有登录，只该跑在 localhost 上。
-- **你需要厂商中立的治理。** MIT、可 fork，但提交历史压倒性地来自 TrueFoundry 员工，而且 fork 过来的 PR 被要求只改源码，因为 SDK 由维护者在合并后重新生成。这是一家公司公开发布的项目，不是一个社区项目——这和 [eve](eve.md) 的风险不是同一种（那边是许可证开放但**部署**是锁定点），值得分开说。
+- **你需要厂商中立的治理。** MIT、可 fork，但提交历史压倒性地来自 TrueFoundry 员工，而且 fork 过来的 PR 被要求只改源码，因为 SDK 由维护者在合并后重新生成。这是一家公司公开发布的项目，不是一个社区项目——这和 [eve](eve.md) 的风险不是同一种（那边是许可证开放，但部署在厂商自家平台上最顺），值得分开说。
 - **你的隔离要求指名了 provider。** 沙箱目前跑在 Daytona 上；更多 provider 是"计划中"，不是已交付。
 - **你要定时自治或多渠道交付。** 这里没有 cron 原语，也没有 Slack/Discord/Telegram 那套适配器——本地图上把这些当成框架职责的是 [eve](eve.md) 和 [QM](qm.md)。
 

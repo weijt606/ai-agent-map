@@ -30,7 +30,7 @@ One-line take: CoStrict is an enterprise-first coding agent built on Roo Code, b
 
 ## When Not To Pick It
 
-- You are a solo developer or want the fastest possible loop — the strict workflow and review gates are overhead a terminal CLI like [Aider](aider.md) or [Claude Code](claude-code.md) avoids.
+- You are a solo developer or want the fastest possible loop — the strict workflow and review gates are overhead a terminal CLI like [OpenCode](opencode.md) or [Claude Code](claude-code.md) avoids.
 - You want a terminal-native single-process agent — CoStrict is primarily an IDE extension; for the CLI field see the [terminal coding CLI comparison](../comparisons/coding-cli-agents.md).
 - You already use [Cline](cline.md) and do not need the enterprise control layer.
 
@@ -51,4 +51,4 @@ Complexity is Medium. The extension's last release was on September 30, 2026. As
 
 ## Bottom Line
 
-CoStrict is the "enterprise control layer" entry in this map's coding-agent set: a Roo Code-based IDE agent that trades free-form speed for standardized, reviewable, privately-deployable AI development. If your blocker is governance — auditable generation, in-loop code review, on-prem isolation — it is a strong open-source option. If you want a fast personal loop, a terminal CLI ([Aider](aider.md), [Claude Code](claude-code.md), or the vendor CLIs compared [here](../comparisons/coding-cli-agents.md)) fits better; if you want the base editor-agent without the enterprise scaffolding, look at [Cline](cline.md).
+CoStrict is the "enterprise control layer" entry in this map's coding-agent set: a Roo Code-based IDE agent that trades free-form speed for standardized, reviewable, privately-deployable AI development. If your blocker is governance — auditable generation, in-loop code review, on-prem isolation — it is a strong open-source option. If you want a fast personal loop, a terminal CLI ([OpenCode](opencode.md), [Claude Code](claude-code.md), or the vendor CLIs compared [here](../comparisons/coding-cli-agents.md)) fits better; if you want the base editor-agent without the enterprise scaffolding, look at [Cline](cline.md).

@@ -8,7 +8,7 @@
 
 把两个多月没有更新的 30 份档案逐个对照了项目自己的来源，只有 LangGraph 不需要改。
 
-- **关停或停滞：** [Jules](agents/jules.md) 将于 2026 年 12 月 31 日关闭，已从所有推荐位撤下。[Aider](agents/aider.md) 从 2026 年 5 月起没有新提交，终端类推荐改为 [OpenCode](agents/opencode.md)。
+- **关停或停滞：** [Jules](agents/jules.md) 将于 2026 年 12 月 31 日关闭，已从各处推荐中撤下。[Aider](agents/aider.md) 从 2026 年 5 月起没有新提交，终端类推荐改为 [OpenCode](agents/opencode.md)。
 - **产品已经变了，重写：** [OpenHands](agents/openhands.md)、[Julep](agents/julep.md)、[OpenHuman](agents/openhuman.md)、[jcode](agents/jcode.md) 和 [Mercury Agent](agents/mercury-agent.md)。
 - **改名：** 原来叫 “Froge Code” 的页面改为 [Automagik Genie](agents/froge-code.md)。没有查到叫 Froge Code 的产品，旧页面还混了两个不同的项目。页面地址不变。
 - **补上安全默认值：** 写明哪些工具默认不询问就执行、或者没有沙箱，包括 [OpenClaw](agents/openclaw.md)、[Goose](agents/goose.md)、[eve](agents/eve.md) 等。

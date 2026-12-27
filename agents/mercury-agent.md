@@ -24,7 +24,7 @@ One-line take: Mercury Agent is a self-hosted personal agent that runs as one ba
 ## When To Pick It
 
 - You want to start a task on a laptop and continue it from a chat app, with one shared memory.
-- You want to choose how much it may do alone: **Ask Me**, **Auto** (a reviewer model decides) or **Allow All**. A command blocklist and folder limits stay on in every mode.
+- You want to choose how much it may do alone: **Ask Me**, **Auto** (a reviewer model decides; version 1.5.6 or later) or **Allow All**. A command blocklist and folder limits stay on in every mode.
 - You want a daily token budget.
 - You also want coding in the same agent (`mercury code .`).
 

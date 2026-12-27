@@ -31,7 +31,7 @@
 ## 什么时候不选
 
 - 你需要久经考验的工具——它 2026-06-10 才上线，还非常早期，会快速变化。
-- 你把厂商中立的可移植性当作头号卖点——MiMoCode 支持自定义 provider，但优先围绕 MiMo 栈搭建；[Pi](pi.md) 或 [Aider](aider.md) 是更中立的底座。
+- 你把厂商中立的可移植性当作头号卖点——MiMoCode 支持自定义 provider，但优先围绕 MiMo 栈搭建；[Pi](pi.md) 或 [OpenCode](opencode.md) 是更中立的底座。
 - 你需要云端委派、并行 agent 或脱机后台运行——那是 [Codex](codex.md) 或 [Devin](devin.md) 的领地。
 
 ## 能力轮廓
@@ -50,4 +50,4 @@
 
 ## 底线
 
-MiMoCode 是终端 coding agent 领域里"记忆优先"的那个——小米官方为 MiMo 模型出的 CLI，设计成让 agent 跨会话带着项目理解，而不是每次冷启动。如果单代码库的长程工作是你的痛点，又能接受一个 2026 年 6 月才上线的新工具，值得一看；如果你需要稳定性或厂商中立，[Aider](aider.md) 或 [Pi](pi.md) 更稳。别把它和 [CodeWhale](codewhale.md)（第三方 DeepSeek + MiMo TUI）搞混；想要 Moonshot 官方的 Kimi CLI，看 [Kimi Code](kimi-code.md)。
+MiMoCode 是终端 coding agent 领域里"记忆优先"的那个——小米官方为 MiMo 模型出的 CLI，设计成让 agent 跨会话带着项目理解，而不是每次冷启动。如果单代码库的长程工作是你的痛点，又能接受一个 2026 年 6 月才上线的新工具，值得一看；如果你需要稳定性或厂商中立，[OpenCode](opencode.md) 或 [Pi](pi.md) 更稳。别把它和 [CodeWhale](codewhale.md)（第三方 DeepSeek + MiMo TUI）搞混；想要 Moonshot 官方的 Kimi CLI，看 [Kimi Code](kimi-code.md)。

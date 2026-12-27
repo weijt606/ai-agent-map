@@ -4,7 +4,7 @@
 [![EN](https://img.shields.io/badge/EN-English-2563eb?style=for-the-badge&labelColor=1d4ed8)](../../comparisons/memory-approaches.md)
 [![主页](https://img.shields.io/badge/%E8%BF%94%E5%9B%9E-%E4%B8%BB%E9%A1%B5-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-记忆是把"无状态工具"和"真正懂你项目或你生活的 agent"分开的那根轴。整个 2026 年，它成了本图上最响的差异点之一——[MiMoCode](../agents/mimocode.md) 和 [jcode](../agents/jcode.md) 都拿它打头，[Letta](../agents/memgpt.md) 整个围着它建，自托管运行时也把它当招牌强项。
+记忆是把"无状态工具"和"真正懂你项目或你生活的 agent"分开的那根轴。整个 2026 年，它成了本图上最响的差异点之一——[MiMoCode](../agents/mimocode.md) 拿它打头，[Letta](../agents/memgpt.md) 整个围着它建，自托管运行时也把它当招牌强项。
 
 但"有记忆"这句话，藏起来的比它说出来的多。这些项目说的"记忆"根本不是一回事。本页按它们*怎么*记来分类，好让你把机制对上你真正需要持久化的东西。
 
@@ -58,7 +58,7 @@ jcode 把记忆存在本地文件里；新的一轮开始时，由名为 Jev 的
 
 ## 怎么选
 
-1. **说清什么必须留存。** 对话状态 → [Letta](../agents/memgpt.md) 或 [jcode](../agents/jcode.md)。项目理解 → [MiMoCode](../agents/mimocode.md) 或 `CLAUDE.md` 惯例。代码架构 → [CodeGraph](../agents/codegraph.md) 或 [Graft](../agents/graft.md)。个人数据 → [OpenHuman](../agents/openhuman.md)。长驻多渠道状态 → [Hermes](../agents/hermes-agent.md) / [Mercury](../agents/mercury-agent.md)。
+1. **说清什么必须留存。** 对话状态 → [Letta](../agents/memgpt.md)；能接受远程召回服务的话，也可以用 [jcode](../agents/jcode.md)。项目理解 → [MiMoCode](../agents/mimocode.md) 或 `CLAUDE.md` 惯例。代码架构 → [CodeGraph](../agents/codegraph.md) 或 [Graft](../agents/graft.md)。个人数据 → [OpenHuman](../agents/openhuman.md)。长驻多渠道状态 → [Hermes](../agents/hermes-agent.md) / [Mercury](../agents/mercury-agent.md)。
 2. **定被动还是显式。** 被动召回（[jcode](../agents/jcode.md)、自编辑的 [Letta](../agents/memgpt.md)）省事但更难审计；文件式记忆（[MiMoCode](../agents/mimocode.md)）完全可查看，但只和它的关键词检索一样好。
 3. **盯住隐藏负担。** 每套记忆系统都拿 token、LLM 调用或运维负担换连续性。读 profile 的"使用成本"一节，和[基准与计费](benchmarks-and-billing.md)一起权衡。
 

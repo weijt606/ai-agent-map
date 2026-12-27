@@ -4,7 +4,7 @@
 [![EN](https://img.shields.io/badge/EN-CURRENT-2563eb?style=for-the-badge&labelColor=1d4ed8)](memory-approaches.md)
 [![Home](https://img.shields.io/badge/HOME-README-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-Memory is the axis that separates a stateless tool from an agent that actually knows your project or your life. Through 2026 it became one of the loudest differentiators on this map — [MiMoCode](../agents/mimocode.md) and [jcode](../agents/jcode.md) both lead with it, [Letta](../agents/memgpt.md) is built entirely around it, and it shows up as a headline strength for the self-hosted runtimes.
+Memory is the axis that separates a stateless tool from an agent that actually knows your project or your life. Through 2026 it became one of the loudest differentiators on this map — [MiMoCode](../agents/mimocode.md) leads with it, [Letta](../agents/memgpt.md) is built entirely around it, and it shows up as a headline strength for the self-hosted runtimes.
 
 But "has memory" hides more than it reveals. These projects mean very different things by the word. This page sorts them by *how* they remember, so you can match the mechanism to what you actually need to persist.
 
@@ -58,7 +58,7 @@ Here memory is one subsystem inside an always-on, self-hosted environment rather
 
 ## How To Choose
 
-1. **Name what must survive.** Conversation state → [Letta](../agents/memgpt.md) or [jcode](../agents/jcode.md). Project understanding → [MiMoCode](../agents/mimocode.md) or the `CLAUDE.md` convention. Code architecture → [CodeGraph](../agents/codegraph.md) or [Graft](../agents/graft.md). Personal data → [OpenHuman](../agents/openhuman.md). Long-lived multi-channel state → [Hermes](../agents/hermes-agent.md) / [Mercury](../agents/mercury-agent.md).
+1. **Name what must survive.** Conversation state → [Letta](../agents/memgpt.md), or [jcode](../agents/jcode.md) if a remote recall service is acceptable. Project understanding → [MiMoCode](../agents/mimocode.md) or the `CLAUDE.md` convention. Code architecture → [CodeGraph](../agents/codegraph.md) or [Graft](../agents/graft.md). Personal data → [OpenHuman](../agents/openhuman.md). Long-lived multi-channel state → [Hermes](../agents/hermes-agent.md) / [Mercury](../agents/mercury-agent.md).
 2. **Decide passive vs explicit.** Passive recall ([jcode](../agents/jcode.md), self-editing [Letta](../agents/memgpt.md)) is lower-effort but harder to audit; file-based memory ([MiMoCode](../agents/mimocode.md)) is fully inspectable but only as good as its keyword search.
 3. **Watch the hidden burden.** Every memory system trades tokens, LLM calls, or ops burden for continuity. Read the profile's "Operating Cost" section, and weigh it against [benchmarks & billing](benchmarks-and-billing.md).
 

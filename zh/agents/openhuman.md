@@ -22,10 +22,10 @@
 
 ## 连接账号之前先看
 
-- **记忆会离开你的电脑。** [隐私说明](https://github.com/tinyhumansai/openhuman/blob/main/docs/gitbooks/en/features/privacy-and-security.md)写明，工作区文件、设置和音频留在本机，但记忆不会。记忆存在 CortexDB 里，由厂商托管，或放在你指定的地址；托管服务能读取它存储的内容。两者都不设置，记忆功能就是关闭的。
+- **记忆会离开你的电脑。** [隐私说明](https://github.com/tinyhumansai/openhuman/blob/main/docs/gitbooks/en/features/privacy-and-security.md)写明，工作区文件和设置留在本机，但记忆不会。记忆存在 CortexDB 里，由厂商托管，或放在你指定的地址；托管服务能读取它存储的内容。两者都不设置，记忆功能就是关闭的。语音输入也会发到线上服务转成文字。
 - **审批默认关闭。** 除了少数强制情况，[操作不经询问就执行](https://github.com/tinyhumansai/openhuman/blob/main/docs/gitbooks/en/features/approval-gate.md)，要设置 `[autonomy] enabled = true` 才会询问。
-- **有仅本地模式。** 它会禁用云端模型、网页工具和应用连接，并且[需要你自己的模型服务](https://github.com/tinyhumansai/openhuman/blob/main/docs/gitbooks/en/features/privacy-mode.md)；想用记忆，还要自己运行 CortexDB。
-- **请保持更新。** 项目在 2026 年 10 月公布了 12 个[安全漏洞](https://github.com/tinyhumansai/openhuman/security/advisories)，其中 2 个为严重级别。
+- **有仅本地模式。** 它会禁用云端模型、网页工具和应用连接，并且[需要你自己的模型服务](https://github.com/tinyhumansai/openhuman/blob/main/docs/gitbooks/en/features/privacy-mode.md)；想用记忆，还要在同一台电脑上运行自己的 CortexDB。语音输入是例外：仍会发给线上的语音转文字服务，介意的话请关闭语音。
+- **请保持更新。** 项目在 2026 年 10 月公布了 12 个[安全漏洞](https://github.com/tinyhumansai/openhuman/security/advisories)，其中 2 个为严重级别，当前发布版都已修复。
 
 ## 什么时候选它
 

@@ -170,7 +170,7 @@ The three structural stories shaping selection right now — full records with d
 
 | Project | Route | One-line positioning |
 | --- | --- | --- |
-| [Aider](agents/aider.md) | Direct execution | Terminal-first AI pair programmer close to git |
+| [Aider](agents/aider.md) | Direct execution | Terminal-first AI pair programmer close to git; no commits since May 2026 |
 | [Claude Code](agents/claude-code.md) | Direct execution | Local and IDE-first coding agent |
 | [Claude Managed Agents](agents/claude-managed-agents.md) | Managed background path | Anthropic managed / cloud execution mapping |
 | [Codex](agents/codex.md) | Direct execution | Coding agent inside the ChatGPT app, with async cloud delegation |

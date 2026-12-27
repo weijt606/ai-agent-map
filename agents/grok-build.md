@@ -34,7 +34,7 @@ One-line take: Grok Build (`grok`) is SpaceXAI's official terminal coding agent 
 ## When Not To Pick It
 
 - You want to own and extend the loop — the license lets you fork, but development is closed and the tree is a monorepo export, so your changes live downstream forever. [Pi](pi.md), [jcode](jcode.md), or [OpenHands](openhands.md) are the fork-and-own picks.
-- You want provider neutrality as the core value. Grok Build authenticates to a SpaceXAI account by design; a provider-agnostic base like [Pi](pi.md), [jcode](jcode.md), or [Aider](aider.md) is safer if you switch models often.
+- You want provider neutrality as the core value. Grok Build authenticates to a SpaceXAI account by design; a provider-agnostic base like [Pi](pi.md), [jcode](jcode.md), or [OpenCode](opencode.md) is safer if you switch models often.
 - You need a mature, stable surface today — the repo has been public only since mid-July 2026 and is moving fast.
 - You need cloud delegation, scheduled background runs, or parallel remote agents — that is [Codex](codex.md), [Devin](devin.md), or [Claude Managed Agents](claude-managed-agents.md) territory.
 

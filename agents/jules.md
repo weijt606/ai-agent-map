@@ -18,6 +18,14 @@ One-line take: Discontinued. Google is shutting Jules down on December 31, 2026,
 | Main cost | Anything stored only in Jules should be exported before the closing date |
 | Official website | https://jules.google/ |
 
+## When To Pick It
+
+- Only if you already used it and still need to export your data before it closes.
+
+## When Not To Pick It
+
+- You are choosing a tool now. It closes on December 31, 2026.
+
 ## If You Used It
 
 - **Your code is safe.** Google says code, branches and pull requests "already live in GitHub, so they stay where they are".

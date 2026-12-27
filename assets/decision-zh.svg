@@ -16,7 +16,7 @@
 <rect x="180" y="230" width="188" height="88" rx="4" fill="#e9f1fb"/><rect x="180" y="230" width="4" height="88" rx="2" fill="#2a78d6"/>
 <text x="196" y="279" font-size="14.5" fill="#0b0b0b">在厂商的云端</text>
 <rect x="180" y="322" width="400" height="42" rx="4" fill="#fdeee8"/><rect x="180" y="322" width="4" height="42" rx="2" fill="#eb6834"/>
-<text x="196" y="348" font-size="14.5" fill="#0b0b0b">开源，跑在我自己掌控的机器上</text>
+<text x="196" y="348" font-size="14.5" fill="#0b0b0b">在我自己托管的开源环境里</text>
 <rect x="180" y="368" width="188" height="88" rx="4" fill="#e6f6ef"/><rect x="180" y="368" width="4" height="88" rx="2" fill="#1baf7a"/>
 <text x="196" y="417" font-size="14.5" fill="#0b0b0b">在我自己的技术栈里</text>
 <rect x="372" y="92" width="208" height="42" rx="4" fill="#e9f1fb"/><rect x="372" y="92" width="4" height="42" rx="2" fill="#2a78d6"/>
@@ -38,13 +38,13 @@
 <rect x="584.5" y="138.5" width="309" height="41" rx="4" fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>
 <text x="600" y="164" font-size="15" font-weight="700" fill="#0b0b0b">Cursor  ·  Windsurf</text>
 <rect x="584.5" y="184.5" width="309" height="41" rx="4" fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>
-<text x="600" y="210" font-size="15" font-weight="700" fill="#0b0b0b">Cline  ·  CoStrict</text>
+<text x="600" y="210" font-size="15" font-weight="700" fill="#0b0b0b">Cline  ·  CoStrict（团队）</text>
 <rect x="584.5" y="230.5" width="309" height="41" rx="4" fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>
 <text x="600" y="256" font-size="15" font-weight="700" fill="#0b0b0b">Codex  ·  Jules  ·  Devin</text>
 <rect x="584.5" y="276.5" width="309" height="41" rx="4" fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>
 <text x="600" y="302" font-size="15" font-weight="700" fill="#0b0b0b">Claude Managed Agents</text>
 <rect x="584.5" y="322.5" width="309" height="41" rx="4" fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>
-<text x="600" y="348" font-size="15" font-weight="700" fill="#0b0b0b">OpenHands  ·  Goose  ·  Hermes Agent</text>
+<text x="600" y="348" font-size="15" font-weight="700" fill="#0b0b0b">OpenHands  ·  Hermes Agent</text>
 <rect x="584.5" y="368.5" width="309" height="41" rx="4" fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>
 <text x="600" y="394" font-size="15" font-weight="700" fill="#0b0b0b">LangChain</text>
 <rect x="584.5" y="414.5" width="309" height="41" rx="4" fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>

@@ -5,7 +5,7 @@ The three-step path in use-cases/coding-automation.md, read left to right: each
 answer spans the rows it leaves open, and the last column names where to start.
 ROWS is the single source; the picks repeat that page's Quick Start table, so
 change both together. Every pick must have a profile in agents/ and zh/agents/
-and be linked from the guide, or the script stops. Pure stdlib.
+and be linked from Quick Start, or the script stops. Pure stdlib.
 
 Usage:
     python3 scripts/render-decision.py            # both languages
@@ -41,24 +41,24 @@ CELLS = [
     (0, 1, 6, 2, GREEN, "Build my own", "自己搭系统"),
     (1, 1, 0, 3, BLUE, "On my machine,|working with me", "在我的电脑上，|和我一起做"),
     (1, 1, 3, 2, BLUE, "In the vendor's|cloud", "在厂商的云端"),
-    (1, 2, 5, 1, ORANGE, "Open source, on machines I control", "开源，跑在我自己掌控的机器上"),
+    (1, 2, 5, 1, ORANGE, "In an open-source environment I host", "在我自己托管的开源环境里"),
     (1, 1, 6, 2, GREEN, "In my own stack", "在我自己的技术栈里"),
     (2, 1, 0, 1, BLUE, "In the terminal", "在终端里"),
     (2, 1, 1, 1, BLUE, "In the editor", "在编辑器里"),
     (2, 1, 2, 1, BLUE, "I approve before it lands", "我批准了才落地"),
     (2, 1, 3, 1, BLUE, "Hand off, check later", "交出去，回头验收"),
-    (2, 1, 4, 1, BLUE, "On a schedule", "定时、后台运行"),
+    (2, 1, 4, 1, BLUE, "Scheduled, in background", "定时、后台运行"),
     (2, 1, 6, 1, GREEN, "Get one working fast", "先快速搭起来"),
     (2, 1, 7, 1, GREEN, "Long-running, stateful", "长期运行、有状态"),
 ]
-# one per row: (display name, profile file)
+# one per row: (display name, or "en|zh" where it differs, profile file)
 PICKS = [
     [("Claude Code", "claude-code"), ("Aider", "aider")],
     [("Cursor", "cursor"), ("Windsurf", "windsurf")],
-    [("Cline", "cline"), ("CoStrict", "costrict")],
+    [("Cline", "cline"), ("CoStrict (teams)|CoStrict（团队）", "costrict")],
     [("Codex", "codex"), ("Jules", "jules"), ("Devin", "devin")],
     [("Claude Managed Agents", "claude-managed-agents")],
-    [("OpenHands", "openhands"), ("Goose", "goose"), ("Hermes Agent", "hermes-agent")],
+    [("OpenHands", "openhands"), ("Hermes Agent", "hermes-agent")],
     [("LangChain", "langchain")],
     [("LangGraph", "langgraph")],
 ]
@@ -74,12 +74,13 @@ ROW = 46
 def check_picks():
     for pre in ("", "zh/"):
         with open(os.path.join(ROOT, pre, "use-cases", "coding-automation.md"), encoding="utf-8") as fh:
-            guide = fh.read()
+            # Quick Start is the first section; the home pages promise every pick is linked there
+            guide = fh.read().split("\n## ")[1]
         for _name, slug in (p for row in PICKS for p in row):
             if not os.path.exists(os.path.join(ROOT, pre, "agents", slug + ".md")):
                 raise SystemExit(f"decision chart pick has no profile: {pre}agents/{slug}.md")
             if f"agents/{slug}.md" not in guide:
-                raise SystemExit(f"decision chart pick {slug} is not in {pre}use-cases/coding-automation.md")
+                raise SystemExit(f"decision chart pick {slug} is not in the Quick Start table of {pre}use-cases/coding-automation.md")
 
 
 def render(lang):
@@ -111,7 +112,7 @@ def render(lang):
         p.append(f'<rect x="{x + .5}" y="{y + .5}" width="{COL_END - x - 1}" height="{ROW - GAP - 1}" rx="4" '
                  f'fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>')
         p.append(f'<text x="{x + 16}" y="{y + (ROW - GAP) / 2 + 5:g}" font-size="15" font-weight="700" '
-                 f'fill="{INK}">{escape("  ·  ".join(n for n, _ in picks))}</text>')
+                 f'fill="{INK}">{escape("  ·  ".join(n.split("|")[0 if lang == "en" else -1] for n, _ in picks))}</text>')
     p.append("</svg>")
     return "\n".join(p) + "\n"
 

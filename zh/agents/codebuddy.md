@@ -35,7 +35,7 @@
 | CodeBuddy IDE | "产品 / 设计师 / 全栈开发 / 编程初学者" | 独立编辑器，主打"对话即编程"：生成 PRD、Figma 转代码、内置 Supabase 和腾讯 CloudBase、一键部署到 CloudStudio 或 EdgeOne Pages |
 | CodeBuddy Code | "DevOps / 运维 / SRE / 资深开发者" | 终端 agent，带 Shell、文件、网络工具，以及无头模式、SDK 和 IDE 桥接 |
 
-IDE 是偏 vibe coding 的那一端，和 [Cursor](cursor.md)、[Windsurf](windsurf.md) 有重叠。CLI 才是该放进[终端编码 CLI 对比](../comparisons/coding-cli-agents.md)的部分，所以上面的路线写的是"直接执行"。
+IDE 是偏 vibe coding 的那一端，和 [Cursor](cursor.md)、[Devin Desktop](windsurf.md) 有重叠。CLI 才是该放进[终端编码 CLI 对比](../comparisons/coding-cli-agents.md)的部分，所以上面的路线写的是"直接执行"。
 
 ## CodeBuddy Code 和各家厂商 CLI 比起来
 

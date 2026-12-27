@@ -28,6 +28,7 @@ One-line take: Devin fits teams with clearly scoped engineering work that they w
 - You need self-hosting, offline execution, or tight network isolation.
 - You want deep control over orchestration, memory policy, or toolchain design.
 - Your work is still exploratory and the target is not well defined.
+- You want an editor on your own computer. That is [Devin Desktop](windsurf.md), formerly Windsurf, which can also start and follow Devin's cloud sessions.
 
 ## Capability Shape
 

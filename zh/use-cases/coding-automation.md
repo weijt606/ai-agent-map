@@ -29,7 +29,7 @@
 | 我要 Google 托管、GitHub 连接的云端委派 | [Jules](../agents/jules.md) |
 | 我要 Anthropic 的后台 / 定时 / 管理式路径 | [Claude Managed Agents](../agents/claude-managed-agents.md) |
 | 我要一个覆盖本地编码、后台 agent 和集成的 AI 编辑器 | [Cursor](../agents/cursor.md) |
-| 我要以编辑器流为中心的专用 AI IDE | [Windsurf](../agents/windsurf.md) |
+| 我要一个专用 AI 编辑器，还能跑本地和云端 agent（原 Windsurf） | [Devin Desktop](../agents/windsurf.md) |
 | 我要开源编辑器扩展，模型完全由我自己选 | [Continue](../agents/continue.md) |
 | 我要编辑器内强审批、强控制 | [Cline](../agents/cline.md) |
 | 我要企业标准化 AI 编码，带评审和私有化部署 | [CoStrict](../agents/costrict.md) |
@@ -61,7 +61,7 @@
 | --- | --- | --- |
 | 本地协作型 | [Claude Code](../agents/claude-code.md), [Aider](../agents/aider.md), [Kimi Code](../agents/kimi-code.md), [MiMoCode](../agents/mimocode.md), [CodeWhale](../agents/codewhale.md), [OpenCode](../agents/opencode.md), [Gemini CLI](../agents/gemini-cli.md) / [Google Antigravity](../agents/antigravity.md), [Qwen Code](../agents/qwen-code.md), [CodeBuddy](../agents/codebuddy.md), [Grok Build](../agents/grok-build.md), [ZCode](../agents/zcode.md) | 边聊边做，节奏快，操作感强 |
 | 底层 agent 之上的工作流层 | [oh-my-claudecode](../agents/oh-my-claudecode.md), [oh-my-codex](../agents/oh-my-codex.md), [Ruflo](../agents/ruflo.md), [Orca](../agents/orca.md), [Paperclip](../agents/paperclip.md) | 保留 Claude Code 或 Codex 作为执行引擎，再往上叠可复用 orchestration（Orca 和 Paperclip 同时调度多个不同的 agent） |
-| 编辑器中心工作流 | [Cursor](../agents/cursor.md), [Windsurf](../agents/windsurf.md), [Continue](../agents/continue.md), [Google Antigravity](../agents/antigravity.md) | 编辑器本身就是选型的一部分 |
+| 编辑器中心工作流 | [Cursor](../agents/cursor.md), [Devin Desktop](../agents/windsurf.md), [Continue](../agents/continue.md), [Google Antigravity](../agents/antigravity.md) | 编辑器本身就是选型的一部分 |
 | 云端委派型 | [Codex](../agents/codex.md), [Devin](../agents/devin.md), [Jules](../agents/jules.md) | 先交任务，再回来 review |
 | 管理式后台路径 | [Claude Managed Agents](../agents/claude-managed-agents.md) | 更偏定时、后台、程序化 Anthropic 工作流 |
 | review-first 自动化 | [Cline](../agents/cline.md), [GitHub Copilot](../agents/github-copilot.md), [Froge Code](../agents/froge-code.md), [CoStrict](../agents/costrict.md), [Open Code Review](../agents/open-code-review.md) | 让 agent 很强，但把合并和节奏留给人（Open Code Review 是纯评审那一端——只留评论，从不落改动） |
@@ -102,7 +102,7 @@
 | Cursor | 一个打磨完整的表面把编辑、委派、集成都串起来 | 产品边界更宽，而且闭源属性很明确 |
 | GitHub Copilot | 本地、CLI、cloud 都能串起来 | 最佳体验更依赖 VS Code / GitHub |
 | Cline | 编辑器内强能力 + 强审批 | 高频审批会带来摩擦 |
-| Windsurf | AI 原生 IDE 的 in-flow 编辑体验很强 | 扩展生态更收敛，工作流也更有主张 |
+| Devin Desktop（原 Windsurf） | 编辑器加一个统一列表，管理本地、第三方和 Devin 云端 agent | 闭源，有用量限制，扩展默认来自 Open VSX |
 | Continue | 开源、模型完全自由、支持团队配置共享 | 模型配置自己管——上手门槛比开箱即用产品高 |
 | OpenHands | 开源路线完整，CLI / GUI / cloud 都能走 | 安装、Docker、模型配置成本更高 |
 | Devin | 托管式执行很直接 | 自定义和控制边界更少 |

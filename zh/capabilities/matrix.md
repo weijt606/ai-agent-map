@@ -84,7 +84,7 @@
 | 项目 | Tool | Exec | Mem | Orch | Multi | Appr | Sched | Surf | Deploy |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [Cursor](../agents/cursor.md) | ● | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ● | ○ |
-| [Windsurf](../agents/windsurf.md) | ● | ◐ | ○ | ◐ | ○ | ◐ | ○ | ◐ | ○ |
+| [Devin Desktop](../agents/windsurf.md) | ● | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ◐ | ○ |
 | [Google Antigravity](../agents/antigravity.md) | ● | ● | ○ | ● | ● | ◐ | ● | ● | ○ |
 | [TRAE](../agents/trae.md) | ● | ● | ◐ | ● | ◐ | ◐ | ● | ● | ○ |
 | [Continue](../agents/continue.md) | ◐ | ○ | ○ | ○ | — | ◐ | — | ◐ | ◐ |

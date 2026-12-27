@@ -24,7 +24,7 @@
 
 本地图在国产厂商这一侧原本有个实打实的洞：它收了 [Kimi Code](kimi-code.md)、[MiMoCode](mimocode.md)、[CodeWhale](codewhale.md)、[CoStrict](costrict.md) 和 [Open Code Review](open-code-review.md)，全都是终端或 CI 形态，而没有一个是 GLM 优先的团队真正会打开的那个工具。ZCode 就是那个工具，而且形态和上面所有条目都不同：**一个以任务而非文件为主对象的桌面应用**。
 
-这个区分正是它进"直接执行"路线、而不是和 [Cursor](cursor.md)、[Windsurf](windsurf.md) 放在一起的原因。编辑器中心那条路线，讲的是编辑器始终是重心的产品；而在 ZCode 里，重心是你交出去、然后回来查看的一个目标。
+这个区分正是它进"直接执行"路线、而不是和 [Cursor](cursor.md)、[Devin Desktop](windsurf.md) 放在一起的原因。编辑器中心那条路线，讲的是编辑器始终是重心的产品；而在 ZCode 里，重心是你交出去、然后回来查看的一个目标。
 
 ## 什么时候选它
 

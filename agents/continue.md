@@ -29,7 +29,7 @@ One-line take: Continue is the open-source IDE extension that lets you bring any
 ## When Not To Pick It
 
 - You want a plug-and-play experience with zero configuration. Copilot or Cursor are simpler to start with.
-- You want a standalone AI-native IDE, not an extension. Look at Cursor or Windsurf instead.
+- You want a standalone AI-native IDE, not an extension. Look at [Cursor](cursor.md) or [Devin Desktop](windsurf.md) (formerly Windsurf) instead.
 - You want the most polished multi-file editing UX out of the box. Cursor's purpose-built editor is more integrated.
 - You need terminal-first or CLI agent workflows. Look at Claude Code or Aider instead.
 

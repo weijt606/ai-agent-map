@@ -22,7 +22,7 @@ One-line take: Antigravity is Google's agent-first development platform. It star
 
 ## Why This Entry Exists
 
-The map named Antigravity four times without a page for it. [Gemini CLI](gemini-cli.md) called it "not yet profiled" until this entry, [Gemini Task](gemini-task.md) runs on its harness, and [CodeGraph](codegraph.md), [Omnigent](omnigent.md), [Graphify](graphify.md), [ECC](ecc.md) and [Orca](orca.md) list it as an integration target. On the editor-centric route the map profiled [Cursor](cursor.md) and [Windsurf](windsurf.md) and nothing from Google.
+The map named Antigravity four times without a page for it. [Gemini CLI](gemini-cli.md) called it "not yet profiled" until this entry, [Gemini Task](gemini-task.md) runs on its harness, and [CodeGraph](codegraph.md), [Omnigent](omnigent.md), [Graphify](graphify.md), [ECC](ecc.md) and [Orca](orca.md) list it as an integration target. On the editor-centric route the map profiled [Cursor](cursor.md) and [Devin Desktop](windsurf.md) and nothing from Google.
 
 The gap also hid a change that matters for selection. On 2026-05-19 Google's developer blog announced that Gemini CLI is being folded into Antigravity: from 2026-06-18, Gemini CLI and the Gemini Code Assist IDE extensions stopped serving requests for Google AI Pro and Ultra subscribers and for free users of Gemini Code Assist for individuals. Code Assist Standard and Enterprise licences and paid Gemini API keys keep working. Gemini CLI's own quota page now opens with the banner "Unpaid tier and Google One users: Gemini CLI was replaced by Antigravity CLI on June 18th, 2026." For an individual developer on Google's stack, Antigravity is now the first-party coding product.
 
@@ -124,7 +124,7 @@ Medium. Install is a download or a one-line script, and sign-in is a Google acco
 
 ## Bottom Line
 
-Antigravity is Google's answer on the editor-centric route, and since May 2026 it is also Google's answer for the terminal. Its strengths are parallel local agents you can watch, browser verification and plan review, and a free tier you can actually evaluate with. The costs are a closed product bound to a Google account, quotas you cannot size in advance, no way to bring your own key or reuse the subscription in other tools, and a product line that has moved its centre from the IDE to the agent app. If you want the editor itself to stay the centre, compare it against [Cursor](cursor.md) and [Windsurf](windsurf.md) before committing.
+Antigravity is Google's answer on the editor-centric route, and since May 2026 it is also Google's answer for the terminal. Its strengths are parallel local agents you can watch, browser verification and plan review, and a free tier you can actually evaluate with. The costs are a closed product bound to a Google account, quotas you cannot size in advance, no way to bring your own key or reuse the subscription in other tools, and a product line that has moved its centre from the IDE to the agent app. If you want the editor itself to stay the centre, compare it against [Cursor](cursor.md) and [Devin Desktop](windsurf.md) before committing.
 
 ## Sources
 

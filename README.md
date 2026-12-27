@@ -23,6 +23,12 @@ This repo stays focused on selection: what a system is good at, where it breaks 
 
 ## Where To Start
 
+<p align="center">
+  <img src="assets/decision-en.svg" alt="Decision chart: use an agent or build one, where it runs, how you work, and which coding agents to start with. The same picks are linked in the coding automation guide" width="100%" />
+</p>
+
+The chart covers coding agents; the [coding automation guide](use-cases/coding-automation.md#quick-start) links every pick. For anything else, start from your question:
+
 | If your question is... | Start here |
 | --- | --- |
 | I need a shortlist first | [![Open agents](https://img.shields.io/badge/OPEN-AGENTS-d97706?style=for-the-badge&labelColor=92400e)](agents/README.md) |

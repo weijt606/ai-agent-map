@@ -23,6 +23,12 @@ AI Agent Map 是一个更偏实用、偏可视化的仓库，用来横向比较�
 
 ## 从哪里开始
 
+<p align="center">
+  <img src="../assets/decision-zh.svg" alt="决策图：直接用还是自己搭、在哪里运行、想怎么工作，以及对应先看哪些编码 agent。图中项目在代码自动化指南里都有链接" width="100%" />
+</p>
+
+上图只管编码 agent，图里每个项目在[代码自动化指南](use-cases/coding-automation.md#先看结论)里都有链接。其他需求从你的问题出发：
+
 | 你现在的问题更像什么 | 先看哪里 |
 | --- | --- |
 | 我要先得到一个候选 shortlist | [![进入 Agents](https://img.shields.io/badge/%E8%BF%9B%E5%85%A5-Agents-d97706?style=for-the-badge&labelColor=92400e)](agents/README.md) |

@@ -4,6 +4,10 @@
 
 Structural milestones of the map, newest first. The heat tables are refreshed every Wednesday; those routine updates are recorded in the git history and in the "Market events" timeline in [agents/README.md](agents/README.md), not here.
 
+## 2026-12-27 — Decision chart and social preview card
+
+[Where To Start](README.md#where-to-start) and the [coding automation guide](use-cases/coding-automation.md) now open the choice as a chart: three questions, each narrowing the coding agents to start with. A bilingual social preview card is in `assets/social-preview.png`; it carries no counts or dates, so it does not go stale.
+
 ## 2026-12-27 — New banner and two new charts
 
 The home page banner is redrawn as a transit map: five lines radiate from the center for the five decisions, with one station per route, its profile count and up to two sample projects, and the week's top star gains on a departure board. It replaces an April illustration that still showed four regions. Two charts are new: this week's star gains as bars, and a heatmap that counts core strengths per group from the [capability matrix](capabilities/matrix.md). The ranking trend chart now covers the last 12 windows at a readable size, names every project on the chart, and gives Orca, T3 Code and DeepSeek Harness their own colors. All of them are drawn from the repo's own data, regenerate with each weekly refresh, and fail validation if they fall behind. The route map now names Claude Fable 5.2 instead of 5.1.

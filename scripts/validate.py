@@ -273,6 +273,7 @@ RENDERED = [
     ("render-trend.py", "heat-trend"), ("render-composition.py", "heat-composition"),
     ("render-gain.py", "heat-gain"), ("render-capability.py", "capability-heatmap"),
     ("render-route-map.py", "route-map"), ("render-banner.py", "banner"),
+    ("render-decision.py", "decision"),
 ]
 
 

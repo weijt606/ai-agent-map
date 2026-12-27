@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="480" viewBox="0 0 920 480" font-family="system-ui, -apple-system, sans-serif">
+<rect width="920" height="480" rx="10" fill="#fcfcfb" stroke="rgba(11,11,11,0.10)"/>
+<text x="26" y="28" font-size="17" font-weight="700" fill="#0b0b0b">我该从哪个编码 agent 开始？</text>
+<text x="26" y="48" font-size="13" fill="#52514e">从左到右三个问题，每个答案都会缩小右边剩下的范围。</text>
+<text x="26" y="81" font-size="13" font-weight="700" fill="#52514e" xml:space="preserve">1  直接用还是自己搭？</text>
+<text x="180" y="81" font-size="13" font-weight="700" fill="#52514e" xml:space="preserve">2  在哪里运行？</text>
+<text x="372" y="81" font-size="13" font-weight="700" fill="#52514e" xml:space="preserve">3  你想怎么工作？</text>
+<text x="584" y="81" font-size="13" font-weight="700" fill="#52514e" xml:space="preserve">先看这些</text>
+<rect x="26" y="92" width="150" height="272" rx="4" fill="#e9f1fb"/><rect x="26" y="92" width="4" height="272" rx="2" fill="#2a78d6"/>
+<text x="42" y="233" font-size="14.5" fill="#0b0b0b">直接用 agent</text>
+<rect x="26" y="368" width="150" height="88" rx="4" fill="#e6f6ef"/><rect x="26" y="368" width="4" height="88" rx="2" fill="#1baf7a"/>
+<text x="42" y="417" font-size="14.5" fill="#0b0b0b">自己搭系统</text>
+<rect x="180" y="92" width="188" height="134" rx="4" fill="#e9f1fb"/><rect x="180" y="92" width="4" height="134" rx="2" fill="#2a78d6"/>
+<text x="196" y="154.5" font-size="14.5" fill="#0b0b0b">在我的电脑上，</text>
+<text x="196" y="173.5" font-size="14.5" fill="#0b0b0b">和我一起做</text>
+<rect x="180" y="230" width="188" height="88" rx="4" fill="#e9f1fb"/><rect x="180" y="230" width="4" height="88" rx="2" fill="#2a78d6"/>
+<text x="196" y="279" font-size="14.5" fill="#0b0b0b">在厂商的云端</text>
+<rect x="180" y="322" width="400" height="42" rx="4" fill="#fdeee8"/><rect x="180" y="322" width="4" height="42" rx="2" fill="#eb6834"/>
+<text x="196" y="348" font-size="14.5" fill="#0b0b0b">在我自己托管的开源环境里</text>
+<rect x="180" y="368" width="188" height="88" rx="4" fill="#e6f6ef"/><rect x="180" y="368" width="4" height="88" rx="2" fill="#1baf7a"/>
+<text x="196" y="417" font-size="14.5" fill="#0b0b0b">在我自己的技术栈里</text>
+<rect x="372" y="92" width="208" height="42" rx="4" fill="#e9f1fb"/><rect x="372" y="92" width="4" height="42" rx="2" fill="#2a78d6"/>
+<text x="388" y="118" font-size="14.5" fill="#0b0b0b">在终端里</text>
+<rect x="372" y="138" width="208" height="42" rx="4" fill="#e9f1fb"/><rect x="372" y="138" width="4" height="42" rx="2" fill="#2a78d6"/>
+<text x="388" y="164" font-size="14.5" fill="#0b0b0b">在编辑器里</text>
+<rect x="372" y="184" width="208" height="42" rx="4" fill="#e9f1fb"/><rect x="372" y="184" width="4" height="42" rx="2" fill="#2a78d6"/>
+<text x="388" y="210" font-size="14.5" fill="#0b0b0b">我批准了才落地</text>
+<rect x="372" y="230" width="208" height="42" rx="4" fill="#e9f1fb"/><rect x="372" y="230" width="4" height="42" rx="2" fill="#2a78d6"/>
+<text x="388" y="256" font-size="14.5" fill="#0b0b0b">交出去，回头验收</text>
+<rect x="372" y="276" width="208" height="42" rx="4" fill="#e9f1fb"/><rect x="372" y="276" width="4" height="42" rx="2" fill="#2a78d6"/>
+<text x="388" y="302" font-size="14.5" fill="#0b0b0b">定时、后台运行</text>
+<rect x="372" y="368" width="208" height="42" rx="4" fill="#e6f6ef"/><rect x="372" y="368" width="4" height="42" rx="2" fill="#1baf7a"/>
+<text x="388" y="394" font-size="14.5" fill="#0b0b0b">先快速搭起来</text>
+<rect x="372" y="414" width="208" height="42" rx="4" fill="#e6f6ef"/><rect x="372" y="414" width="4" height="42" rx="2" fill="#1baf7a"/>
+<text x="388" y="440" font-size="14.5" fill="#0b0b0b">长期运行、有状态</text>
+<rect x="584.5" y="92.5" width="309" height="41" rx="4" fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>
+<text x="600" y="118" font-size="15" font-weight="700" fill="#0b0b0b">Claude Code  ·  Aider</text>
+<rect x="584.5" y="138.5" width="309" height="41" rx="4" fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>
+<text x="600" y="164" font-size="15" font-weight="700" fill="#0b0b0b">Cursor  ·  Windsurf</text>
+<rect x="584.5" y="184.5" width="309" height="41" rx="4" fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>
+<text x="600" y="210" font-size="15" font-weight="700" fill="#0b0b0b">Cline  ·  CoStrict（团队）</text>
+<rect x="584.5" y="230.5" width="309" height="41" rx="4" fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>
+<text x="600" y="256" font-size="15" font-weight="700" fill="#0b0b0b">Codex  ·  Jules  ·  Devin</text>
+<rect x="584.5" y="276.5" width="309" height="41" rx="4" fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>
+<text x="600" y="302" font-size="15" font-weight="700" fill="#0b0b0b">Claude Managed Agents</text>
+<rect x="584.5" y="322.5" width="309" height="41" rx="4" fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>
+<text x="600" y="348" font-size="15" font-weight="700" fill="#0b0b0b">OpenHands  ·  Hermes Agent</text>
+<rect x="584.5" y="368.5" width="309" height="41" rx="4" fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>
+<text x="600" y="394" font-size="15" font-weight="700" fill="#0b0b0b">LangChain</text>
+<rect x="584.5" y="414.5" width="309" height="41" rx="4" fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>
+<text x="600" y="440" font-size="15" font-weight="700" fill="#0b0b0b">LangGraph</text>
+</svg>

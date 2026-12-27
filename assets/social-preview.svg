@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+<rect width="1280" height="640" fill="#fcfcfb"/>
+<path d="M560 320L560.0 264.0Q560 240 543.0 223.0L457.0 137.0Q440 120 416.0 120.0L-20 120" fill="none" stroke="#2a78d6" stroke-width="20"/>
+<path d="M720 320L720.0 264.0Q720 240 737.0 223.0L823.0 137.0Q840 120 864.0 120.0L1300 120" fill="none" stroke="#eb6834" stroke-width="20"/>
+<path d="M720 320L720.0 376.0Q720 400 737.0 417.0L823.0 503.0Q840 520 864.0 520.0L1300 520" fill="none" stroke="#1baf7a" stroke-width="20"/>
+<path d="M560 320L560.0 376.0Q560 400 543.0 417.0L457.0 503.0Q440 520 416.0 520.0L-20 520" fill="none" stroke="#4a3aa7" stroke-width="20"/>
+<path d="M640 320L640 660" fill="none" stroke="#c0367a" stroke-width="20"/>
+<circle cx="400" cy="120" r="20" fill="#fff" stroke="#0b0b0b" stroke-width="6"/>
+<circle cx="240" cy="120" r="20" fill="#fff" stroke="#0b0b0b" stroke-width="6"/>
+<circle cx="80" cy="120" r="20" fill="#fff" stroke="#0b0b0b" stroke-width="6"/>
+<text x="56" y="176" font-size="27" font-weight="700" fill="#1e569a" text-anchor="start">Use an agent on your code</text>
+<text x="56" y="208" font-size="23" font-weight="500" fill="#4a4946" text-anchor="start">让 agent 直接上手你的代码</text>
+<circle cx="880" cy="120" r="20" fill="#fff" stroke="#0b0b0b" stroke-width="6"/>
+<circle cx="1040" cy="120" r="20" fill="#fff" stroke="#0b0b0b" stroke-width="6"/>
+<circle cx="1200" cy="120" r="20" fill="#fff" stroke="#0b0b0b" stroke-width="6"/>
+<text x="1224" y="176" font-size="27" font-weight="700" fill="#a94a25" text-anchor="end">Own the loop</text>
+<text x="1224" y="208" font-size="23" font-weight="500" fill="#4a4946" text-anchor="end">自己掌控循环</text>
+<circle cx="880" cy="520" r="20" fill="#fff" stroke="#0b0b0b" stroke-width="6"/>
+<circle cx="1040" cy="520" r="20" fill="#fff" stroke="#0b0b0b" stroke-width="6"/>
+<circle cx="1200" cy="520" r="20" fill="#fff" stroke="#0b0b0b" stroke-width="6"/>
+<text x="1224" y="448" font-size="27" font-weight="700" fill="#137e57" text-anchor="end">Build your own</text>
+<text x="1224" y="480" font-size="23" font-weight="500" fill="#4a4946" text-anchor="end">自建与基础设施</text>
+<circle cx="400" cy="520" r="20" fill="#fff" stroke="#0b0b0b" stroke-width="6"/>
+<circle cx="240" cy="520" r="20" fill="#fff" stroke="#0b0b0b" stroke-width="6"/>
+<circle cx="80" cy="520" r="20" fill="#fff" stroke="#0b0b0b" stroke-width="6"/>
+<text x="56" y="448" font-size="27" font-weight="700" fill="#352978" text-anchor="start">The model &amp; skill layer</text>
+<text x="56" y="480" font-size="23" font-weight="500" fill="#4a4946" text-anchor="start">模型与技能层</text>
+<circle cx="640" cy="500" r="20" fill="#fff" stroke="#0b0b0b" stroke-width="6"/>
+<text x="670" y="575" font-size="27" font-weight="700" fill="#8a2657" text-anchor="start">Hand off your day</text>
+<text x="670" y="607" font-size="23" font-weight="500" fill="#4a4946" text-anchor="start">把日常交给 agent</text>
+<rect x="336" y="216" width="608" height="208" rx="36" fill="#0b0b0b" stroke="#fff" stroke-width="10"/>
+<text x="640" y="316" font-size="88" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="-2.5">AI Agent Map</text>
+<text x="640" y="362" font-size="29" font-weight="500" fill="#e4e6ea" text-anchor="middle">Pick the AI agent that fits</text>
+<text x="640" y="398" font-size="25" font-weight="500" fill="#c3c7ce" text-anchor="middle">找到适合你的 AI agent</text>
+</svg>

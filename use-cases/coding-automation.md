@@ -47,9 +47,13 @@ That question is no longer the useful one. The better question is: which operati
 
 ## Three-Step Decision Path
 
+<p align="center">
+  <img src="../assets/decision-en.svg" alt="Decision chart: use an agent or build one, where it runs, how you work, and which coding agents to start with. The same picks are linked in the coding automation guide" width="100%" />
+</p>
+
 1. Decide whether you want to use an agent directly or build a system.
-2. Decide whether you care more about low-ops managed service or high-control self-hosting.
-3. Decide whether you want autonomy-first execution or review-first human control.
+2. Decide where it runs: on your machine, in the vendor's cloud (least to operate), or in an environment you host (most control).
+3. Decide how you work: side by side in the terminal or editor, handing off and checking later, or approving each change before it lands.
 
 ## The Most Common Routes
 

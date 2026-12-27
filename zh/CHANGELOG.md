@@ -4,6 +4,10 @@
 
 记录本仓库的结构性里程碑，新的在前。热度表每周三例行刷新，例行更新见 git 历史和 [agents/README.md](agents/README.md) 的"市场事件"时间线，不在此处逐条记录。
 
+## 2026-12-27：新 banner 与两张新图
+
+首页 banner 重画成地铁线路图：五条线对应五类决策，一站一条路线，发车牌上是本周涨星最快的项目。它替换了 4 月那张仍停在四个区域的插画。新增两张图：本周涨星条形图，以及从[能力矩阵](capabilities/matrix.md)统计各组核心强项的热力图。这些图都由仓库自己的数据生成，每周刷新时自动重画，落后于数据时校验会报错。路线图里的 Claude Fable 5.1 也改成了 5.2。
+
 ## 2026-12-23 —— 记录 Claude 5.6 成为默认、Cline 易主、Antigravity 模型表更新
 
 [Claude Code](agents/claude-code.md) profile，以及各页提到它当前默认模型的地方，都改为 Opus 5.6 和 Sonnet 5.6（12 月 21 日起，多数方案）。[基准与计费](comparisons/benchmarks-and-billing.md)页新增 Claude Opus 5.6、Claude Sonnet 5.6 和 Gemini Helium 三行，补记 Anthropic 公布的 GPT-6.3 Astra 分数，开放权重表加入 Mistral 5 Flash Preview。[Cline](agents/cline.md) profile 记下它被 Replit 收购，以及 Cline 额度和 ClinePass 到 2027 年 1 月 15 日为止。[Antigravity](agents/antigravity.md) 的模型表重读了一遍。更正：[Codex](agents/codex.md) profile 和主页漏记了 `rust-v0.176.0`（12 月 10 日）撤回 12 月 9 日的自动审批默认；两处现已写明完整过程，包括它在 `rust-v0.180.0`（12 月 23 日）恢复。[Orca](agents/orca.md) profile 补上此前漏记的 Orca Bots（11 月 19 日），并在[能力矩阵](capabilities/matrix.md)里调高记忆和调度两格。更正：Orca、[Paradev](agents/paradev.md)、[T3 Code](agents/t3-code.md) 和 [Paseo](agents/paseo.md) 四个 profile 原先说 Orca 把权限交给各 agent 自己管；实际上它默认带着跳过权限的参数启动它们。[编码自动化指南](use-cases/coding-automation.md)新增"在工作台里指挥"与"交出 issue 换 PR"的对比。profile 总数不变，仍是 117 个。

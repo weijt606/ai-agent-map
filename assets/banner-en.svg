@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="568" viewBox="0 0 1280 568" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+<title>AI Agent Map</title>
+<style>@media (prefers-reduced-motion:reduce){.train{display:none}}</style>
+<clipPath id="c"><rect width="1280" height="568" rx="14"/></clipPath>
+<rect width="1280" height="568" rx="14" fill="#fcfcfb"/>
+<path clip-path="url(#c)" d="M-20 528H330L560 340H880L1010 236H1300" fill="none" stroke="#e3eef8" stroke-width="46" stroke-linejoin="round"/>
+<rect x="0.5" y="0.5" width="1279" height="567" rx="14" fill="none" stroke="rgba(11,11,11,0.10)"/>
+<text x="44" y="116" font-size="74" font-weight="800" fill="#0b0b0b" text-anchor="start" letter-spacing="-2.5">AI Agent</text>
+<text x="44" y="190" font-size="74" font-weight="800" fill="#0b0b0b" text-anchor="start" letter-spacing="-2.5">Map</text>
+<text x="46" y="234" font-size="21" font-weight="400" fill="#52514e" text-anchor="start">Find the AI agent that fits,</text>
+<text x="46" y="262" font-size="21" font-weight="400" fill="#52514e" text-anchor="start">not just the one that trends.</text>
+<text x="46" y="366" font-size="18" font-weight="700" fill="#0b0b0b" text-anchor="start">117 profiles · 16 routes · 5 decisions</text>
+<text x="46" y="394" font-size="16" font-weight="400" fill="#52514e" text-anchor="start">Number in a station = profiles</text>
+<text x="46" y="534" font-size="16" font-weight="400" fill="#52514e" text-anchor="start">Updated 2026-12-23</text>
+<path d="M452 284V168Q452 152 463.2 140.8L520.8 83.2Q532 72 548 72H1190" fill="none" stroke="#2a78d6" stroke-width="12" stroke-linecap="round"/>
+<path d="M452 284V274Q452 258 463.2 246.8L520.8 189.2Q532 178 548 178H900" fill="none" stroke="#eb6834" stroke-width="12" stroke-linecap="round"/>
+<path d="M452 284H1045" fill="none" stroke="#1baf7a" stroke-width="12" stroke-linecap="round"/>
+<path d="M452 284V294Q452 310 463.2 321.2L520.8 378.8Q532 390 548 390H900" fill="none" stroke="#4a3aa7" stroke-width="12" stroke-linecap="round"/>
+<path d="M452 284V400Q452 416 463.2 427.2L520.8 484.8Q532 496 548 496H610" fill="none" stroke="#c0367a" stroke-width="12" stroke-linecap="round"/>
+<g class="train"><rect x="-15" y="-5" width="30" height="10" rx="4" fill="#fff" stroke="#0b0b0b" stroke-width="2"/><animateMotion dur="19.5s" begin="-0.0s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1;0;0" keyTimes="0;0.46;0.5;0.96;1" path="M452 284V168Q452 152 463.2 140.8L520.8 83.2Q532 72 548 72H1190"/></g>
+<g class="train"><rect x="-15" y="-5" width="30" height="10" rx="4" fill="#fff" stroke="#0b0b0b" stroke-width="2"/><animateMotion dur="14.5s" begin="-1.7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1;0;0" keyTimes="0;0.46;0.5;0.96;1" path="M452 284V274Q452 258 463.2 246.8L520.8 189.2Q532 178 548 178H900"/></g>
+<g class="train"><rect x="-15" y="-5" width="30" height="10" rx="4" fill="#fff" stroke="#0b0b0b" stroke-width="2"/><animateMotion dur="17.0s" begin="-3.4s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1;0;0" keyTimes="0;0.46;0.5;0.96;1" path="M452 284H1045"/></g>
+<g class="train"><rect x="-15" y="-5" width="30" height="10" rx="4" fill="#fff" stroke="#0b0b0b" stroke-width="2"/><animateMotion dur="14.5s" begin="-5.1s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1;0;0" keyTimes="0;0.46;0.5;0.96;1" path="M452 284V294Q452 310 463.2 321.2L520.8 378.8Q532 390 548 390H900"/></g>
+<g class="train"><rect x="-15" y="-5" width="30" height="10" rx="4" fill="#fff" stroke="#0b0b0b" stroke-width="2"/><animateMotion dur="9.5s" begin="-6.8s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1;0;0" keyTimes="0;0.46;0.5;0.96;1" path="M452 284V400Q452 416 463.2 427.2L520.8 484.8Q532 496 548 496H610"/></g>
+<text x="590" y="112" font-size="17" font-weight="600" fill="#52514e" text-anchor="start">Use an agent on your code</text>
+<circle cx="610" cy="72" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="610" y="78" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">16</text>
+<text x="610" y="46" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Direct execution</text>
+<circle cx="755" cy="72" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="755" y="78" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">5</text>
+<text x="755" y="46" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Editor-centric</text>
+<circle cx="900" cy="72" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="900" y="78" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">5</text>
+<text x="900" y="46" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Review-first</text>
+<circle cx="1045" cy="72" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="1045" y="78" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">9</text>
+<text x="1045" y="46" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Orchestration</text>
+<circle cx="1190" cy="72" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="1190" y="78" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">1</text>
+<text x="1190" y="46" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Managed</text>
+<text x="590" y="218" font-size="17" font-weight="600" fill="#52514e" text-anchor="start">Own the loop</text>
+<circle cx="610" cy="178" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="610" y="184" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">10</text>
+<text x="610" y="152" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Harness</text>
+<circle cx="755" cy="178" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="755" y="184" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">13</text>
+<text x="755" y="152" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Self-hosted</text>
+<circle cx="900" cy="178" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="900" y="184" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">9</text>
+<text x="900" y="152" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Autonomous</text>
+<text x="590" y="324" font-size="17" font-weight="600" fill="#52514e" text-anchor="start">Build your own</text>
+<circle cx="610" cy="284" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="610" y="290" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">10</text>
+<text x="610" y="258" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Frameworks</text>
+<circle cx="755" cy="284" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="755" y="290" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">13</text>
+<text x="755" y="258" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Runtime &amp; tools</text>
+<circle cx="900" cy="284" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="900" y="290" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">1</text>
+<text x="900" y="258" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Observability</text>
+<circle cx="1045" cy="284" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="1045" y="290" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">1</text>
+<text x="1045" y="258" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Browser</text>
+<text x="590" y="430" font-size="17" font-weight="600" fill="#52514e" text-anchor="start">The model &amp; skill layer</text>
+<circle cx="610" cy="390" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="610" y="396" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">4</text>
+<text x="610" y="364" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Frontier models</text>
+<circle cx="755" cy="390" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="755" y="396" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">4</text>
+<text x="755" y="364" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Open weights</text>
+<circle cx="900" cy="390" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="900" y="396" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">3</text>
+<text x="900" y="364" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Skills</text>
+<text x="590" y="536" font-size="17" font-weight="600" fill="#52514e" text-anchor="start">Hand off your day</text>
+<circle cx="610" cy="496" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
+<text x="610" y="502" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">13</text>
+<text x="610" y="470" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Personal agents</text>
+<circle cx="452" cy="284" r="22" fill="#0b0b0b"/><circle cx="452" cy="284" r="9" fill="#fff"/>
+<text x="418" y="290" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="end">You are here</text>
+<rect x="996" y="372" width="252" height="164" rx="10" fill="#16181d"/>
+<text x="1014" y="402" font-size="16" font-weight="600" fill="#c9ccd3" text-anchor="start">Top star gains this week</text>
+<line x1="1014" x2="1230" y1="414" y2="414" stroke="#343841"/>
+<text x="1014" y="438" font-size="17" font-weight="600" fill="#ffffff" text-anchor="start">Orca</text>
+<text x="1230" y="438" font-size="17" font-weight="700" fill="#ffc53d" text-anchor="end">+18,559</text>
+<line x1="1014" x2="1230" y1="450" y2="450" stroke="#343841"/>
+<text x="1014" y="474" font-size="17" font-weight="600" fill="#ffffff" text-anchor="start">T3 Code</text>
+<text x="1230" y="474" font-size="17" font-weight="700" fill="#ffc53d" text-anchor="end">+6,720</text>
+<line x1="1014" x2="1230" y1="486" y2="486" stroke="#343841"/>
+<text x="1014" y="510" font-size="17" font-weight="600" fill="#ffffff" text-anchor="start">mattpocock/skills</text>
+<text x="1230" y="510" font-size="17" font-weight="700" fill="#ffc53d" text-anchor="end">+6,612</text>
+</svg>

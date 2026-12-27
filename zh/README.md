@@ -6,7 +6,7 @@
 [![Agent](https://img.shields.io/badge/AGENT-MAP-d97706?style=for-the-badge&labelColor=92400e)](agents/README.md)
 
 <p align="center">
-	<img src="../assets/ai-agent-map-pixel-zh.png" alt="像素风格的 AI Agent Map 主视觉，展示四大区域——日常编程 Agent、通用自主任务 Agent、框架与平台、运行时与工具——agent 图标分布在宝藏地图风格的插画场景中" width="100%" />
+	<img src="../assets/banner-zh.svg" alt="画成地铁线路图的 AI Agent Map：从“你在这里”出发，五条彩色线路对应五类决策，每个站是一条路线，站内数字是收录项目数，旁边的发车牌是本周涨星最快的项目" width="100%" />
 </p>
 
 AI Agent Map 是一个更偏实用、偏可视化的仓库，用来横向比较主流 AI agent、agent 平台、runtime 和 orchestration 工具。
@@ -42,6 +42,10 @@ AI Agent Map 是一个更偏实用、偏可视化的仓库，用来横向比较�
 这张表记录的是最近一周 GitHub 快照里特别热的 agent 项目。排名按 7 天增量。下面的总 star 数是这次更新仓库时重新核对过的当前值。
 
 > **最后更新：** 2026-12-23 · **快照窗口：** 2026-12-16 → 2026-12-23（自上次更新以来的增量：**日历 7 天**，按抓取时间约 6.84 天，上个窗口 7.31 天，所以下面的比较都按实际时长）· **star 数：** 更新时点抓取
+
+<p align="center">
+  <img src="../assets/heat-gain-zh.svg" alt="本周 Top 10 新增 star，按层着色（横向条形图）" width="100%" />
+</p>
 
 项目名链接指向上游 GitHub 仓库。本仓库已写入的 profile，在"在本仓库中的状态"列单独给出链接。
 
@@ -102,6 +106,12 @@ AI Agent Map 是一个更偏实用、偏可视化的仓库，用来横向比较�
 按类别的完整存量排行——Agent 榜、Agent 基础设施榜、Skill 榜及各自的垂类榜，按 star 总量排序——见 [rankings/](rankings/README.md)。
 
 ## 榜单之外
+
+每一组里有多少项目把某项能力当核心强项，直接从能力矩阵统计。最稀缺的是**人工审批**：92 个打分项目里只有 13 个。
+
+<p align="center">
+  <img src="../assets/capability-heatmap-zh.svg" alt="各类 agent 在九个能力维度上的核心强项（热力图）" width="100%" />
+</p>
 
 热度告诉你该看什么。这六页告诉你该选什么：
 

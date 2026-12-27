@@ -23,6 +23,7 @@ Checks, in order:
 
 Exit code 0 = clean, 1 = at least one failure. Run from the repo root.
 """
+import importlib.util
 import json
 import os
 import re
@@ -267,6 +268,29 @@ def check_history(heat_date):
                 errors.append(f"[svg] {rel} is stale: does not mention latest window date {latest['date']} — rerun render-trend.py")
 
 
+# (script, asset stem): rendered output is deterministic, so compare it whole
+RENDERED = [
+    ("render-gain.py", "heat-gain"), ("render-capability.py", "capability-heatmap"),
+    ("render-route-map.py", "route-map"), ("render-banner.py", "banner"),
+]
+
+
+def check_rendered():
+    for script, stem in RENDERED:
+        path = os.path.join(ROOT, "scripts", script)
+        spec = importlib.util.spec_from_file_location(stem.replace("-", "_"), path)
+        mod = importlib.util.module_from_spec(spec)
+        try:
+            spec.loader.exec_module(mod)
+            for lang in ("en", "zh"):
+                rel = f"assets/{stem}-{lang}.svg"
+                with open(os.path.join(ROOT, rel), encoding="utf-8") as fh:
+                    if fh.read() != mod.render(lang):
+                        errors.append(f"[svg] {rel} is stale: rerun scripts/{script}")
+        except (Exception, SystemExit) as e:
+            errors.append(f"[svg] {script} failed: {e}")
+
+
 PLACEHOLDER_RE = re.compile(r"\b(TODO|FIXME|PLACEHOLDER|XXX|TBD)\b")
 
 
@@ -285,6 +309,7 @@ def main():
     heat_date = check_heat()
     check_history(heat_date)
     check_snapshot_drift(heat_date)
+    check_rendered()
     check_placeholders()
 
     for w in warnings:

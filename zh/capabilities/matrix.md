@@ -21,6 +21,12 @@
 
 > 打分刻意做得粗——它是选型辅助，不是 benchmark。反映的是每个项目在其 profile 里*自述*的重心，不是实验室实测。要看编码能力的硬数字，见 [基准与计费](../comparisons/benchmarks-and-billing.md)。
 
+<p align="center">
+  <img src="../../assets/capability-heatmap-zh.svg" alt="各类 agent 在九个能力维度上的核心强项（热力图）" width="100%" />
+</p>
+
+上图按组统计了下面各表里的 ●。
+
 ## 一个格子背后的证据
 
 光一个符号无法核实、也无法反驳——半年后没人记得它当时对应哪个版本、在哪验证、什么时候验证。所以格子可以带一条**[证据记录](evidence-records.md)**：符号还在，但它和 `scope`、`source`、`version`、`review_date`、以及那个用来定分歧的字段 `evidence_type`（`documentation` = 宣传的 vs `source`/`demo`/`benchmark` = 实测的）一起走。记忆格子再进一步拆成生命周期子 schema——因为两个都打 ● 的记忆格子行为可能天差地别。

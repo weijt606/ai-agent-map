@@ -21,6 +21,12 @@ Columns, abbreviated from the [dimension vocabulary](README.md): **Tool** = tool
 
 > Scores are coarse by design — a selection aid, not a benchmark. They reflect each project's *stated* center of gravity as captured in its profile, not a lab measurement. For hard numbers on coding capability, see [benchmarks & billing](../comparisons/benchmarks-and-billing.md).
 
+<p align="center">
+  <img src="../assets/capability-heatmap-en.svg" alt="Core strengths by agent group and capability dimension (heatmap)" width="100%" />
+</p>
+
+The chart counts the ● marks in the tables below, per group.
+
 ## Evidence Behind A Cell
 
 A bare mark can't be verified or disputed — six months on, nobody remembers which edition it applied to, where it was checked, or when. So a cell can carry an **[evidence record](evidence-records.md)**: the mark stays, but it travels with `scope`, `source`, `version`, `review_date`, and — the field that settles disagreements — `evidence_type` (`documentation` = advertised vs `source`/`demo`/`benchmark` = observed). Memory cells decompose further into a lifecycle sub-schema, because two ● memory cells can behave nothing alike.

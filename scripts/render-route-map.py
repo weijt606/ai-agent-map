@@ -34,7 +34,7 @@ CARD_BORDER = "rgba(11,11,11,0.12)"
 # route: (name_en, name_zh, [shown projects], total_profiles)
 GROUPS = [
     ("Use an agent on your code", "让 agent 直接上手你的代码", "#2a78d6", [
-        ("Direct execution", "直接执行", ["Claude Code", "Codex", "OpenCode", "Gemini CLI"], 16),
+        ("Direct execution", "直接执行", ["Claude Code", "Codex", "OpenCode"], 16),
         ("Editor-centric AI workflow", "编辑器中心", ["Cursor", "Windsurf", "Antigravity"], 5),
         ("Review-first automation", "评审优先自动化", ["Cline", "GitHub Copilot"], 5),
         ("Workflow / orchestration layer", "工作流编排层", ["oh-my-claudecode", "oh-my-codex", "Ruflo"], 9),
@@ -52,7 +52,7 @@ GROUPS = [
         ("Browser agent", "浏览器 agent", ["Browser Use"], 1),
     ]),
     ("The model & skill layer", "模型与技能层", "#4a3aa7", [
-        ("Frontier agentic model", "前沿 agentic 模型", ["Claude Fable 5.2", "GPT-6 Astra", "Claude Opus 5"], 4),
+        ("Frontier agentic model", "前沿 agentic 模型", ["Claude Fable 5.2", "GPT-6 Astra"], 4),
         ("Open-weights agentic model", "开放权重 agentic 模型", ["Kimi K3", "GLM-5.3", "DeepSeek V4"], 4),
         ("Agentic skills framework", "Agentic skills 框架", ["Superpowers", "ECC"], 3),
     ]),
@@ -70,7 +70,7 @@ TEXT = {
     "zh": {
         "title": "AI Agent 选型地图——先摊开：{routes} 条路线、{total} 个 profile",
         "subtitle": "五类决策、{routes} 条路线。带链接的完整表格见下文。",
-        "more": "等 {n} 个",
+        "more": "另有 {n} 个",
     },
 }
 

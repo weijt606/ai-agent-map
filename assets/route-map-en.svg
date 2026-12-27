@@ -7,7 +7,7 @@
 <rect x="26.0" y="88.0" width="281.3" height="58" rx="7" fill="#ffffff" stroke="rgba(11,11,11,0.12)"/>
 <rect x="26.0" y="88.0" width="3.5" height="58" rx="1.75" fill="#2a78d6"/>
 <text x="39.0" y="110.0" font-size="12" font-weight="600" fill="#0b0b0b">Direct execution</text>
-<text x="39.0" y="129.0" font-size="10.5" fill="#52514e">Claude Code, Codex, OpenCode, Gemini CLI · +12 more</text>
+<text x="39.0" y="129.0" font-size="10.5" fill="#52514e">Claude Code, Codex, OpenCode · +13 more</text>
 <rect x="319.3" y="88.0" width="281.3" height="58" rx="7" fill="#ffffff" stroke="rgba(11,11,11,0.12)"/>
 <rect x="319.3" y="88.0" width="3.5" height="58" rx="1.75" fill="#2a78d6"/>
 <text x="332.3" y="110.0" font-size="12" font-weight="600" fill="#0b0b0b">Editor-centric AI workflow</text>
@@ -61,7 +61,7 @@
 <rect x="26.0" y="540.0" width="281.3" height="58" rx="7" fill="#ffffff" stroke="rgba(11,11,11,0.12)"/>
 <rect x="26.0" y="540.0" width="3.5" height="58" rx="1.75" fill="#4a3aa7"/>
 <text x="39.0" y="562.0" font-size="12" font-weight="600" fill="#0b0b0b">Frontier agentic model</text>
-<text x="39.0" y="581.0" font-size="10.5" fill="#52514e">Claude Fable 5.2, GPT-6 Astra, Claude Opus 5 · +1 more</text>
+<text x="39.0" y="581.0" font-size="10.5" fill="#52514e">Claude Fable 5.2, GPT-6 Astra · +2 more</text>
 <rect x="319.3" y="540.0" width="281.3" height="58" rx="7" fill="#ffffff" stroke="rgba(11,11,11,0.12)"/>
 <rect x="319.3" y="540.0" width="3.5" height="58" rx="1.75" fill="#4a3aa7"/>
 <text x="332.3" y="562.0" font-size="12" font-weight="600" fill="#0b0b0b">Open-weights agentic model</text>

@@ -6,7 +6,7 @@
 [![Agent](https://img.shields.io/badge/AGENT-MAP-d97706?style=for-the-badge&labelColor=92400e)](agents/README.md)
 
 <p align="center">
-	<img src="assets/banner-en.svg" alt="AI Agent Map drawn as a transit diagram: five colored lines, one per decision, radiate from a central title; each station is a route with its profile count and two sample projects, beside a board of this week's top star gains" width="100%" />
+	<img src="assets/banner-en.svg" alt="AI Agent Map drawn as a transit diagram: five colored lines, one per decision, radiate from a central title; each station is a route with its profile count and up to two sample projects, beside a board of this week's top star gains" width="100%" />
 </p>
 
 AI Agent Map is a practical, visual-first guide for comparing mainstream AI agents, agent platforms, runtimes, and orchestration tools.

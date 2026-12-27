@@ -123,7 +123,7 @@ def text(x, y, s, size, fill=INK, weight=400, anchor="start", extra=""):
             f'text-anchor="{anchor}"{extra}>{escape(s)}</text>')
 
 
-def darker(color, f=0.74):
+def darker(color, f=0.72):
     """Line color stepped down so it reads as text on the light surface."""
     return "#" + "".join(f"{int(int(color[k:k + 2], 16) * f):02x}" for k in (1, 3, 5))
 

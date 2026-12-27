@@ -270,6 +270,7 @@ def check_history(heat_date):
 
 # (script, asset stem): rendered output is deterministic, so compare it whole
 RENDERED = [
+    ("render-trend.py", "heat-trend"), ("render-composition.py", "heat-composition"),
     ("render-gain.py", "heat-gain"), ("render-capability.py", "capability-heatmap"),
     ("render-route-map.py", "route-map"), ("render-banner.py", "banner"),
 ]
@@ -285,10 +286,12 @@ def check_rendered():
             for lang in ("en", "zh"):
                 rel = f"assets/{stem}-{lang}.svg"
                 with open(os.path.join(ROOT, rel), encoding="utf-8") as fh:
-                    if fh.read() != mod.render(lang):
+                    if fh.read() != mod.render(lang, *(mod.load() if hasattr(mod, "load") else ())):
                         errors.append(f"[svg] {rel} is stale: rerun scripts/{script}")
             if stem == "capability-heatmap":
                 check_approval_sentence(mod.parse())
+            if stem == "route-map":
+                check_route_counts(mod.GROUPS)
         except (Exception, SystemExit) as e:
             errors.append(f"[svg] {script} failed: {e}")
 
@@ -298,13 +301,40 @@ def check_approval_sentence(groups):
     rows = [r for _, _, group_rows in groups for r in group_rows]
     counts = {c: sum(r[k] == "●" for r in rows) for k, c in enumerate(groups[0][1])}
     n, total = counts["Appr"], len(rows)
-    if n != min(counts.values()):
-        errors.append(f"[capability] human approval is no longer the scarcest core strength: {counts}")
+    if any(v <= n for c, v in counts.items() if c != "Appr"):
+        errors.append(f"[capability] human approval is no longer the single scarcest core strength: {counts}")
     for rel, want in [("README.md", f"{n} of {total} scored projects"),
                       ("zh/README.md", f"{total} 个打分项目里只有 {n} 个")]:
         with open(os.path.join(ROOT, rel), encoding="utf-8") as fh:
-            if want not in fh.read():
+            if not re.search(r"(?<!\d)" + re.escape(want), fh.read()):
                 errors.append(f"[capability] {rel} should say '{want}' above the heatmap")
+
+
+def check_route_counts(groups):
+    """Route map and banner counts must equal the profiles linked in the home-page route tables."""
+    for rel, name_at in [("README.md", 0), ("zh/README.md", None)]:
+        with open(os.path.join(ROOT, rel), encoding="utf-8") as fh:
+            table = re.search(r"route-map-\w+\.svg.*?\n(\|.*?)\n\n", fh.read(), re.S)
+        rows = [r.split("|") for r in table.group(1).split("\n")[2:]] if table else []
+        linked = {r[1].strip(): r[2].count("](agents/") for r in rows}
+        want = {r[0]: r[3] for g in groups for r in g[3]}
+        # zh route names are worded differently from the chart, so compare its counts as a set
+        same = linked == want if name_at == 0 else sorted(linked.values()) == sorted(want.values())
+        if not same:
+            errors.append(f"[routes] {rel} route table does not match GROUPS in render-route-map.py: "
+                          f"{sorted(linked.items())} vs {sorted(want.items())}")
+
+
+def check_matrix_parity():
+    """EN and zh capability matrices must carry the same marks, row for row."""
+    def marks(rel):
+        with open(os.path.join(ROOT, rel), encoding="utf-8") as fh:
+            rows = [ln.strip().strip("|").split("|") for ln in fh if ln.startswith("| [")]
+        return [(re.search(r"([\w.-]+\.md)", r[0]).group(1), "".join(re.findall("[●◐○—]", "".join(r[1:])))) for r in rows]
+    en, zh = marks("capabilities/matrix.md"), marks("zh/capabilities/matrix.md")
+    if en != zh:
+        diff = [a[0] for a, b in zip(en, zh) if a != b] or ["row count"]
+        errors.append(f"[capability] EN and zh matrices differ: {', '.join(diff[:5])}")
 
 
 PLACEHOLDER_RE = re.compile(r"\b(TODO|FIXME|PLACEHOLDER|XXX|TBD)\b")
@@ -326,6 +356,7 @@ def main():
     check_history(heat_date)
     check_snapshot_drift(heat_date)
     check_rendered()
+    check_matrix_parity()
     check_placeholders()
 
     for w in warnings:

@@ -190,6 +190,15 @@ def build_svg(windows, catalog, lang):
     return head + "".join(parts) + "</svg>"
 
 
+def render(lang):
+    """The committed default: the last MAX_WINDOWS_DEFAULT windows."""
+    with open(HISTORY, encoding="utf-8") as fh:
+        windows = json.load(fh)["windows"]
+    with open(CATALOG, encoding="utf-8") as fh:
+        catalog = json.load(fh)
+    return build_svg(windows[-MAX_WINDOWS_DEFAULT:], catalog, lang) + "\n"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--lang", choices=["en", "zh"], help="render one language only")

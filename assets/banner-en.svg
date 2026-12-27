@@ -15,7 +15,7 @@
 <g class="train"><rect x="-15" y="-5" width="30" height="10" rx="4" fill="#fff" stroke="#0b0b0b" stroke-width="2"/><animateMotion dur="20s" begin="-6.4s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1;0;0" keyTimes="0;0.46;0.5;0.96;1" path="M690 330L690.0 398.0Q690 416 702.7 428.7L797.3 523.3Q810 536 828.0 536.0L1198.0 536.0Q1216 536 1216.0 518.0L1216 430"/></g>
 <g class="train"><rect x="-15" y="-5" width="30" height="10" rx="4" fill="#fff" stroke="#0b0b0b" stroke-width="2"/><animateMotion dur="17s" begin="-8.1s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1;0;0" keyTimes="0;0.46;0.5;0.96;1" path="M590 330L590.0 398.0Q590 416 577.3 428.7L482.7 523.3Q470 536 452.0 536.0L154 536"/></g>
 <g class="train"><rect x="-15" y="-5" width="30" height="10" rx="4" fill="#fff" stroke="#0b0b0b" stroke-width="2"/><animateMotion dur="11s" begin="-9.8s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1;0;0" keyTimes="0;0.46;0.5;0.96;1" path="M640 330L640 536"/></g>
-<text x="462" y="162" font-size="18" font-weight="700" fill="#1f589e" text-anchor="end">Use an agent on your code</text>
+<text x="462" y="162" font-size="18" font-weight="700" fill="#1e569a" text-anchor="end">Use an agent on your code</text>
 <circle cx="462" cy="124" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
 <text x="462" y="130" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">16</text>
 <text x="462" y="56" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Direct execution</text>
@@ -40,7 +40,7 @@
 <text x="64" y="342" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">1</text>
 <text x="94" y="332.5" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="start">Managed</text>
 <text x="94" y="351.5" font-size="15" font-weight="400" fill="#4a4946" text-anchor="start">Claude Managed Agents</text>
-<text x="818" y="162" font-size="18" font-weight="700" fill="#ad4c26" text-anchor="start">Own the loop</text>
+<text x="818" y="162" font-size="18" font-weight="700" fill="#a94a25" text-anchor="start">Own the loop</text>
 <circle cx="818" cy="124" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
 <text x="818" y="130" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">10</text>
 <text x="818" y="56" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Harness</text>
@@ -56,7 +56,7 @@
 <text x="1126" y="56" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Autonomous</text>
 <text x="1126" y="75" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">AutoGPT</text>
 <text x="1126" y="94" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">WorkBuddy</text>
-<text x="818" y="508" font-size="18" font-weight="700" fill="#13815a" text-anchor="start">Build your own</text>
+<text x="818" y="508" font-size="18" font-weight="700" fill="#137e57" text-anchor="start">Build your own</text>
 <circle cx="818" cy="536" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
 <text x="818" y="542" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">10</text>
 <text x="818" y="578" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Frameworks</text>
@@ -66,7 +66,7 @@
 <text x="972" y="542" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">13</text>
 <text x="972" y="578" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Runtime &amp; tools</text>
 <text x="972" y="597" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">n8n</text>
-<text x="972" y="616" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">MemGPT</text>
+<text x="972" y="616" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">Letta</text>
 <circle cx="1126" cy="536" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
 <text x="1126" y="542" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">1</text>
 <text x="1126" y="578" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Observability</text>
@@ -75,12 +75,12 @@
 <text x="1216" y="436" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">1</text>
 <text x="1186" y="426.5" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="end">Browser</text>
 <text x="1186" y="445.5" font-size="15" font-weight="400" fill="#4a4946" text-anchor="end">Browser Use</text>
-<text x="462" y="508" font-size="18" font-weight="700" fill="#362a7b" text-anchor="end">The model &amp; skill layer</text>
+<text x="462" y="508" font-size="18" font-weight="700" fill="#352978" text-anchor="end">The model &amp; skill layer</text>
 <circle cx="462" cy="536" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
 <text x="462" y="542" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">4</text>
 <text x="462" y="578" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Frontier models</text>
 <text x="462" y="597" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">Claude Fable 5.2</text>
-<text x="462" y="616" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">Claude Opus 5</text>
+<text x="462" y="616" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">GPT-6 Astra</text>
 <circle cx="308" cy="536" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
 <text x="308" y="542" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">4</text>
 <text x="308" y="578" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Open weights</text>
@@ -91,7 +91,7 @@
 <text x="154" y="578" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Skills</text>
 <text x="154" y="597" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">Superpowers</text>
 <text x="154" y="616" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">ECC</text>
-<text x="640" y="641" font-size="18" font-weight="700" fill="#8e275a" text-anchor="middle">Hand off your day</text>
+<text x="640" y="641" font-size="18" font-weight="700" fill="#8a2657" text-anchor="middle">Hand off your day</text>
 <circle cx="640" cy="536" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
 <text x="640" y="542" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">13</text>
 <text x="640" y="578" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">Personal agents</text>

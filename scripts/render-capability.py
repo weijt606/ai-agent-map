@@ -28,7 +28,7 @@ INK_SOFT = "#52514e"
 SURFACE = "#fcfcfb"
 BORDER = "rgba(11,11,11,0.10)"
 ZERO = "#f1f0ec"
-RAMP = ["#cce3fd", "#9dc8f7", "#6aabf1", "#257de0", "#1757ac"]  # one hue, light -> dark
+RAMP = ["#cce3fd", "#9dc8f7", "#6aabf1", "#2370cd", "#1757ac"]  # one hue, light -> dark
 
 GROUPS = {
     "Direct-Execution Agents (Terminal & Desktop)": ("Direct execution", "直接执行"),
@@ -86,6 +86,8 @@ def parse():
 def render(lang):
     t, li = TEXT[lang], 0 if lang == "en" else 1
     groups = parse()
+    if not groups:
+        raise SystemExit("no scored tables found in capabilities/matrix.md: did the header row change?")
     cols = groups[0][1]
     data = []
     for heading, c, rows in groups:

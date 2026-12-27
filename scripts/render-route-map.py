@@ -47,12 +47,12 @@ GROUPS = [
     ]),
     ("Build your own", "自建与基础设施", "#1baf7a", [
         ("Build-your-own system", "自建系统", ["LangChain", "LangGraph", "Agent Framework"], 10),
-        ("Runtime and tools", "运行时 & 工具", ["n8n", "MemGPT", "CodeGraph", "Graft"], 13),
+        ("Runtime and tools", "运行时 & 工具", ["n8n", "Letta", "CodeGraph", "Graft"], 13),
         ("Observability and evals", "观测与评估", ["Langfuse"], 1),
         ("Browser agent", "浏览器 agent", ["Browser Use"], 1),
     ]),
     ("The model & skill layer", "模型与技能层", "#4a3aa7", [
-        ("Frontier agentic model", "前沿 agentic 模型", ["Claude Fable 5.2", "Claude Opus 5", "GPT-6 Astra"], 4),
+        ("Frontier agentic model", "前沿 agentic 模型", ["Claude Fable 5.2", "GPT-6 Astra", "Claude Opus 5"], 4),
         ("Open-weights agentic model", "开放权重 agentic 模型", ["Kimi K3", "GLM-5.3", "DeepSeek V4"], 4),
         ("Agentic skills framework", "Agentic skills 框架", ["Superpowers", "ECC"], 3),
     ]),

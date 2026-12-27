@@ -112,7 +112,7 @@ changes actually touch them — see step 5.
      the route map and the banner from it; a new route also needs a short station
      name in `STATIONS` and a stop in `LINES` in `scripts/render-banner.py`.
    - **Matrix marks changed** → `publish` redraws the capability heatmap. If
-     the human-approval count changes, update the "13 of 92" sentence above it in
+     the human-approval count changes, update the "N of N scored projects" sentence above it in
      both home pages; validation fails until it matches.
    - Keep the rule from the profiles: only numbers already established
      elsewhere in the map (vendor profiles, market-events) go into
@@ -159,8 +159,9 @@ changes actually touch them — see step 5.
 - `history.json` cross-check: the latest window matches the README heat table
   row for row (slug / stars / gain), window dates strictly increase, every slug
   has a catalog.json entry, and both trend SVGs carry the latest window date.
-- The gain bars, capability heatmap, route map and banner match what their
-  scripts would render now.
+- All six chart families in assets/ match what their scripts would render now.
+- Route counts in `render-route-map.py` equal the profiles linked in the home
+  pages' route tables; EN and zh capability matrices carry the same marks.
 - No leftover TODO/FIXME/PLACEHOLDER markers (warning only).
 
 ## Commit message convention

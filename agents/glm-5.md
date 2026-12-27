@@ -17,7 +17,7 @@ One-line take: GLM-5.3 is the strongest open-weights coding model on Zhipu's own
 | Vendor | Zhipu / Z.ai |
 | Route | Open-weights agentic model |
 | Weights | On Hugging Face: [`GLM-5.3`](https://huggingface.co/zai-org/GLM-5.3), [`GLM-5.3-Flash`](https://huggingface.co/zai-org/GLM-5.3-Flash), [`GLM-5.2`](https://huggingface.co/zai-org/GLM-5.2) |
-| Licence | **GLM-5.3: [GLM-5.3 License](https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE)**, custom. It allows commercial use, but a Model-as-a-Service business must pass a Z.AI security review first if it and its affiliates take in more than US$10 billion over 12 months. **5, 5.1, 5.2 and 5.3-Flash: MIT.** The [GitHub repository](https://github.com/zai-org/GLM-5) is Apache-2.0. [GLM-5.4](https://huggingface.co/zai-org/GLM-5.4), not covered here, has the same kind of licence with a US$1 billion line |
+| Licence | **GLM-5.3: [GLM-5.3 License](https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE)**, custom. It allows commercial use. But if you or an affiliate run a Model-as-a-Service business, and your combined revenue exceeds US$10 billion in any 12 consecutive months, you must pass a Z.AI security review before any commercial use. **5, 5.1, 5.2 and 5.3-Flash: MIT.** The [GitHub repository](https://github.com/zai-org/GLM-5) is Apache-2.0. [GLM-5.4](https://huggingface.co/zai-org/GLM-5.4), not covered here, has the same kind of licence with a US$1 billion line |
 | Best for | Long-horizon coding agents on weights you control |
 | Main cost | Vendor-run benchmarks are the primary evidence; and see the cyber note below |
 | Context | Solid 1M tokens (from 5.2) |
@@ -31,7 +31,7 @@ First, GLM is the model under [ZCode](zcode.md), and this map profiles the produ
 
 ## When To Pick It
 
-- **The licence works for you.** GLM-5.3-Flash and GLM-5.2 are MIT. GLM-5.3 itself has a custom licence whose extra condition only reaches very large model-hosting businesses. If you need a standard licence on the largest model, look at [DeepSeek V4](deepseek-v4.md) (MIT).
+- **The licence works for you.** GLM-5.3-Flash and GLM-5.2 are MIT. GLM-5.3 itself has a custom licence whose extra condition only reaches very large groups that run a model-hosting business. If you need a standard licence on the largest model, look at [DeepSeek V4](deepseek-v4.md) (MIT).
 - **Coding is the whole job.** Zhipu positions 5.3 as the most capable open-weights model for coding, claiming a 50% improvement over 5.2 on their in-house Z.ai Code Bench and open-source state of the art on Terminal Bench 3.0 and Agents' Last Exam.
 - You need long context that holds up: 5.2 introduced what Zhipu calls a *solid* 1M-token context, with IndexShare reusing one indexer across every four sparse attention layers to cut per-token FLOPs 2.9x at 1M.
 - You want to tune spend per task — 5.2 added multiple thinking-effort levels.

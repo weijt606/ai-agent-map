@@ -6,7 +6,7 @@ Structural milestones of the map, newest first. The heat tables are refreshed ev
 
 ## 2026-12-27 — Licences checked against their sources
 
-Every profile marked open or partly open was compared with the licence file in its repository, or with the model card for open weights. Corrections: the **[GLM-5.3](agents/glm-5.md)** weights are under a custom GLM-5.3 License, not Apache-2.0, which covers only the GitHub code (5, 5.1, 5.2 and 5.3-Flash are MIT). [AutoGPT](agents/autogpt.md)'s current platform is Polyform Shield. [LiteLLM](agents/litellm.md) and [Flowise](agents/flowise.md) have commercially licensed enterprise code. [Qwen3-Coder](agents/qwen3-coder.md)'s main checkpoints are Apache-2.0. [ml-intern](agents/ml-intern.md) is archived and moved into HuggingChat.
+Every profile marked open or partly open was compared with the licence file in its repository, or with the model card for open weights. Corrections: the **[GLM-5.3](agents/glm-5.md)** weights are under a custom GLM-5.3 License, not Apache-2.0, which covers only the GitHub code (5, 5.1, 5.2 and 5.3-Flash are MIT). [AutoGPT](agents/autogpt.md)'s current platform is Polyform Shield. [LiteLLM](agents/litellm.md) and [Flowise](agents/flowise.md) have commercially licensed enterprise code. [Qwen3-Coder](agents/qwen3-coder.md)'s main checkpoints are Apache-2.0. [ml-intern](agents/ml-intern.md) is archived and moved into HuggingChat. [Flowise](agents/flowise.md)'s team announced in August 2026 that it is winding down; this map had missed the announcement.
 
 The [Open Interpreter](agents/open-interpreter.md) profile is rewritten: the repository now holds a Rust coding agent forked from Codex under Apache-2.0, not the earlier Python tool.
 

@@ -65,7 +65,7 @@ These models are self-hosted, so hardware and licence terms decide whether you c
 | Muse Spark Open (Meta) | **Muse Model License** (custom, "limited commercial terms") | 816B / 42B | 1M | Oct 15 2026. Meta calls it "the most capable US open-weight model to date"; optimized to run through MLX on Mac Studio M5 Ultra |
 | Qwen4-35B-A3B | **Apache-2.0** | 35B / 3B (plus a 20B n-gram embedding and a 2B MTP module) | 1M (native) | Dec 3 2026; its model card says the Qwen4 open model series "is now on its way". Its benchmark results are published only as an image, so this page records no score |
 | Mistral 5 Flash Preview | **Mistral 5 Ecosystem Open-Weight License** (custom) | 422.1B / 24.1B | 1M | Preview, repository created Dec 16 2026; pitched at agentic and coding work, pretrained jointly with NVIDIA. This page records no score for it. A smaller Nano preview (95B / 7B) sits beside it |
-| [Qwen3-Coder-Next](../agents/qwen3-coder.md) | Varies by checkpoint | 80B / ~3B | 256K → 1M (Yarn) | Comparable to Claude Sonnet among open models on agentic coding |
+| [Qwen3-Coder-Next](../agents/qwen3-coder.md) | **Apache-2.0** | 80B / ~3B | 256K → 1M (Yarn) | Comparable to Claude Sonnet among open models on agentic coding |
 
 Four things this tier changes:
 

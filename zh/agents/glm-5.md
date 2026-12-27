@@ -17,7 +17,7 @@
 | 厂商 | 智谱 / Z.ai |
 | 路线 | 开放权重 agentic 模型 |
 | 权重 | Hugging Face：[`GLM-5.3`](https://huggingface.co/zai-org/GLM-5.3)、[`GLM-5.3-Flash`](https://huggingface.co/zai-org/GLM-5.3-Flash)、[`GLM-5.2`](https://huggingface.co/zai-org/GLM-5.2) |
-| 许可 | **GLM-5.3：[GLM-5.3 License](https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE)**，自定义许可。允许商用，但经营“模型即服务”的企业，若连同关联方 12 个月总收入超过 100 亿美元，商用前须先通过 Z.AI 的安全审查。**5、5.1、5.2 和 5.3-Flash：MIT。** [GitHub 仓库](https://github.com/zai-org/GLM-5)是 Apache-2.0。本页未覆盖的 [GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) 用同类许可，门槛是 10 亿美元 |
+| 许可 | **GLM-5.3：[GLM-5.3 License](https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE)**，自定义许可。允许商用。但如果你或关联方经营“模型即服务”业务，且合计总收入在任意连续 12 个月内超过 100 亿美元，任何商业用途之前都须先通过 Z.AI 的安全审查。**5、5.1、5.2 和 5.3-Flash：MIT。** [GitHub 仓库](https://github.com/zai-org/GLM-5)是 Apache-2.0。本页未覆盖的 [GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) 用同类许可，门槛是 10 亿美元 |
 | 最适合 | 在自己掌控的权重上跑长周期编码 agent |
 | 主要代价 | 主要证据来自厂商自测 benchmark；另见下面的网安一节 |
 | 上下文 | 扎实的 100 万 token（自 5.2 起） |
@@ -31,7 +31,7 @@
 
 ## 什么时候选它
 
-- **许可条件你能接受。** GLM-5.3-Flash 和 GLM-5.2 是 MIT。GLM-5.3 本身是自定义许可，额外条件只涉及规模极大的模型托管企业。如果最大的那个模型也必须用标准许可，看 [DeepSeek V4](deepseek-v4.md)（MIT）。
+- **许可条件你能接受。** GLM-5.3-Flash 和 GLM-5.2 是 MIT。GLM-5.3 本身是自定义许可，额外条件只涉及旗下有模型托管业务的超大型集团。如果最大的那个模型也必须用标准许可，看 [DeepSeek V4](deepseek-v4.md)（MIT）。
 - **编码就是全部的活。** 智谱把 5.3 定位为最强的开放权重编码模型，称其在自家 Z.ai Code Bench 上比 5.2 提升 50%，并在 Terminal Bench 3.0 与 Agents' Last Exam 上达到开源 SOTA。
 - 你需要撑得住的长上下文：5.2 引入了智谱称之为*扎实*的 100 万 token 上下文，用 IndexShare 在每四层稀疏注意力间复用同一个 indexer，在 100 万上下文长度下把每 token FLOPs 降低 2.9 倍。
 - 你想按任务调开销——5.2 加了多档思考 effort。

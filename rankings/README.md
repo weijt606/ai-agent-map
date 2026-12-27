@@ -39,7 +39,7 @@ End-to-end agents — products you point at a task. Verticals are ranked separat
 | #12 | [OpenHands](https://github.com/openhands/openhands) | Coding | 96.2k | +500 | In scope · [profile](../agents/openhands.md) |
 | #13 | [DeerFlow](https://github.com/bytedance/deer-flow) | General assistant | 86.7k | +203 | In scope · [profile](../agents/deer-flow.md) |
 | #14 | [Cline](https://github.com/cline/cline) | Coding | 72.3k | +106 | In scope · [profile](../agents/cline.md) |
-| #15 | [Open Interpreter](https://github.com/openinterpreter/openinterpreter) | General assistant | 69.1k | +32 | In scope · [profile](../agents/open-interpreter.md) |
+| #15 | [Open Interpreter](https://github.com/openinterpreter/openinterpreter) | Coding | 69.1k | +32 | In scope · [profile](../agents/open-interpreter.md) |
 | #16 | [Open Code Review](https://github.com/alibaba/open-code-review) | Coding | 60.2k | +692 | In scope · [profile](../agents/open-code-review.md) |
 | #17 | [Goose](https://github.com/aaif-goose/goose) | General assistant | 58.1k | +355 | In scope · [profile](../agents/goose.md) |
 | #18 | [nanobot](https://github.com/hkuds/nanobot) | General assistant | 50.9k | +154 | In scope · [profile](../agents/nanobot.md) |

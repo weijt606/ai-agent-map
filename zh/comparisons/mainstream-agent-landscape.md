@@ -31,7 +31,7 @@
 | [Kimi K3](../agents/kimi-k3.md) | 开放权重 agentic 模型 | 自托管，或月之暗面自家入口 | 在自己手里的权重上拿到前沿能力 | 需要上限但不想路径上有闭源厂商的团队 | 2.8T 参数是集群；自定义许可 |
 | [GLM-5.3](../agents/glm-5.md) | 开放权重 agentic 模型 | 自托管、Z.ai API、ZCode | 在自己托管的权重上跑编码 agent | 做长周期编码，能接受自定义许可（或选 MIT 的 5.3-Flash） | 厂商自测 benchmark；不设闸的网安能力要你自己定政策 |
 | [DeepSeek V4](../agents/deepseek-v4.md) | 开放权重 agentic 模型 | 自托管、DeepSeek API | 前沿规模上的宽松许可 | 有 MIT 硬要求、需要可复现评测 | Pro 是 1.6T 参数；模型内无视觉 |
-| [Qwen3-Coder](../agents/qwen3-coder.md) | 开放权重 agentic 模型 | 自托管；Qwen Code、Cline、Claude Code | 塞进你已有的硬件 | 本地或隔离网部署 | 不是开放档的上限；许可按 checkpoint 而异 |
+| [Qwen3-Coder](../agents/qwen3-coder.md) | 开放权重 agentic 模型 | 自托管；Qwen Code、Cline、Claude Code | 塞进你已有的硬件 | 本地或隔离网部署 | 不是开放档的上限 |
 | [GPT-5.5](../agents/gpt-5.5.md) | 前沿 agentic 模型（参照） | API、用 API key 登录的 Codex、GitHub Copilot | 2026 春季参照点 | 想理清 OpenAI 模型血统的读者 | 2026-10-14 起从 Codex 与 ChatGPT 下线（限 ChatGPT 账号登录）；作血统参照保留，不建议用于新项目 |
 | [oh-my-claudecode](../agents/oh-my-claudecode.md) | 工作流 / orchestration layer | Claude Code 插件、终端、tmux | session 内驱动 + 编排侧流程 | 已经在用 Claude Code，想补上 skills、teams 和更强运行控制 | 前提是你本来就接受 Claude Code 这层基础表面 |
 | [oh-my-codex](../agents/oh-my-codex.md) | 工作流 / orchestration layer | Codex CLI、本地终端、tmux | 本地工作流标准化 | 已经在用 Codex，想补上 teams、hooks 和持久会话状态 | 流程会更厚，而且最好跑在 macOS / Linux + tmux |
@@ -67,7 +67,7 @@
 | [Claude Code Router](../agents/claude-code-router.md) | 面向编码 agent 的本地模型网关 | 桌面应用、npm CLI 或 Docker | 基础设施层 | 想让 Claude Code、Codex 等 agent 接自选服务商和模型、并要降级兜底的开发者 | 会改写请求；可选的 MITM 代理和 cookie 导入；主要靠一位维护者 |
 | [CC Switch](../agents/cc-switch.md) | 编码 CLI 的供应商切换器和本地路由 | 本地桌面应用（Tauri） | 配置管理，可选本地代理 | 同时把几个编码 CLI 接到多家供应商或中转的开发者 | 会改写各 agent 的配置文件；不是团队网关；供应商列表里赞助商很多 |
 | [Pydantic AI](../agents/pydantic-ai.md) | 类型安全 agent 框架 | 本地 Python | 类型驱动开发 | 想要类型安全和结构化输出的 Python 团队 | 生态比 LangChain 小 |
-| [Flowise](../agents/flowise.md) | 可视化 LLM 应用构建器 | 自托管或 Flowise Cloud | 拖拽可视化 | 想不写代码搭 RAG chatbot 和 agent 流程的团队 | 复杂流程在规模化时变脆弱 |
+| [Flowise](../agents/flowise.md) | 可视化 LLM 应用构建器 | 自托管 | 拖拽可视化 | 已有部署、愿意自己维护分支的团队 | 2026 年 8 月已停止维护；复杂流程在规模化时变脆弱 |
 | [Froge Code](../agents/froge-code.md) | review-first 自动化平台 | 自托管平台 | 多尝试 + 人工挑选 | 想把 coding automation 做成任务板流程 | 名称仍待进一步确认 |
 | [OpenHuman](../agents/openhuman.md) | 自托管桌面生活集成 agent | 本地桌面（Tauri） | 常驻 + 20 分钟自动拉取 | 想要一个已经认识你的 Gmail、Notion、GitHub、日历的个人 AI 助手 | GPL-3.0；价值随你接入的 118+ 连接器数量放大 |
 | [CodeGraph](../agents/codegraph.md) | Agent 上下文基础设施 | 本地 MCP server + SQLite | 一次索引 + 文件实时 watch | 给 Claude Code、Cursor、Codex CLI、opencode、Hermes Agent 做代码问答 | 多了一层索引；只在中到大仓库回本 |

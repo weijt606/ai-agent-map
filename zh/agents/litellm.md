@@ -12,7 +12,7 @@
 | --- | --- |
 | 厂商 | BerriAI, Inc. |
 | 路线 | LLM API 网关和代理 |
-| 是否开源 | 核心开源：MIT，`enterprise` 目录除外，那部分在生产环境使用需要 BerriAI 商业许可 |
+| 是否开源 | 核心开源：MIT，`litellm/enterprise` 目录除外，那部分在生产环境使用需要 BerriAI 商业许可 |
 | 最适合 | 同时用多家 LLM provider、想统一接口加路由、预算和可观测性的团队 |
 | 主要代价 | 自托管基础设施（Docker、Redis、PostgreSQL）；高并发下延迟受限 |
 | 官网 | https://www.litellm.ai |

@@ -12,7 +12,7 @@ One-line take: LiteLLM is an open-source AI gateway that lets you call 100+ LLM 
 | --- | --- |
 | Vendor | BerriAI, Inc. |
 | Route | LLM API gateway and proxy |
-| Open source | Open core: MIT, except the `enterprise` directory, which needs a commercial BerriAI licence for production use |
+| Open source | Open core: MIT, except the `litellm/enterprise` directory, which needs a commercial BerriAI licence for production use |
 | Best for | Teams running multiple LLM providers who want a single API interface with routing, budgets, and observability |
 | Main cost | Self-hosted infra (Docker, Redis, PostgreSQL); latency under heavy concurrency |
 | Official website | https://www.litellm.ai |

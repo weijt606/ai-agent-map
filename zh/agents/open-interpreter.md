@@ -41,6 +41,7 @@
 | harness 切换 | 强 | README 列出十种风格 |
 | 安全 / 沙盒 | 强 | macOS、Linux、Windows 上有只读、工作区可写、完全访问三种模式，审批策略单独设置 |
 | 可扩展性 | 强 | MCP、skills、hooks 和 `AGENTS.md`；共用 `.agents/skills` 目录 |
+| 多 agent | 中 | 默认开启 subagent，文档中的设置为最多 6 个线程并行 |
 | 界面测试 | 中 | 自带 QA skill，用 agent-browser 操作网页应用，用 Cua 操作原生应用 |
 | 成熟度 | 中 | 版本号仍是 0.0.x |
 
@@ -50,9 +51,9 @@
 
 ## 最后一句
 
-把它当成给非 OpenAI 模型用的 Codex 式 agent，和 [opencode](opencode.md)、[Kimi Code](kimi-code.md)、[Qwen Code](qwen-code.md) 放在一起比。2026 年以前写 Open Interpreter 的文章，讲的是另一个程序。
+把它当成给非 OpenAI 模型用的 Codex 式 agent，和 [opencode](opencode.md)、[Kimi Code](kimi-code.md)、[Qwen Code](qwen-code.md) 放在一起比。2026 年 6 月以前写 Open Interpreter 的文章，讲的多半是原来那个程序。
 
 ## 来源
 
 - [README](https://github.com/openinterpreter/openinterpreter/blob/main/README.md) · [LICENSE](https://github.com/openinterpreter/openinterpreter/blob/main/LICENSE) · [Releases](https://github.com/openinterpreter/openinterpreter/releases)
-- [沙盒与审批](https://www.openinterpreter.com/docs/terminal/sandbox) · [迁移](https://www.openinterpreter.com/docs/terminal/migrate)，2026-12-27 读取
+- [沙盒与审批](https://www.openinterpreter.com/docs/terminal/sandbox) · [Subagents](https://www.openinterpreter.com/docs/terminal/subagents) · [迁移](https://www.openinterpreter.com/docs/terminal/migrate)，2026-12-27 读取

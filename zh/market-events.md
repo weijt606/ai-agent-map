@@ -70,7 +70,7 @@
 
 **安全公告。** [Goose](agents/goose.md) 11 月 26 日发布三条 High 级公告，都在同日发布的 `1.61.1` 修复：GHSA-422j-768j-jmgx（ACP 会话加载时 recipe 参数模板注入会执行 shell 命令，`1.55.0`–`1.61.0`）、GHSA-5pvv-4hwj-j3mj（导入会话里伪造的工具审批会在打开时执行 shell 命令，`1.61.1` 之前）、GHSA-48cx-gcc2-3hmh（Goose Desktop 从当前工作目录加载 `.env`，克隆下来的仓库可以在启动时执行代码，`1.0.0`–`1.61.0`）。[Hermes Agent](agents/hermes-agent.md) 发布 GHSA-8hwc-9vw4-p6q9（High，12 月 2 日）：`0.20.1` 起、`0.21.1` 之前，消息网关上任何被允许的聊天用户都能通过 `/goal gate add` 在宿主机执行 shell 命令，`0.21.1` 已修复。
 
-**本窗口还有：** 11 月 18 日和 25 日两次抓取都返回 404 的 `microsoft/agent-framework` 重新能打开，创建日期不变，但只有 137 个 star（11 月 11 日抓取时是 14,627）；本图没找到公告，恢复跟踪。`FlowiseAI/Flowise` 已归档，最后一次推送在 8 月 13 日，GitHub 不显示归档日期。
+**本窗口还有：** 11 月 18 日和 25 日两次抓取都返回 404 的 `microsoft/agent-framework` 重新能打开，创建日期不变，但只有 137 个 star（11 月 11 日抓取时是 14,627）；本图没找到公告，恢复跟踪。`FlowiseAI/Flowise` 已归档，最后一次推送在 8 月 13 日，团队当天[公告](https://github.com/FlowiseAI/Flowise/discussions/6727)关停（2026-12-27 补记）。
 
 **对选型的影响：** 如果你还在直接调用 `gemini-4-argon`、`gemini-2.5-pro` 或 `gemini-2.5-flash`，或者用默认设置跑 Gemini CLI，先确认现在实际回答你的是哪个模型。Claude API 上调用 Claude Sonnet 4.5 现在会失败。用 Goose 的请升级到 `1.61.1`。
 

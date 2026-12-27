@@ -6,7 +6,7 @@
 
 ## 2026-12-27 — 许可证逐个对照来源核验
 
-凡标为开源或部分开源的档案，都对照了仓库里的许可证文件；开放权重的对照了模型卡。更正：**[GLM-5.3](agents/glm-5.md)** 的权重用的是自定义的 GLM-5.3 License，不是 Apache-2.0，后者只覆盖 GitHub 上的代码（5、5.1、5.2 和 5.3-Flash 是 MIT）。[AutoGPT](agents/autogpt.md) 当前的平台是 Polyform Shield。[LiteLLM](agents/litellm.md) 和 [Flowise](agents/flowise.md) 的企业版代码是商业许可。[Qwen3-Coder](agents/qwen3-coder.md) 的主要 checkpoint 是 Apache-2.0。[ml-intern](agents/ml-intern.md) 已归档，并入 HuggingChat。
+凡标为开源或部分开源的档案，都对照了仓库里的许可证文件；开放权重的对照了模型卡。更正：**[GLM-5.3](agents/glm-5.md)** 的权重用的是自定义的 GLM-5.3 License，不是 Apache-2.0，后者只覆盖 GitHub 上的代码（5、5.1、5.2 和 5.3-Flash 是 MIT）。[AutoGPT](agents/autogpt.md) 当前的平台是 Polyform Shield。[LiteLLM](agents/litellm.md) 和 [Flowise](agents/flowise.md) 的企业版代码是商业许可。[Qwen3-Coder](agents/qwen3-coder.md) 的主要 checkpoint 是 Apache-2.0。[ml-intern](agents/ml-intern.md) 已归档，并入 HuggingChat。[Flowise](agents/flowise.md) 的团队在 2026 年 8 月宣布关停，本图此前没有找到这份公告。
 
 重写了 [Open Interpreter 档案](agents/open-interpreter.md)：这个仓库现在是从 Codex 分出来的 Rust 编码 agent，用 Apache-2.0，不再是早先那个 Python 工具。
 

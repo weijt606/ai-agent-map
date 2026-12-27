@@ -4,7 +4,7 @@
 [![EN](https://img.shields.io/badge/EN-CURRENT-2563eb?style=for-the-badge&labelColor=1d4ed8)](flowise.md)
 [![Home](https://img.shields.io/badge/HOME-README-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-> *2026-12-03:* `FlowiseAI/Flowise` is archived (read-only) at this map's Dec 3 fetch. Its last push was 2026-08-13, and GitHub does not show when it was archived; this map found no announcement. Check the project's own channels before starting something new on it.
+> *Updated 2026-12-27:* Flowise is discontinued. The team [announced](https://github.com/FlowiseAI/Flowise/discussions/6727) that it is winding down: the repository was archived on 2026-08-13, end of life was 2026-08-31, and the npm packages and Docker images are marked deprecated. The Apache-2.0 code can still be forked. Do not start something new on it unless you will maintain your own fork. The rest of this page describes the product before that.
 
 One-line take: Flowise is an open-source drag-and-drop visual builder for LLM apps and AI agents — essentially a no-code UI on top of LangChain.
 
@@ -49,8 +49,8 @@ One-line take: Flowise is an open-source drag-and-drop visual builder for LLM ap
 
 ## Operating Cost
 
-Complexity is Low to Medium. Self-host with Docker or Node.js, or use Flowise Cloud. The visual builder is accessible to non-developers. The real limitation is at scale — as flows grow in complexity, debugging and reliability become harder than in code-first frameworks.
+Complexity is Low to Medium. Self-host with Docker or Node.js. The visual builder is accessible to non-developers. The real limitation is at scale — as flows grow in complexity, debugging and reliability become harder than in code-first frameworks.
 
 ## Bottom Line
 
-Flowise is the fastest path from zero to a working LLM app without writing code. It is LangChain made visual. The trade-off: you gain accessibility but lose the control that code-first teams need at scale.
+Flowise is discontinued, so pick a maintained tool such as [n8n](n8n.md) for new work. It was a quick path to a working LLM app without writing code. It is LangChain made visual. The trade-off: you gain accessibility but lose the control that code-first teams need at scale.

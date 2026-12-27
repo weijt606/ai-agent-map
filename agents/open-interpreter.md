@@ -41,6 +41,7 @@ One-line take: Open Interpreter is a terminal coding agent forked from Codex and
 | Harness switching | Strong | Ten styles listed in the README |
 | Safety / sandboxing | Strong | Read-only, workspace-write and full-access modes on macOS, Linux and Windows, with separate approval policies |
 | Extensibility | Strong | MCP, skills, hooks and `AGENTS.md`; shared `.agents/skills` directories |
+| Multi-agent | Medium | Subagents are on by default, up to 6 threads at once in the documented settings |
 | UI testing | Medium | A bundled QA skill drives web apps with agent-browser and native apps with Cua |
 | Maturity | Medium | Version numbers are still 0.0.x |
 
@@ -50,9 +51,9 @@ Complexity is Low to Medium. Installation is one command, and anyone who has use
 
 ## Bottom Line
 
-Judge it as a Codex-style agent for non-OpenAI models, next to [opencode](opencode.md), [Kimi Code](kimi-code.md) and [Qwen Code](qwen-code.md). What people wrote about Open Interpreter before 2026 is about a different program.
+Judge it as a Codex-style agent for non-OpenAI models, next to [opencode](opencode.md), [Kimi Code](kimi-code.md) and [Qwen Code](qwen-code.md). What people wrote about Open Interpreter before June 2026 is most likely about the earlier program.
 
 ## Sources
 
 - [README](https://github.com/openinterpreter/openinterpreter/blob/main/README.md) · [LICENSE](https://github.com/openinterpreter/openinterpreter/blob/main/LICENSE) · [Releases](https://github.com/openinterpreter/openinterpreter/releases)
-- [Sandbox and approvals](https://www.openinterpreter.com/docs/terminal/sandbox) · [Migrate](https://www.openinterpreter.com/docs/terminal/migrate), read 2026-12-27
+- [Sandbox and approvals](https://www.openinterpreter.com/docs/terminal/sandbox) · [Subagents](https://www.openinterpreter.com/docs/terminal/subagents) · [Migrate](https://www.openinterpreter.com/docs/terminal/migrate), read 2026-12-27

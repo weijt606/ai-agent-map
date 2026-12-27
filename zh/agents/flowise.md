@@ -4,7 +4,7 @@
 [![EN](https://img.shields.io/badge/EN-English-2563eb?style=for-the-badge&labelColor=1d4ed8)](../../agents/flowise.md)
 [![主页](https://img.shields.io/badge/%E8%BF%94%E5%9B%9E-%E4%B8%BB%E9%A1%B5-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-> *2026-12-03：* 本图 12 月 3 日抓取时，`FlowiseAI/Flowise` 已归档（只读）。它最后一次推送在 2026-08-13，GitHub 不显示归档日期；本图没找到公告。新项目要用它，先看项目自己的渠道。
+> *2026-12-27 更新：* Flowise 已停止维护。团队在[公告](https://github.com/FlowiseAI/Flowise/discussions/6727)里宣布关停：仓库于 2026-08-13 归档，2026-08-31 终止支持，npm 包和 Docker 镜像标记为弃用。Apache-2.0 部分的代码仍可 fork。除非你打算自己维护分支，新项目不要再用它。下文描述的是停止维护之前的产品。
 
 一句话：Flowise 是开源的拖拽式可视化构建器，用来搭 LLM 应用和 AI agent——本质上是 LangChain 的 no-code UI。
 
@@ -14,7 +14,7 @@
 | --- | --- |
 | 厂商 | FlowiseAI（Y Combinator S23） |
 | 路线 | 可视化 LLM 应用和 agent 构建器 |
-| 是否开源 | 核心开源：Apache-2.0，`packages/server/src/enterprise` 目录和标明版权声明的文件除外，它们是商业许可 |
+| 是否开源 | 核心开源：Apache-2.0；`packages/server/src/enterprise` 目录和单独带有版权声明的文件除外，它们是商业许可 |
 | 最适合 | 想不写代码就搭 RAG chatbot 和 agent 流程的团队 |
 | 主要代价 | 复杂流程变脆弱、难调试；控制力不如代码优先框架 |
 | 官网 | https://flowiseai.com |
@@ -49,8 +49,8 @@
 
 ## 使用代价
 
-复杂度 Low 到 Medium。用 Docker 或 Node.js 自托管，或用 Flowise Cloud。可视化构建器对非开发者友好。真正的限制在规模上——flow 复杂度增长时，调试和可靠性比代码优先框架更难。
+复杂度 Low 到 Medium。用 Docker 或 Node.js 自托管。可视化构建器对非开发者友好。真正的限制在规模上——flow 复杂度增长时，调试和可靠性比代码优先框架更难。
 
 ## 最后一句
 
-Flowise 是从零到可用 LLM 应用最快的路径，不用写代码。它是可视化版的 LangChain。代价是：你得到了可访问性，但失去了代码优先团队在规模化时需要的控制力。
+Flowise 已停止维护，新项目请选仍在维护的工具，例如 [n8n](n8n.md)。它曾是不写代码搭出可用 LLM 应用的一条快路。它是可视化版的 LangChain。代价是：你得到了可访问性，但失去了代码优先团队在规模化时需要的控制力。

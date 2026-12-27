@@ -14,7 +14,7 @@
 | 路线 | 多 agent 编排框架 |
 | 是否开源 | 是，MIT |
 | 最适合 | 想让多个 agent 按角色分工协作——研究员、写手、审稿人——快速搭原型 |
-| 主要代价 | agent 数量越多 token 花费越高；复杂条件逻辑需要转向 LangGraph |
+| 主要代价 | 每多一个 agent，token 花费就更高；有 Crews 和 Flows 两种组织方式，要学会什么时候用哪种 |
 | 官网 | https://crewai.com |
 | GitHub 仓库 | https://github.com/crewAIInc/crewAI |
 
@@ -23,13 +23,15 @@
 - 你想按角色、目标和背景定义 agent，然后让它们作为 crew 协作。
 - 你需要顺序、层级或并行的任务管线，agent 之间可以互相委派。
 - 你想快速搭多 agent 原型，不想一上来就面对陡峭学习曲线。
+- 你想把自由协作和固定步骤结合起来：[Flows](https://docs.crewai.com/en/concepts/flows) 能在 crew 外面加上状态、分支和路由。
+- 你需要任务能[从检查点恢复](https://docs.crewai.com/en/concepts/checkpointing)。
 - 你需要 MCP 和 A2A 协议支持。
 - 你想自由选模型——OpenAI、Anthropic、本地 LLM 都行。
 
 ## 什么时候别选
 
-- 你需要复杂分支、循环和条件状态机。LangGraph 在这方面更强。
-- 你需要对执行图和 human-in-the-loop 审批有精细控制。
+- 你想把每一步都画成明确的图，并能在任意位置暂停。[LangGraph](langgraph.md) 就是为此设计的。
+- 你想对单次工具调用做审批。CrewAI 的[人工反馈](https://docs.crewai.com/en/learn/human-feedback-in-flows)是在 flow 里审阅某一步的输出。
 - 你需要开箱即用的生产级可观测性（需要付费 Enterprise）。
 - 你要的是一个成品 agent 产品，不是搭建用的框架。
 
@@ -44,12 +46,14 @@
 | 工具调用 | 强 | Agent 可调用工具和 API |
 | MCP / A2A | 中 | 2026 年已支持 |
 | 可视化构建器 | 中 | 付费 Enterprise 平台提供 |
-| 状态机控制 | 弱 | 不是为图式条件逻辑设计的 |
+| 流程控制 | 强 | Flows：状态、分支、路由和事件触发 |
+| 保存与恢复 | 强 | crew、flow 和 agent 都有检查点；自动写入失败时只记日志，不会中断运行 |
+| 人工审阅 | 中 | flow 里的反馈步骤；付费平台上有基于 webhook 的审阅 |
 
 ## 使用代价
 
-复杂度 Medium。开源核心免费，上手快——定义角色、组建 crew、运行。真实成本在 LLM API token 上：每次 agent 调用就是一次模型调用，多 agent crew 的花费成倍增长。另有付费云计划，最高到 Enterprise。
+复杂度 Medium。开源核心免费，上手快——定义角色、组建 crew、运行。真实成本在 LLM API token 上：每次 agent 调用就是一次模型调用，多 agent crew 的花费成倍增长。商业平台 CrewAI AMP 另外提供托管和监控。这个库默认发送[匿名使用数据](https://docs.crewai.com/en/telemetry)，设置 `CREWAI_DISABLE_TELEMETRY=true` 可以关闭。
 
 ## 最后一句
 
-CrewAI 是角色协作型多 agent 原型的最快路径。常见模式：先在 CrewAI 里快速搭建，如果需要更深的状态控制再迁移到 LangGraph。
+CrewAI 是角色协作型多 agent 原型的最快路径。先用一个 crew 起步，等步骤顺序变得重要时，再用 Flow 把它包起来。和其他框架的比较，见 [AI Agent 框架对比](../comparisons/agent-frameworks.md)。

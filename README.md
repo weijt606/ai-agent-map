@@ -261,7 +261,7 @@ The three structural stories shaping selection right now — full records with d
 | [n8n](agents/n8n.md) | Workflow automation | Visual workflow platform with native AI agent nodes and 400+ integrations |
 | [MemGPT](agents/memgpt.md) | Stateful agent platform | Persistent memory agents that learn across sessions (now Letta) |
 | [Haystack](agents/haystack.md) | Framework | Production-oriented RAG and agent framework by deepset |
-| [Semantic Kernel](agents/semantic-kernel.md) | Framework | Microsoft's AI orchestration SDK for .NET, Python, and Java |
+| [Semantic Kernel](agents/semantic-kernel.md) | Framework | Microsoft's earlier AI SDK; succeeded by Microsoft Agent Framework, still the option for Java |
 | [DSPy](agents/dspy.md) | Framework | Programmatic prompt optimization — programming, not prompting, LMs |
 | [LiteLLM](agents/litellm.md) | Infrastructure | Unified API gateway for 100+ LLM providers |
 | [Claude Code Router](agents/claude-code-router.md) | Runtime and tools | Local model gateway with a desktop control panel: points Claude Code, Codex, OpenCode, Pi and other coding agents at one loopback endpoint and routes each request across your providers, keys and fallbacks |
@@ -277,7 +277,7 @@ The three structural stories shaping selection right now — full records with d
 | [Graphify](agents/graphify.md) | Runtime and tools | Turns a codebase plus its docs, PDFs and media into a provenance-tagged knowledge graph that agents query through a skill, CLI or local MCP server |
 | [Understand Anything](agents/understand-anything.md) | Runtime and tools | Has your coding agent build a knowledge graph of a codebase (summaries, architectural layers, guided tours) that people explore in a local dashboard and agents query through skills or an MCP server |
 | [Browser Use](agents/browser-use.md) | Browser agent | Gives an agent a real browser — opens pages, clicks, types, fills forms |
-| [Microsoft Agent Framework](agents/microsoft-agent-framework.md) | Build-your-own system | AutoGen's successor; production multi-agent workflows across Python, .NET, and Go |
+| [Microsoft Agent Framework](agents/microsoft-agent-framework.md) | Build-your-own system | Successor to AutoGen and Semantic Kernel; production multi-agent workflows across Python, .NET, and Go |
 | [CLI-Anything](agents/cli-anything.md) | Runtime and tools | Ready-made and generated command-line tools so agents can drive desktop software |
 
 </details>

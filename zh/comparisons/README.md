@@ -19,6 +19,7 @@
 
 - [主流 agent 选型矩阵](mainstream-agent-landscape.md)
 - [终端编码 CLI Agent](coding-cli-agents.md)
+- [AI Agent 框架对比](agent-frameworks.md)——LangChain、LangGraph、CrewAI、Pydantic AI 等，用来自己搭 agent
 - [Agent Harness 框架对比](agent-harness-frameworks.md)
 - [Agent 记忆方案对比](memory-approaches.md) —— 项目在*怎么*记这件事上的差异
 - [Agent 观测与评估](observability-and-evals.md) —— 上线之后你怎么知道 agent 还正常

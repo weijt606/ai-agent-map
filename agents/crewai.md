@@ -14,7 +14,7 @@ One-line take: CrewAI is a Python framework for orchestrating role-based AI agen
 | Route | Multi-agent orchestration framework |
 | Open source | Yes, MIT |
 | Best for | Teams that want role-based agent collaboration — researcher, writer, reviewer — with fast prototyping |
-| Main cost | Token spend multiplies with agent count; complex conditional logic pushes you toward LangGraph |
+| Main cost | Token spend grows with each agent; you have two ways to structure work (Crews and Flows) and need to learn when to use which |
 | Official website | https://crewai.com |
 | GitHub repo | https://github.com/crewAIInc/crewAI |
 
@@ -23,13 +23,15 @@ One-line take: CrewAI is a Python framework for orchestrating role-based AI agen
 - You want to define agents by role, goal, and backstory, then have them collaborate in a crew.
 - You need sequential, hierarchical, or parallel task pipelines with delegation between agents.
 - You want fast multi-agent prototyping without a steep learning curve.
+- You want to mix free collaboration with fixed steps: [Flows](https://docs.crewai.com/en/concepts/flows) add state, branches and routing around your crews.
+- You need runs that can [resume from a checkpoint](https://docs.crewai.com/en/concepts/checkpointing).
 - You need MCP and A2A protocol support for interoperability.
 - You are model-agnostic and want to wire in OpenAI, Anthropic, or local LLMs.
 
 ## When Not To Pick It
 
-- You need complex branching, looping, and conditional state machines. LangGraph is stronger there.
-- You need fine-grained control over execution graphs and human-in-the-loop approvals.
+- You want every step drawn as an explicit graph you can pause anywhere. [LangGraph](langgraph.md) is built around that.
+- You want approval on single tool calls. CrewAI's [human feedback](https://docs.crewai.com/en/learn/human-feedback-in-flows) reviews a step's output inside a flow.
 - You need production-grade observability out of the box without paying for the Enterprise tier.
 - You want a finished agent product, not a framework to build your own.
 
@@ -44,12 +46,14 @@ One-line take: CrewAI is a Python framework for orchestrating role-based AI agen
 | Tool use | Strong | Agents can use tools and call APIs |
 | MCP / A2A | Medium | Supported as of 2026 |
 | Visual builder | Medium | Available on paid Enterprise platform |
-| State machine control | Weak | Not designed for graph-based conditional logic |
+| Workflow control | Strong | Flows: state, branching, routing and event triggers |
+| Save and resume | Strong | Checkpoints for crews, flows and agents; automatic writes are best-effort |
+| Human review | Medium | Feedback steps in flows; webhook-based review on the paid platform |
 
 ## Operating Cost
 
-Complexity is Medium. The open-source core is free and quick to start with — define roles, wire up a crew, run it. The real cost is LLM API tokens: every agent call is a model call, and multi-agent crews multiply spend proportionally. Paid cloud plans are available, up to Enterprise.
+Complexity is Medium. The open-source core is free and quick to start with — define roles, wire up a crew, run it. The real cost is LLM API tokens: every agent call is a model call, and multi-agent crews multiply spend proportionally. A commercial platform, CrewAI AMP, adds hosting and monitoring. The library sends [anonymous usage data](https://docs.crewai.com/en/telemetry) by default; set `CREWAI_DISABLE_TELEMETRY=true` to turn it off.
 
 ## Bottom Line
 
-CrewAI is the fastest path to multi-agent prototyping with role-based collaboration. The common pattern is: prototype in CrewAI, then migrate critical workflows to LangGraph if you need deeper state control.
+CrewAI is the fastest path to multi-agent prototyping with role-based collaboration. Start with a crew, and put a Flow around it once the order of steps matters. For how it compares, see [AI agent frameworks compared](../comparisons/agent-frameworks.md).

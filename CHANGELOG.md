@@ -4,6 +4,15 @@
 
 Structural milestones of the map, newest first. The heat tables are refreshed every Wednesday; those routine updates are recorded in the git history and in the "Market events" timeline in [agents/README.md](agents/README.md), not here.
 
+## 2026-12-28 — AI agent frameworks compared
+
+A new guide, [AI agent frameworks compared](comparisons/agent-frameworks.md), covers LangChain, LangGraph, CrewAI, Pydantic AI, Microsoft Agent Framework, LlamaIndex, Haystack and eve: which to start with, how each saves progress and waits for a person, and what to check before committing.
+
+- **[Semantic Kernel](agents/semantic-kernel.md)** now names Microsoft Agent Framework as its successor. The planners the profile praised had been removed from the product.
+- **AutoGen** is archived, no longer in maintenance mode; [Microsoft Agent Framework](agents/microsoft-agent-framework.md) is updated.
+- **[CrewAI](agents/crewai.md)** now covers Flows, checkpoints and human feedback. The old page said it was not suited to stateful, branching work.
+- **[Capability matrix](capabilities/matrix.md):** human approval ○ → ◐ for LangChain, CrewAI, LlamaIndex, Haystack and Pydantic AI; Pydantic AI multi-agent ○ → ◐.
+
 ## 2026-12-27 — 30 older profiles checked against official sources
 
 Thirty profiles that had not been updated for more than two months were compared with their projects' own sources; one, LangGraph, needed no change.

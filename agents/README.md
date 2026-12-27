@@ -139,7 +139,7 @@ Rank history over time is charted in [rankings/](../rankings/README.md), alongsi
 | [Gemini CLI](gemini-cli.md) | execution | Yes | Google's open-source terminal agent with Search grounding; since 2026-06-18 for Code Assist Standard/Enterprise and paid API keys, consumers moved to Antigravity CLI | Verified against the repository README |
 | [Qwen Code](qwen-code.md) | execution | Yes | Open client plus open weights; multi-protocol with runtime switching | Verified against the repository README |
 | [Browser Use](browser-use.md) | browser | Yes | Gives an agent a real browser — the first entry on the browser-agent route | Verified against the repository README |
-| [Microsoft Agent Framework](microsoft-agent-framework.md) | platform | Yes | AutoGen's successor; production multi-agent workflows in Python, .NET, Go | Verified against the repository README and AutoGen's maintenance notice |
+| [Microsoft Agent Framework](microsoft-agent-framework.md) | platform | Yes | Successor to AutoGen and Semantic Kernel; production multi-agent workflows in Python, .NET, Go | Verified against the repository README and AutoGen's maintenance notice |
 | [DeepSeek Harness](deepseek-harness.md) | harness | Yes | Everything-is-a-plugin agent harness; the agent loop itself is swappable from config | Verified against the repository README and architecture docs |
 | [ZCode](zcode.md) | execution | Yes (Apache-2.0, since 2026-09-20) | Zhipu's desktop agentic development environment, GLM-first, with long-horizon "Goal" tasks | Verified against the official site; third-party-backend support marked as reported |
 | [CodeBuddy](codebuddy.md) | execution | No | Tencent Cloud's coding line (plugin, CodeBuddy IDE, CodeBuddy Code CLI), a Claude-Code-shaped loop with a multi-vendor model catalog and private-cloud editions | Verified 2026-10-30 against official docs, npm and pricing pages; WorkBuddy-engine link marked as inference |
@@ -155,7 +155,7 @@ Rank history over time is charted in [rankings/](../rankings/README.md), alongsi
 | [BabyAGI](babyagi.md) | experimental | Yes | Pioneering autonomous agent experiment — educational | Verified |
 | [Julep](julep.md) | durable framework | Yes | Python agent flows with enforced approval; release candidate | Verified |
 | [Haystack](haystack.md) | platform | Yes | Production-oriented RAG and agent framework by deepset | Verified |
-| [Semantic Kernel](semantic-kernel.md) | platform | Yes | Microsoft AI orchestration SDK for .NET, Python, Java | Verified |
+| [Semantic Kernel](semantic-kernel.md) | platform | Yes | Microsoft's earlier AI SDK; succeeded by Microsoft Agent Framework | Verified |
 | [DSPy](dspy.md) | platform | Yes | Programmatic prompt optimization framework | Verified |
 | [Open Interpreter](open-interpreter.md) | runtime / tools | Yes (Apache-2.0) | Coding agent forked from Codex, for low-cost and open models | Verified against the repository README, 2026-12-27 |
 | [LiteLLM](litellm.md) | infrastructure | MIT, except the enterprise directory | Unified API gateway for 100+ LLM providers | Verified |
@@ -230,6 +230,6 @@ See [evaluation framework](evaluation-framework.md).
 If a project name or public boundary is ambiguous, this directory keeps the ambiguity visible instead of pretending verification is complete.
 
 - **[OpenCode](opencode.md)** — the repository moved from `sst/opencode` to **`anomalyco/opencode`**. The old path still redirects and the star history is continuous; the Homebrew tap and Nix flake reference the new organization. Same project.
-- **[Microsoft Agent Framework](microsoft-agent-framework.md) vs AutoGen** — `microsoft/autogen` is in **maintenance mode** by Microsoft's own notice and directs new users to the Agent Framework. This directory profiles the successor and records AutoGen inside that page, rather than giving a maintenance-mode project an entry that would read as a current recommendation.
+- **[Microsoft Agent Framework](microsoft-agent-framework.md) vs AutoGen** — `microsoft/autogen` has been **archived** by Microsoft and directs new users to the Agent Framework. This directory profiles the successor and records AutoGen inside that page, rather than giving a maintenance-mode project an entry that would read as a current recommendation.
 - **[GLM-5.3](glm-5.md)** — one repository (`zai-org/GLM-5`) ships the whole GLM-5 line (5, 5.1, 5.2, 5.3, 5.3-Flash), so the profile covers the series and is titled for the current release.
 - **[Claude Fable 5.2](claude-fable-5.md)** — the file keeps its original `claude-fable-5.md` path from the June 2026 entry so existing links stay valid, while the page covers the current 5.2 release.

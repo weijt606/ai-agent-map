@@ -6,7 +6,7 @@
 
 > *2026-11-18：* 本图 11 月 18 日抓取时，`github.com/microsoft/agent-framework` 的 API 和网页都返回 404，不是重定向，本图也没找到任何公告。PyPI 上的 `agent-framework` 包（`1.26.0`，11 月 12 日）仍链接到它，[learn.microsoft.com/agent-framework](https://learn.microsoft.com/zh-cn/agent-framework/) 的文档仍能打开，[`agent-framework-go`](https://github.com/microsoft/agent-framework-go) 仍是公开的。下面的仓库链接保持原样；在仓库恢复或确认新地址之前，本图暂停跟踪它的 star。*2026-11-25：* 本图 11 月 25 日抓取时仍返回 404。*2026-12-03：* 本图 12 月 3 日抓取时仓库重新能打开，创建日期不变（2025-04-28），也有新的提交，但 star 从 137 重新算起（11 月 11 日抓取时是 14,627）；本图没找到公告。从本次抓取起恢复 star 跟踪。
 
-一句话：Microsoft Agent Framework 是 AutoGen 的继任者，也是本地图不收录 AutoGen 的原因——微软已把 AutoGen 置于**维护模式**，并把新用户指到这里。
+一句话：Microsoft Agent Framework 是 AutoGen 和 [Semantic Kernel](semantic-kernel.md) 的共同继任者。微软已把 **AutoGen 归档**，并把用户指到这里，所以本地图不单独收录它。
 
 ## 一眼判断
 
@@ -18,7 +18,7 @@
 | 是否开源 | 是（MIT） |
 | 最适合 | 要把多 agent 系统从原型带进生产的团队，尤其是 .NET 技术栈 |
 | 主要代价 | 企业形态的框架；比"一口气读完的循环"重得多 |
-| 前身 | **AutoGen**——6.08 万 star，现处维护模式，由社区管理 |
+| 前身 | **AutoGen**——[已归档](https://github.com/microsoft/autogen)，不再有安全修复；**[Semantic Kernel](semantic-kernel.md)**——仍在发版 |
 | 博客 | https://devblogs.microsoft.com/agent-framework/ |
 
 ## 为什么要收录
@@ -27,7 +27,7 @@
 
 第一，本地图的[自建路线](../comparisons/agent-harness-frameworks.md)收了 LangChain、LangGraph、CrewAI、Semantic Kernel、DSPy、Pydantic AI 和 eve，却没有一条来自"上一代框架（AutoGen）在这个品类里被引用最多之一"的那家厂商。
 
-第二，也更有用：**AutoGen 恰恰是读者会去找的那个条目，而今天推荐它是错的。** 它的 README 挂着维护模式声明——不再有新功能或增强，后续由社区管理——并把新用户指到这里，还给了迁移指南。本地图的贡献规则要求把"当前产品"与"已被取代的产品"分开写而不是混为一谈，所以 profile 给继任者，血统记在里面。
+第二，也更有用：**AutoGen 恰恰是读者会去找的那个条目，而今天推荐它是错的。** 它的 README 写明项目已归档、微软不再积极维护，并链接到这里。本地图的贡献规则要求把"当前产品"与"已被取代的产品"分开写而不是混为一谈，所以 profile 给继任者，血统记在里面。
 
 ## 什么时候选它
 
@@ -57,7 +57,7 @@
 
 ## 关于 AutoGen 的说明
 
-AutoGen（`microsoft/autogen`，6.08 万 star，CC-BY-4.0）仍然是被广泛引用的多 agent 框架，也是一大批既有代码的所在。按它自己的说法，当前状态是维护模式：不再有新功能，由社区管理，新用户被指向本框架，既有用户被指向迁移指南。本地图把它记在这里而不是单开一条，因为一个 profile 意味着一次当前推荐，而这个推荐并不成立。如果你在评估 agent 框架、而调研里冒出了 AutoGen，那份调研已经过期了——从这里开始。
+AutoGen（`microsoft/autogen`）仍被广泛引用，也有大量既有代码在用。微软后来把仓库归档了：README 写明不再有错误修复、安全修复、新功能和支持*（2026-12-28 核实；此前是维护模式）*。如果你还在用 AutoGen，请规划迁移。本地图把它记在这里而不是单开一条，因为一个 profile 意味着一次当前推荐，而这个推荐并不成立。如果你在评估 agent 框架、而调研里冒出了 AutoGen，那份调研已经过期了——从这里开始。
 
 ## 结论
 

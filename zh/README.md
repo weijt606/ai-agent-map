@@ -261,7 +261,7 @@ AI Agent Map 是一个更偏实用、偏可视化的仓库，用来横向比较�
 | [n8n](agents/n8n.md) | 工作流自动化 | 带原生 AI agent 节点和 400+ 集成的可视化工作流平台 |
 | [MemGPT](agents/memgpt.md) | 有状态 agent 平台 | 跨会话学习的持久记忆 agent（现名 Letta） |
 | [Haystack](agents/haystack.md) | 框架 | deepset 的生产导向 RAG 和 agent 框架 |
-| [Semantic Kernel](agents/semantic-kernel.md) | 框架 | 微软的 AI 编排 SDK，支持 .NET、Python、Java |
+| [Semantic Kernel](agents/semantic-kernel.md) | 框架 | 微软上一代 AI SDK，已由 Microsoft Agent Framework 接替；Java 团队仍可选 |
 | [DSPy](agents/dspy.md) | 框架 | 程序化 prompt 优化——编程而非手调 LM |
 | [LiteLLM](agents/litellm.md) | 基础设施 | 100+ LLM provider 的统一 API 网关 |
 | [Claude Code Router](agents/claude-code-router.md) | 运行时 & 工具 | 带桌面控制面板的本地模型网关：让 Claude Code、Codex、OpenCode、Pi 等编码 agent 都指向一个本机端点，再把每个请求在你的服务商、key 和降级模型之间路由 |
@@ -277,7 +277,7 @@ AI Agent Map 是一个更偏实用、偏可视化的仓库，用来横向比较�
 | [Graphify](agents/graphify.md) | 运行时 & 工具 | 把代码库连同文档、PDF 和媒体变成带来源标签的知识图谱，agent 通过 skill、CLI 或本地 MCP server 查询 |
 | [Understand Anything](agents/understand-anything.md) | 运行时 & 工具 | 让你的编码 agent 给代码库建一张知识图谱（摘要、架构分层、导览），人在本地 dashboard 里浏览，agent 通过 skill 或 MCP server 查询 |
 | [Browser Use](agents/browser-use.md) | 浏览器 agent | 把一个真浏览器交给 agent——打开页面、点击、输入、填表单 |
-| [Microsoft Agent Framework](agents/microsoft-agent-framework.md) | 自建系统 | AutoGen 的继任者；跨 Python、.NET、Go 的生产级多 agent 工作流 |
+| [Microsoft Agent Framework](agents/microsoft-agent-framework.md) | 自建系统 | AutoGen 和 Semantic Kernel 的继任者；跨 Python、.NET、Go 的生产级多 agent 工作流 |
 | [CLI-Anything](agents/cli-anything.md) | 运行时 & 工具 | 现成的和自动生成的命令行工具，让 agent 能驱动桌面软件 |
 
 </details>

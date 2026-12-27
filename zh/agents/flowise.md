@@ -14,7 +14,7 @@
 | --- | --- |
 | 厂商 | FlowiseAI（Y Combinator S23） |
 | 路线 | 可视化 LLM 应用和 agent 构建器 |
-| 是否开源 | 是，Apache 2.0 |
+| 是否开源 | 核心开源：Apache-2.0，`packages/server/src/enterprise` 目录和标明版权声明的文件除外，它们是商业许可 |
 | 最适合 | 想不写代码就搭 RAG chatbot 和 agent 流程的团队 |
 | 主要代价 | 复杂流程变脆弱、难调试；控制力不如代码优先框架 |
 | 官网 | https://flowiseai.com |

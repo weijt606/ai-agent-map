@@ -4,9 +4,11 @@
 [![EN](https://img.shields.io/badge/EN-English-2563eb?style=for-the-badge&labelColor=1d4ed8)](../../agents/glm-5.md)
 [![主页](https://img.shields.io/badge/%E8%BF%94%E5%9B%9E-%E4%B8%BB%E9%A1%B5-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-一句话：按智谱自己的数字，GLM-5.3 是最强的开放权重编码模型，许可是 Apache-2.0——它同时也是本地图上第一个"漏洞发现能力做到 SOTA、权重可直接下载、前面没有任何闸门"的模型。
+一句话：按智谱自己的数字，GLM-5.3 是最强的开放权重编码模型，许可是智谱自定义的 GLM-5.3 License——它同时也是本地图上第一个"漏洞发现能力做到 SOTA、权重可直接下载、前面没有任何闸门"的模型。
 
 > 本页覆盖 GLM-5 系列（5、5.1、5.2、5.3 与 5.3-Flash），它们从同一个仓库发布。
+
+> *更正，2026-12-27：* 本页此前把许可写成 Apache-2.0。那是 GitHub 仓库里代码的许可，不是 GLM-5.3 权重的。各版本许可不同，见下表。
 
 ## 一眼判断
 
@@ -14,8 +16,9 @@
 | --- | --- |
 | 厂商 | 智谱 / Z.ai |
 | 路线 | 开放权重 agentic 模型 |
-| 权重 | [`zai-org/GLM-5`](https://github.com/zai-org/GLM-5)——**Apache-2.0** |
-| 最适合 | 在自己掌控的权重上跑长周期编码 agent，且要标准宽松许可 |
+| 权重 | Hugging Face：[`GLM-5.3`](https://huggingface.co/zai-org/GLM-5.3)、[`GLM-5.3-Flash`](https://huggingface.co/zai-org/GLM-5.3-Flash)、[`GLM-5.2`](https://huggingface.co/zai-org/GLM-5.2) |
+| 许可 | **GLM-5.3：[GLM-5.3 License](https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE)**，自定义许可。允许商用，但经营“模型即服务”的企业，若连同关联方 12 个月总收入超过 100 亿美元，商用前须先通过 Z.AI 的安全审查。**5、5.1、5.2 和 5.3-Flash：MIT。** [GitHub 仓库](https://github.com/zai-org/GLM-5)是 Apache-2.0。本页未覆盖的 [GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) 用同类许可，门槛是 10 亿美元 |
+| 最适合 | 在自己掌控的权重上跑长周期编码 agent |
 | 主要代价 | 主要证据来自厂商自测 benchmark；另见下面的网安一节 |
 | 上下文 | 扎实的 100 万 token（自 5.2 起） |
 | 博客 | https://z.ai/blog/glm-5.3 |
@@ -28,7 +31,7 @@
 
 ## 什么时候选它
 
-- 你要 **Apache-2.0**。在这里的开放前沿模型里，它和 [DeepSeek V4](deepseek-v4.md) 的 MIT 一样，属于标准的宽松许可；[Kimi K3](kimi-k3.md) 则是自定义许可。
+- **许可条件你能接受。** GLM-5.3-Flash 和 GLM-5.2 是 MIT。GLM-5.3 本身是自定义许可，额外条件只涉及规模极大的模型托管企业。如果最大的那个模型也必须用标准许可，看 [DeepSeek V4](deepseek-v4.md)（MIT）。
 - **编码就是全部的活。** 智谱把 5.3 定位为最强的开放权重编码模型，称其在自家 Z.ai Code Bench 上比 5.2 提升 50%，并在 Terminal Bench 3.0 与 Agents' Last Exam 上达到开源 SOTA。
 - 你需要撑得住的长上下文：5.2 引入了智谱称之为*扎实*的 100 万 token 上下文，用 IndexShare 在每四层稀疏注意力间复用同一个 indexer，在 100 万上下文长度下把每 token FLOPs 降低 2.9 倍。
 - 你想按任务调开销——5.2 加了多档思考 effort。
@@ -54,10 +57,10 @@
 
 智谱把话说得很直白：随着后训练规模扩大，**网安能力的成长快于他们的预期**——GLM-5.3 在 CyberGym 的漏洞发现上是 SOTA，而且它增益最大的地方在利用链更上游处，在利用类 benchmark 上**比 GLM-5.2 翻倍还多**。
 
-把这个放在本地图同一时间窗里记录的闭源那侧旁边看。[GPT-6 Astra](gpt-6-astra.md) 正式开放的版本**拒绝自己一部分网安能力**，更多能力在 Daybreak Blue 审批之后。Anthropic 的 Mythos 档——与 [Fable 5.1](claude-fable-5.md) 同一底层模型、保护措施更轻——通过 Project Glasswing 只对经审核的机构开放。GLM-5.3 则是：能力在、Apache-2.0 许可、外加一个下载链接。
+把这个放在本地图同一时间窗里记录的闭源那侧旁边看。[GPT-6 Astra](gpt-6-astra.md) 正式开放的版本**拒绝自己一部分网安能力**，更多能力在 Daybreak Blue 审批之后。Anthropic 的 Mythos 档——与 [Fable 5.1](claude-fable-5.md) 同一底层模型、保护措施更轻——通过 Project Glasswing 只对经审核的机构开放。GLM-5.3 则是：能力在，权重公开可下载，许可只要求规模极大的模型托管企业先过安全审查。
 
 本地图不对这件事的好坏发表评论，只记录它在选型上的具体后果：**在开放权重这一档，闸门是你的政策，不是厂商的。** 你要是在这里部署，harness 里的审批设计正在替你做闭源厂商本来会替你做的那部分工作——见[观测与评估](../comparisons/observability-and-evals.md)与[能力矩阵](../capabilities/matrix.md)里的审批列。这同时也意味着评估这个模型的防守方，拥有和攻击方一样的访问权限——这正是开放权重那一侧为自己辩护的论点。
 
 ## 结论
 
-要在自托管权重上、用标准许可跑一个编码 agent，按智谱自己的数字，GLM-5.3 是本地图上一个很强的选项。把自家 benchmark 的说法当作说法看待；把网安能力当作一个活的治理决策而不是脚注——这是本地图第一次不得不为一个可公开下载的模型写下这句话。
+要在自托管权重上跑一个编码 agent，按智谱自己的数字，GLM-5.3 是本地图上一个很强的选项。把自家 benchmark 的说法当作说法看待；把网安能力当作一个活的治理决策而不是脚注——这是本地图第一次不得不为一个可公开下载的模型写下这句话。

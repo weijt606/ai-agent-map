@@ -14,7 +14,7 @@ One-line take: Flowise is an open-source drag-and-drop visual builder for LLM ap
 | --- | --- |
 | Vendor | FlowiseAI (Y Combinator S23) |
 | Route | Visual LLM app and agent builder |
-| Open source | Yes, Apache 2.0 |
+| Open source | Open core: Apache-2.0, except the `packages/server/src/enterprise` directory and files with their own copyright notice, which are under a commercial licence |
 | Best for | Teams that want to build RAG chatbots and agent flows visually without writing code |
 | Main cost | Complex flows become fragile and hard to debug; less control than code-first frameworks |
 | Official website | https://flowiseai.com |

@@ -37,7 +37,7 @@ Every other model on this route answers "how close can open weights get to the f
 
 - You want the open tier's capability ceiling — that is [Kimi K3](kimi-k3.md) or [GLM-5.3](glm-5.md) depending on the benchmark.
 - You need native vision in-model.
-- You need a licence guarantee from this page: the GitHub repository does not expose a standard licence field, so **verify the licence on the specific Hugging Face checkpoint you intend to use** — the Qwen line has historically shipped different terms for different sizes, and this map does not assert one.
+- You plan to use a checkpoint not named here. The Hugging Face cards for [Next](https://huggingface.co/Qwen/Qwen3-Coder-Next), [480B-A35B](https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct) and [30B-A3B](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) all say **Apache-2.0** (read 2026-12-27). The GitHub repository carries no licence file, so check the card of any other checkpoint.
 - You want a finished agent — that is [Qwen Code](qwen-code.md), a separate project.
 
 ## Capability Shape
@@ -50,7 +50,7 @@ Every other model on this route answers "how close can open weights get to the f
 | Harness compatibility | Very strong | Qwen Code, Cline, Claude Code; dedicated tool parser in SGLang and vLLM |
 | Language breadth | Very strong | 358 coding languages |
 | Ceiling | Medium | Deliberately not competing for the top of the open tier |
-| Licence clarity | **Check per checkpoint** | Not asserted here; confirm on the checkpoint you deploy |
+| Licence clarity | Strong | Apache-2.0 on the Next, 480B and 30B cards; confirm any other checkpoint |
 
 ## Deployment Note
 

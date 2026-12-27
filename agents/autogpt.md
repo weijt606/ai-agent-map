@@ -12,7 +12,7 @@ One-line take: AutoGPT evolved from the viral autonomous GPT-4 experiment into a
 | --- | --- |
 | Vendor | Significant Gravitas Ltd. |
 | Route | Autonomous agent platform with visual workflow builder |
-| Open source | Yes, custom license (source-available) |
+| Open source | Partly. The `autogpt_platform` folder, which is the current platform, is under Polyform Shield: the source is public, but you may not use it to offer a competing product. Everything outside it (classic AutoGPT, Forge, the benchmark) is MIT |
 | Best for | Building and sharing autonomous agents through a visual interface with multi-model support |
 | Main cost | Token spend accumulates fast on autonomous loops; self-hosting requires Docker and infra management |
 | Official website | https://agpt.co |

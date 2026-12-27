@@ -12,7 +12,7 @@
 | --- | --- |
 | 厂商 | Significant Gravitas Ltd. |
 | 路线 | 自主 agent 平台，带可视化工作流构建器 |
-| 是否开源 | 是，自定义 license（source-available） |
+| 是否开源 | 部分开源。`autogpt_platform` 目录（当前的平台）是 Polyform Shield：源码可见，但不能拿来做与它竞争的产品。目录之外（经典版 AutoGPT、Forge、基准测试）是 MIT |
 | 最适合 | 想通过可视化界面搭建和分享自主 agent，同时支持多种模型 |
 | 主要代价 | 自主循环很烧 token；自托管需要 Docker 和基础设施管理 |
 | 官网 | https://agpt.co |

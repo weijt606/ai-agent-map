@@ -130,9 +130,9 @@ Rank history over time is charted in [rankings/](../rankings/README.md), alongsi
 | [GPT-6 Astra](gpt-6-astra.md) | model / agentic | No | OpenAI's current frontier model; the public version is restricted on cybersecurity | Verified against first-party pricing and Codex release notes; launch page not directly reachable |
 | [GPT-5.5](gpt-5.5.md) | model / agentic | No | OpenAI's spring 2026 frontier agentic model; retired from Codex and ChatGPT for ChatGPT sign-in on Oct 14 2026, still on the API | Verified against launch materials |
 | [Kimi K3](kimi-k3.md) | model / open weights | Weights open, custom licence | First open 3T-class model; native multimodal, 1M context | Verified against the repository README and model card |
-| [GLM-5.3](glm-5.md) | model / open weights | Yes (Apache-2.0) | Strongest open-weights coding model on vendor numbers; ungated cyber capability | Verified against the repository README and Z.ai blog |
+| [GLM-5.3](glm-5.md) | model / open weights | Weights open, custom licence (5.3-Flash is MIT) | Strongest open-weights coding model on vendor numbers; ungated cyber capability | Verified against the repository README and Z.ai blog |
 | [DeepSeek V4](deepseek-v4.md) | model / open weights | Yes (MIT) | 1.6T / 49B active, 1M context, SWE-bench Verified 80.6 | Verified against the Hugging Face model card and DeepSeek API news |
-| [Qwen3-Coder](qwen3-coder.md) | model / open weights | Weights open, licence varies by checkpoint | The efficiency pick — ~3B activated of 80B on Next | Verified against the repository README; licence not asserted |
+| [Qwen3-Coder](qwen3-coder.md) | model / open weights | Yes (Apache-2.0) | The efficiency pick — ~3B activated of 80B on Next | Verified against the repository README; licence read on the Hugging Face cards |
 | [OpenCode](opencode.md) | execution | Yes | Vendor-neutral open-source coding agent, 222k stars (2026-10-28) | Verified against the repository; note the sst → anomalyco move |
 | [oh-my-pi](oh-my-pi.md) | execution | Yes | Stencil Labs' fork of [Pi](pi.md): a terminal coding agent with LSP, debugger, subagents, 60+ providers and ACP built in; approvals default to `yolo` | Verified against the repository README, docs, source defaults and latest release |
 | [cc-haha](cc-haha.md) | execution (desktop) | No (custom noncommercial source-available license) | Desktop and mobile coding agent whose engine is built from Claude Code's leaked source, per the repo's own first README and LICENSE | Verified against the README, LICENSE, LICENSING.md, NOTICE, repo history, in-repo docs, source defaults and v0.9.3 |
@@ -146,7 +146,7 @@ Rank history over time is charted in [rankings/](../rankings/README.md), alongsi
 | [WorkBuddy](workbuddy.md) | autonomous | No | Tencent's desktop office agent for documents, decks, and spreadsheets | Verified against the official product pages; market figures are secondary |
 | [Kimi Work](kimi-work.md) | autonomous | No | Moonshot's desktop knowledge-work agent, running the Kimi Code loop on your files and browser | Verified against the official product page |
 | [DeerFlow](deer-flow.md) | autonomous | Yes | ByteDance's self-hosted "super agent harness": a lead agent with sub-agents, long-term memory, sandboxed execution, chat-app channels and schedules | Verified against the repository README, guides, configuration code and v2.2.0 release notes |
-| [AutoGPT](autogpt.md) | autonomous | Yes | Visual agent-builder platform with workflows and marketplace | Verified |
+| [AutoGPT](autogpt.md) | autonomous | Partly (platform Polyform Shield, rest MIT) | Visual agent-builder platform with workflows and marketplace | Verified |
 | [CrewAI](crewai.md) | multi-agent | Yes | Role-based multi-agent orchestration framework | Verified |
 | [LlamaIndex](llamaindex.md) | platform | Yes | Data-first RAG and agent framework | Verified |
 | [n8n](n8n.md) | runtime / tools | Fair-code | Visual workflow automation with native AI agent nodes | Verified |
@@ -157,12 +157,12 @@ Rank history over time is charted in [rankings/](../rankings/README.md), alongsi
 | [Haystack](haystack.md) | platform | Yes | Production-oriented RAG and agent framework by deepset | Verified |
 | [Semantic Kernel](semantic-kernel.md) | platform | Yes | Microsoft AI orchestration SDK for .NET, Python, Java | Verified |
 | [DSPy](dspy.md) | platform | Yes | Programmatic prompt optimization framework | Verified |
-| [Open Interpreter](open-interpreter.md) | runtime / tools | Yes | Natural language to local code execution | Verified |
-| [LiteLLM](litellm.md) | infrastructure | Yes | Unified API gateway for 100+ LLM providers | Verified |
+| [Open Interpreter](open-interpreter.md) | runtime / tools | Yes (Apache-2.0) | Coding agent forked from Codex, for low-cost and open models | Verified against the repository README, 2026-12-27 |
+| [LiteLLM](litellm.md) | infrastructure | MIT, except the enterprise directory | Unified API gateway for 100+ LLM providers | Verified |
 | [Claude Code Router](claude-code-router.md) | infrastructure / gateway | Yes | Local model gateway with a desktop control panel that routes Claude Code, Codex and other agents across your providers; independent project, not Anthropic's | Verified against the README, in-repo docs, default config source and v3.1.6 |
 | [CC Switch](cc-switch.md) | infrastructure / config switcher | Yes | Desktop app that switches the provider behind coding CLIs, with an optional local proxy and shared MCP, skills and prompts | Verified against the README, SECURITY.md, CHANGELOG, source and v4.0.47 |
 | [Pydantic AI](pydantic-ai.md) | platform | Yes | Type-safe Python agent framework with structured outputs | Verified |
-| [Flowise](flowise.md) | runtime / tools | Yes | Visual drag-and-drop LLM app and agent builder | Verified |
+| [Flowise](flowise.md) | runtime / tools | Apache-2.0, except enterprise code; repository archived | Visual drag-and-drop LLM app and agent builder | Verified |
 | [Froge Code](froge-code.md) | automation | Yes | Currently mapped to Automagik Genie | Public naming is still evolving |
 | [Mercury Agent](mercury-agent.md) | multi-channel runtime | Yes | Permission-hardened self-hosted agent for CLI and Telegram with token budgets | Verified against current repo |
 | [nanobot](nanobot.md) | multi-channel runtime | Yes | Small-core self-hosted personal agent: one gateway behind a WebUI, TUI and 18 chat channels, with Dream memory and cron automations | Verified against the repository README, docs and config schema |
@@ -173,7 +173,7 @@ Rank history over time is charted in [rankings/](../rankings/README.md), alongsi
 | [Rakazo](rakazo.md) | multi-channel runtime | Yes | Self-hosted team of bots, each with its own Linux computer, memory and routines; an open-source Grok Bot alternative on your own model | Verified against the README, in-repo docs, approval-default source and v0.19.0 |
 | [Nod](nod.md) | personal runtime | Yes (research preview) | The n8n team's single-owner personal agent with its own sandboxed computer and browser and a server-side trust check | Verified against the README, nod.n8n.io docs, the `delegate` tool source and nod-v0.10.8 |
 | [Pi](pi.md) | execution / toolkit | Yes | Minimal terminal coding-agent harness with multi-provider LLM support | Verified after April 2026 acquisition by Earendil |
-| [ml-intern](ml-intern.md) | autonomous (domain-specific) | Yes | Autonomous ML engineering agent built on the Hugging Face ecosystem | Verified |
+| [ml-intern](ml-intern.md) | autonomous (domain-specific) | Yes (Apache-2.0); repository archived | Autonomous ML engineering agent built on the Hugging Face ecosystem | Verified |
 | [GenericAgent](generic-agent.md) | autonomous (self-evolving) | Yes | Small-seed agent that grows a personal skill tree on every task | Verified after week-2 of watchlist tracking |
 | [Superpowers](superpowers.md) | skills framework / methodology | Yes | Composable agentic skills framework with Claude Code, Codex, Cursor, Copilot, Gemini plugins | Verified at v5.1 (May 2026) |
 | [ECC](ecc.md) | skills framework / plugin | Yes | Cross-harness plugin bundling 327 skills, 72 subagents, enforcement hooks, a memory vault and the AgentShield config scanner; Claude Code first | Verified against repo README, docs and GitHub metadata, 2026-10-28; counts rechecked 2026-11-19 |

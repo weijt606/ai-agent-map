@@ -4,6 +4,12 @@
 
 记录本仓库的结构性里程碑，新的在前。热度表每周三例行刷新，例行更新见 git 历史和 [agents/README.md](agents/README.md) 的"市场事件"时间线，不在此处逐条记录。
 
+## 2026-12-27 — 许可证逐个对照来源核验
+
+凡标为开源或部分开源的档案，都对照了仓库里的许可证文件；开放权重的对照了模型卡。更正：**[GLM-5.3](agents/glm-5.md)** 的权重用的是自定义的 GLM-5.3 License，不是 Apache-2.0，后者只覆盖 GitHub 上的代码（5、5.1、5.2 和 5.3-Flash 是 MIT）。[AutoGPT](agents/autogpt.md) 当前的平台是 Polyform Shield。[LiteLLM](agents/litellm.md) 和 [Flowise](agents/flowise.md) 的企业版代码是商业许可。[Qwen3-Coder](agents/qwen3-coder.md) 的主要 checkpoint 是 Apache-2.0。[ml-intern](agents/ml-intern.md) 已归档，并入 HuggingChat。
+
+重写了 [Open Interpreter 档案](agents/open-interpreter.md)：这个仓库现在是从 Codex 分出来的 Rust 编码 agent，用 Apache-2.0，不再是早先那个 Python 工具。
+
 ## 2026-12-27：Windsurf 已改名 Devin Desktop
 
 重写了 [Windsurf 档案](agents/windsurf.md)：Cognition 在 2026 年 6 月 2 日把它改名为 Devin Desktop，9 月 8 日移除了 Cascade agent，本地图此前都没有记录。页面地址不变，内容改为说明变了什么、新的本地 agent、通过 ACP 接入第三方 agent、用量额度，以及它和 [Devin](agents/devin.md) 的区别。[能力矩阵](capabilities/matrix.md)里它的**多 agent** 从 ○ 改为 ◐，依据是并行会话、worktree 和预览中的 subagent。

@@ -4,6 +4,8 @@
 [![EN](https://img.shields.io/badge/EN-English-2563eb?style=for-the-badge&labelColor=1d4ed8)](../../agents/ml-intern.md)
 [![主页](https://img.shields.io/badge/%E8%BF%94%E5%9B%9E-%E4%B8%BB%E9%A1%B5-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
+> *2026-12-27：* `huggingface/ml-intern` 已归档（只读），最后一次推送在 2026-10-22。README 写明 ML Intern 已迁入 [HuggingChat](https://github.com/huggingface/chat-ui)，可在 https://hf.co/chat/?mode=ml-intern 使用。下文描述的是归档前的独立版本。
+
 一句话：ml-intern 是一个"ML 工程师"自主 agent——丢任务给它，它会读论文、写代码、并把 ML 成果走完整流程发布到 Hugging Face。
 
 ## 速读

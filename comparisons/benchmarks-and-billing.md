@@ -59,7 +59,7 @@ These models are self-hosted, so hardware and licence terms decide whether you c
 | --- | --- | --- | --- | --- |
 | Kimi K3.1 Pro | **Kimi K3.1 Pro License** (custom: MIT-style, but a Model-as-a-Service business above a revenue threshold needs a separate agreement) | 2.8T / 104B | 1M | Terminal-Bench 4.0 **65.7**, against Claude Opus 5.5 66.4 and GPT-6 Astra 58.2. Weights public on Hugging Face by Nov 5 2026 |
 | [Kimi K3](../agents/kimi-k3.md) | **Kimi K3 License** (custom) | 2.8T / 16 of 896 experts | 1M | Terminal-Bench 2.1 **88.3**, against GPT-5.6 Sol 88.8 and Fable 5 88.0 |
-| [GLM-5.3](../agents/glm-5.md) | **Apache-2.0** | not published per-variant | 1M (solid, from 5.2) | Open-source SOTA on Terminal Bench 3.0; GLM-5.2 at Terminal-Bench 2.1 **81.0**, SWE-bench Pro **62.1** |
+| [GLM-5.3](../agents/glm-5.md) | **GLM-5.3 License** (custom; 5.3-Flash and 5.2 are MIT) | not published per-variant | 1M (solid, from 5.2) | Open-source SOTA on Terminal Bench 3.0; GLM-5.2 at Terminal-Bench 2.1 **81.0**, SWE-bench Pro **62.1** |
 | [DeepSeek V4-Pro](../agents/deepseek-v4.md) | **MIT** | 1.6T / 49B | 1M | SWE-bench Verified **80.6**, Terminal-Bench 2.0 67.9 |
 | DeepSeek V4-Flash | **MIT** | 284B / 13B | 1M | Reasoning approaching Pro with a larger thinking budget. Point update **V4.1-Flash-1017** (Oct 17 2026): shorter outputs and better benchmarks than V4.1-Flash, per DeepSeek. Point update **V4.1-Flash-1214** (Dec 12 2026, MIT): Terminal-Bench 4.1 61.1 against 39.2 for the 1017 version, with coding-agent benchmarks run in the Claude Code harness, per DeepSeek |
 | Muse Spark Open (Meta) | **Muse Model License** (custom, "limited commercial terms") | 816B / 42B | 1M | Oct 15 2026. Meta calls it "the most capable US open-weight model to date"; optimized to run through MLX on Mac Studio M5 Ultra |
@@ -70,7 +70,7 @@ These models are self-hosted, so hardware and licence terms decide whether you c
 Four things this tier changes:
 
 1. **The gap at the top is now small enough to argue about.** Moonshot's own comparison puts K3 at 88.3 on Terminal-Bench 2.1 against Sol's 88.8 and Fable 5's 88.0. Treat vendor self-reports as claims — but the claim being *plausible* is itself new.
-2. **Licence is the real axis, not capability.** MIT (DeepSeek), Apache-2.0 (GLM), bespoke (Kimi, and since Oct 15 Meta's Muse Model License), and per-checkpoint (Qwen) are four genuinely different legal positions at broadly similar capability. Check the licence before the benchmark.
+2. **Licence is the real axis, not capability.** MIT (DeepSeek, plus GLM-5.2 and 5.3-Flash), Apache-2.0 (Qwen3-Coder), and custom (Kimi, GLM-5.3, and since Oct 15 Meta's Muse Model License) are three genuinely different legal positions at broadly similar capability. Check the licence before the benchmark.
 3. **Parameter count is a deployment class, not a spec-sheet number.** 2.8T and 1.6T are clusters; Qwen3-Coder-Next's ~3B activated of 80B is a workstation. That difference decides more real deployments than any row above it.
 4. **There is no like-for-like benchmark row, and this page will not fake one.** DeepSeek quotes SWE-bench Verified, Anthropic quotes SWE-bench Pro, OpenAI quotes DeepSWE, Zhipu quotes an in-house bench. They are different measurements; putting them in one sorted column would be the single most misleading thing this page could do.
 

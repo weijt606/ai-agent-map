@@ -29,7 +29,7 @@
 | [Claude Fable 5.2](../agents/claude-fable-5.md) | 前沿 agentic 模型 | Claude Code、Claude.ai、API | Anthropic 当前天花板，2026-11-09 | 最难任务值得按量使用前沿模型的团队 | 按额度计费 |
 | [Claude Opus 5](../agents/claude-opus-5.md) | 前沿 agentic 模型（上一任默认档） | Claude Code、Claude.ai、Claude Cowork、API | 9 月 22 日之前是 Claude Code 的默认 Opus，此后由 Opus 5.5 接替（12 月 21 日起多数方案的默认是 Opus 5.6 和 Sonnet 5.6） | 想用一个模型把 agent 跑一整天、不盯额度表的人 | 网安上落后于 Mythos；完全闭源 |
 | [Kimi K3](../agents/kimi-k3.md) | 开放权重 agentic 模型 | 自托管，或月之暗面自家入口 | 在自己手里的权重上拿到前沿能力 | 需要上限但不想路径上有闭源厂商的团队 | 2.8T 参数是集群；自定义许可 |
-| [GLM-5.3](../agents/glm-5.md) | 开放权重 agentic 模型 | 自托管、Z.ai API、ZCode | 在标准宽松许可下跑编码 agent | 有 Apache-2.0 硬要求、做长周期编码 | 厂商自测 benchmark；不设闸的网安能力要你自己定政策 |
+| [GLM-5.3](../agents/glm-5.md) | 开放权重 agentic 模型 | 自托管、Z.ai API、ZCode | 在自己托管的权重上跑编码 agent | 做长周期编码，能接受自定义许可（或选 MIT 的 5.3-Flash） | 厂商自测 benchmark；不设闸的网安能力要你自己定政策 |
 | [DeepSeek V4](../agents/deepseek-v4.md) | 开放权重 agentic 模型 | 自托管、DeepSeek API | 前沿规模上的宽松许可 | 有 MIT 硬要求、需要可复现评测 | Pro 是 1.6T 参数；模型内无视觉 |
 | [Qwen3-Coder](../agents/qwen3-coder.md) | 开放权重 agentic 模型 | 自托管；Qwen Code、Cline、Claude Code | 塞进你已有的硬件 | 本地或隔离网部署 | 不是开放档的上限；许可按 checkpoint 而异 |
 | [GPT-5.5](../agents/gpt-5.5.md) | 前沿 agentic 模型（参照） | API、用 API key 登录的 Codex、GitHub Copilot | 2026 春季参照点 | 想理清 OpenAI 模型血统的读者 | 2026-10-14 起从 Codex 与 ChatGPT 下线（限 ChatGPT 账号登录）；作血统参照保留，不建议用于新项目 |
@@ -62,7 +62,7 @@
 | [Haystack](../agents/haystack.md) | RAG 和 agent 框架 | 本地 Python 或 deepset Enterprise | 生产 pipeline | 想要比 LangChain 更低开销的生产 RAG | 生态比 LangChain 小 |
 | [Semantic Kernel](../agents/semantic-kernel.md) | 企业级 AI 编排 SDK | .NET、Python、Java | 插件驱动编排 | .NET / Azure 团队需要类型化 AI 编排 | Python 生态不如 LangChain 广 |
 | [DSPy](../agents/dspy.md) | Prompt 优化框架 | 本地 Python | 编译器驱动优化 | 想在规模化场景下用算法优化 prompt | 学习曲线陡，工具链偏研究级 |
-| [Open Interpreter](../agents/open-interpreter.md) | 本地代码执行 agent | 本机 | 自然语言到代码 | 想让 LLM 直接在本机执行代码的开发者 | 无沙盒——每条命令都是真实操作 |
+| [Open Interpreter](../agents/open-interpreter.md) | 终端编码 agent | 本机终端，或支持 ACP 的编辑器 | 可切换 harness 的终端循环 | 想用低成本模型和开放模型写代码的开发者 | 已不是早先那个 Python 工具；旧教程不适用 |
 | [LiteLLM](../agents/litellm.md) | LLM API 网关 | 自托管代理 | 基础设施层 | 同时用多家 LLM provider、需要统一访问的团队 | 自托管基础设施开销，高负载下延迟 |
 | [Claude Code Router](../agents/claude-code-router.md) | 面向编码 agent 的本地模型网关 | 桌面应用、npm CLI 或 Docker | 基础设施层 | 想让 Claude Code、Codex 等 agent 接自选服务商和模型、并要降级兜底的开发者 | 会改写请求；可选的 MITM 代理和 cookie 导入；主要靠一位维护者 |
 | [CC Switch](../agents/cc-switch.md) | 编码 CLI 的供应商切换器和本地路由 | 本地桌面应用（Tauri） | 配置管理，可选本地代理 | 同时把几个编码 CLI 接到多家供应商或中转的开发者 | 会改写各 agent 的配置文件；不是团队网关；供应商列表里赞助商很多 |

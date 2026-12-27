@@ -13,11 +13,11 @@
 | 方案 | 怎么记 | 代表 | 你需要持久化什么时选它 |
 | --- | --- | --- | --- |
 | 自编辑托管记忆 | agent 在上下文窗口内编辑自己的 core / archival / recall 存储 | [Letta (MemGPT)](../agents/memgpt.md) | 由 agent 自己策展的长期对话状态 |
-| 被动语义召回 | 自动采集活动（jcode 每轮嵌入成向量；claude-mem 由 hooks 采集、模型压缩成观察记录），相关历史自动注入 | [jcode](../agents/jcode.md), [claude-mem](../agents/claude-mem.md) | 不用手动调记忆工具的跨会话连续性 |
+| 被动语义召回 | 自动采集活动（jcode 由远程模型挑选相关记忆；claude-mem 由 hooks 采集、模型压缩成观察记录），相关历史自动注入 | [jcode](../agents/jcode.md), [claude-mem](../agents/claude-mem.md) | 不用手动调记忆工具的跨会话连续性 |
 | 文件 / 关键词项目记忆 | 人类可读文件（`MEMORY.md`、checkpoint），关键词检索取回 | [MiMoCode](../agents/mimocode.md)、Claude Code（`CLAUDE.md`） | 跨运行留存、且可查看的项目理解 |
 | 预索引代码知识图谱 | 代码库解析成可查询的图/库，按需查询 | [CodeGraph](../agents/codegraph.md), [Graphify](../agents/graphify.md), [Understand Anything](../agents/understand-anything.md) | 架构级代码上下文，不是对话 |
 | 写成文件的代码图谱 | 代码库解析成互相链接的 markdown，agent 用普通文件工具就能读 | [Graft](../agents/graft.md) | 同一种代码上下文，但产物是人能读、能审的 |
-| 个人数据记忆树 | 连接器把你的工具同步进分层摘要存储 | [OpenHuman](../agents/openhuman.md) | agent 关于*你*知道什么——邮件、笔记、日历 |
+| 个人数据记忆 | 连接器读取你的应用，记忆存进 CortexDB | [OpenHuman](../agents/openhuman.md) | agent 关于*你*知道什么——邮件、笔记、日历 |
 | 长驻运行时记忆 | 记忆是常驻自托管环境里的一个子系统 | [Hermes Agent](../agents/hermes-agent.md)、[Mercury Agent](../agents/mercury-agent.md)、[nanobot](../agents/nanobot.md)、[CowAgent](../agents/cowagent.md)、[QwenPaw](../agents/qwenpaw.md), [Rakazo](../agents/rakazo.md), [Nod](../agents/nod.md) | 跨渠道、跨设备、跨时间的持久状态 |
 
 ## 自编辑托管记忆 —— [Letta (MemGPT)](../agents/memgpt.md)
@@ -26,7 +26,7 @@
 
 ## 被动语义召回 —— [jcode](../agents/jcode.md)
 
-jcode 把每一轮嵌入成语义向量，用余弦相似度查一张**记忆图谱**，自动把相关历史注入对话——可选一个校验 side-agent 在注入前检查相关性。重点是召回*不靠模型调记忆工具*，所以它既不遗忘、也不为盯记忆烧 token。你想用时，显式记忆工具和会话检索（对历史会话的传统 RAG）也都在。取舍：如果你想调"召回什么"，它就是多一个要理解的子系统。
+jcode 把记忆存在本地文件里；新的一轮开始时，由名为 Jev 的远程模型判断哪些相关，再加进对话，不需要你用的模型去调记忆工具。取舍是：存下的记忆[会发送给这个服务](https://github.com/1jehuang/jcode/blob/master/docs/MEMORY_ARCHITECTURE.md)；没有接入它（Jcode 订阅、OpenRouter、TypeSafe 或 AI/ML API）时，只能列出记忆和按关键词搜索。*（2026-12-27：本节原先写的是早期的本地 embedding 图谱，jcode 已经换掉了。）*
 
 **外挂而非内置——[claude-mem](../agents/claude-mem.md)。** 同样是被动召回，只是加装在你已经在用的 agent 上。生命周期 hooks 记录 agent 的动作，由 observer 模型压缩成带类型的观察记录，存进 SQLite（FTS5）和 Chroma，下一次会话开始时注入相关部分；agent 想查更多时，走三步 MCP（`search` → `timeline` → `get_observations`），先拿索引，需要时才取完整内容。取舍在于 observer 跑在哪：用你自己的 key 或套餐，或者用默认安装器首先推荐的付费托管 CMEM Pro。
 
@@ -48,9 +48,9 @@ jcode 把每一轮嵌入成语义向量，用余弦相似度查一张**记忆图
 
 **选 CodeGraph 还是 Graft？** 如果提问的不只是 agent、或者你要的就是一份共享数据库，选 CodeGraph。如果你希望这份记忆可审、希望免费那一档连 API key 都不需要，且接受每个开发者各自重建，选 Graft。
 
-## 个人数据记忆树 —— [OpenHuman](../agents/openhuman.md)
+## 个人数据记忆 —— [OpenHuman](../agents/openhuman.md)
 
-指向你生活、而不是你代码的记忆。[OpenHuman](../agents/openhuman.md) 自动把 Gmail、Notion、GitHub、Slack 和 118+ 工具同步进本地**记忆树**——SQLite 里的分层摘要，镜像到一个可浏览可编辑的 Obsidian 兼容 wiki。价值是助手对*你*从不冷启动；代价是它要几周的自动抓取循环才攒得起来，而且你要接受 GPL-3.0 以及把所有东西本地同步带来的数据驻留问题。
+记的是你的生活，而不是你的代码。[OpenHuman](../agents/openhuman.md) 连接邮件、笔记、日历和聊天，把了解到的内容存进 CortexDB：要么由厂商托管（厂商能读取），要么放在你自己运行的地址。价值是助手一开始就认识你；代价是要么信任托管存储，要么自己运维。*（2026-12-27：本节原先写的是本地“记忆树”，项目已经移除。）*
 
 ## 长驻运行时记忆 —— [Hermes Agent](../agents/hermes-agent.md)、[Mercury Agent](../agents/mercury-agent.md)
 

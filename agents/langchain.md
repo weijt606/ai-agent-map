@@ -27,7 +27,8 @@ One-line take: LangChain is not a ready-made agent. It is a higher-level assembl
 ## When Not To Pick It
 
 - You actually want a ready-to-run coding agent.
-- You need fine-grained control over checkpoints, recovery, and durable state.
+- You need to design the state graph yourself. LangChain agents already include checkpointing and tool approval through [LangGraph](langgraph.md), but not step-by-step graph control.
+- You want planning, subagents and file tools ready-made. Look at Deep Agents, a higher-level package from the same team.
 - You only need a small script and not an agent framework.
 
 ## Capability Shape
@@ -38,7 +39,7 @@ One-line take: LangChain is not a ready-made agent. It is a higher-level assembl
 | Tool use | Strong | Good tool integration story |
 | Model integrations | Strong | Convenient across providers |
 | Speed to prototype | Strong | One of the most practical reasons to use it |
-| Durable orchestration | Medium | Lower-level control lives more naturally in LangGraph |
+| Durable orchestration | Medium | Built on LangGraph; go there for explicit graph control |
 
 ## Operating Cost
 

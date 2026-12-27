@@ -13,11 +13,11 @@ That question is no longer the useful one. The better question is: which operati
 | If your real need is... | Start with |
 | --- | --- |
 | Tight local collaboration in the terminal or IDE | [Claude Code](../agents/claude-code.md) |
-| Terminal-first local coding with a strong git loop | [Aider](../agents/aider.md) |
+| Open-source terminal agent with free model choice | [OpenCode](../agents/opencode.md) |
 | Vendor-official Kimi-native terminal coding loop | [Kimi Code](../agents/kimi-code.md) |
 | Terminal coding with built-in cross-session memory | [MiMoCode](../agents/mimocode.md) |
 | Claude-Code loop on DeepSeek / MiMo models | [CodeWhale](../agents/codewhale.md) |
-| A fast, provider-neutral harness you own, with passive memory across many sessions | [jcode](../agents/jcode.md) |
+| A fast, provider-neutral terminal harness for many parallel sessions | [jcode](../agents/jcode.md) |
 | Comparing vendor terminal coding CLIs side by side | [terminal coding CLI agents](../comparisons/coding-cli-agents.md) |
 | Comparing own-the-loop harness frameworks | [agent harness frameworks](../comparisons/agent-harness-frameworks.md) |
 | Async delegation into cloud execution | [Codex](../agents/codex.md) |
@@ -26,7 +26,6 @@ That question is no longer the useful one. The better question is: which operati
 | One Claude model to run an agent all day without watching a credit meter (Claude Code's default is now Opus 5.6 on most plans, since Dec 21; Opus 5 was the default until Sept 22) | [Claude Opus 5](../agents/claude-opus-5.md) |
 | I already use Claude Code and want teams, skills, and stronger orchestration | [oh-my-claudecode](../agents/oh-my-claudecode.md) |
 | I already use Codex CLI and want teams, hooks, and persistent workflow state | [oh-my-codex](../agents/oh-my-codex.md) |
-| Google-managed GitHub-connected cloud delegation | [Jules](../agents/jules.md) |
 | Anthropic background / scheduled / managed path | [Claude Managed Agents](../agents/claude-managed-agents.md) |
 | AI editor that spans local coding, background agents, and integrations | [Cursor](../agents/cursor.md) |
 | Dedicated AI editor that also runs local and cloud agents (formerly Windsurf) | [Devin Desktop](../agents/windsurf.md) |
@@ -36,9 +35,9 @@ That question is no longer the useful one. The better question is: which operati
 | Repeatable, line-accurate code review in CI, without general-agent token cost | [Open Code Review](../agents/open-code-review.md) |
 | Running several harnesses under one approval and spend policy | [Omnigent](../agents/omnigent.md) (one developer) · [QM](../agents/qm.md) (a whole team) |
 | One flow across VS Code, GitHub, local, and cloud | [GitHub Copilot](../agents/github-copilot.md) |
-| Open-source software engineering agent close to the Devin route | [OpenHands](../agents/openhands.md) |
+| One self-hosted UI for several coding agents | [OpenHands](../agents/openhands.md) |
 | Direct issue-to-execution handoff | [Devin](../agents/devin.md) |
-| Review-first task board with multiple attempts | [Froge Code](../agents/froge-code.md) |
+| Plan and independent review inside Claude Code or Codex | [Automagik Genie](../agents/froge-code.md) |
 | Open-source local agent with desktop, CLI, and extensions | [Goose](../agents/goose.md) |
 | Long-lived self-hosted environment with memory and messaging | [Hermes Agent](../agents/hermes-agent.md) |
 | Runtime, channels, devices, and deeper control plane | [OpenClaw](../agents/openclaw.md) |
@@ -62,9 +61,9 @@ That question is no longer the useful one. The better question is: which operati
 | Local collaboration | [Claude Code](../agents/claude-code.md), [Aider](../agents/aider.md), [Kimi Code](../agents/kimi-code.md), [MiMoCode](../agents/mimocode.md), [CodeWhale](../agents/codewhale.md), [OpenCode](../agents/opencode.md), [Gemini CLI](../agents/gemini-cli.md) / [Google Antigravity](../agents/antigravity.md), [Qwen Code](../agents/qwen-code.md), [CodeBuddy](../agents/codebuddy.md), [Grok Build](../agents/grok-build.md), [ZCode](../agents/zcode.md) | High interaction, fast iteration, strong operator feel |
 | Workflow layer on top of a base agent | [oh-my-claudecode](../agents/oh-my-claudecode.md), [oh-my-codex](../agents/oh-my-codex.md), [Ruflo](../agents/ruflo.md), [Orca](../agents/orca.md), [Paperclip](../agents/paperclip.md) | Keep Claude Code or Codex as the execution engine and add reusable orchestration on top (Orca and Paperclip coordinate several different agents at once) |
 | Editor-centric AI workflow | [Cursor](../agents/cursor.md), [Devin Desktop](../agents/windsurf.md), [Continue](../agents/continue.md), [Google Antigravity](../agents/antigravity.md) | Keep the editor central and make the IDE itself part of the agent choice |
-| Cloud delegation | [Codex](../agents/codex.md), [Devin](../agents/devin.md), [Jules](../agents/jules.md) | Assign work, come back later, review the result |
+| Cloud delegation | [Codex](../agents/codex.md), [Devin](../agents/devin.md) | Assign work, come back later, review the result |
 | Managed background path | [Claude Managed Agents](../agents/claude-managed-agents.md) | Scheduled or detached Anthropic workflows |
-| Review-first automation | [Cline](../agents/cline.md), [GitHub Copilot](../agents/github-copilot.md), [Froge Code](../agents/froge-code.md), [CoStrict](../agents/costrict.md), [Open Code Review](../agents/open-code-review.md) | Keep humans central while still using powerful agent workflows (Open Code Review is the review-only end — it comments, it never lands changes) |
+| Review-first automation | [Cline](../agents/cline.md), [GitHub Copilot](../agents/github-copilot.md), [Automagik Genie](../agents/froge-code.md), [CoStrict](../agents/costrict.md), [Open Code Review](../agents/open-code-review.md) | Keep humans central while still using powerful agent workflows (Open Code Review is the review-only end — it comments, it never lands changes) |
 | Own-the-loop harness | [Pi](../agents/pi.md), [jcode](../agents/jcode.md), [DeepSeek Harness](../agents/deepseek-harness.md), [OpenHands](../agents/openhands.md), [mini-swe-agent](../agents/mini-swe-agent.md), [OpenHarness](../agents/openharness.md) | Keep the vendor product out — you own the loop, tools, and permissions (see the [harness comparison](../comparisons/agent-harness-frameworks.md)) |
 | Meta-harness over several loops | [Omnigent](../agents/omnigent.md), [QM](../agents/qm.md) | You already run more than one harness and want one place for approval, spend, sandboxing, and session continuity |
 | Build / self-host | [OpenHands](../agents/openhands.md), [Goose](../agents/goose.md), [Hermes Agent](../agents/hermes-agent.md), [LangChain](../agents/langchain.md), [LangGraph](../agents/langgraph.md) | More flexibility, more environment and operations cost |
@@ -76,7 +75,7 @@ Several tools can now run coding agents in parallel, so that alone does not deci
 | If you want to... | Start with | What to know first |
 | --- | --- | --- |
 | Watch several agents work, compare their worktrees, and comment on a diff line while the session is live | [Orca](../agents/orca.md) | You bring your own agents and subscriptions, and someone has to be at the workbench. [Line comments go back to the agent](https://orca.dev/docs/review/annotate-ai-diff) |
-| Hand over a GitHub issue and get a pull request back | [Jules](../agents/jules.md), [GitHub Copilot](../agents/github-copilot.md), [OpenHands](../agents/openhands.md) Cloud | Jules starts when you [add the `jules` label](https://jules.google/docs/running-tasks/); Copilot when you [assign it the issue](https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/kick-off-a-task); OpenHands Cloud when you [add the `openhands` label or mention `@openhands`](https://docs.openhands.dev/openhands/usage/cloud/github-installation). Each needs access to the repository |
+| Hand over a GitHub issue and get a pull request back | [GitHub Copilot](../agents/github-copilot.md), [OpenHands](../agents/openhands.md) Cloud | Copilot starts when you [assign it the issue](https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/kick-off-a-task); OpenHands Cloud when you [add the `openhands` label or mention `@openhands`](https://docs.openhands.dev/openhands/usage/cloud/github-installation). Each needs access to the repository |
 | Pass an open pull request to an agent | [Devin](../agents/devin.md) | A PR comment that starts with [`/devin`](https://docs.devin.ai/integrations/gh) starts a session with that PR as context |
 
 The line is not strict. [Orca Bots](https://orca.dev/bots) can also take a task from GitHub, Slack or Linear and return a pull request, but they run on your own computer or a server you have paired, and only while that machine is awake.
@@ -90,7 +89,7 @@ Checked against vendor docs on 2026-12-23.
 | Project | Biggest upside | Burden you must accept |
 | --- | --- | --- |
 | Claude Code | Smooth local loop with MCP, instructions, and subagents | You still own permissions and local environment control |
-| Aider | Terminal-first pair programming stays close to git | You still own model setup and terminal ergonomics |
+| Aider | Terminal-first pair programming stays close to git | No commits since May 2026; you also own model setup |
 | Claude Managed Agents | Better fit for scheduled and background Anthropic workflows | Product boundary is not represented by one simple public page |
 | Codex | Strong isolation and review evidence | Less immediate than editor-native pair programming |
 | GPT-6 Astra | OpenAI's current ceiling; agentic execution, computer and browser use | The public version refuses part of its cybersecurity capability |
@@ -104,11 +103,10 @@ Checked against vendor docs on 2026-12-23.
 | Cline | Powerful editor-native workflow with explicit approvals | Approval friction is real |
 | Devin Desktop (formerly Windsurf) | An editor plus one list of local, third-party and Devin cloud agents | Closed product, usage limits, extensions from Open VSX |
 | Continue | Open-source, full model freedom, team config sharing | You own model setup — more configuration than turnkey alternatives |
-| OpenHands | Real open-source runnable system with multiple operating modes | Docker and runtime setup are heavier |
+| OpenHands | One self-hosted UI for several coding agents, plus automations | You run the backend, and the plain npm install has no isolation |
 | Devin | Very direct managed execution path | Less control over system boundaries |
-| Jules | Managed GitHub-connected cloud execution with PR flow | Cloud-first delivery and an API surface that is still evolving |
 | Goose | Open-source local agent with extensions, MCP, and shared config | Product boundary is broader than coding-only work |
-| Froge Code | Strong task visibility, multiple attempts, isolated worktrees | The workflow is heavier and provider-dependent |
+| Automagik Genie | Own worktree per task, independent review, a person merges | More steps, time and tokens per change |
 | Hermes Agent | Long-lived self-hosted environment with memory and delegation | Needs ongoing curation |
 | OpenClaw | Strong runtime, channels, and device control | Usually too heavy for pure coding-only work |
 | LangChain | Fastest path to custom agent assembly | Complex workflows often still push you down into LangGraph |

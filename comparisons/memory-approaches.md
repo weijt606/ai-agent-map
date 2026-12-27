@@ -13,11 +13,11 @@ But "has memory" hides more than it reveals. These projects mean very different 
 | Approach | How it remembers | Representative | Best when you need to persist |
 | --- | --- | --- | --- |
 | Self-editing managed memory | Agent edits its own core / archival / recall stores within the context window | [Letta (MemGPT)](../agents/memgpt.md) | Long-running conversational state that the agent curates itself |
-| Passive semantic recall | Activity captured automatically (per-turn embeddings in jcode; hook-captured, model-compressed observations in claude-mem) and relevant history auto-injected | [jcode](../agents/jcode.md), [claude-mem](../agents/claude-mem.md) | Cross-session continuity without calling memory tools by hand |
+| Passive semantic recall | Activity captured automatically (a remote model picks relevant memories in jcode; hook-captured, model-compressed observations in claude-mem) and relevant history auto-injected | [jcode](../agents/jcode.md), [claude-mem](../agents/claude-mem.md) | Cross-session continuity without calling memory tools by hand |
 | File / keyword project memory | Human-readable files (`MEMORY.md`, checkpoints) retrieved by keyword search | [MiMoCode](../agents/mimocode.md), Claude Code (`CLAUDE.md`) | Project understanding that survives runs and stays inspectable |
 | Pre-indexed code knowledge graph | Codebase parsed into a queryable graph/DB, queried on demand | [CodeGraph](../agents/codegraph.md), [Graphify](../agents/graphify.md), [Understand Anything](../agents/understand-anything.md) | Architecture-level code context, not conversation |
 | Code graph written as files | Codebase parsed into linked markdown the agent reads with plain file tools | [Graft](../agents/graft.md) | The same code context, as an artifact a person can read and review |
-| Personal-data memory tree | Connectors sync your tools into a hierarchical summary store | [OpenHuman](../agents/openhuman.md) | What the agent knows about *you* — mail, notes, calendar |
+| Personal-data memory | Connectors read your apps, and memories go into CortexDB | [OpenHuman](../agents/openhuman.md) | What the agent knows about *you* — mail, notes, calendar |
 | Long-lived runtime memory | Memory as one subsystem of an always-on self-hosted environment | [Hermes Agent](../agents/hermes-agent.md), [Mercury Agent](../agents/mercury-agent.md), [nanobot](../agents/nanobot.md), [CowAgent](../agents/cowagent.md), [QwenPaw](../agents/qwenpaw.md), [Rakazo](../agents/rakazo.md), [Nod](../agents/nod.md) | Durable state across channels, devices, and time |
 
 ## Self-Editing Managed Memory — [Letta (MemGPT)](../agents/memgpt.md)
@@ -26,7 +26,7 @@ The research pattern (MemGPT) made concrete: the agent maintains **core memory**
 
 ## Passive Semantic Recall — [jcode](../agents/jcode.md)
 
-jcode embeds each turn as a semantic vector and queries a **memory graph** by cosine similarity, auto-injecting relevant history into the conversation — optionally with a verifier side-agent that checks relevance before injection. The point is that recall happens *without the model calling memory tools*, so it neither forgets nor burns tokens babysitting memory. Explicit memory tools and session search (traditional RAG over past sessions) are still there when you want them. The trade: it is one more subsystem to understand if you want to tune what gets recalled.
+jcode keeps memories in local files and, on a new turn, asks a remote model called Jev which of them are relevant, then adds those to the conversation. The model you work with does not have to call a memory tool. The trade: stored memories [are sent to that service](https://github.com/1jehuang/jcode/blob/master/docs/MEMORY_ARCHITECTURE.md), and without a connection to it (Jcode subscription, OpenRouter, TypeSafe or AI/ML API) only listing and keyword search work. *(2026-12-27: this section described the earlier local embedding graph, which jcode has replaced.)*
 
 **Bolted on instead of built in — [claude-mem](../agents/claude-mem.md).** The same passive pattern, added to an agent you already use. Lifecycle hooks record what the agent does, an observer model compresses it into typed observations stored in SQLite (FTS5) and Chroma, and the relevant ones are injected at the next session start; when the agent wants more, three MCP steps (`search` → `timeline` → `get_observations`) fetch an index first and full detail only on request. The trade is where the observer runs: your own key or plan, or the paid hosted CMEM Pro that the default installer offers first.
 
@@ -48,9 +48,9 @@ Same target as CodeGraph, opposite storage decision. [Graft](../agents/graft.md)
 
 **CodeGraph or Graft?** Pick CodeGraph when something other than an agent needs to query the index, or when one shared database is the point. Pick Graft when you want the memory to be reviewable, want the free tier to need no API key, and are happy for each developer to rebuild it.
 
-## Personal-Data Memory Tree — [OpenHuman](../agents/openhuman.md)
+## Personal-Data Memory — [OpenHuman](../agents/openhuman.md)
 
-Memory pointed at your life, not your code. [OpenHuman](../agents/openhuman.md) auto-syncs Gmail, Notion, GitHub, Slack, and 118+ tools into a local **Memory Tree** — hierarchical summaries in SQLite, mirrored to an Obsidian-compatible wiki you can browse and edit. The value is that the assistant never starts a session cold about *you*; the cost is that it takes weeks of the auto-fetch loop to build up, and you accept GPL-3.0 and the data-residency question that comes with syncing everything locally.
+Memory about your life, not your code. [OpenHuman](../agents/openhuman.md) connects to mail, notes, calendar and chat, and stores what it learns in CortexDB, either hosted by the vendor, which can read it, or at an address you run. The value is an assistant that already knows you; the cost is trusting a hosted store or operating your own. *(2026-12-27: this section described a local "Memory Tree", which the project has removed.)*
 
 ## Long-Lived Runtime Memory — [Hermes Agent](../agents/hermes-agent.md), [Mercury Agent](../agents/mercury-agent.md)
 

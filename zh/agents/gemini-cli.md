@@ -58,7 +58,7 @@
 
 ## 与谷歌其他 agent 入口的关系
 
-谷歌在本地图上出现在三个容易混淆的位置。[Jules](jules.md) 是管理式后台 agent；[Google Antigravity](antigravity.md) 是谷歌的 agent 优先平台（桌面应用、IDE、编辑器扩展和 `agy` CLI），也是 2026-06-18 之后谷歌把原先用 Gemini CLI 的免费用户和 Google One 用户转过去的地方；Gemini CLI 则是你自己驱动的终端循环。要任务队列就拿 Jules，要坐在循环里就拿这个。
+谷歌在本地图上出现在三个容易混淆的位置。[Jules](jules.md) 是管理式后台 agent，将于 2026 年 12 月 31 日关闭；[Google Antigravity](antigravity.md) 是谷歌的 agent 优先平台（桌面应用、IDE、编辑器扩展和 `agy` CLI），也是 2026-06-18 之后谷歌把原先用 Gemini CLI 的免费用户和 Google One 用户转过去的地方；Gemini CLI 则是你自己驱动的终端循环。想坐在终端循环里，就用这个。
 
 ## 结论
 

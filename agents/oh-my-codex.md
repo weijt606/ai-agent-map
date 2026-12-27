@@ -15,13 +15,13 @@ One-line take: oh-my-codex is a stronger operating layer for Codex CLI, not a se
 | Open source | Yes |
 | Best for | Codex users who want reusable skills, team execution, hooks, and persistent runtime state |
 | Main cost | You are adding more ceremony, setup, and runtime concepts on top of Codex rather than simplifying the stack |
-| Official website | https://yeachan-heo.github.io/oh-my-codex-website/ |
+| Official website | https://oh-my-codex.dev |
 | GitHub repo | https://github.com/Yeachan-Heo/oh-my-codex |
 
 ## When To Pick It
 
 - You already use Codex CLI and want a more opinionated day-to-day workflow around it.
-- You want a consistent clarify-plan-execute loop with `$deep-interview`, `$ralplan`, `$team`, and `$ralph`.
+- You want a consistent clarify-plan-execute loop with `$deep-interview`, `$ralplan` and `$ultragoal`, plus `$team` for parallel work (`$ralph` was removed in 0.21).
 - You want durable project state, plans, logs, and memory under `.omx/` instead of relying on a thin one-shot CLI layer.
 
 ## When Not To Pick It
@@ -42,7 +42,7 @@ One-line take: oh-my-codex is a stronger operating layer for Codex CLI, not a se
 
 ## Operating Cost
 
-Complexity is Medium. The setup is manageable, but OMX works best when you are comfortable with Codex CLI, Node, and often tmux on macOS or Linux. The real trade-off is that you get stronger orchestration only by accepting a thicker operating layer.
+Complexity is Medium. The setup is manageable, but OMX works best when you are comfortable with Codex CLI, Node, and often tmux on macOS or Linux. The real trade-off is that you get stronger orchestration only by accepting a thicker operating layer. Native Windows and the Codex App are secondary paths that the README says may break.
 
 ## Bottom Line
 

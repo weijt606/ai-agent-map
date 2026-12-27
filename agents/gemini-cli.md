@@ -58,7 +58,7 @@ It is also referenced as an integration target inside [CodeGraph](codegraph.md),
 
 ## Relationship To Google's Other Agent Surfaces
 
-Google appears in this map at three points that are easy to confuse. [Jules](jules.md) is the managed background agent; [Google Antigravity](antigravity.md) is Google's agent-first platform (app, IDE, editor extensions and the `agy` CLI), and since 2026-06-18 the place Google sends free and Google One users who used to run Gemini CLI; Gemini CLI is the terminal loop you drive yourself. If you want a task queue, take Jules. If you want to sit in the loop, take this.
+Google appears in this map at three points that are easy to confuse. [Jules](jules.md) was the managed background agent and shuts down on December 31, 2026; [Google Antigravity](antigravity.md) is Google's agent-first platform (app, IDE, editor extensions and the `agy` CLI), and since 2026-06-18 the place Google sends free and Google One users who used to run Gemini CLI; Gemini CLI is the terminal loop you drive yourself. If you want to sit in the terminal loop, take this.
 
 ## Bottom Line
 

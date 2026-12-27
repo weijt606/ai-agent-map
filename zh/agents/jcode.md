@@ -4,49 +4,56 @@
 [![EN](https://img.shields.io/badge/EN-English-2563eb?style=for-the-badge&labelColor=1d4ed8)](../../agents/jcode.md)
 [![主页](https://img.shields.io/badge/%E8%BF%94%E5%9B%9E-%E4%B8%BB%E9%A1%B5-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-一句话定位：jcode 是一个用 Rust 写的终端 coding-agent harness，专为多会话工作流和极致性能打造——一个你能端到端拥有、provider 中立的循环，招牌功能是被动语义记忆图谱，而不是一个拿来即用的厂商产品。
+一句话：jcode 是一个用 Rust 写的快速终端 coding agent，适合用你已有的模型账号同时跑很多会话。它的自动记忆召回现在依赖远程服务。
 
-## 快速看点
+## 一眼判断
 
 | 项目 | 结论 |
 | --- | --- |
-| 厂商 | 独立开发（`1jehuang/jcode`，jcode.sh） |
-| 路线 | Agent harness 框架——终端优先的 coding harness |
-| 开源 | 是 |
-| 实现 | Rust |
-| 许可 | MIT |
-| 模型 | provider 中立——OAuth 登录 Claude、OpenAI/ChatGPT/Codex、Gemini、Copilot、Azure；外加任意 OpenAI 兼容端点（OpenRouter、DeepSeek、Kimi/月之暗面、Ollama、LM Studio……） |
-| 适合谁 | 想要一个快、占用小、可深度定制、能跑很多会话、并指向自己已付费模型的 harness 的开发者 |
-| 主要代价 | 项目较年轻、迭代快，harness 表面和配置仍在收敛 |
+| 厂商 | Jcode，[Y Combinator 孵化的公司](https://www.ycombinator.com/companies/jcode)（`1jehuang/jcode`） |
+| 路线 | Agent harness 框架，终端优先的 coding harness |
+| 是否开源 | 是（MIT，Rust） |
+| 使用入口 | macOS、Linux、Windows 终端；桌面端和 iPhone 应用在测试中 |
+| 模型 | 用 Claude、OpenAI、Gemini、Copilot 账号登录，或接任何 OpenAI 兼容端点，包括本地模型 |
+| 计费方式 | 客户端免费，使用你自己的模型账号；另有可选的 Jcode 订阅 |
+| 最适合 | 在一台机器上并行跑很多会话的开发者 |
+| 主要代价 | 变化很快，而且隔离要自己做 |
 | GitHub 仓库 | https://github.com/1jehuang/jcode |
 
 ## 什么时候选它
 
-- 你想像 [Pi](pi.md) 一样拥有循环、工具面和配置，但更看重速度和规模：jcode 的 Rust 内核首帧启动约 14ms，同类里 RAM 占用最低——当你并行跑很多会话时这很关键。
-- 你想要一个 harness 接通你已经订阅的任何模型——它用 OAuth 登录 Claude、OpenAI、Gemini、Copilot，其余几乎全部走共享的 OpenAI 兼容 API。
-- 你想要不用盯着的记忆：jcode 把每一轮对话嵌入成语义向量，通过记忆图谱自动召回相关历史（可选一个校验 side-agent），而不是让模型手动调记忆工具——同时在你需要时也暴露显式的记忆和会话检索工具。
+- 你要并排跑很多会话，在意内存占用和启动速度。项目公布了自己的测试数据，本站没有重复测试。
+- 你想用一个工具接入已经付费的各家模型账号。
+- 你想让几个 agent 在同一个仓库里工作，并在别的 agent 改了它读过的文件时收到提醒。
 
-## 什么时候不选
+## 什么时候别选
 
-- 你想要模型和循环出自同一团队的厂商调优产品——那是 [Claude Code](claude-code.md)、[Codex](codex.md) 或 [Kimi Code](kimi-code.md)，不是一个 fork-and-own 的 harness。
-- 你今天就需要成熟稳定的表面——jcode 较年轻、迭代快，配置和功能会有动荡。
-- 你想发布 SWE-bench 成绩，或想一口气读完整个循环——那分别是 [SWE-agent](swe-agent.md)（研究参照）和 [mini-swe-agent](mini-swe-agent.md)（极简）的领地。
+- 你希望记忆召回完全留在本机。
+- 你需要内置沙箱。文档说明它的工具限制不等于文件系统沙箱。
+- 你想要变化慢的工具，或模型厂商自己调校的产品，例如 [Claude Code](claude-code.md) 或 [Codex](codex.md)。
 
-## 能力轮廓
+## 记忆现在怎么工作
 
-| 维度 | 评估 | 说明 |
+较早的介绍（包括本页旧版）写的是用 embedding 检索的本地记忆图谱。这套设计在 [2026 年已被替换](https://github.com/1jehuang/jcode/blob/master/docs/MEMORY_ARCHITECTURE.md)。记忆仍存在本地文件里，但挑选相关记忆这一步交给名为 Jev 的远程模型，通过 Jcode 订阅、OpenRouter、TypeSafe 或 AI/ML API 接入，存下的记忆会分批发送过去。没有接入其中任何一个时，只能列出记忆和按关键词搜索。
+
+## 能力侧写
+
+| 维度 | 判断 | 备注 |
 | --- | --- | --- |
-| 性能 / 占用 | 非常强 | Rust 内核；据其自测在主流 coding CLI 中启动最快、RAM 最低 |
-| 多会话工作流 | 强 | 面向廉价地扩展到很多并发会话设计 |
-| 被动记忆 | 非常强 | 语义向量记忆图谱 + 自动召回 + 可选校验 side-agent；也提供显式记忆和会话检索工具 |
-| provider 中立 | 非常强 | OAuth 登录主流厂商，长尾走共享 OpenAI 兼容 provider |
-| 可扩展性 | 强 | 支持 MCP 配置，"无限可定制"是其标称设计目标 |
-| 厂商官方模型调优 | 不是目标 | 设计上 provider 中立；没有第一方模型 |
+| 多会话 | 很强 | 多个会话共用一个后台进程 |
+| 模型选择 | 很强 | 主流厂商账号登录，另支持兼容端点 |
+| 多 agent 协作 | 强 | 同一仓库内的 swarm 模式 |
+| 记忆 | 中 | 自动召回需要远程服务 |
+| 安全控制 | 中 | hook 可以拦截工具；hook 目前还没有审批提示 |
 
-## 使用成本
+## 使用代价
 
-复杂度：低-中。安装是一行脚本（`curl -fsSL https://jcode.sh/install | bash`，Windows 用 PowerShell），Rust 二进制占用很轻。真正的成本是成熟度：jcode 是个较年轻、快速演进的项目，配置格式和功能仍在移动。被动记忆系统很强，但如果你想调"召回什么"，它就是多一个要理解的子系统。
+复杂度是 Low 到 Medium。安装只要一条命令。如果代码或任务不可信，请放在容器或单独的系统账号里运行。
 
-## 底线
+## 最后一句
 
-jcode 是这样一个 harness 选择："我想像 [Pi](pi.md) 一样拥有循环，但要更快、更精简、provider 无关——而且我想要开箱即用的记忆。"它的差异化押注是面向多会话工作流的 Rust 级性能，加一套被动语义记忆图谱，再叠上广泛的多 provider OAuth。如果你想要厂商调优的产品，[Claude Code](claude-code.md)、[Codex](codex.md) 或 [Kimi Code](kimi-code.md) 更合适；如果你想要最小可读底座或 SWE-bench 可复现性，看 [mini-swe-agent](mini-swe-agent.md) 和 [SWE-agent](swe-agent.md)。完整的 harness 横评见[agent harness 框架](../comparisons/agent-harness-frameworks.md)。
+看重速度和多会话，选 jcode。想要一个更小、方便自己改的循环，看 [Pi](pi.md)。更多选择见 [agent harness 框架对比](../comparisons/agent-harness-frameworks.md)。
+
+## 来源
+
+- [README](https://github.com/1jehuang/jcode) · [记忆架构](https://github.com/1jehuang/jcode/blob/master/docs/MEMORY_ARCHITECTURE.md) · [Hooks](https://github.com/1jehuang/jcode/blob/master/docs/HOOKS.md) · [文档](https://jcode.sh/docs)

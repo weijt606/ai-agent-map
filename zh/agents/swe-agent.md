@@ -4,7 +4,7 @@
 [![EN](https://img.shields.io/badge/EN-English-2563eb?style=for-the-badge&labelColor=1d4ed8)](../../agents/swe-agent.md)
 [![主页](https://img.shields.io/badge/%E8%BF%94%E5%9B%9E-%E4%B8%BB%E9%A1%B5-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-一句话定位：SWE-agent 是 SWE-bench 背后的原始研究 harness——Princeton + Stanford 给"丢一个工具接口给 LLM、让它去修真 GitHub issue"这件事做的参考实现。
+一句话定位：SWE-agent 是 SWE-bench 团队 2024 年的研究型 agent，现已被 [mini-swe-agent](mini-swe-agent.md) 取代，团队推荐改用后者。
 
 ## 快速看点
 
@@ -14,15 +14,14 @@
 | 路线 | Agent harness 框架——研究参考 |
 | 开源 | 是（MIT，Python） |
 | 适合谁 | 做 SWE-bench / SWE-bench-Verified 研究、想要 single-YAML 配置可改的研究者和工程师 |
-| 主要代价 | 上游开发重心已经转到 [mini-swe-agent](mini-swe-agent.md)；SWE-agent 现在是更重的历史参考 |
+| 主要代价 | 已被取代：最后一个版本是 v1.1.0（2025 年 5 月），之后只有小修 |
 | GitHub 仓库 | https://github.com/SWE-agent/SWE-agent |
 
 ## 什么时候选它
 
-- 你在做 SWE-bench / SWE-bench-Verified 研究，需要原论文用的那套 harness。
+- 你要复现或扩展已发表的 SWE-agent 结果。
 - 你想要一份可 hack 的 single-YAML 配置，prompting 策略、工具集和命令表面都在同一个文件里。
-- 你需要 EnIGMA 这类攻击型安全 / CTF 任务的扩展——SWE-agent 是这条线的标准底座。
-- 你在写论文要为方法论选型辩护，需要开源 harness 里被引用最多的那一个。
+- 你需要 EnIGMA，也就是它做安全（CTF）任务的模式。它只能用旧的 v0.7，1.x 不支持。
 
 ## 什么时候不选
 
@@ -34,16 +33,16 @@
 
 | 维度 | 评估 | 说明 |
 | --- | --- | --- |
-| 研究可复现 | 非常强 | SWE-bench 标准参考 harness |
+| 研究可复现 | 强 | 已发表的 SWE-agent 结果以它为准 |
 | 配置表面 | 非常强 | 一份 YAML 控制 prompting、tools、agent 行为 |
-| 多用途 | 强 | GitHub issue 修复、CTF（EnIGMA）、编程竞赛 |
+| 多用途 | 中 | GitHub issue 和编程竞赛；CTF 只支持 v0.7 |
 | 模型 provider 灵活度 | 强 | 支持任意 LM provider |
-| 上游维护 | 减速中 | 主要开发精力已经转移到 mini-swe-agent |
+| 上游维护 | 弱 | 已被取代，团队推荐 mini-swe-agent |
 
 ## 使用成本
 
-复杂度：中。single-YAML 设计让做实验/改 prompt 都很便宜，但代码比 mini-swe-agent 重，文档也是研究级。你买的不是打磨，而是"被论文引用最多的参考实现"。
+复杂度：中。single-YAML 设计让做实验/改 prompt 都很便宜，但代码比 mini-swe-agent 重，文档也是研究级。你得到的是研究代码，不是打磨过的产品。
 
 ## 底线
 
-SWE-agent 代表了"先按研究项目设计、不是先按开发者产品设计"的 harness。如果你要发 SWE-bench 数字、做安全 agent 研究、或者要在方法论上为基线背书，这是标准起点。如果你只是想要一个轻一点的、日常能跑的 harness，按上游自己的推荐去看 [mini-swe-agent](mini-swe-agent.md)。
+只在复现旧结果，或要试验自定义工具和历史处理器时选它。新项目请按团队自己的建议，用 [mini-swe-agent](mini-swe-agent.md)。

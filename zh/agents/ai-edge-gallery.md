@@ -14,8 +14,8 @@
 | 路线 | 端侧本地 assistant 沙盒 |
 | 是否开源 | 是 |
 | 最适合 | 想在手机或平板上尝试本地模型、agent skills、多模态输入和私有 on-device actions |
-| 主要代价 | 它主要是移动端 edge runtime 沙盒，不在代码自动化的主路径上 |
-| 官网 | https://ai.google.dev/edge |
+| 主要代价 | 它主要是移动端沙盒（Android 12+、iOS 17+），另有早期 macOS 版本，不在代码自动化的主路径上 |
+| 官网 | https://developers.google.com/edge |
 | GitHub 仓库 | https://github.com/google-ai-edge/gallery |
 
 ## 什么时候选它
@@ -37,7 +37,7 @@
 | On-device execution | 很强 | 本地移动端推理是整个产品故事的中心 |
 | Model sandboxing | 很强 | 很适合在真实硬件上试不同本地模型 |
 | Agent skills / actions | 中等 | 有价值，但不是唯一看点 |
-| Privacy / offline usage | 很强 | 这是它最值得看的点之一 |
+| Privacy / offline usage | 强 | 推理在设备上完成；可选的 MCP 工具（实验性）会把工具调用发到你连接的服务器 |
 | Coding automation | 弱 | 这不是它的强项 |
 
 ## 使用代价

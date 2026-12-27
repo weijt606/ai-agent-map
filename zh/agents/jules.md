@@ -4,45 +4,42 @@
 [![EN](https://img.shields.io/badge/EN-English-2563eb?style=for-the-badge&labelColor=1d4ed8)](../../agents/jules.md)
 [![主页](https://img.shields.io/badge/%E8%BF%94%E5%9B%9E-%E4%B8%BB%E9%A1%B5-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-一句话：Jules 适合希望把编码任务交给 Google 托管云端 agent、通过 GitHub 回收结果、同时保留 CLI 和 API 入口的团队。
+一句话：已停止服务。谷歌将于 2026 年 12 月 31 日关闭 Jules，并宣布 11 月 11 日之后转为只读。不要再选它；用过的人请先导出数据。
 
 ## 一眼判断
 
 | 项目 | 结论 |
 | --- | --- |
 | 厂商 | Google |
-| 路线 | 覆盖 web、CLI 和 API 的托管云端 coding agent |
+| 路线 | 托管云端 coding agent（正在关停） |
+| 状态 | [2026 年 10 月 29 日公告](https://jules.google/docs/changelog/)：11 月 11 日之前可以把会话做完，之后只读，12 月 31 日关闭 |
 | 是否开源 | 否 |
-| 最适合 | 依赖 GitHub 连接、偏异步委派、希望 agent 产出 PR 的团队 |
-| 主要代价 | 它是 cloud-first、GitHub-bound，而且部分表面仍在 alpha 或快速演进中 |
+| 最适合 | 不再适合新用户。老用户只需要用它导出历史数据 |
+| 主要代价 | 只存在 Jules 里的内容，要在关闭之前导出 |
 | 官网 | https://jules.google/ |
 
-## 什么时候选它
+## 如果你用过它
 
-- 你想把仓库放进云端 VM 里跑，再把 PR-ready 结果带回来。
-- 你希望 web、CLI/TUI 和 API 同时存在于一个 Google 托管产品里。
-- 你可以接受 GitHub 是核心仓库集成点。
+- **代码不受影响。** 谷歌说代码、分支和 PR 本来就在 GitHub 上，会原样保留。
+- **其余内容请在 12 月 31 日前导出。** 导出范围包括账号设置、环境变量、定时任务、已连接的仓库、记忆、安装脚本，以及每个会话的提示词、计划、活动日志和补丁。
+- **怎么导出。** 先运行 `npm install -g @google/jules`，再运行 `jules login`，然后在主目录打开一个命令行 coding agent，粘贴[谷歌公告](https://jules.google/docs/changelog/)里的导出提示词。导出的文件夹可能含有环境变量里的密钥，不要放进任何仓库。
 
-## 什么时候别选
+## 换成什么
 
-- 你需要自托管、离线运行或本地编辑器优先的执行方式。
-- 你现在就要求长期稳定、成熟的 API 边界。
-- 你不希望工作流建立在 GitHub app 式连接仓库的模式上。
+谷歌没有指定直接的替代品，只说从 Jules 学到的东西会用在其他产品里，包括 [Google Antigravity](antigravity.md)。后者的 agent 跑在你自己的机器上，不能原样替换。想交出任务、收回 PR，可以看：
 
-## 能力侧写
+- [Codex](codex.md)：OpenAI 的 coding agent，带云端任务。
+- [Devin](devin.md)：以委派为核心的托管云端 agent。
+- [GitHub Copilot](github-copilot.md)：把 GitHub issue 指派给它，它来开 PR。
 
-| 维度 | 判断 | 备注 |
-| --- | --- | --- |
-| GitHub integration | 很强 | 这是 operating model 的核心 |
-| Cloud VM execution | 强 | 托管执行环境是主路径 |
-| Plan approval | 强 | 是很有意义的控制点 |
-| CLI / TUI | 中 | 有价值，但不是主表面 |
-| API automation | 中 | 有潜力，但目前仍是 alpha |
+## 它曾经是什么
 
-## 使用代价
-
-复杂度是 Medium。Jules 减少了本地环境负担，但也会把团队带进 GitHub 中心、云端优先、产品边界仍在变化的工作流。
+Jules 把 GitHub 仓库克隆到谷歌运行的云端虚拟机里，先做计划，再交回 diff 或 PR。它有网页端、CLI，以及一直停在 alpha 的 REST API。
 
 ## 最后一句
 
-如果你想看 Google 对“托管式异步 coding delegation”这条路线的答案，而且能接受 GitHub 连接加云端执行是默认模式，Jules 值得关注。
+Jules 已经是云端 coding agent 的历史，不是 2027 年的选项。导出需要的数据，然后换工具。
+
+## 来源
+
+- [Jules 更新日志，“Jules Turndown”（2026-10-29）](https://jules.google/docs/changelog/) · [Jules 文档](https://jules.google/docs/) · [Jules API 参考](https://jules.google/docs/api/reference/)

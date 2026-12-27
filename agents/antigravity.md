@@ -115,7 +115,7 @@ Details worth knowing:
 Google appears on this map at four points, and Antigravity now connects most of them.
 
 - [Gemini CLI](gemini-cli.md) was Google's open-source terminal agent. Antigravity CLI took inspiration from its harness and is where consumer users were sent after 2026-06-18. Gemini CLI still runs with Code Assist Standard or Enterprise licences and with paid API keys.
-- [Jules](jules.md) is a different shape. Google's Jules page describes an agent that clones a GitHub repo into a cloud VM, plans, shows a diff and opens a PR, and Google's plan page lists Jules limits separately from Antigravity limits. Antigravity's agents run on your own machine (or one you reach through Remote Control). Choose Jules to hand off a task and get a PR back; choose Antigravity to sit with the agent while it works. The 2.0 announcement lists cloud-deployed agents as planned, so this line may move.
+- [Jules](jules.md) was a different shape. It cloned a GitHub repo into a cloud VM, planned, showed a diff and opened a PR. Google [shuts it down on December 31, 2026](https://jules.google/docs/changelog/) and names Antigravity among the products that carry its lessons on. Antigravity's agents run on your own machine (or one you reach through Remote Control). So Antigravity is not a like-for-like replacement for handing off a task and getting a PR back. The 2.0 announcement lists cloud-deployed agents as planned, so this line may move.
 - [Gemini Task](gemini-task.md), the consumer agent in the Gemini app, runs on the Antigravity harness, per the I/O announcement cited in that profile.
 
 ## Operating Cost

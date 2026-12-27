@@ -53,27 +53,27 @@ documentation  <  source  <  demo  ≈  benchmark
 
 ## 完整样例：jcode 记忆格子
 
-其余每个记忆格子都应照这个模板来。[jcode](../agents/jcode.md) 的被动语义记忆是它的招牌，所以它的 `Mem` 格子打 **●**——下面就是这个符号连同它的证据。
+其余每个记忆格子都应照这个模板来。这条记录也说明了为什么要复查：[jcode](../agents/jcode.md) 在 2026 年换掉了记忆召回方式，所以它的 `Mem` 格子在 2026-12-27 从 ● 改为 **◐**。
 
 | 字段 | 值 |
 | --- | --- |
-| `claim` | jcode 把每一轮对话嵌成语义向量，并通过记忆图谱**自动召回**相关历史（可选校验侧 agent），而不是要模型手动调记忆工具；同时也暴露显式的记忆 + 会话检索工具。 |
-| `score` | ●（核心强项） |
-| `scope` | jcode 开源 harness（`1jehuang/jcode`），默认构建；被动记忆默认开启，非付费或需手动开启的档位。 |
-| `source` | https://github.com/1jehuang/jcode · https://jcode.sh ——另见[记忆方案](../comparisons/memory-approaches.md) |
-| `version` | Pre-1.0，`main` 分支，读取于 2026-07-22（jcode 年轻且迭代快，记忆子系统仍在settling）。 |
-| `review_date` | 2026-07-25 |
-| `evidence_type` | **`documentation`**——依据项目自己的 README/官网对被动召回的描述得出。尚未独立复现，所以这是一项*宣传的*强项，不是实测的。见 `recheck_condition`。 |
-| `recheck_condition` | jcode 任何触及记忆子系统的发版、或被动召回不再默认时，重新验证。**一旦本地复现了自动召回和校验侧 agent，就把 `evidence_type` 从 `documentation` → `demo`/`source`**。 |
+| `claim` | jcode 把记忆存在本地文件里，每个新轮次由远程模型（Jev）挑选相关的记忆。没有接入该服务时，只能列出记忆和按关键词搜索。 |
+| `score` | ◐（有，但自动召回依赖外部服务） |
+| `scope` | jcode（`1jehuang/jcode`），默认构建。自动召回需要 Jcode 订阅，或 OpenRouter、TypeSafe、AI/ML API 的 key。 |
+| `source` | [记忆架构文档](https://github.com/1jehuang/jcode/blob/master/docs/MEMORY_ARCHITECTURE.md)；另见[记忆方案](../comparisons/memory-approaches.md) |
+| `version` | 项目 2026-09-19 的文档，2026-12-27 读取。 |
+| `review_date` | 2026-12-27 |
+| `evidence_type` | **`documentation`**：依据项目自己的文档，本站没有复现。 |
+| `recheck_condition` | jcode 任何涉及记忆的发版后重新核查。本地复现召回之后，把 `evidence_type` 升为 `demo` 或 `source`。 |
 
 ### 本格子的记忆生命周期子 schema
 
 | 子字段 | 值 |
 | --- | --- |
-| `what_may_be_stored` | 每一轮对话，嵌成语义向量写入记忆图谱；用户显式保存的记忆条目；完整会话记录（可检索）。 |
-| `what_may_enter_active_context` | 在当前轮被自动判定为相关的历史轮/图谱节点；显式记忆查询或会话检索工具调用返回的结果。 |
-| `how_a_record_is_selected` | 每轮对向量图谱做被动语义相似度检索（无需手动调工具），可选校验侧 agent 对召回候选做过滤；外加按需的显式记忆 + 会话检索工具。 |
-| `can_be_superseded_or_removed` | **[待验证]**——显式记忆工具意味着可增/可管，但*被动*图谱的更新/删除语义尚未独立确认。由 `recheck_condition` 标记。 |
+| `what_may_be_stored` | 项目级和全局记忆，存在本地文件里。 |
+| `what_may_enter_active_context` | 远程模型评分超过阈值的记忆；主动列出或关键词搜索的结果。 |
+| `how_a_record_is_selected` | 远程模型分批给每条候选记忆打出概率，每批最多 24 条。不再使用 embedding。 |
+| `can_be_superseded_or_removed` | **[待验证]**：本条记录没有核查这一项。 |
 
 注意子 schema 如何*把一个未知项浮出水面*（`can_be_superseded_or_removed`）——而"记忆"这一个词会把它埋掉。这正是全部意义所在。
 

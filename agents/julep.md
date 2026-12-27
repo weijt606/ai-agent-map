@@ -4,51 +4,54 @@
 [![EN](https://img.shields.io/badge/EN-CURRENT-2563eb?style=for-the-badge&labelColor=1d4ed8)](julep.md)
 [![Home](https://img.shields.io/badge/HOME-README-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-One-line take: Julep is a Temporal-backed workflow engine for building stateful, multi-step AI agent workflows — self-hosted only since the managed cloud shut down.
+One-line take: Julep 3 is a Python framework for durable, auditable agent flows with enforced approval gates. It is a ground-up rewrite of the old hosted Julep, still a release candidate, with no commits to main since July 2026.
 
 ## Quick Read
 
 | Item | Conclusion |
 | --- | --- |
 | Vendor | Julep AI, Inc. |
-| Route | Durable workflow engine for stateful AI agents |
+| Route | Durable agent framework in Python |
 | Open source | Yes, Apache 2.0 |
-| Best for | Teams that need durable, multi-step agent workflows with persistent memory, branching, loops, and error handling |
-| Main cost | Self-hosted only (managed cloud shut down Dec 2025); small team, long-term maintenance risk |
-| Official website | https://julep.ai |
+| Status | Release candidate; the last commit on main is from July 29, 2026 (checked December 27, 2026) |
+| Best for | Python teams that want replayable flows with approval gates checked at deploy time, and accept pre-release software |
+| Main cost | Pre-release and quiet for five months, and you run everything yourself |
 | GitHub repo | https://github.com/julep-ai/julep |
+
+## Two Products, One Name
+
+Older articles describe **Julep v1**, a hosted platform with a REST API and YAML tasks. That code is frozen on the `v1` branch. **Julep 3** is a different product: a framework you install and run. The project says there is [no migration path](https://github.com/julep-ai/julep/blob/main/docs-site/content/docs/coming-from-v1.mdx) between them. A plain `pip install julep` still installs the 2.x line; version 3 needs `pip install --pre julep`. The old website, julep.ai, now forwards to a different product.
 
 ## When To Pick It
 
-- You need durable multi-step agent workflows with automatic retries backed by Temporal.
-- You want stateful agents with persistent long-term memory and adaptive context management.
-- You need declarative task definitions (YAML or code) with branching, loops, parallelism, and error handling.
-- You want built-in RAG pipeline and 100+ tool integrations.
-- You are comfortable self-hosting Docker, Temporal, and PostgreSQL.
+- You want agent flows as Python code (`@flow`) that can crash, resume and retry.
+- You want approval that cannot be forgotten: a strict deploy rejects a flow in which a dangerous tool has no human gate before it.
+- You already run Temporal, or have a Postgres database that DBOS can use.
 
 ## When Not To Pick It
 
-- You want a managed cloud service. The hosted backend shut down December 31, 2025.
-- You need a large, active community for support. Julep's community is modest (~6.6k stars, small team of ~5).
-- You have simple single-turn tasks. Julep's workflow engine is overkill.
-- You are concerned about long-term maintenance risk from a small vendor.
+- You need a stable release or active maintenance.
+- You want a hosted service. Nobody hosts Julep 3 for you.
+- You do not write Python. For a mature alternative on the same idea, see [LangGraph](langgraph.md) or [Pydantic AI](pydantic-ai.md).
 
 ## Capability Shape
 
 | Dimension | Assessment | Notes |
 | --- | --- | --- |
-| Durable workflows | Very strong | Temporal-backed with automatic retries |
-| Persistent memory | Strong | Long-term memory with adaptive context |
-| Declarative tasks | Strong | YAML or code with branching, loops, parallelism |
-| RAG pipeline | Medium | Built-in but not as deep as LlamaIndex |
-| Tool integrations | Strong | 100+ integrations |
-| Managed hosting | None | Cloud shut down; self-hosted only |
-| Community size | Weak | ~6.6k stars, small team |
+| Durable workflows | Strong | Runs locally, on Temporal, or on DBOS with your own Postgres |
+| Human approval | Very strong | Gates are checked before deployment |
+| Memory | Medium | Sessions carry state between turns; production needs a durable session store |
+| Deployment control | Strong | Self-run only, with an optional self-hosted control plane |
+| Maturity | Weak | Release candidate with no recent commits |
 
 ## Operating Cost
 
-Complexity is High. Self-hosting is the only option — you operate Docker containers, Temporal, and PostgreSQL yourself. LLM API costs are pass-through. The small team size means you should evaluate long-term maintenance risk carefully.
+Complexity is Medium for a local trial and High in production, where you operate Temporal or Postgres, and the control plane if you use it.
 
 ## Bottom Line
 
-Julep is a serious workflow engine for stateful agents — if you are comfortable self-hosting and accepting the risk of a small vendor. For teams that need Temporal-grade durability in their agent workflows, it fills a real gap.
+The design is worth reading if approval and audit matter to you. For a system that has to run in production today, choose something with a stable release and current maintenance.
+
+## Sources
+
+- [Julep README](https://github.com/julep-ai/julep) · [Coming from Julep v1](https://github.com/julep-ai/julep/blob/main/docs-site/content/docs/coming-from-v1.mdx) · [Capabilities and safety](https://github.com/julep-ai/julep/blob/main/docs-site/content/docs/guides/capabilities-and-safety.md) · [PyPI](https://pypi.org/project/julep/)

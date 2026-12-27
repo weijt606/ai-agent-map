@@ -15,7 +15,7 @@ One-line take: Kimi Work is Moonshot's desktop agent for knowledge work — [Kim
 | Open source | No |
 | Best for | Recurring knowledge work on local files: research into decks and spreadsheets, scheduled reporting |
 | Main cost | Proprietary desktop client; it mounts your folders and drives your logged-in browser |
-| Platforms | macOS (Apple Silicon), Windows |
+| Platforms | macOS (Apple Silicon and Intel), Windows |
 | Public beta | Announced June 3–4 2026 |
 | Official page | https://www.kimi.ai/products/kimi-work |
 
@@ -28,14 +28,14 @@ It also lands in the same window as Tencent's [WorkBuddy](workbuddy.md), which i
 ## When To Pick It
 
 - Your work is **local files plus the web**, and you want one agent that can do both: mount folders with your authorization, then navigate, click, scroll, and extract through the Kimi Browser Extension using the sessions you are already logged into.
-- You want **things to happen on a schedule**. A built-in cron engine runs tasks around the clock, including LLM agent calls and Python scripts — closer to a standing automation than a chat session.
+- You want **things to happen on a schedule**. A built-in cron engine runs tasks around the clock as long as the computer stays awake, including LLM agent calls and Python scripts — closer to a standing automation than a chat session.
 - Your outputs are **deliverables**: it converts research into PowerPoint and Excel directly.
-- The work is **big enough to parallelize** — the agent swarm coordinates specialized sub-agents, reported at up to 300 for complex tasks.
+- The work is **big enough to parallelize** — the agent swarm coordinates specialized sub-agents, up to 300 for complex tasks by Moonshot's account.
 - You work in Chinese-market finance or research: A-share, Hong Kong, and US market data are pre-integrated, and the online Kimi Agent's skills and professional databases (finance, science, law) carry over.
 
 ## When Not To Pick It
 
-- **It drives the browser you are already logged into.** That is the feature and the risk in one sentence. Anything you would not want an autonomous loop doing with your live sessions is a reason to scope its access carefully, or not to run it.
+- **It drives the browser you are already logged into.** That is the feature and the risk in one sentence. Anything you would not want an autonomous loop doing with your live sessions is a reason to scope its access carefully, or not to run it. Keep the default or manual approval level when it can reach accounts that matter.
 - You want to audit the loop. Closed source, with filesystem and browser reach — the opposite governance position from the open harnesses on this map.
 - You want a coding agent — that is [Kimi Code](kimi-code.md), and it is the better tool for repositories.
 - You need Linux, or a fully non-Moonshot model stack.
@@ -48,7 +48,8 @@ It also lands in the same window as Tencent's [WorkBuddy](workbuddy.md), which i
 | Local file work | Very strong | Mounts folders and works inside them with authorization |
 | Browser automation | Very strong | Kimi Browser Extension navigates, clicks, scrolls, extracts |
 | Scheduling | Very strong | Built-in cron engine; LLM calls and Python scripts as scheduled work |
-| Multi-agent | Strong | Agent swarm of specialized sub-agents (reported up to 300) |
+| Multi-agent | Strong | Agent swarm of specialized sub-agents (up to 300, per Moonshot) |
+| Human approval | Medium | [Three levels](https://www.kimi.ai/help/kimi-work/overview): the default asks before changing files or running code; fully automatic never asks |
 | Office artefacts | Strong | Research to slides and spreadsheets |
 | Domain data | Strong | Pre-integrated A-share / HK / US equities; inherited finance, science, and law databases |
 | Open source / auditability | None | Proprietary |

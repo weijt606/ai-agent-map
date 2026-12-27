@@ -27,7 +27,8 @@
 ## 什么时候别选
 
 - 你其实想买一个现成可用的 coding agent。
-- 你需要很细的 checkpoint、recovery 和长期状态控制。
+- 你需要自己设计状态图。LangChain agent 已借助 [LangGraph](langgraph.md) 提供检查点和工具审批，但不提供逐步的图控制。
+- 你想直接要规划、子 agent 和文件工具。可以看同团队更上层的 Deep Agents。
 - 你只是写个简单脚本，不需要整套 agent 框架。
 
 ## 能力侧写
@@ -38,7 +39,7 @@
 | Tool use | 强 | 很适合做工具接入 |
 | Model integrations | 强 | 跨 provider 连接很方便 |
 | Speed to prototype | 强 | 它最实用的优点之一 |
-| Durable orchestration | 中 | 真正更细的控制还是在 LangGraph |
+| Durable orchestration | 中 | 底层就是 LangGraph；要显式控制图再直接用它 |
 
 ## 使用代价
 

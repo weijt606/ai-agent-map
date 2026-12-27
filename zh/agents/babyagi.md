@@ -29,7 +29,7 @@
 - 你需要任何生产就绪的东西。README 明确写着"not meant for production use"。
 - 你需要企业支持、SLA 或活跃社区。
 - 你想要功能丰富的 agent 平台。看 AutoGPT、CrewAI 或 LangGraph。
-- 你需要活跃开发——2023 年的原始 task-loop agent 已归档；BabyAGI 2 只有零星提交。
+- 你需要活跃开发——2023 年的原始 task-loop agent 已归档；BabyAGI 2 自 2024 年 10 月起没有功能代码更新。
 
 ## 能力侧写
 

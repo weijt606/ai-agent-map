@@ -15,7 +15,7 @@ One-line take: oh-my-claudecode is best understood as a workflow and orchestrati
 | Open source | Yes |
 | Best for | Teams, reusable skills, persistent execution modes, and cross-provider advisory workflows inside Claude Code |
 | Main cost | You still need Claude Code as the base surface, and the added workflow layer can be heavier than plain Claude Code |
-| Official website | https://yeachan-heo.github.io/oh-my-claudecode-website |
+| Official website | https://oh-my-claudecode.dev |
 | GitHub repo | https://github.com/Yeachan-Heo/oh-my-claudecode |
 
 ## When To Pick It
@@ -36,7 +36,7 @@ One-line take: oh-my-claudecode is best understood as a workflow and orchestrati
 | --- | --- | --- |
 | Multi-agent orchestration | Very strong | Team mode is the center of the product story |
 | Workflow reuse | Strong | Skills and guided execution modes are a major differentiator |
-| Provider advisory | Strong | Codex and Gemini can be used as side advisors |
+| Provider advisory | Strong | Codex, Antigravity, Grok, Cursor and others can act as side advisors; Gemini CLI is now an enterprise / API-key fallback |
 | Observability | Strong | HUD, logs, and callbacks make the runtime easier to inspect |
 | Detached cloud execution | Medium | Better at orchestrating local and tmux-led flows than replacing managed cloud agents |
 

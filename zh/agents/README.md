@@ -19,7 +19,7 @@
 | Agentic skills 框架 | [Superpowers](superpowers.md), [ECC](ecc.md), [gstack](gstack.md) | 想要一套方法论 + 可组合 skills 层、能接到 Claude Code、Codex、Cursor 等 agent 之上 |
 | 工作流 / orchestration layer | [oh-my-claudecode](oh-my-claudecode.md), [oh-my-codex](oh-my-codex.md), [Ruflo](ruflo.md), [Orca](orca.md), [Paperclip](paperclip.md), [T3 Code](t3-code.md), [Paseo](paseo.md), [herdr](herdr.md), [Paradev](paradev.md) | 已经在用 Claude Code 或 Codex，只想补强 teams、skills 和持久工作流（Ruflo 进一步推到跨机器联邦）；Orca 和 Paperclip 同时调度多个不同的 agent |
 | 编辑器中心工作流 | [Cursor](cursor.md), [Devin Desktop](windsurf.md), [Google Antigravity](antigravity.md), [TRAE](trae.md), [Continue](continue.md) | 想让编辑器本身成为 agent 主表面 |
-| review-first 自动化 | [Cline](cline.md), [GitHub Copilot](github-copilot.md), [Froge Code](froge-code.md), [CoStrict](costrict.md), [Open Code Review](open-code-review.md) | 想把 review 和人工节奏留在核心（CoStrict 瞄准企业严格流程 + 私有化部署；Open Code Review 只做评审，为 CI 里的准确率调优） |
+| review-first 自动化 | [Cline](cline.md), [GitHub Copilot](github-copilot.md), [Automagik Genie](froge-code.md), [CoStrict](costrict.md), [Open Code Review](open-code-review.md) | 想把 review 和人工节奏留在核心（CoStrict 瞄准企业严格流程 + 私有化部署；Open Code Review 只做评审，为 CI 里的准确率调优） |
 | 通用自主 agent | [AutoGPT](autogpt.md), [Agent Zero](agent-zero.md), [BabyAGI](babyagi.md), [Julep](julep.md), [GenericAgent](generic-agent.md), [ml-intern](ml-intern.md), [WorkBuddy](workbuddy.md), [Kimi Work](kimi-work.md), [DeerFlow](deer-flow.md) | 想要通用自主任务执行（ml-intern 是 ML 工程取向的特化版） |
 | 自建系统 | [LangChain](langchain.md), [LangGraph](langgraph.md), [CrewAI](crewai.md), [LlamaIndex](llamaindex.md), [Haystack](haystack.md), [Semantic Kernel](semantic-kernel.md), [DSPy](dspy.md), [Pydantic AI](pydantic-ai.md), [eve](eve.md), [Microsoft Agent Framework](microsoft-agent-framework.md) | 想自己搭 agent system（eve 是其中唯一自带渠道、定时、沙箱与审批闸门的） |
 | 运行时 & 工具 | [n8n](n8n.md), [MemGPT](memgpt.md), [Open Interpreter](open-interpreter.md), [LiteLLM](litellm.md), [Flowise](flowise.md), [CodeGraph](codegraph.md), [Graft](graft.md), [CLI-Anything](cli-anything.md), [claude-mem](claude-mem.md), [Graphify](graphify.md), [Understand Anything](understand-anything.md), [Claude Code Router](claude-code-router.md), [CC Switch](cc-switch.md) | 需要工作流自动化、代码执行、LLM 网关、agent 上下文基础设施、agent 驱动 CLI 或可视化构建器 |
@@ -103,7 +103,7 @@
 
 | 项目 | 分类 | 开源 | 一句话定位 | 状态 |
 | --- | --- | --- | --- | --- |
-| [Aider](aider.md) | execution | 是 | 终端优先、带强 git loop 的 AI 结对编程 | 已核验 |
+| [Aider](aider.md) | execution | 是 | 终端优先、带强 git loop 的 AI 结对编程；2026 年 5 月起没有新提交 | 已核验 |
 | [Claude Code](claude-code.md) | execution | 否 | 本地和 IDE 优先的 coding agent | 已核验 |
 | [Claude Managed Agents](claude-managed-agents.md) | automation | 否 | Anthropic 管理式 / 云端执行工作流映射 | 已注明映射关系 |
 | [Codex](codex.md) | execution | 否（Codex CLI 开源） | ChatGPT 内的云端软件工程 agent | 已按当前产品边界核验 |
@@ -115,9 +115,9 @@
 | [Devin Desktop](windsurf.md) | platform | 否 | 原 Windsurf（2026-06-02 改名）：从 VS Code 派生的编辑器，自带 Devin Local agent，可通过 ACP 接入第三方 agent，并能连接云端 Devin | 2026-12-27 按 Cognition 官方文档、博客与更新日志核验 |
 | [Google Antigravity](antigravity.md) | platform | 否 | 谷歌的 agent 优先平台：agent 桌面应用、`agy` CLI、独立 IDE、六款编辑器扩展共用一套 harness；免费档按周封顶，付费档可用 Claude，配额不公布数字 | 2026-10-30 按谷歌官方文档、定价页与博客核验 |
 | [TRAE](trae.md) | platform | 否（另有 MIT 研究型 CLI：`bytedance/trae-agent`） | 字节跳动的 AI IDE：IDE 与 SOLO 模式，Agent 窗口跑并行、云端和定时任务，另有网页端和移动端；国际版与国内版的模型各自独立；CLI 只在国内版企业旗舰版 | 2026-10-30 按 docs.trae.ai、docs.trae.cn、定价页与隐私政策核验 |
-| [OpenHands](openhands.md) | execution | 是 | 开源 AI 软件工程 agent | 已核验 |
+| [OpenHands](openhands.md) | execution | 是 | 自托管的 coding agent 控制台，自带开源 agent | 已核验 |
 | [Devin](devin.md) | execution | 否 | 托管式端到端软件工程执行 | 已核验 |
-| [Jules](jules.md) | automation | 否 | Google 托管、带 GitHub 和 PR 流程的云端 coding agent | 已按当前文档核验 |
+| [Jules](jules.md) | automation | 否 | 谷歌的云端 coding agent，2026 年 12 月 31 日关闭 | 已核验 |
 | [AI Edge Gallery](ai-edge-gallery.md) | platform | 是 | 带 agent skills 和 mobile actions 的端侧本地 assistant 沙盒 | 已核验，附带范围说明 |
 | [Goose](goose.md) | platform | 是 | 跨 desktop、CLI 和 API 的可扩展本地 agent | 已核验 |
 | [Hermes Agent](hermes-agent.md) | multi-agent | 是 | 自托管 memory + skills + subagents 环境 | 已核验 |
@@ -153,7 +153,7 @@
 | [MemGPT](memgpt.md) | runtime / tools | 是 | 带持久记忆的有状态 agent（现名 Letta） | 已核验 |
 | [Agent Zero](agent-zero.md) | autonomous | 是 | 自构建自主 agent，动态创建工具 | 已核验 |
 | [BabyAGI](babyagi.md) | experimental | 是 | 开创性自主 agent 实验——教学用 | 已核验 |
-| [Julep](julep.md) | workflow engine | 是 | Temporal 支撑的持久化有状态 agent 工作流引擎 | 已核验 |
+| [Julep](julep.md) | durable framework | 是 | 带强制审批的 Python agent 流程；候选版本 | 已核验 |
 | [Haystack](haystack.md) | platform | 是 | deepset 的生产导向 RAG 和 agent 框架 | 已核验 |
 | [Semantic Kernel](semantic-kernel.md) | platform | 是 | 微软 AI 编排 SDK，.NET / Python / Java | 已核验 |
 | [DSPy](dspy.md) | platform | 是 | 程序化 prompt 优化框架 | 已核验 |
@@ -163,8 +163,8 @@
 | [CC Switch](cc-switch.md) | infrastructure / 配置切换 | 是 | 给编码 CLI 切换供应商的桌面应用，可选本地代理，统一管理 MCP、skill 和提示词 | 已对照 README、SECURITY.md、CHANGELOG、源码和 v4.0.47 核验 |
 | [Pydantic AI](pydantic-ai.md) | platform | 是 | 类型安全 Python agent 框架，结构化输出 | 已核验 |
 | [Flowise](flowise.md) | runtime / tools | Apache-2.0，企业版代码除外；仓库已归档 | 拖拽式 LLM 应用和 agent 可视化构建器 | 已核验 |
-| [Froge Code](froge-code.md) | automation | 是 | 当前映射为 Automagik Genie | 对外命名仍在演进 |
-| [Mercury Agent](mercury-agent.md) | multi-channel runtime | 是 | 权限硬化的 CLI + Telegram 自托管 agent，带 token 预算 | 已按当前仓库核验 |
+| [Automagik Genie](froge-code.md) | automation | 是 | 在 Claude Code 或 Codex 里完成规划、编写和独立评审 | 2026-12-27 已核验 |
+| [Mercury Agent](mercury-agent.md) | multi-channel runtime | 是 | 覆盖桌面、终端和聊天应用的个人 agent，带权限模式和 token 预算 | 2026-12-27 已核验 |
 | [nanobot](nanobot.md) | multi-channel runtime | 是 | 小内核自托管个人 agent：一个 gateway 接 WebUI、TUI 和 18 个聊天渠道，带 Dream 记忆与 cron 自动化 | 已按仓库 README、文档与配置 schema 核验 |
 | [CowAgent](cowagent.md) | multi-channel runtime | 是 | 自托管个人 agent（前身 chatgpt-on-wechat）：Web 控制台、桌面、手机和包括微信、飞书、钉钉在内的十一个 IM 渠道，带文件记忆、Deep Dream 与 Self-Evolution | 已对照仓库 README、文档、源码默认值和最新发布核实 |
 | [QwenPaw](qwenpaw.md) | multi-channel runtime | 是 | AgentScope 团队的自托管个人助手：Console、TUI 与桌面应用，从钉钉到 Slack 的聊天渠道，基于 ReMe 的三层记忆，一个实例多个 agent | 已对照仓库 README、文档、源码默认值和最新发布核实 |
@@ -186,23 +186,23 @@
 | [herdr](herdr.md) | 终端编排 | 是 | 一个 Rust 单文件的类 tmux 终端工作区，追踪每个 pane 里的 agent 是在工作、被卡住还是空闲，并提供 CLI 和 socket API 来启动、发 prompt、等待 agent | 已对照仓库 README、文档、源码默认值和最新发布核实 |
 | [Paradev](paradev.md) | 多 agent 编排 | 是 | 开源桌面工作区（原名 Superset），在并行 worktree 里跑 Claude Code、Codex 等 22 个 CLI agent；内置的 Claude Code 与 Codex 预设跳过权限确认 | 已对照 README、LICENSE、CLA、SECURITY.md、仓库内文档、源码默认值和 desktop-v2.0.13 核验 |
 | [Paperclip](paperclip.md) | 多 agent 编排 | 是 | 自托管控制平面，像管公司一样管 agent 团队：关联目标的工单、组织架构、预算、审批和定时 routine | 2026-10-28 对仓库 README、文档与 GitHub 元数据核验 |
-| [OpenHuman](openhuman.md) | 自托管 / 本地 runtime | 是 | 带 118+ 连接器、本地 Memory Tree、Ollama 支持的开源桌面生活集成 agent | 连续两周热度后已核验 |
+| [OpenHuman](openhuman.md) | 自托管 / 本地 runtime | 是 | 早期 beta 助手，连接 100 多个应用；记忆默认托管 | 2026-12-27 已核验 |
 | [CodeGraph](codegraph.md) | runtime / agent 上下文 | 是 | 为 Claude Code、Cursor、Codex CLI、opencode、Hermes Agent 服务的预索引代码知识图谱 + MCP server | 2026-05 trending 期间已核验 |
 | [Graft](graft.md) | runtime / agent 上下文 | 是 | 代码上下文写成仓库里互链的 markdown，用普通文件工具就能读；MCP 可选；一条 `init` 接上 Claude Code、Codex、Cursor、Gemini CLI 等八家 | 2026-09-24 对仓库 README 与 GitHub/npm 元数据核验 |
 | [claude-mem](claude-mem.md) | runtime / agent 记忆 | 是 | 外挂式跨会话记忆：hooks 采集 agent 活动、模型压缩、下次会话注入相关上下文；可选付费托管 observer | 2026-10-28 对仓库 README、文档与 GitHub 元数据核验 |
 | [Graphify](graphify.md) | runtime / agent 上下文 | 是 | 把代码库连同文档、PDF 和媒体变成带来源标签的知识图谱，agent 通过 skill、CLI 或本地 MCP server 查询 | 2026-10-28 对仓库 README、文档与 GitHub 元数据核验 |
 | [Understand Anything](understand-anything.md) | runtime / agent 上下文 | 是 | 由 agent 建的代码知识图谱，给人看的本地 dashboard，给 agent 用的 skill 和 MCP server | 已对照 README、SECURITY.md、skill 与 MCP server 源码和 v2.9.8 核验 |
-| [CLI-Anything](cli-anything.md) | runtime / agent-native 桥接 | 是 | 为任意软件自动生成 Click CLI，让 agent 能驱动没有 API 的应用 | 已按 v1（2026-05）+ HKUDS 维护核验 |
-| [SWE-agent](swe-agent.md) | harness 框架 / 研究参考 | 是 | Princeton + Stanford 的 SWE-bench 原始 harness，single-YAML 配置 | 已按上游核验，团队精力已转移至 mini-swe-agent |
-| [mini-swe-agent](mini-swe-agent.md) | harness 框架 / 极简 | 是 | SWE-agent 的 ~100 行 Python 接班版，SWE-bench Verified >74% | 已按上游 README 核验 |
-| [OpenHarness](openharness.md) | harness 框架 / 生产级 | 是 | HKUDS 的 10 子系统开源 harness，43+ 工具、anthropics/skills、MCP | 已按 v0.1.9（2026-05）核验 |
-| [jcode](jcode.md) | harness 框架 / 编码 | 是 | Rust 多会话 coding harness——启动最快、provider 中立 OAuth、被动语义记忆 | 2026-07 核验（10.6k，从候补转正） |
+| [CLI-Anything](cli-anything.md) | runtime / agent-native 桥接 | 是 | 现成的和自动生成的命令行工具，让 agent 能驱动桌面软件 | 2026-12-27 已核验 |
+| [SWE-agent](swe-agent.md) | harness 框架 / 研究参考 | 是 | SWE-bench 团队的研究型 agent，已被 mini-swe-agent 取代 | 2026-12-27 已核验 |
+| [mini-swe-agent](mini-swe-agent.md) | harness 框架 / 极简 | 是 | 非常小的 Python agent，SWE-agent 团队现在推荐用它 | 2026-12-27 已核验 |
+| [OpenHarness](openharness.md) | harness 框架 / 研究型 | 是 | 开源研究型 harness，10 个子系统、43+ 工具、skills 和 MCP | 2026-12-27 已核验 |
+| [jcode](jcode.md) | harness 框架 / 编码 | 是 | 并行跑很多会话的 Rust coding agent | 2026-12-27 已核验 |
 | [TrueForge](trueforge.md) | harness 框架 / 服务端 | 是 | harness 即服务端：一个循环挂在 HTTP API 后面，带目录化配置、沙箱即工具、审批、subagent，以及公开的 benchmark | 对照上游 README 与文档核验（2026-09 收录） |
 | [eve](eve.md) | 平台 / agent 框架 | 是 | Vercel 的文件系统优先 agent 框架——持久化执行、每 agent 沙箱、审批、subagent、evals、渠道适配 | 对照上游 README 与发布博文核验（2026-08 补漏收录） |
 | [Kimi Code](kimi-code.md) | execution | 是（MIT） | Moonshot AI 官方、Kimi 原生的终端 coding CLI（kimi-cli 继任者） | 已按仓库核验 |
 | [MiMoCode](mimocode.md) | execution | 是（MIT） | 小米官方的 MiMo 终端 coding agent，内置跨会话记忆 | 已按仓库核验 |
 | [Grok Build](grok-build.md) | execution | Apache-2.0（源码可见；不接受外部贡献） | SpaceXAI 官方的 Rust 终端 coding agent：全屏 TUI、headless CI 模式、ACP 编辑器服务 | 已按仓库核验 |
-| [CoStrict](costrict.md) | review-first 自动化 | 是（Apache-2.0） | Cline 血统的企业 coding agent，含严格标准化流程、AI 代码评审、私有化部署 | 已按仓库核验 |
+| [CoStrict](costrict.md) | review-first 自动化 | 仅插件（Apache-2.0） | 基于 Roo Code 的企业 coding agent，含严格流程和 AI 代码评审 | 2026-12-27 已核验 |
 | [Open Code Review](open-code-review.md) | review-first 自动化 | 是（Apache-2.0） | 阿里的准确率优先代码评审 CLI：模型外面包确定性流水线，带 CI 与 agent 插件表面 | 已按仓库核验 |
 | [QM](qm.md) | harness 框架 / 多人协作 | 是（MIT） | Y Combinator 的多人协作 agent，跑在 Slack 和 web：按人和按房间分作用域、自托管、harness 无关 | 已按仓库核验 |
 | [Omnigent](omnigent.md) | harness 框架 / 元 harness | 是（Apache-2.0） | 元 harness，在一个会话里混用 Claude Code、Codex、Cursor、OpenCode、Hermes、Pi，带策略与云沙箱 | 已按仓库核验 |

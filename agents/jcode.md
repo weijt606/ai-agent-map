@@ -4,49 +4,56 @@
 [![EN](https://img.shields.io/badge/EN-CURRENT-2563eb?style=for-the-badge&labelColor=1d4ed8)](jcode.md)
 [![Home](https://img.shields.io/badge/HOME-README-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-One-line take: jcode is a Rust terminal coding-agent harness built for multi-session workflows and raw performance — a provider-neutral loop you own end to end, with a passive semantic-memory graph as its signature feature rather than a vendor product you adopt as-is.
+One-line take: jcode is a fast Rust terminal coding agent for running many sessions at once with the model accounts you already have. Its automatic memory recall now depends on a remote service.
 
 ## Quick Read
 
 | Item | Conclusion |
 | --- | --- |
-| Vendor | Independent (`1jehuang/jcode`, jcode.sh) |
-| Route | Agent harness framework — terminal-first coding harness |
-| Open source | Yes |
-| Implementation | Rust |
-| License | MIT |
-| Models | Provider-neutral — OAuth to Claude, OpenAI/ChatGPT/Codex, Gemini, Copilot, Azure; plus any OpenAI-compatible endpoint (OpenRouter, DeepSeek, Kimi/Moonshot, Ollama, LM Studio, …) |
-| Best for | Developers who want a fast, low-footprint harness they can customize deeply, run many sessions of, and point at whatever model they already pay for |
-| Main cost | Younger project moving fast; the harness surface and config are still settling |
+| Vendor | Jcode, a [Y Combinator company](https://www.ycombinator.com/companies/jcode) (`1jehuang/jcode`) |
+| Route | Agent harness framework, terminal-first coding harness |
+| Open source | Yes (MIT, Rust) |
+| Surfaces | Terminal on macOS, Linux and Windows; desktop and iPhone apps in beta |
+| Models | Sign in with Claude, OpenAI, Gemini or Copilot accounts, or use any OpenAI-compatible endpoint, including local models |
+| Billing | Free client with your own model accounts; an optional Jcode subscription exists |
+| Best for | Developers who run many parallel sessions on one machine |
+| Main cost | It changes fast, and you have to supply isolation yourself |
 | GitHub repo | https://github.com/1jehuang/jcode |
 
 ## When To Pick It
 
-- You want to own the loop, tool surface, and configuration — like [Pi](pi.md) — but with an emphasis on speed and scale: jcode's Rust core boots in ~14 ms to first frame and holds the lowest RAM in its class, which matters when you run many parallel sessions.
-- You want one harness that talks to whatever model you already subscribe to — it logs in over OAuth to Claude, OpenAI, Gemini, and Copilot, and speaks the shared OpenAI-compatible API for almost everything else.
-- You want memory that works without babysitting: jcode embeds each turn as a semantic vector and auto-recalls relevant history through a memory graph (with an optional verifier side-agent), instead of making the model call memory tools by hand — while still exposing explicit memory + session-search tools when you want them.
+- You run many sessions side by side and care about memory use and start-up time. The project publishes its own benchmarks; this site has not repeated them.
+- You want one tool for the model accounts you already pay for.
+- You want several agents in one repository that are told when another agent edits a file they have read.
 
 ## When Not To Pick It
 
-- You want a vendor-tuned product where the model and loop ship from the same team — that is [Claude Code](claude-code.md), [Codex](codex.md), or [Kimi Code](kimi-code.md), not a fork-and-own harness.
-- You need a mature, stable surface today — jcode is younger and iterating quickly, so expect churn in config and features.
-- You want to publish SWE-bench numbers or read the entire loop in one sitting — [SWE-agent](swe-agent.md) and [mini-swe-agent](mini-swe-agent.md) are the research-reference and minimal picks respectively.
+- You want memory recall that stays on your machine.
+- You need built-in sandboxing. The docs say its tool limits are not a filesystem sandbox.
+- You want a tool that changes slowly, or a product tuned by the model's own vendor, such as [Claude Code](claude-code.md) or [Codex](codex.md).
+
+## How Memory Works Now
+
+Older descriptions, including earlier versions of this page, describe a local graph searched by embeddings. That was [replaced in 2026](https://github.com/1jehuang/jcode/blob/master/docs/MEMORY_ARCHITECTURE.md). Memories are still stored in local files, but choosing the relevant ones is done by a remote model called Jev, reached through a Jcode subscription, OpenRouter, TypeSafe or AI/ML API. Stored memories are sent there in batches. Without one of these connections, only listing and keyword search work.
 
 ## Capability Shape
 
 | Dimension | Assessment | Notes |
 | --- | --- | --- |
-| Performance / footprint | Very strong | Rust core; fastest boot and lowest RAM among mainstream coding CLIs by its own benchmarks |
-| Multi-session workflows | Strong | Designed to scale to many concurrent sessions cheaply |
-| Passive memory | Very strong | Semantic-vector memory graph with auto-recall + optional verifier side-agent; explicit memory and session-search tools also available |
-| Provider neutrality | Very strong | OAuth to the major vendors plus a shared OpenAI-compatible provider for the long tail |
-| Extensibility | Strong | MCP config, "infinite customizability" is the stated design goal |
-| Vendor-official model tuning | Not the goal | Provider-neutral by design; no first-party model |
+| Many sessions | Very strong | Sessions share one background process |
+| Model choice | Very strong | Account sign-in for major vendors, plus compatible endpoints |
+| Multi-agent work | Strong | Swarm mode in one repository |
+| Memory | Medium | Automatic recall needs a remote service |
+| Safety controls | Medium | Hooks can block tools; there is no approval prompt for hooks yet |
 
 ## Operating Cost
 
-Complexity is Low–Medium. Install is a one-line script (`curl -fsSL https://jcode.sh/install | bash`, or PowerShell on Windows), and the Rust binary is light on resources. The real cost is maturity: jcode is a younger, fast-moving project, so config formats and features are still moving. The passive memory system is powerful but is one more subsystem to understand if you want to tune what gets recalled.
+Complexity is Low to Medium. Installation is one command. Run it in a container or a separate user account if the code or task is not trusted.
 
 ## Bottom Line
 
-jcode is the harness pick for "I want to own the loop like [Pi](pi.md), but faster, leaner, and provider-agnostic — and I want memory that just works." Its distinguishing bets are Rust-grade performance for many-session workflows and a passive semantic-memory graph, on top of broad multi-provider OAuth. If you want a vendor-tuned product instead, [Claude Code](claude-code.md), [Codex](codex.md), or [Kimi Code](kimi-code.md) fit; if you want the smallest readable base or SWE-bench reproducibility, see [mini-swe-agent](mini-swe-agent.md) and [SWE-agent](swe-agent.md). For the full harness comparison, see [agent harness frameworks](../comparisons/agent-harness-frameworks.md).
+Choose jcode for speed and many sessions. If you want a smaller loop to own and modify, look at [Pi](pi.md). For the wider field, see [agent harness frameworks](../comparisons/agent-harness-frameworks.md).
+
+## Sources
+
+- [README](https://github.com/1jehuang/jcode) · [Memory architecture](https://github.com/1jehuang/jcode/blob/master/docs/MEMORY_ARCHITECTURE.md) · [Hooks](https://github.com/1jehuang/jcode/blob/master/docs/HOOKS.md) · [Docs](https://jcode.sh/docs)

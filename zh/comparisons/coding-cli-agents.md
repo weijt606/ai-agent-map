@@ -13,7 +13,7 @@
 收录范围：前台、单开发者、主要工作是写代码的终端循环。不在此范围、在别处覆盖的：
 
 - **编辑器中心表面** —— [Cursor](../agents/cursor.md)、[Devin Desktop](../agents/windsurf.md)、[Continue](../agents/continue.md)、[TRAE](../agents/trae.md)（编辑器本身是 agent，而不是终端；TRAE CLI 2.0 只开放给国内版企业旗舰版）。
-- **云端委派 / 托管执行** —— [Devin](../agents/devin.md)、[Jules](../agents/jules.md)、[Claude Managed Agents](../agents/claude-managed-agents.md)（你交出去再回来查，不是前台循环）。
+- **云端委派 / 托管执行** —— [Devin](../agents/devin.md)、[Claude Managed Agents](../agents/claude-managed-agents.md)（你交出去再回来查，不是前台循环）。
 - **桌面任务表面** —— [ZCode](../agents/zcode.md)（属于直接执行型，但它是图形界面，不是终端循环）。
 - **可 fork 自有的 harness 框架** —— [Pi](../agents/pi.md)、[jcode](../agents/jcode.md)、[OpenHands](../agents/openhands.md)、[SWE-agent](../agents/swe-agent.md)、[mini-swe-agent](../agents/mini-swe-agent.md)、[OpenHarness](../agents/openharness.md)、[DeepSeek Harness](../agents/deepseek-harness.md)（见 [agent harness 框架对比](agent-harness-frameworks.md)）。Pi 和 jcode 都是终端优先、能写代码，但它们的价值是拥有循环，而不是采用一个厂商产品。
 
@@ -27,7 +27,7 @@
 | [Gemini CLI](../agents/gemini-cli.md) | 谷歌 | Gemini 3 | TypeScript / Apache-2.0 | 开源循环，内置谷歌搜索接地；2026-06-18 起服务 Code Assist 标准版/企业版许可与付费 API key，不再服务免费用户和 Google AI Pro/Ultra 订阅用户 |
 | [Antigravity CLI](../agents/antigravity.md)（`agy`） | 谷歌 | Gemini（付费档可用 Claude） | Go / 闭源（CLI 仓库只有文档） | 谷歌在 2026-06-18 把 Gemini CLI 个人用户迁到这里：免费档按周给额度，2026-11-02 起只剩 Gemini，和 Antigravity 应用共用；条款禁止从第三方 agent 驱动它 |
 | [Qwen Code](../agents/qwen-code.md) | 阿里 / Qwen | Qwen（可运行时切换） | TypeScript / Apache-2.0 | 客户端与权重*都*开放，能说 OpenAI/Anthropic/Gemini/本地协议 |
-| [Aider](../agents/aider.md) | 开源 | 自带模型 | Python / Apache-2.0 | 以 git 为中心、显式 diff、完全的模型自由 |
+| [Aider](../agents/aider.md) | 开源 | 自带模型 | Python / Apache-2.0 | 以 git 为中心、显式 diff、完全的模型自由；2026 年 5 月起没有新提交 |
 | [Kimi Code](../agents/kimi-code.md) | Moonshot AI | Kimi | TypeScript / MIT | 第一方 Kimi 循环，通过 ACP + VS Code 插件有强 IDE 触达 |
 | [CodeBuddy Code](../agents/codebuddy.md) | 腾讯云 | 跨厂商内置目录（点名混元/Hy3、DeepSeek），或任意 OpenAI 格式端点 | 闭源（压缩打包代码附一份 MIT 文本） | 同一个 CLI 覆盖国际版、国内版、专有云和私有化部署，与插件和 IDE 共用账号 |
 | [MiMoCode](../agents/mimocode.md) | 小米 | MiMo（MiMo Auto） | TypeScript / MIT | 内置持久跨会话记忆——跨多次运行保留项目理解 |
@@ -41,9 +41,9 @@
 ## 怎么选
 
 1. **从你想跑的模型出发。** 如果你绑定某厂商的模型，它的第一方 CLI 通常是调得最好的路径：Claude → [Claude Code](../agents/claude-code.md)，GPT → [Codex](../agents/codex.md)，Gemini → 个人谷歌账号用 [Antigravity CLI](../agents/antigravity.md)，有 Code Assist 标准版/企业版许可或付费 API key 用 [Gemini CLI](../agents/gemini-cli.md)，Kimi → [Kimi Code](../agents/kimi-code.md)，Qwen → [Qwen Code](../agents/qwen-code.md)，MiMo → [MiMoCode](../agents/mimocode.md)，Grok → [Grok Build](../agents/grok-build.md)，想省钱跑 DeepSeek/MiMo → [CodeWhale](../agents/codewhale.md)。如果你**没有**绑定，[OpenCode](../agents/opencode.md) 是厂商中立的默认。Gemini CLI 的免费档已经不是个人用户的路径：谷歌把这批用户迁到了 [Antigravity CLI](../agents/antigravity.md)，它的免费档按周给额度、不公布具体数字，2026-11-02 起只剩 Gemini 模型。
-2. **如果模型自由比调优更重要，** 选 provider 中立的底座：要成品 CLI 就用 [Aider](../agents/aider.md)，想拥有循环就上 [Pi](../agents/pi.md) harness。
+2. **如果模型自由比调优更重要，** 选 provider 中立的底座：要成品 CLI 就用 [OpenCode](../agents/opencode.md)（Aider 从 2026 年 5 月起没有新提交），想拥有循环就上 [Pi](../agents/pi.md) harness。
 3. **如果单仓库长程记忆是痛点，** [MiMoCode](../agents/mimocode.md) 内置的跨会话记忆是最清晰的差异点；否则给任意 CLI 配上 [CodeGraph](../agents/codegraph.md) 或 [Graft](../agents/graft.md) 做代码上下文索引。
-4. **如果你需要云端委派或后台运行，** 这些前台循环都不合适——去 [Codex](../agents/codex.md)（云端那侧）、[Jules](../agents/jules.md) 或 [Devin](../agents/devin.md)。
+4. **如果你需要云端委派或后台运行，** 这些前台循环都不合适——去 [Codex](../agents/codex.md)（云端那侧） 或 [Devin](../agents/devin.md)。
 
 ## 四个别搞混的点
 

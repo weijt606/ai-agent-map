@@ -17,7 +17,7 @@ One-line take: Qwen3-Coder is the open-weights line you pick when the model has 
 | Best for | Local and resource-constrained agent deployments that still need real agentic coding |
 | Main cost | Not the top of the open tier on raw capability — it trades ceiling for footprint |
 | Context | 256K native, extendable to 1M with Yarn |
-| Blog | https://qwenlm.github.io/blog/qwen3-coder-next/ |
+| Blog | https://qwen.ai/blog?id=qwen3-coder-next |
 
 ## Why This Entry Exists
 

@@ -14,7 +14,7 @@
 
 | 项目 | 路线 | 运行位置 | 操作节奏 | 最适合 | 主要负担 |
 | --- | --- | --- | --- | --- | --- |
-| [Aider](../agents/aider.md) | 终端优先结对编程 agent | 本地终端和仓库 | 高频交互、git 中心 | 想在本地仓库里带着 diff 和模型选择写代码 | API 和模型配置本身就是工作流一部分 |
+| [Aider](../agents/aider.md) | 终端优先结对编程 agent | 本地终端和仓库 | 高频交互、git 中心 | 想在本地仓库里带着 diff 和模型选择写代码 | 2026 年 5 月起没有新提交；API 和模型要自己配 |
 | [Claude Code](../agents/claude-code.md) | 本地协作型 coding agent | 终端、IDE、桌面、Web | 高频交互 | 想边做边和 agent 配合写代码 | 不适合完全脱离人的后台执行 |
 | [Claude Managed Agents](../agents/claude-managed-agents.md) | 管理式自动化路径 | Anthropic 管理式 / 云端执行 | 后台、定时、程序化 | 想把 Claude 跑成后台工作流 | 官方公开边界分散在多个概念里 |
 | [Codex](../agents/codex.md) | 云端委派型 coding agent | 云端隔离环境 + CLI / IDE | 异步委派 | 想丢任务、等结果、看日志和测试证据 | 本地即时协作感弱一些 |
@@ -40,9 +40,9 @@
 | [Cline](../agents/cline.md) | approval-first coding agent | 编辑器、本地终端 | 强审批、强控制 | 想让 agent 很强，但每一步都可把关 | 审批频率会带来摩擦 |
 | [CoStrict](../agents/costrict.md) | 企业 review-first coding agent | VS Code、JetBrains、CLI、私有化部署 | 标准化流程 + 评审关卡 | 需要可审计 AI 编码、代码评审、本地隔离的企业 | 严格流程对单人/快速迭代是负担 |
 | [Devin Desktop](../agents/windsurf.md) | AI 原生 IDE | 专用编辑器和本地环境 | 编辑器中心、顺滑 in-flow | 想在一个应用里写代码、并行跑本地 agent、跟进 Devin 云端会话（原 Windsurf） | 闭源，有用量限制，扩展默认来自 Open VSX |
-| [OpenHands](../agents/openhands.md) | 开源 SWE agent | 自托管、cloud、enterprise | 灵活切换 | 想要开源但又不只要一个 demo | 安装和运行成本更高 |
+| [OpenHands](../agents/openhands.md) | 自托管 agent 控制台 | 自托管、cloud、enterprise | 灵活切换 | 想用一个界面管理多个 coding agent、并做自动化的人 | 后端要自己跑，隔离方式要自己定 |
 | [Devin](../agents/devin.md) | 托管执行器 | 托管云产品 | 委派后 review | 想直接把 issue 交给 agent 跑 | 自定义和自托管空间更小 |
-| [Jules](../agents/jules.md) | 托管云端 coding agent | Google 托管云端 VM、web、CLI、API | 异步委派 | 依赖 GitHub、希望 agent 产出 PR 的编码任务 | cloud-first，而且部分表面仍在 alpha |
+| [Jules](../agents/jules.md) | 托管云端 coding agent | Google 托管云端 | 异步委派 | 只剩老用户导出数据 | 2026 年 12 月 31 日关闭 |
 | [AI Edge Gallery](../agents/ai-edge-gallery.md) | 端侧 assistant 沙盒 | 移动设备 | 本地试验型 | 想要私有本地模型、mobile actions 和 edge-agent skills | 不是 coding-first agent，也不是通用 orchestration 平台 |
 | [Goose](../agents/goose.md) | 可扩展本地 agent | desktop、CLI、API、本机 | 本地优先、可扩展 | 想要开源本地 agent，加上 extensions、MCP 和共享配置 | 产品边界不只在 coding 上 |
 | [Hermes Agent](../agents/hermes-agent.md) | 自托管多 agent 环境 | CLI + gateway | 长期经营型 | 想要 memory、skills、delegation 和消息渠道 | 需要持续整理权限与环境 |
@@ -58,8 +58,8 @@
 | [MemGPT](../agents/memgpt.md) | 有状态 agent 平台 | 自托管 Docker 或 Letta Cloud | 长期运行、有状态 | 需要跨会话记忆和不断学习的 agent | 记忆管理会增加额外 LLM 调用；会替换你现有的 agent 栈 |
 | [Agent Zero](../agents/agent-zero.md) | 自主 agent 框架 | 自托管 Docker | 自主自构建 | 想要最大自主性和动态工具创建的开发者 | 无企业支持，无托管选项 |
 | [BabyAGI](../agents/babyagi.md) | 实验性自主 agent | 本地 Python | 实验 | 研究自主 agent 设计模式 | 非生产用——仅供教学 |
-| [Julep](../agents/julep.md) | 持久化工作流引擎 | 自托管 Docker | 多步有状态 | 需要 Temporal 级持久化 agent 工作流和持久记忆 | 仅自托管，小厂商风险 |
-| [Haystack](../agents/haystack.md) | RAG 和 agent 框架 | 本地 Python 或 deepset Enterprise | 生产 pipeline | 想要比 LangChain 更低开销的生产 RAG | 生态比 LangChain 小 |
+| [Julep](../agents/julep.md) | 持久化 agent 框架 | 自己运行（本地、Temporal 或 DBOS） | Python 代码写流程 | 重视审批和审计、能接受候选版本的 Python 团队 | 候选版本，2026 年 7 月起没有新提交 |
+| [Haystack](../agents/haystack.md) | RAG 和 agent 框架 | 本地 Python 或 deepset Enterprise | 生产 pipeline | 想要显式 pipeline 控制的生产 RAG | 生态比 LangChain 小 |
 | [Semantic Kernel](../agents/semantic-kernel.md) | 企业级 AI 编排 SDK | .NET、Python、Java | 插件驱动编排 | .NET / Azure 团队需要类型化 AI 编排 | Python 生态不如 LangChain 广 |
 | [DSPy](../agents/dspy.md) | Prompt 优化框架 | 本地 Python | 编译器驱动优化 | 想在规模化场景下用算法优化 prompt | 学习曲线陡，工具链偏研究级 |
 | [Open Interpreter](../agents/open-interpreter.md) | 终端编码 agent | 本机终端，或支持 ACP 的编辑器 | 可切换 harness 的终端循环 | 想用低成本模型和开放模型写代码的开发者 | 已不是早先那个 Python 工具；旧教程不适用 |
@@ -68,12 +68,12 @@
 | [CC Switch](../agents/cc-switch.md) | 编码 CLI 的供应商切换器和本地路由 | 本地桌面应用（Tauri） | 配置管理，可选本地代理 | 同时把几个编码 CLI 接到多家供应商或中转的开发者 | 会改写各 agent 的配置文件；不是团队网关；供应商列表里赞助商很多 |
 | [Pydantic AI](../agents/pydantic-ai.md) | 类型安全 agent 框架 | 本地 Python | 类型驱动开发 | 想要类型安全和结构化输出的 Python 团队 | 生态比 LangChain 小 |
 | [Flowise](../agents/flowise.md) | 可视化 LLM 应用构建器 | 自托管 | 拖拽可视化 | 已有部署、愿意自己维护分支的团队 | 2026 年 8 月已停止维护；复杂流程在规模化时变脆弱 |
-| [Froge Code](../agents/froge-code.md) | review-first 自动化平台 | 自托管平台 | 多尝试 + 人工挑选 | 想把 coding automation 做成任务板流程 | 名称仍待进一步确认 |
-| [OpenHuman](../agents/openhuman.md) | 自托管桌面生活集成 agent | 本地桌面（Tauri） | 常驻 + 20 分钟自动拉取 | 想要一个已经认识你的 Gmail、Notion、GitHub、日历的个人 AI 助手 | GPL-3.0；价值随你接入的 118+ 连接器数量放大 |
+| [Automagik Genie](../agents/froge-code.md) | review-first 工作流 | 在 Claude Code 或 Codex 里 | 规划、编写、评审，再由人合并 | 值得先规划、再独立评审的改动 | 每次改动都多花步骤、时间和 token |
+| [OpenHuman](../agents/openhuman.md) | 连接很多应用的个人助手 | 桌面、终端或服务器；默认用托管服务 | 常驻 | 想让一个助手连上邮件、日历、笔记和聊天的人 | 早期 beta；默认托管记忆、关闭审批 |
 | [CodeGraph](../agents/codegraph.md) | Agent 上下文基础设施 | 本地 MCP server + SQLite | 一次索引 + 文件实时 watch | 给 Claude Code、Cursor、Codex CLI、opencode、Hermes Agent 做代码问答 | 多了一层索引；只在中到大仓库回本 |
 | [Graft](../agents/graft.md) | Agent 上下文基础设施 | 仓库里互链的 markdown + 可选 MCP | 每次查询先重建，没动过约 3ms | 跨 Claude Code、Codex、Cursor、Gemini CLI 等八家一条命令接入的可读代码上下文 | 0.x 且换名换到一半；图谱被 gitignore，每个同事各自重建 |
 | [CLI-Anything](../agents/cli-anything.md) | Agent-native 软件桥接 | 生成 Click PyPI CLI 的 pipeline | 一次生成、持续维护 | 让 agent 驱动那些没有 API 的软件（Blender、GIMP、LibreOffice 等） | 上游应用演进后生成的 CLI 需要重新验证 |
-| [jcode](../agents/jcode.md) | 性能优先的 coding harness | 本地终端（Rust） | 多会话、自己掌控循环 | 想要快、低 RAM、provider 中立、跨多会话带被动语义记忆的 harness | 项目较年轻；配置和功能仍在移动 |
+| [jcode](../agents/jcode.md) | 性能优先的 coding harness | 本地终端（Rust） | 多会话、自己掌控循环 | 用自己的模型账号并行跑很多会话 | 变化快；没有内置沙箱；记忆召回要用远程服务 |
 | [SWE-agent](../agents/swe-agent.md) | 研究级 SWE harness | 本地 Python | single-YAML 实验循环 | 复现 SWE-bench 数字、做攻击型安全 CTF 研究 | 上游开发精力已经大部分转移到 mini-swe-agent |
 | [mini-swe-agent](../agents/mini-swe-agent.md) | 极简 SWE harness | 本地 Python | fork-and-modify | 一次看完整个 agent loop、改任何想改的部分 | 故意做得很轻——工具、UI 和可运维性自己补 |
 | [OpenHarness](../agents/openharness.md) | 生产形态开源 harness | 本地 CLI / TUI | 按子系统逐个可审计 | 自托管一个带权限、skills、MCP 的生产级 harness | 比 mini-swe-agent 重；价值取决于你是否真的用上更宽的功能 |

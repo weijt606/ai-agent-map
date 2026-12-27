@@ -4,6 +4,16 @@
 
 记录本仓库的结构性里程碑，新的在前。热度表每周三例行刷新，例行更新见 git 历史和 [agents/README.md](agents/README.md) 的"市场事件"时间线，不在此处逐条记录。
 
+## 2026-12-27 — 30 份旧档案对照官方来源核查
+
+把两个多月没有更新的 30 份档案逐个对照了项目自己的来源，只有 LangGraph 不需要改。
+
+- **关停或停滞：** [Jules](agents/jules.md) 将于 2026 年 12 月 31 日关闭，已从所有推荐位撤下。[Aider](agents/aider.md) 从 2026 年 5 月起没有新提交，终端类推荐改为 [OpenCode](agents/opencode.md)。
+- **产品已经变了，重写：** [OpenHands](agents/openhands.md)、[Julep](agents/julep.md)、[OpenHuman](agents/openhuman.md)、[jcode](agents/jcode.md) 和 [Mercury Agent](agents/mercury-agent.md)。
+- **改名：** 原来叫 “Froge Code” 的页面改为 [Automagik Genie](agents/froge-code.md)。没有查到叫 Froge Code 的产品，旧页面还混了两个不同的项目。页面地址不变。
+- **补上安全默认值：** 写明哪些工具默认不询问就执行、或者没有沙箱，包括 [OpenClaw](agents/openclaw.md)、[Goose](agents/goose.md)、[eve](agents/eve.md) 等。
+- **[能力矩阵](capabilities/matrix.md)：** eve 部署控制 ◐ → ●；Kimi Work 人工审批 ○ → ◐；jcode 记忆 ● → ◐；OpenHuman 部署控制 ● → ◐、交互面 ◐ → ●；Mercury 交互面 ◐ → ●；Julep 按第 3 版重新打分（记忆 ● → ◐，审批 ○ → ●，定时 ● → ◐）。
+
 ## 2026-12-27 — 许可证逐个对照来源核验
 
 凡标为开源或部分开源的档案，都对照了仓库里的许可证文件；开放权重的对照了模型卡。更正：**[GLM-5.3](agents/glm-5.md)** 的权重用的是自定义的 GLM-5.3 License，不是 Apache-2.0，后者只覆盖 GitHub 上的代码（5、5.1、5.2 和 5.3-Flash 是 MIT）。[AutoGPT](agents/autogpt.md) 当前的平台是 Polyform Shield。[LiteLLM](agents/litellm.md) 和 [Flowise](agents/flowise.md) 的企业版代码是商业许可。[Qwen3-Coder](agents/qwen3-coder.md) 的主要 checkpoint 是 Apache-2.0。[ml-intern](agents/ml-intern.md) 已归档，并入 HuggingChat。[Flowise](agents/flowise.md) 的团队在 2026 年 8 月宣布关停，本图此前没有找到这份公告。

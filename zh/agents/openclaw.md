@@ -10,7 +10,7 @@
 
 | 项目 | 结论 |
 | --- | --- |
-| 厂商 | openclaw |
+| 厂商 | OpenClaw Foundation（独立非营利组织） |
 | 路线 | 自托管 runtime / gateway |
 | 是否开源 | 是 |
 | 最适合 | 消息渠道、设备、工具、长期运行型助手 |
@@ -43,6 +43,8 @@
 ## 使用代价
 
 复杂度是 High。OpenClaw 的能力很大，但这不可能免费，它会要求你在安全、权限、路由和运维上做更多判断。
+
+**默认设置很宽松。** 命令直接在主机上执行，[不需要批准](https://github.com/openclaw/openclaw/blob/main/docs/tools/exec.md)，[沙盒也是关闭的](https://github.com/openclaw/openclaw/blob/main/docs/gateway/sandboxing.md)。在接入其他人或对外开放之前，先把这两项设好。
 
 ## 最后一句
 

@@ -115,7 +115,7 @@ IDE 的处境：2.0 发布时，现有 IDE 用户被自动升级到桌面应用�
 谷歌在本地图上出现在四个位置，现在大多和 Antigravity 连在一起。
 
 - [Gemini CLI](gemini-cli.md) 是谷歌的开源终端 agent。Antigravity CLI 借鉴了它的 harness，也是 2026-06-18 之后消费者用户被引导去的地方。持有 Code Assist Standard 或 Enterprise 许可、或用付费 API key 的，仍可继续用 Gemini CLI。
-- [Jules](jules.md) 是另一种形态。按谷歌的 Jules 页面，它把 GitHub 仓库克隆到云端虚拟机里，出计划、给 diff、开 PR；谷歌的方案页也把 Jules 和 Antigravity 的额度分开列。Antigravity 的 agent 跑在你自己的机器上（或你通过 Remote Control 连上的机器）。想把任务交出去、等一个 PR 回来，选 Jules；想坐在 agent 旁边看它干活，选 Antigravity。2.0 的发布文章把云端部署的 agent 列为计划中，这条界线以后可能会变。
+- [Jules](jules.md) 是另一种形态：它把 GitHub 仓库克隆到云端虚拟机里，出计划、给 diff、开 PR。谷歌将于 [2026 年 12 月 31 日关闭它](https://jules.google/docs/changelog/)，并说从中学到的东西会用在 Antigravity 等产品里。Antigravity 的 agent 跑在你自己的机器上（或你通过 Remote Control 连上的机器）。所以想把任务交出去、等一个 PR 回来，Antigravity 不能原样替代 Jules。2.0 的发布文章把云端部署的 agent 列为计划中，这条界线以后可能会变。
 - [Gemini Task](gemini-task.md) 是 Gemini 应用里的消费者 agent，按那篇 profile 引用的 I/O 发布文章，它跑在 Antigravity harness 上。
 
 ## 运营成本

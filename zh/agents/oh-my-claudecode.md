@@ -15,7 +15,7 @@
 | 是否开源 | 是 |
 | 最适合 | 想在 Claude Code 里加入 teams、可复用 skills、持久执行模式和跨 provider advisor flow |
 | 主要代价 | 你仍然要以 Claude Code 为基础表面，而且这层工作流会比原生 Claude Code 更重 |
-| 官网 | https://yeachan-heo.github.io/oh-my-claudecode-website |
+| 官网 | https://oh-my-claudecode.dev |
 | GitHub 仓库 | https://github.com/Yeachan-Heo/oh-my-claudecode |
 
 ## 什么时候选它
@@ -36,7 +36,7 @@
 | --- | --- | --- |
 | Multi-agent orchestration | 很强 | Team mode 是它最核心的产品故事 |
 | Workflow reuse | 强 | skills 和引导式执行模式是重要差异化 |
-| Provider advisory | 强 | 能把 Codex、Gemini 拉进来做侧向 advisor |
+| Provider advisory | 强 | 可以让 Codex、Antigravity、Grok、Cursor 等做侧向 advisor；Gemini CLI 现在只作为企业版 / API key 的备选 |
 | Observability | 强 | HUD、日志和 callbacks 让运行态更可见 |
 | Detached cloud execution | 中等 | 更像加强本地和 tmux 驱动流程，而不是取代托管云 agent |
 

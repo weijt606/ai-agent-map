@@ -15,7 +15,7 @@ One-line take: Pydantic AI is a type-safe Python agent framework — structured 
 | Open source | Yes, MIT |
 | Best for | Python teams that want type safety, structured outputs, and clean testable agent design |
 | Main cost | Smaller integration ecosystem than LangChain; Python-only |
-| Official website | https://ai.pydantic.dev |
+| Official website | https://pydantic.dev/docs/ai/overview/ |
 | GitHub repo | https://github.com/pydantic/pydantic-ai |
 
 ## When To Pick It
@@ -29,7 +29,7 @@ One-line take: Pydantic AI is a type-safe Python agent framework — structured 
 ## When Not To Pick It
 
 - You need a massive pre-built integration ecosystem. LangChain has more connectors.
-- You need complex multi-agent stateful orchestration. LangGraph is stronger there.
+- You want one graph runtime with checkpointing at its center. [LangGraph](langgraph.md) is built around that.
 - You work outside the Python ecosystem.
 - You want a visual builder or no-code experience.
 
@@ -42,13 +42,13 @@ One-line take: Pydantic AI is a type-safe Python agent framework — structured 
 | Dependency injection | Very strong | Clean testable agent design |
 | Model support | Strong | OpenAI, Anthropic, Gemini, Mistral, Bedrock, Ollama, etc. |
 | MCP support | Strong | Built-in |
-| Durable execution | Medium | Survives API failures and restarts |
+| Durable execution | Strong | Works with ten engines including Temporal, DBOS and Prefect; you attach and run the engine |
 | Integration ecosystem | Medium | Growing but smaller than LangChain |
-| Multi-agent orchestration | Weak | Not the primary design focus |
+| Multi-agent orchestration | Strong | Delegation, hand-offs and typed graphs |
 
 ## Operating Cost
 
-Complexity is Low to Medium. If you already know Pydantic and FastAPI, the learning curve is minimal. The framework is leaner and more explicit than LangChain (~160 vs ~170 lines for equivalent apps). Observability via Pydantic Logfire (OpenTelemetry-based).
+Complexity is Low to Medium. If you already know Pydantic and FastAPI, the learning curve is minimal. The framework is leaner and more explicit than LangChain. Observability via Pydantic Logfire (OpenTelemetry-based). Version 2 (June 2026) broke version 1 APIs, so check which version a tutorial uses.
 
 ## Bottom Line
 

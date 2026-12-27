@@ -53,27 +53,27 @@ Compare *these four*, not the word "memory."
 
 ## Worked Example: jcode Memory Cell
 
-The template every other memory cell should follow. [jcode](../agents/jcode.md)'s passive semantic memory is its headline feature, so its `Mem` cell scores **●** — here is that mark with its evidence attached.
+The template every other memory cell should follow. This record also shows why records need re-checking: [jcode](../agents/jcode.md) replaced its memory recall in 2026, so its `Mem` cell went from ● to **◐** on 2026-12-27.
 
 | Field | Value |
 | --- | --- |
-| `claim` | jcode embeds each conversation turn as a semantic vector and **auto-recalls** relevant history through a memory graph (optional verifier side-agent), instead of requiring the model to call memory tools by hand; explicit memory + session-search tools are also exposed. |
-| `score` | ● (core strength) |
-| `scope` | jcode OSS harness (`1jehuang/jcode`), default build; passive memory is on by default, not a paid or opt-in tier. |
-| `source` | https://github.com/1jehuang/jcode · https://jcode.sh — see also [memory approaches](../comparisons/memory-approaches.md) |
-| `version` | Pre-1.0, `main` branch as read on 2026-07-22 (jcode is young and fast-moving; the memory subsystem is still settling). |
-| `review_date` | 2026-07-25 |
-| `evidence_type` | **`documentation`** — established from the project's own README/site describing passive recall. Not yet independently reproduced, so this is an *advertised* strength, not a measured one. See `recheck_condition`. |
-| `recheck_condition` | Re-verify on any jcode release that touches the memory subsystem, or if passive recall stops being a default. **Upgrade `evidence_type` from `documentation` → `demo`/`source`** once auto-recall and the verifier side-agent are reproduced locally. |
+| `claim` | jcode stores memories in local files and has a remote model (Jev) choose which ones are relevant on each new turn. Without a connection to that service, only listing and keyword search work. |
+| `score` | ◐ (present, but automatic recall depends on an outside service) |
+| `scope` | jcode (`1jehuang/jcode`), default build. Automatic recall needs a Jcode subscription or a key for OpenRouter, TypeSafe or AI/ML API. |
+| `source` | [Memory architecture](https://github.com/1jehuang/jcode/blob/master/docs/MEMORY_ARCHITECTURE.md); see also [memory approaches](../comparisons/memory-approaches.md) |
+| `version` | The project's document dated 2026-09-19, read on 2026-12-27. |
+| `review_date` | 2026-12-27 |
+| `evidence_type` | **`documentation`**: from the project's own document. Not reproduced here. |
+| `recheck_condition` | Re-verify on any jcode release that touches memory. Upgrade `evidence_type` to `demo` or `source` once recall is reproduced locally. |
 
 ### Memory lifecycle sub-schema for this cell
 
 | Sub-field | Value |
 | --- | --- |
-| `what_may_be_stored` | Every conversation turn, embedded as a semantic vector into a memory graph; explicit user-saved memory entries; full session transcripts (searchable). |
-| `what_may_enter_active_context` | Prior turns / graph nodes auto-selected as relevant on the current turn; results returned by explicit memory-lookup or session-search tool calls. |
-| `how_a_record_is_selected` | Passive semantic-similarity retrieval over the vector graph on each turn (no manual tool call needed), with an optional verifier side-agent filtering recalled candidates; plus on-demand explicit memory + session-search tools. |
-| `can_be_superseded_or_removed` | **[needs verification]** — explicit memory tools imply add/manage, but the update/deletion semantics of the *passive* graph are not yet independently confirmed. Flagged by `recheck_condition`. |
+| `what_may_be_stored` | Project and global memories, in local files. |
+| `what_may_enter_active_context` | Memories the remote model scores above a threshold; results of an explicit list or keyword search. |
+| `how_a_record_is_selected` | The remote model returns a probability for each candidate, in batches of up to 24. Embeddings are no longer used. |
+| `can_be_superseded_or_removed` | **[needs verification]**: not checked for this record. |
 
 Note how the sub-schema *surfaces an unknown* (`can_be_superseded_or_removed`) that the single word "memory" would have buried. That is the whole point.
 

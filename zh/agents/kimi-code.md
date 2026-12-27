@@ -31,7 +31,7 @@
 ## 什么时候不选
 
 - 你今天就需要成熟稳定的表面——项目不久前才取代 `kimi-cli`（2026 年 9 月归档），会有动荡。
-- 你把"广泛的多厂商中立"当作核心价值——provider 中立的 harness 如 [Pi](pi.md) 或 [Aider](aider.md) 是更稳的底座。
+- 你把"广泛的多厂商中立"当作核心价值——provider 中立的 harness 如 [Pi](pi.md) 或 [OpenCode](opencode.md) 是更稳的底座。
 - 你需要云端委派、并行 agent 或脱机后台运行——那是 [Codex](codex.md) 或 [Devin](devin.md) 的领地。
 
 ## 能力轮廓
@@ -50,4 +50,4 @@
 
 ## 底线
 
-Kimi Code 是"我想要 Claude Code 风格的 CLI，但要 Kimi 原生"的官方答案。它是上手 Moonshot 模型最清晰的第一方路径，通过 ACP 和 VS Code 插件有真实的 IDE 触达。唯一的顾虑是年纪：它不久前才取代 `kimi-cli`（2026 年 9 月归档），表面还在收敛。如果你想要 provider 中立的底座，[Pi](pi.md) 或 [Aider](aider.md) 更合适；如果你就是想要官方 Kimi 循环，就是它。想要针对 DeepSeek + MiMo 的国产模型栈兄弟项目，看 [CodeWhale](codewhale.md)；想要小米自家的官方 CLI，看 [MiMoCode](mimocode.md)。
+Kimi Code 是"我想要 Claude Code 风格的 CLI，但要 Kimi 原生"的官方答案。它是上手 Moonshot 模型最清晰的第一方路径，通过 ACP 和 VS Code 插件有真实的 IDE 触达。唯一的顾虑是年纪：它不久前才取代 `kimi-cli`（2026 年 9 月归档），表面还在收敛。如果你想要 provider 中立的底座，[Pi](pi.md) 或 [OpenCode](opencode.md) 更合适；如果你就是想要官方 Kimi 循环，就是它。想要针对 DeepSeek + MiMo 的国产模型栈兄弟项目，看 [CodeWhale](codewhale.md)；想要小米自家的官方 CLI，看 [MiMoCode](mimocode.md)。

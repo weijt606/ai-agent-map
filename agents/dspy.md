@@ -21,14 +21,14 @@ One-line take: DSPy replaces hand-crafted prompts with declarative Python module
 ## When To Pick It
 
 - You want a compiler to find optimal few-shot examples and instructions automatically, instead of writing prompts by hand.
-- You need composable LM pipelines — chain modules like ChainOfThought, ReAct, and ProgramOfThought like PyTorch layers.
-- You care about evaluation-driven optimization with built-in assertions and metrics.
-- You want to swap models without rewriting prompts — DSPy recompiles for the new model.
+- You need composable LM pipelines — chain modules like ChainOfThought, ReAct, and RLM like PyTorch layers.
+- You care about evaluation-driven optimization with metrics, plus `Refine` and `BestOfN` to retry against a reward function.
+- You want to swap models without rewriting prompts — rerun the optimizer for the new model instead.
 
 ## When Not To Pick It
 
 - You have a simple single-prompt task. DSPy is overkill.
-- You need production deployment tooling — tracing, auth, rate-limiting. LangChain's ecosystem is more mature there.
+- You want auth and rate-limiting built in. DSPy documents MLflow tracing and FastAPI or MLflow deployment, but you assemble the rest.
 - You want a visual builder or low-code experience.
 - You need a finished agent product, not a research-grade optimization framework.
 
@@ -38,7 +38,7 @@ One-line take: DSPy replaces hand-crafted prompts with declarative Python module
 | --- | --- | --- |
 | Prompt optimization | Very strong | Core design — compilers search for optimal prompts |
 | Composable pipelines | Very strong | Declarative modules chained like PyTorch layers |
-| Evaluation / metrics | Strong | Built-in assertions and metric-driven optimization |
+| Evaluation / metrics | Strong | Metric-driven optimization; `Refine` and `BestOfN` replaced assertions |
 | Model agnostic | Strong | OpenAI, Anthropic, Ollama, vLLM, etc. |
 | Production tooling | Weak | Less mature than LangChain for deployment infra |
 | Visual builder | None | Pure Python, code-first |
@@ -49,4 +49,4 @@ Complexity is High. DSPy is fundamentally different from prompt engineering — 
 
 ## Bottom Line
 
-DSPy is not a competitor to LangChain or LlamaIndex — it is complementary. It optimizes the prompts that other frameworks execute. Pick it when you want the machine to find better prompts than you can write by hand.
+DSPy is not a competitor to LangChain or LlamaIndex — it is complementary. It can run its own pipelines and agent loops, or sit beside another framework. Pick it when you want the machine to find better prompts than you can write by hand.

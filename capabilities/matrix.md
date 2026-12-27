@@ -61,7 +61,7 @@ Four entries were added on 2026-09-06 and they split the route along **deploymen
 | Project | Tool | Exec | Mem | Orch | Multi | Appr | Sched | Surf | Deploy |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [Pi](../agents/pi.md) | ● | ● | ◐ | ◐ | ○ | ◐ | ○ | ○ | ● |
-| [jcode](../agents/jcode.md) | ● | ● | [●](evidence-records.md#worked-example-jcode-memory-cell) | ◐ | ◐ | ◐ | ○ | ○ | ● |
+| [jcode](../agents/jcode.md) | ● | ● | [◐](evidence-records.md#worked-example-jcode-memory-cell) | ◐ | ◐ | ◐ | ○ | ○ | ● |
 | [OpenHands](../agents/openhands.md) | ● | ● | ◐ | ● | ◐ | ◐ | ◐ | ◐ | ● |
 | [SWE-agent](../agents/swe-agent.md) | ● | ● | ○ | ○ | — | ○ | — | ○ | ● |
 | [mini-swe-agent](../agents/mini-swe-agent.md) | ◐ | ● | — | ○ | — | ○ | — | ○ | ● |
@@ -71,7 +71,7 @@ Four entries were added on 2026-09-06 and they split the route along **deploymen
 | [TrueForge](../agents/trueforge.md) | ● | ● | ○ | ● | ◐ | ● | — | ◐ | ● |
 | [DeepSeek Harness](../agents/deepseek-harness.md) | ● | ● | ○ | ● | ◐ | ● | — | ● | ● |
 
-Standouts: the whole route is defined by **deployment control** (you own the loop). jcode is the only single-loop harness with **memory** as a headline (passive semantic graph — see [memory approaches](../comparisons/memory-approaches.md); QM, below, is the meta-harness case); among the single-loop harnesses, OpenHands and OpenHarness carry the most **orchestration**.
+Standouts: the whole route is defined by **deployment control** (you own the loop). jcode's **memory** goes from ● to ◐ *(2026-12-27)* because automatic recall now depends on a remote service (see [memory approaches](../comparisons/memory-approaches.md)); among the single-loop harnesses, OpenHands and OpenHarness carry the most **orchestration**.
 
 The two meta-harnesses score wide because they add the layer the single-loop harnesses deliberately leave out — and they split cleanly. [QM](../agents/qm.md) is the only entry on this route with **memory**, **scheduling**, and **delivery surfaces** all as core, because each scope owns its own memory, crons, and Slack/web presence; its **tool use** is deliberately ◐ (a small fixed tool surface, extended through skills rather than breadth). [Omnigent](../agents/omnigent.md) instead leads on **multi-agent** — mixing several harnesses in one session, including having one review another — and both make **human approval** core through policy engines rather than per-edit prompts. Read both marks with their maturity in mind: QM is days old and Omnigent is self-declared alpha, so these reflect stated design centers, not field-proven behavior.
 
@@ -92,13 +92,13 @@ The two meta-harnesses score wide because they add the layer the single-loop har
 | [GitHub Copilot](../agents/github-copilot.md) | ● | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ● | ○ |
 | [CoStrict](../agents/costrict.md) | ● | ● | ○ | ● | ◐ | ● | ○ | ◐ | ● |
 | [Open Code Review](../agents/open-code-review.md) | ● | — | — | ● | ◐ | ◐ | ○ | ● | ● |
-| [Froge Code](../agents/froge-code.md) | ● | ● | ○ | ● | ◐ | ● | — | ○ | ◐ |
+| [Automagik Genie](../agents/froge-code.md) | ● | ● | ○ | ● | ◐ | ● | — | ○ | ◐ |
 
-Standouts: Cline and CoStrict make **human approval** the whole point; CoStrict and Open Code Review are the two ● on **deployment control** (private, on-prem for CoStrict); CoStrict, Open Code Review and Froge Code take ● on **orchestration** (for CoStrict, a standardized requirement→review workflow).
+Standouts: Cline and CoStrict make **human approval** the whole point; CoStrict and Open Code Review are the two ● on **deployment control** (private, on-prem for CoStrict); CoStrict, Open Code Review and Automagik Genie take ● on **orchestration** (for CoStrict, a standardized requirement→review workflow).
 
 [Open Code Review](../agents/open-code-review.md) is the odd shape in this group and worth reading carefully: it scores **—** on code execution and memory because it never runs your code and keeps no state beyond a resumable session, and only **◐** on human approval — not because humans are sidelined, but because it has no approval gate to offer: it comments and stops. Its **orchestration** ● is unusual for a review tool and is the actual product — deterministic file selection, bundling into concurrent sub-agents, and rule matching wrapped around the model. Its **delivery surfaces** ● covers a CLI, four CI systems, and plugins for Claude Code, Codex, Cursor, and OpenCode.
 
-[Froge Code](../agents/froge-code.md) fits this group on the strength of **human approval** — picking between parallel attempts is the product, not a safety wrapper — with worktree isolation behind its **code execution** ●. Read its row with the caveat its own profile carries: the page is written against an **Automagik Genie mapping** that this map has flagged as provisional, so these marks describe that mapping rather than a settled product boundary.
+[Automagik Genie](../agents/froge-code.md) fits this group on **human approval**: an agent that did not write the code reviews it, and only a person merges. Worktree isolation is behind its **code execution** ●. *(2026-12-27: this row was called "Froge Code", a name for which no product was found.)*
 
 ## Managed & Cloud Delegation
 
@@ -107,6 +107,8 @@ Standouts: Cline and CoStrict make **human approval** the whole point; CoStrict 
 | [Devin](../agents/devin.md) | ● | ● | ◐ | ● | ◐ | ◐ | ● | ◐ | — |
 | [Jules](../agents/jules.md) | ● | ● | ○ | ◐ | ◐ | ◐ | ◐ | ◐ | — |
 | [Claude Managed Agents](../agents/claude-managed-agents.md) | ● | ● | ◐ | ● | ◐ | ◐ | ● | ◐ | — |
+
+*Jules shuts down on December 31, 2026; its row is kept for reference.*
 
 Standouts: the trade of this route is on the last column — you give up **deployment control** in exchange for **scheduling** and background execution that the foreground CLIs do not offer.
 
@@ -134,7 +136,7 @@ Standouts: **orchestration** is the reason these exist. oh-my-claudecode, oh-my-
 | [LangGraph](../agents/langgraph.md) | ● | ◐ | ● | ● | ● | ◐ | ◐ | — | ● |
 | [CrewAI](../agents/crewai.md) | ● | ◐ | ◐ | ● | ● | ○ | ○ | — | ● |
 | [LlamaIndex](../agents/llamaindex.md) | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ○ | — | ● |
-| [eve](../agents/eve.md) | ● | ● | ◐ | ● | ● | ● | ● | ● | ◐ |
+| [eve](../agents/eve.md) | ● | ● | ◐ | ● | ● | ● | ● | ● | ● |
 | [Microsoft Agent Framework](../agents/microsoft-agent-framework.md) | ● | ◐ | ◐ | ● | ● | ◐ | ○ | — | ● |
 | [Semantic Kernel](../agents/semantic-kernel.md) | ● | ◐ | ◐ | ● | ● | ○ | ○ | — | ● |
 | [Haystack](../agents/haystack.md) | ● | ○ | ◐ | ● | ◐ | ○ | — | ◐ | ● |
@@ -143,7 +145,7 @@ Standouts: **orchestration** is the reason these exist. oh-my-claudecode, oh-my-
 
 Standouts: LangGraph is the strongest of the libraries on durable **memory** and **multi-agent** state; LlamaIndex's memory is data/retrieval, not conversation.
 
-[eve](../agents/eve.md) is the row that breaks this group's shape and is worth reading as a contrast. Everything above it scores **—** on delivery surfaces, because a library does not decide where the agent shows up; eve ships eight-plus channel adapters, so it is the only entry here with **delivery surfaces**, **scheduling**, and **human approval** all core (`needsApproval` pauses a run indefinitely without consuming compute). Its **code execution** ● is a per-agent sandbox rather than a helper tool, and its **memory** is deliberately ◐ — checkpointed durable sessions are state that survives a redeploy, not a memory system. The one column it gives up is the one every library above it owns: **deployment control** is ◐ because the documented production path is Vercel, Apache-2.0 license notwithstanding.
+[eve](../agents/eve.md) is the row that breaks this group's shape and is worth reading as a contrast. Everything above it scores **—** on delivery surfaces, because a library does not decide where the agent shows up; eve ships eight-plus channel adapters, so it is the only entry here with **delivery surfaces**, **scheduling**, and **human approval** all core (`approval` on a tool pauses the run until a person answers; it is off by default). Its **code execution** ● is a per-agent sandbox rather than a helper tool, and its **memory** is ◐: durable sessions survive a redeploy, and cross-session memory is an optional add-on. **Deployment control** is ● *(2026-12-27: was ◐)* because self-hosting on your own Node server is now documented beside Vercel.
 
 [Microsoft Agent Framework](../agents/microsoft-agent-framework.md) sits with the libraries rather than with eve: **delivery surfaces** is blank for the same reason LangChain's is — it hands you SDKs, not channels. What separates it inside the group is **orchestration** and **multi-agent** as named graph patterns (sequential, concurrent, handoff, group collaboration) across Python, .NET, and Go, plus **human approval** as a first-class production concern rather than an afterthought. Its **scheduling** ○ reflects durability and restartability, which is not the same as a scheduler. Note the succession: this row replaces the AutoGen row this matrix never had, because AutoGen is in maintenance mode.
 
@@ -176,15 +178,15 @@ Standouts: this group is glue, so the shape is lopsided. n8n leads on **scheduli
 | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [Hermes Agent](../agents/hermes-agent.md) | ● | ● | ● | ● | ● | ◐ | ◐ | ● | ● |
 | [OpenClaw](../agents/openclaw.md) | ● | ● | ◐ | ● | ● | ◐ | ◐ | ● | ● |
-| [Mercury Agent](../agents/mercury-agent.md) | ● | ◐ | ● | ◐ | ◐ | ● | ● | ◐ | ● |
+| [Mercury Agent](../agents/mercury-agent.md) | ● | ◐ | ● | ◐ | ◐ | ● | ● | ● | ● |
 | [Goose](../agents/goose.md) | ● | ● | ◐ | ◐ | ◐ | ◐ | ○ | ◐ | ● |
-| [OpenHuman](../agents/openhuman.md) | ● | ○ | ● | ◐ | — | ◐ | ● | ◐ | ● |
+| [OpenHuman](../agents/openhuman.md) | ● | ○ | ● | ◐ | — | ◐ | ● | ● | ◐ |
 | [AutoGPT](../agents/autogpt.md) | ● | ◐ | ◐ | ● | ◐ | ○ | ◐ | ◐ | ● |
 | [AI Edge Gallery](../agents/ai-edge-gallery.md) | ◐ | ○ | ○ | — | — | ◐ | — | ◐ | ● |
 | [WorkBuddy](../agents/workbuddy.md) | ● | ◐ | ○ | ● | ● | ○ | ● | ● | ○ |
-| [Kimi Work](../agents/kimi-work.md) | ● | ◐ | ◐ | ● | ● | ○ | ● | ◐ | ○ |
+| [Kimi Work](../agents/kimi-work.md) | ● | ◐ | ◐ | ● | ● | ◐ | ● | ◐ | ○ |
 | [Agent Zero](../agents/agent-zero.md) | ● | ● | ● | ◐ | ● | ○ | — | ○ | ● |
-| [Julep](../agents/julep.md) | ● | ◐ | ● | ● | ◐ | ○ | ● | ○ | ● |
+| [Julep](../agents/julep.md) | ● | ◐ | ◐ | ● | ◐ | ● | ◐ | ○ | ● |
 | [GenericAgent](../agents/generic-agent.md) | ● | ● | ● | ○ | — | ○ | — | ○ | ● |
 | [ml-intern](../agents/ml-intern.md) | ● | ● | ○ | ◐ | — | ○ | — | ○ | ● |
 | [DeerFlow](../agents/deer-flow.md) | ● | ● | ● | ● | ● | ◐ | ◐ | ● | ● |
@@ -196,9 +198,9 @@ Standouts: this group is glue, so the shape is lopsided. n8n leads on **scheduli
 | [Rakazo](../agents/rakazo.md) | ● | ● | ◐ | ◐ | ● | ● | ● | ● | ● |
 | [Nod](../agents/nod.md) | ● | ◐ | ● | ◐ | ◐ | ● | ● | ◐ | ● |
 
-Standouts: Hermes is tied with [QM](../agents/qm.md), [Omnigent](../agents/omnigent.md), [eve](../agents/eve.md), [DeerFlow](../agents/deer-flow.md) and [Rakazo](../agents/rakazo.md) as the broadest single profile on this map (seven ● each) — strong on nearly every dimension. *(2026-11-18: Omnigent had been left out of this sentence; DeerFlow is new and scores exactly as Hermes does, with approval and scheduling off until the operator enables them.)* [nanobot](../agents/nanobot.md) is the other new row: ● on **scheduling** and **memory** because its heartbeat and Dream consolidation run by default, ○ on approval because it has access pairing but no per-action approval. Of the four rows added on 2026-11-27, [ZeroClaw](../agents/zeroclaw.md) joins Mercury on ● for **human approval** *(2026-12-03: this said "the only ●", which no longer holds after Rakazo and Nod were added)* (its default `supervised` autonomy holds medium-risk actions for approval in the channel that asked); [CowAgent](../agents/cowagent.md) and [QwenPaw](../agents/qwenpaw.md) take ● on **memory**, and CowAgent's approval is ○ because source and Docker installs default to `full-access`. Both are ◐ on **scheduling**, not ● as nanobot is: their nightly memory jobs run by default, but user-facing scheduling is a tool in CowAgent and QwenPaw's heartbeat is off by default; [NanoClaw](../agents/nanoclaw.md) runs each agent session in its own Docker container. Mercury pairs headline **human approval** with **scheduling** (permission-hardened, always-on); OpenHuman turns **memory** + **scheduling** into a life-integration loop. Of the two rows added on 2026-12-03, [Rakazo](../agents/rakazo.md) gives each bot its own Linux computer, lets bots in a group chat delegate to each other, and starts every space in Auto approval with approval cards, block rules and a spending limit on top; its memory is ◐ because recall by meaning needs an outside provider. [Nod](../agents/nod.md) takes ● on **human approval** and **memory** for the same reason: a server-side trust check holds any action your own words do not cover, and notes are written only from the owner's own messages.
+Standouts: [eve](../agents/eve.md) is now the broadest single profile on this map (eight ●, after deployment control went to ● on 2026-12-27). Hermes, [QM](../agents/qm.md), [Omnigent](../agents/omnigent.md), [DeerFlow](../agents/deer-flow.md) and [Rakazo](../agents/rakazo.md) follow with seven ● each — strong on nearly every dimension. *(2026-11-18: Omnigent had been left out of this sentence; DeerFlow is new and scores exactly as Hermes does, with approval and scheduling off until the operator enables them.)* [nanobot](../agents/nanobot.md) is the other new row: ● on **scheduling** and **memory** because its heartbeat and Dream consolidation run by default, ○ on approval because it has access pairing but no per-action approval. Of the four rows added on 2026-11-27, [ZeroClaw](../agents/zeroclaw.md) joins Mercury on ● for **human approval** *(2026-12-03: this said "the only ●", which no longer holds after Rakazo and Nod were added)* (its default `supervised` autonomy holds medium-risk actions for approval in the channel that asked); [CowAgent](../agents/cowagent.md) and [QwenPaw](../agents/qwenpaw.md) take ● on **memory**, and CowAgent's approval is ○ because source and Docker installs default to `full-access`. Both are ◐ on **scheduling**, not ● as nanobot is: their nightly memory jobs run by default, but user-facing scheduling is a tool in CowAgent and QwenPaw's heartbeat is off by default; [NanoClaw](../agents/nanoclaw.md) runs each agent session in its own Docker container. Mercury pairs headline **human approval** with **scheduling** (permission-hardened, always-on); OpenHuman turns **memory** + **scheduling** into a life-integration loop. Of the two rows added on 2026-12-03, [Rakazo](../agents/rakazo.md) gives each bot its own Linux computer, lets bots in a group chat delegate to each other, and starts every space in Auto approval with approval cards, block rules and a spending limit on top; its memory is ◐ because recall by meaning needs an outside provider. [Nod](../agents/nod.md) takes ● on **human approval** and **memory** for the same reason: a server-side trust check holds any action your own words do not cover, and notes are written only from the owner's own messages.
 
-[WorkBuddy](../agents/workbuddy.md) and [Kimi Work](../agents/kimi-work.md) are the first desktop knowledge-work agents in this matrix, and they score almost identically for a reason: they are the same loop pointed at documents instead of repositories. Both take ● on **orchestration**, **multi-agent**, and **scheduling** — parallel specialists on one goal, running on a cron or in the vendor's cloud around the clock — and both take ○ on **human approval** and **deployment control**, which is the honest cost. These are closed clients holding authorized access to your filesystem, and in Kimi Work's case a browser you are already logged into, with no documented per-action gate. Every other ● on those two rows should be read through that ○.
+[WorkBuddy](../agents/workbuddy.md) and [Kimi Work](../agents/kimi-work.md) are the first desktop knowledge-work agents in this matrix, and they score almost identically for a reason: they are the same loop pointed at documents instead of repositories. Both take ● on **orchestration**, **multi-agent**, and **scheduling** — parallel specialists on one goal, running on a cron or in the vendor's cloud around the clock — and both take ○ on **deployment control**, which is the honest cost. These are closed clients holding authorized access to your filesystem, and in Kimi Work's case a browser you are already logged into. On **human approval** Kimi Work is ◐ *(2026-12-27: was ○)*: by default it asks before changing files or running code, and its fully automatic level never asks. WorkBuddy stays ○.
 
 The four backfilled on 2026-09-06 split into two shapes. [Agent Zero](../agents/agent-zero.md) and [GenericAgent](../agents/generic-agent.md) both take ● on **memory** for the same unusual reason — they *learn*: Agent Zero remembers across sessions, and GenericAgent crystallizes each solved task into a reusable skill, which is closer to the spirit of that column than a session log is. [ml-intern](../agents/ml-intern.md) scores like a narrow autonomous coder (● on tool use and execution, — on multi-agent) and should be read with its own framing: the whole design is ML engineering, not general work. [Julep](../agents/julep.md) is the odd row and the most useful one — a Temporal-backed workflow engine, so **scheduling** and **memory** are core in a way no other entry in this group manages, at the cost of ○ on delivery surfaces and a **managed-hosting option that no longer exists**.
 

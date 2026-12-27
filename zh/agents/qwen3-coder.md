@@ -17,7 +17,7 @@
 | 最适合 | 本地与资源受限、但仍需要真 agentic 编码的部署 |
 | 主要代价 | 不是开放档能力的天花板——它拿上限换体量 |
 | 上下文 | 原生 256K，用 Yarn 可扩到 100 万 |
-| 博客 | https://qwenlm.github.io/blog/qwen3-coder-next/ |
+| 博客 | https://qwen.ai/blog?id=qwen3-coder-next |
 
 ## 为什么要收录
 

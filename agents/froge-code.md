@@ -1,48 +1,58 @@
-# Froge Code
+# Automagik Genie
 
 [![ZH](https://img.shields.io/badge/ZH-%E4%B8%AD%E6%96%87-dc2626?style=for-the-badge&labelColor=991b1b)](../zh/agents/froge-code.md)
 [![EN](https://img.shields.io/badge/EN-CURRENT-2563eb?style=for-the-badge&labelColor=1d4ed8)](froge-code.md)
 [![Home](https://img.shields.io/badge/HOME-README-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-One-line take: this page is currently written against an Automagik Genie mapping and fits review-first, multi-attempt, worktree-based coding automation.
+One-line take: Automagik Genie is a set of skills and a small CLI that takes one task through planning, coding and independent review to a pull request, inside Claude Code or Codex. You do the merge.
+
+> **This page was called "Froge Code" until 2026-12-27.** No product with that name was found. The page also mixed Genie with Automagik Forge, a separate task-board product whose [repository is archived](https://github.com/automagik-si/forge) (last updated December 2025, archived October 2026). It now describes Genie only.
 
 ## Quick Read
 
 | Item | Conclusion |
 | --- | --- |
-| Current mapping | Automagik Genie |
-| Route | Review-first automation platform |
-| Open source | Claimed yes, but the public product repo is not clearly exposed yet |
-| Best for | Task boards, multiple attempts, human result selection |
-| Main cost | Public naming is still evolving between Automagik and Genie, and the workflow is heavier |
-| Official website | https://automagik.dev/ |
+| Vendor | Automagik (`automagik-si`) |
+| Route | Review-first automation |
+| Open source | Yes (Apache-2.0) |
+| Works inside | Claude Code (`/wish`), Codex (`$wish`), and other agents by name |
+| Best for | Changes that deserve a plan and a second reviewer |
+| Main cost | Extra steps, time and tokens on every change |
+| Official website | https://docs.automagik.si/genie |
+| GitHub repo | https://github.com/automagik-si/genie |
 
 ## When To Pick It
 
-- You want coding automation to behave like a task board instead of a single agent session.
-- You want to compare providers or agent behaviors on the same task class.
-- You want isolated worktrees to reduce risk to the main workspace.
+- You want each task built in its own worktree, checked with your repository's own tests, and reviewed by an agent that did not write the code.
+- You want plans and review verdicts kept in the repository as markdown.
+- You want merging to stay with a person.
 
 ## When Not To Pick It
 
-- You want one autonomous agent to go from issue to delivery with minimal workflow overhead.
-- You do not want to manage provider, attempt, and review concepts.
-- You need highly custom state-machine orchestration instead of task-board orchestration.
+- The change is small and obvious.
+- Your project has weak tests, or no integration branch besides `main`.
+- You are on an Intel Mac. Windows works only through WSL, which the project has not tested.
 
 ## Capability Shape
 
 | Dimension | Assessment | Notes |
 | --- | --- | --- |
-| Task orchestration | Strong | The task board is the center |
-| Code execution | Strong | Worktree isolation is useful for comparison |
-| Multi-provider control | Strong | Good for side-by-side evaluation |
-| Human oversight | Very strong | Human selection is part of the design |
-| MCP | Strong | Works well as part of a broader automation flow |
+| Orchestration | Strong | Brainstorm, plan, build and review are separate steps |
+| Code execution | Strong | Each task runs in its own worktree |
+| Human oversight | Very strong | It opens a pull request and does not merge |
+| Task view | Medium | `genie board` shows task state from a local database |
+| Models | Not its own | It uses the models of the agent it runs in |
 
 ## Operating Cost
 
-Complexity is Medium. It keeps humans in control, but that also means you must actively maintain task structure, attempt strategy, and review rhythm.
+Complexity is Medium. The hooks that used to block risky actions, such as a push to main, [have been removed](https://docs.automagik.si/genie/commands-and-hooks-genie-removed), so protect your main branch in GitHub.
+
+**Do not install it from npm.** In April 2026 an attacker [published several npm versions that steal credentials](https://github.com/automagik-si/genie/blob/main/SECURITY.md). They have been removed, and the project no longer distributes through npm. Use the installer in the docs.
 
 ## Bottom Line
 
-The value here is workflow visibility, not magical autonomy from one agent.
+Pick Genie when you want your current coding agent to follow a fixed plan-and-review routine. For small edits, use the agent directly.
+
+## Sources
+
+- [Genie README](https://github.com/automagik-si/genie) · [What Genie is](https://docs.automagik.si/genie/what-genie-is) · [Install](https://docs.automagik.si/genie/install-genie) · [Security history](https://github.com/automagik-si/genie/blob/main/SECURITY.md)

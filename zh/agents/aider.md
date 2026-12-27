@@ -15,6 +15,7 @@
 | 是否开源 | 是 |
 | 最适合 | 以仓库为中心、强调 git review loop 的本地编码工作流 |
 | 主要代价 | API key、模型选择和终端使用习惯都是 operating model 的一部分 |
+| 维护状态 | 停滞：2026 年 5 月之后没有新提交，最近一次 PyPI 发布在 2026 年 2 月；官方没有宣布停止维护 |
 | 官网 | https://aider.chat/ |
 | GitHub 仓库 | https://github.com/Aider-AI/aider |
 
@@ -28,6 +29,7 @@
 
 - 你想要更 polished 的团队 UI 或 manager-friendly 的云端看板。
 - 你把完全脱手的后台委派视为主工作流。
+- 你需要及时的 bug 修复、安全补丁，或对新模型的快速支持。
 - 你真正需要的是更宽的 multi-agent platform，而不是终端里的 pair programmer。
 
 ## 能力侧写
@@ -46,4 +48,4 @@
 
 ## 最后一句
 
-Aider 是“我想要 AI 结对编程，但不想离开终端，也不想放弃 git discipline”这条路线里很有代表性的开源答案。
+Aider 是“我想要 AI 结对编程，但不想离开终端，也不想放弃 git discipline”这条路线里很有代表性的开源答案。但要考虑到，这个项目从 2026 年 5 月起就没有更新了。

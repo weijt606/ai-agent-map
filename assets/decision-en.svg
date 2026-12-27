@@ -35,13 +35,13 @@
 <rect x="372" y="414" width="208" height="42" rx="4" fill="#e6f6ef"/><rect x="372" y="414" width="4" height="42" rx="2" fill="#1baf7a"/>
 <text x="388" y="440" font-size="14.5" fill="#0b0b0b">Long-running, stateful</text>
 <rect x="584.5" y="92.5" width="309" height="41" rx="4" fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>
-<text x="600" y="118" font-size="15" font-weight="700" fill="#0b0b0b">Claude Code  ·  Aider</text>
+<text x="600" y="118" font-size="15" font-weight="700" fill="#0b0b0b">Claude Code  ·  OpenCode</text>
 <rect x="584.5" y="138.5" width="309" height="41" rx="4" fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>
 <text x="600" y="164" font-size="15" font-weight="700" fill="#0b0b0b">Cursor  ·  Devin Desktop</text>
 <rect x="584.5" y="184.5" width="309" height="41" rx="4" fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>
 <text x="600" y="210" font-size="15" font-weight="700" fill="#0b0b0b">Cline  ·  CoStrict (teams)</text>
 <rect x="584.5" y="230.5" width="309" height="41" rx="4" fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>
-<text x="600" y="256" font-size="15" font-weight="700" fill="#0b0b0b">Codex  ·  Jules  ·  Devin</text>
+<text x="600" y="256" font-size="15" font-weight="700" fill="#0b0b0b">Codex  ·  Devin</text>
 <rect x="584.5" y="276.5" width="309" height="41" rx="4" fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>
 <text x="600" y="302" font-size="15" font-weight="700" fill="#0b0b0b">Claude Managed Agents</text>
 <rect x="584.5" y="322.5" width="309" height="41" rx="4" fill="#ffffff" stroke="rgba(11,11,11,0.22)"/>

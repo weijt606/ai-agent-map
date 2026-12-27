@@ -8,7 +8,7 @@ One-line take: eve is Vercel's open framework for building agents — an agent i
 
 > **The filesystem is the API.** Vercel's own framing is "Next.js for agents": you declare what the agent does in conventional locations and the framework owns the rest. That makes an eve project unusually readable — you can diff an agent's capabilities in a pull request — and it makes the framework, not your glue code, responsible for restarts, approvals, and isolation.
 
-> **Open source, but the production path runs through Vercel.** The repo is Apache-2.0 and the package is plain npm, so nothing stops you reading or forking it. The documented deployment story, however, is `vercel deploy` as an ordinary Vercel project, with sandboxes and model access through Vercel's AI Gateway. Self-hosting is not documented as a supported path. Weigh that before treating it as a neutral framework choice.
+> **Open source, with two documented ways to run it.** Vercel is the most integrated target. You can also [self-host the Node server](https://eve.dev/docs/guides/deployment/self-hosting) with local or Postgres state, Docker sandboxes and your own model keys; you then operate storage, proxy, sandbox and upgrades yourself. **If you self-host with the local Workflow world, use 0.83.0 or later:** older versions have a [critical flaw that lets anyone run code on the server without logging in](https://github.com/vercel/eve/security/advisories/GHSA-jhmh-wq24-gp3p).
 
 ## Quick Read
 
@@ -18,18 +18,18 @@ One-line take: eve is Vercel's open framework for building agents — an agent i
 | Route | Build-your-own platform — production-batteries-included agent framework |
 | Open source | Apache-2.0, published to npm as `eve` |
 | Implementation | TypeScript on Node; durable execution built on the open-source Workflow SDK |
-| Defining idea | An agent is a directory: `instructions.md`, `tools/`, `skills/`, `subagents/`, `channels/`, `schedules/`, `connections/` |
-| Models | Any model through AI Gateway, with provider fallbacks; MCP servers and OpenAPI-compatible APIs as tools |
+| Defining idea | An agent is a directory: `instructions.md`, `tools/`, `skills/`, `subagents/`, `channels/`, `schedules/`, `connections/`, `memory/` |
+| Models | Any model through AI Gateway, or a provider directly with its own key; MCP servers and OpenAPI-compatible APIs as tools |
 | Surfaces | Slack, Discord, Teams, GitHub, Linear, Telegram, Twilio, HTTP — one agent, many channel adapters |
 | Best for | A product team building a *durable, long-running* agent as an application, who would otherwise write the session, sandbox, and approval plumbing themselves |
-| Main cost | Public preview since June 2026, and a deployment story centered on Vercel |
+| Main cost | Young and fast-moving (1.0 in November 2026), and smoothest on Vercel |
 | GitHub repo | https://github.com/vercel/eve |
 
 ## When To Pick It
 
 - You are building an agent **as a product**, not as a script. Sessions checkpoint through the Workflow SDK and survive crashes *and redeploys* — the failure mode that kills most hand-rolled long-running agents.
-- You want **approval as a framework primitive**. Any tool can declare `needsApproval`; a paused agent waits indefinitely without consuming compute, so human-gated steps are not a bespoke queue you have to build.
-- You want **isolation you did not have to design**. Every agent gets its own sandbox, so model-generated code runs away from your application runtime by default.
+- You want **approval as a framework primitive**. Set `approval` on a tool (`always()`, `once()`, `auto()` or your own policy) and the run waits for a person. The default is no approval, so set it for anything sensitive.
+- You want **isolation you did not have to design**. Every agent gets a sandbox. How strong it is depends on the provider: use the Vercel or Docker sandbox for real isolation.
 - You want **subagents with their own context windows**, callable like tools — the standard way to keep a long task from drowning one context.
 - You want **evals in the repo**, not in a spreadsheet: `defineEval` gives scored suites you can run locally or in CI alongside the agent they test.
 - You want **one agent across many channels**. Channels are adapter files, so Slack, Discord, Teams, GitHub, Linear, Telegram, Twilio, and plain HTTP are configuration rather than separate deployments — rare in this route, where most frameworks stop at the library boundary.
@@ -38,10 +38,10 @@ One-line take: eve is Vercel's open framework for building agents — an agent i
 ## When Not To Pick It
 
 - You want a coding agent. eve builds agents; it does not sit in your terminal editing your repo. Use [Claude Code](claude-code.md), [Codex](codex.md), or [Pi](pi.md) for that.
-- **You need to self-host as a first-class path.** The documented route to production is Vercel. If deployment control is a hard requirement, [LangGraph](langgraph.md), [Pydantic AI](pydantic-ai.md), or a [harness framework](../comparisons/agent-harness-frameworks.md) leave you holding the runtime.
+- **You want no Vercel-built parts, or a Python stack.** Self-hosting is supported, but the defaults favor Vercel. [LangGraph](langgraph.md), [Pydantic AI](pydantic-ai.md), or a [harness framework](../comparisons/agent-harness-frameworks.md) are more neutral.
 - You are not a TypeScript shop. The framework is TS end to end; Python teams should look at [LangGraph](langgraph.md), [CrewAI](crewai.md), or [LlamaIndex](llamaindex.md).
 - You want a graph you control step by step. eve's abstraction is a directory and a durable session, not an explicit state machine — [LangGraph](langgraph.md) is the opposite trade.
-- You need something with a long production track record. It has been public since June 2026; the framework is young even if the company is not.
+- You need something with a long production track record. It went public in June 2026 and reached 1.0 in November.
 
 ## Capability Shape
 
@@ -49,13 +49,13 @@ One-line take: eve is Vercel's open framework for building agents — an agent i
 | --- | --- | --- |
 | Tool use | Very strong | Typed `defineTool` functions, MCP servers, and OpenAPI-compatible APIs, all as first-class tools |
 | Code execution | Strong | Per-agent sandbox isolates agent-generated code from the application runtime |
-| Durable state | Strong | Checkpointed sessions on the Workflow SDK survive crashes and deploys — durability, not a memory system |
+| Durable state and memory | Strong | Checkpointed sessions survive crashes and deploys; optional [cross-session memory](https://eve.dev/docs/memory) is configured under `agent/memory/` |
 | Orchestration | Very strong | Durable sessions, subagents, schedules, and approvals as framework primitives |
 | Multi-agent | Strong | Subagents with isolated context windows, invoked like tools |
-| Human approval | Very strong | `needsApproval` on any tool; paused runs cost nothing while they wait |
+| Human approval | Very strong | `approval` on any tool; off unless you set it |
 | Scheduling | Strong | `defineSchedule` cron tasks in the project tree |
 | Delivery surfaces | Very strong | Eight-plus channel adapters from one agent definition |
-| Deployment control | Medium | Apache-2.0 and forkable, but the documented production path is Vercel |
+| Deployment control | Strong | Vercel or a self-hosted Node server; self-hosting means running state, sandbox and proxy yourself |
 | Evaluation | Strong | `defineEval` scored suites, local or CI |
 
 ## Architecture Worth Knowing
@@ -66,8 +66,8 @@ Underneath, durable execution comes from the open-source **Workflow SDK**, which
 
 ## Operating Cost
 
-Low to medium, and unusually front-loaded toward *decisions* rather than plumbing. `npx eve@latest init` scaffolds a working project and a terminal UI, and there is no infrastructure to stand up before the first run. The recurring costs are model spend through AI Gateway, sandbox compute, and platform costs on Vercel — which is also where the lock-in sits. Read the Vercel dependency as the price of the batteries: the reason you are not writing checkpointing and sandbox lifecycle yourself is that someone else is running them.
+Low to medium, and unusually front-loaded toward *decisions* rather than plumbing. `npx eve@latest init` scaffolds a working project and a terminal UI, and there is no infrastructure to stand up before the first run. The recurring costs are model spend through AI Gateway, sandbox compute, and, if you deploy there, platform costs on Vercel, which is also where the lock-in sits. Read the Vercel dependency as the price of the batteries: the reason you are not writing checkpointing and sandbox lifecycle yourself is that someone else is running them.
 
 ## Bottom Line
 
-eve is the clearest statement yet that the interesting layer has moved from *the loop* to *everything around the loop*. Its contemporaries on this route hand you primitives and leave durability, isolation, approvals, and channels as your problem; eve treats those as the framework's job and treats the agent itself as a directory you can read in a pull request. That makes it the strongest build-your-own option on this map for delivery surfaces and human approval, and the weakest for deployment control — the trade is explicit and it is the whole decision. If you want the graph under your hands, see [LangGraph](langgraph.md); if you want to own the runtime instead of the abstraction, see [agent harness frameworks](../comparisons/agent-harness-frameworks.md). For the route-level view, see [build-your-own frameworks in the capability matrix](../capabilities/matrix.md#build-your-own-frameworks).
+eve is the clearest statement yet that the interesting layer has moved from *the loop* to *everything around the loop*. Its contemporaries on this route hand you primitives and leave durability, isolation, approvals, and channels as your problem; eve treats those as the framework's job and treats the agent itself as a directory you can read in a pull request. That makes it the strongest build-your-own option on this map for delivery surfaces and human approval. Self-hosting is supported, with Vercel as the smoothest path. If you want the graph under your hands, see [LangGraph](langgraph.md); if you want to own the runtime instead of the abstraction, see [agent harness frameworks](../comparisons/agent-harness-frameworks.md). For the route-level view, see [build-your-own frameworks in the capability matrix](../capabilities/matrix.md#build-your-own-frameworks).

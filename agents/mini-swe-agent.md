@@ -4,7 +4,7 @@
 [![EN](https://img.shields.io/badge/EN-CURRENT-2563eb?style=for-the-badge&labelColor=1d4ed8)](mini-swe-agent.md)
 [![Home](https://img.shields.io/badge/HOME-README-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-One-line take: mini-swe-agent is a deliberately tiny — about 100 lines of Python — coding agent that nonetheless scores >74% on SWE-bench Verified; it is the upstream team's own successor to [SWE-agent](swe-agent.md).
+One-line take: mini-swe-agent is a deliberately small Python coding agent. It has superseded [SWE-agent](swe-agent.md), and the same team recommends it by default.
 
 ## Quick Read
 
@@ -19,15 +19,14 @@ One-line take: mini-swe-agent is a deliberately tiny — about 100 lines of Pyth
 
 ## When To Pick It
 
-- You want to read and understand the entire agent loop in a single session — the whole thing is ~100 lines of Python.
-- You want a credible SWE-bench baseline: >74% on SWE-bench Verified is competitive with significantly heavier systems.
+- You want to read the core agent loop in one sitting. The project describes the agent class as about 100 lines, plus small model and environment modules.
+- You want a simple SWE-bench baseline: >74% on SWE-bench Verified is the project's own figure and depends on the model used.
 - You want the upstream-recommended successor to SWE-agent — the SWE-agent README itself points here for "current development effort."
 - You want to fork-and-modify rather than configure — the value is that you can rewrite the whole thing in an afternoon.
 
 ## When Not To Pick It
 
-- You want a production-ready CLI with rich tools, plugins, and skills — [OpenHarness](openharness.md), [Pi](pi.md), or [OpenHands](openhands.md) are heavier but more complete.
-- You need a YAML-driven research config surface — that is still [SWE-agent](swe-agent.md)'s strength.
+- You want a CLI with rich tools, plugins, and skills — [OpenHarness](openharness.md), [Pi](pi.md), or [OpenHands](openhands.md) are heavier but more complete.
 - You want to compose with anthropics/skills or MCP out of the box — mini-swe-agent is intentionally minimal.
 
 ## Capability Shape
@@ -35,15 +34,15 @@ One-line take: mini-swe-agent is a deliberately tiny — about 100 lines of Pyth
 | Dimension | Assessment | Notes |
 | --- | --- | --- |
 | Readability | Very strong | The entire agent loop is one short file |
-| SWE-bench Verified score | Strong | >74% reported, competitive with much heavier systems |
+| SWE-bench Verified score | Strong | >74%, reported by the project; depends on the model |
 | Fork-ability | Very strong | "Radically simple" is the design philosophy |
 | Tool / skill ecosystem | Light by design | This is the point — you bring the rest |
-| Long-term operability | Open question | New project (June 2025); upstream maintenance is healthy but young |
+| Maintenance | Strong | Versions 3.0 and 3.1 shipped in December 2026 |
 
 ## Operating Cost
 
-Complexity is Low. The whole codebase is small enough to audit. The cost is what is *not* there — no managed config layer, no tool plugin ecosystem, no UI. If you want production extras, you will write them yourself or pick a different harness.
+Complexity is Low. The whole codebase is small enough to audit. The cost is what is *not* there — no plugin system, no MCP or skills, and no graphical app. If you want production extras, you will write them yourself or pick a different harness.
 
 ## Bottom Line
 
-mini-swe-agent is what the SWE-bench authors actually use day-to-day now. Compared to [SWE-agent](swe-agent.md) it trades configurability for radical simplicity, and the >74% SWE-bench Verified score makes the trade legitimate. If you want a harness you can fully understand before adopting, this is the cleanest path. If you want it to ship as a real CLI with permissions, MCP, skills, and a tool ecosystem, look at [OpenHarness](openharness.md) or [Pi](pi.md) instead.
+The SWE-agent team says mini-swe-agent has superseded [SWE-agent](swe-agent.md) and recommends it by default. The `mini` CLI asks before each command unless you turn that off, and it runs on your machine unless you choose a container environment. If you want MCP, skills and a tool ecosystem, look at [OpenHarness](openharness.md) or [Pi](pi.md) instead.

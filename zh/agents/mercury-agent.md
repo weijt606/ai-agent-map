@@ -4,54 +4,56 @@
 [![EN](https://img.shields.io/badge/EN-English-2563eb?style=for-the-badge&labelColor=1d4ed8)](../../agents/mercury-agent.md)
 [![主页](https://img.shields.io/badge/%E8%BF%94%E5%9B%9E-%E4%B8%BB%E9%A1%B5-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-一句话：Mercury Agent 是一个走"权限硬化 + 长期常驻"路线的自托管多通道 agent，不是只跑一次的 coding 工具。
+一句话：Mercury Agent 是一个自托管的个人 agent，以一个后台服务运行，可以在桌面、终端和聊天应用之间接着用，并带有权限模式和每日 token 预算。
 
 ## 一眼判断
 
 | 项目 | 结论 |
 | --- | --- |
 | 厂商 | cosmicstack-labs |
-| 路线 | 自托管多通道 agent，主打权限守卫 |
+| 路线 | 自托管多通道 agent，带权限控制 |
 | 是否开源 | 是（MIT，TypeScript） |
-| 最适合 | 想常驻运行、又需要审批、token 预算和持久记忆的个人或小团队 |
-| 主要代价 | 你自己负责 daemon、权限策略和通道表面 |
-| 官网 | https://mercury.cosmicstack.org |
+| 使用入口 | 桌面应用（macOS、Windows、Linux）、终端、网页面板、Telegram、Discord、Slack、Signal；WhatsApp 通过插件接入 |
+| 手机 | iPhone 和 Android 应用要自己从源码构建，还没有上架应用商店 |
+| 模型 | 15 家以上 provider，支持自动回退，包括 Anthropic、OpenAI 和本地模型；另有可选的托管服务 Mercury Cloud |
+| 最适合 | 想要一个跨设备常驻的助手，并限制它能做什么、能花多少的人 |
+| 主要代价 | 你要一直运行一个能接触文件和账号的服务，并及时更新 |
+| 官网 | https://mercuryagent.sh/ |
 | GitHub 仓库 | https://github.com/cosmicstack-labs/mercury-agent |
 
 ## 什么时候选它
 
-- 你想要一个能从终端和 Telegram 两边都触达的长期 assistant，状态共享。
-- 你要的是显式审批工作流、shell 黑名单、文件夹级作用域，而不是默认放权。
-- 你需要每日 token 预算，用量上来时自动切到精简模式，避免开销无限上涨。
-- 你希望 agent 的人格层（`soul.md`、`persona.md`）是你能直接编辑和版本控制的。
+- 你想在电脑上开始任务，再从聊天应用里接着做，并共用同一份记忆。
+- 你想决定它能自主到什么程度：**Ask Me**（先问你）、**Auto**（由审查模型判断，1.5.6 起）或 **Allow All**（全部放行）。命令黑名单和文件夹限制在每种模式下都有效。
+- 你想要每日 token 预算。
+- 你还想用同一个 agent 写代码（`mercury code .`）。
 
 ## 什么时候别选
 
-- 你只想丢一次 coding 任务、跑完就结束。
-- 你不想常驻一个 daemon，也不想长期维护 SQLite 存储和权限策略。
-- 你想要一个有厂商 SLA 的托管产品。
+- 你只想要一个做单次任务的 coding agent。
+- 你不想运行和更新后台服务。
+- 你需要有支持承诺的厂商托管产品。
 
 ## 能力侧写
 
 | 维度 | 判断 | 备注 |
 | --- | --- | --- |
-| Tool use | 强 | 31 个内置工具，覆盖文件系统、shell、git、web、调度和消息 |
-| 权限 | 非常强 | shell 黑名单、文件夹作用域和审批工作流都是核心能力 |
-| Memory | 强 | SQLite 支撑的"Second Brain"，10 种记忆类型 + 全文搜索 |
-| Scheduling | 强 | 持久化调度器 + daemon 模式自动重启 |
-| 多通道访问 | 强 | CLI 流式输出 + Telegram（admin / member 角色） |
-| Provider 自由度 | 强 | 支持 DeepSeek、OpenAI、Anthropic、Grok、Ollama Cloud、本地 Ollama，可回退 |
+| 权限 | 很强 | 三种模式，另有命令黑名单和文件夹限制 |
+| 记忆 | 强 | “Second Brain”，存在本地 SQLite 文件里 |
+| 调度 | 强 | 后台常驻，支持定时任务 |
+| 渠道 | 很强 | 桌面、终端、网页和多个聊天应用 |
+| 模型选择 | 强 | 15 家以上 provider 和本地模型 |
 
 ## 使用代价
 
-复杂度是 Medium。安装本身不算难，但 Mercury 是一个需要长期维护的 daemon——权限策略、记忆整理和通道访问都要持续打理。Token 预算能控住花费上限，但运营面没有因此消失。
+复杂度是 Medium。**请使用 1.3.0 或更高版本。** 项目在 2026 年 10 月公布了[六个安全漏洞](https://github.com/cosmicstack-labs/mercury-agent/security/advisories)，其中一个为严重级别，到 1.3.0 已全部修复。接入聊天应用之前先选好权限模式，慎用 Allow All。
 
-## 在自托管 / 本地 runtime 这条线上的取舍
+## 和同类相比
 
-- 对比 [Hermes Agent](hermes-agent.md)：Hermes 把 memory、skills 和 subagent delegation 作为主路径。Mercury 主路径是权限硬化 + token 预算 + Telegram 通道。
-- 对比 [OpenClaw](openclaw.md)：OpenClaw 的 runtime / gateway 横跨更多渠道和设备。Mercury 更收敛——只到 CLI + Telegram，但审批纪律更严格。
-- 对比 [Goose](goose.md)：Goose 强调 desktop / CLI / API 三面 + extensions 生态。Mercury 把审批和预算护栏放在更前面，扩展面相对窄。
+- [Hermes Agent](hermes-agent.md) 更看重 skills、记忆和把任务委派给子 agent。
+- [OpenClaw](openclaw.md) 是覆盖更多渠道和设备的网关，默认设置更宽松。
+- [Goose](goose.md) 以扩展和本机工作为中心，而不是从聊天应用随时联系。
 
 ## 最后一句
 
-如果你要的是一个"长期常驻、严格权限、有 token 预算、能从 Telegram 调用"的自托管 agent，Mercury 值得排进 shortlist。如果你只想要一个纯 coding 执行器或托管产品，先看别的。
+想要一个限制清楚、入口又多的个人 agent，它值得认真考虑。只是写代码，请先看 coding agent。

@@ -15,7 +15,7 @@
 | 是否开源 | 是，MIT |
 | 最适合 | 想要类型安全、结构化输出和可测试 agent 架构的 Python 团队 |
 | 主要代价 | 集成生态比 LangChain 小；仅支持 Python |
-| 官网 | https://ai.pydantic.dev |
+| 官网 | https://pydantic.dev/docs/ai/overview/ |
 | GitHub 仓库 | https://github.com/pydantic/pydantic-ai |
 
 ## 什么时候选它
@@ -29,7 +29,7 @@
 ## 什么时候别选
 
 - 你需要大量预建集成。LangChain 的连接器更多。
-- 你需要复杂的多 agent 有状态编排。LangGraph 在这方面更强。
+- 你想要以检查点为核心的单一图运行时。[LangGraph](langgraph.md) 就是围绕它设计的。
 - 你不在 Python 生态里。
 - 你想要可视化构建器或 no-code 体验。
 
@@ -42,13 +42,13 @@
 | 依赖注入 | 很强 | 干净可测试的 agent 设计 |
 | 模型支持 | 强 | OpenAI、Anthropic、Gemini、Mistral、Bedrock、Ollama 等 |
 | MCP 支持 | 强 | 内置 |
-| 持久化执行 | 中 | 能扛住 API 故障和重启 |
+| 持久化执行 | 强 | 支持 Temporal、DBOS、Prefect 等十种引擎；引擎要自己接入和运行 |
 | 集成生态 | 中 | 在增长但比 LangChain 小 |
-| 多 agent 编排 | 弱 | 不是主要设计方向 |
+| 多 agent 编排 | 强 | 支持委派、交接和带类型的图 |
 
 ## 使用代价
 
-复杂度 Low 到 Medium。如果你已经会 Pydantic 和 FastAPI，学习曲线很小。框架比 LangChain 更精简、更显式（等效应用约 160 行 vs 170 行）。可观测性通过 Pydantic Logfire（基于 OpenTelemetry）。
+复杂度 Low 到 Medium。如果你已经会 Pydantic 和 FastAPI，学习曲线很小。框架比 LangChain 更精简、更显式。可观测性通过 Pydantic Logfire（基于 OpenTelemetry）。第 2 版（2026 年 6 月）与第 1 版不兼容，看教程先确认版本。
 
 ## 最后一句
 

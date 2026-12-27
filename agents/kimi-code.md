@@ -31,7 +31,7 @@ One-line take: Kimi Code is Moonshot AI's official terminal coding agent — the
 ## When Not To Pick It
 
 - You need a mature, stable surface today — the project only recently replaced `kimi-cli` (archived September 2026), so expect churn.
-- You want broad multi-vendor neutrality as the core value — a provider-agnostic harness like [Pi](pi.md) or [Aider](aider.md) is a safer base.
+- You want broad multi-vendor neutrality as the core value — a provider-agnostic harness like [Pi](pi.md) or [OpenCode](opencode.md) is a safer base.
 - You need cloud delegation, parallel agents, or detached background runs — that is [Codex](codex.md) or [Devin](devin.md) territory.
 
 ## Capability Shape
@@ -50,4 +50,4 @@ Complexity is Low–Medium. Install is a one-line script with no Node.js require
 
 ## Bottom Line
 
-Kimi Code is the vendor-official answer to "I want a Claude-Code-style CLI, but Kimi-native." It is the clearest first-party path onto Moonshot's models, with real IDE reach through ACP and a VS Code extension. The caveat is age — it replaced `kimi-cli` only recently (archived September 2026), so the surface is still settling. If you want a provider-neutral base instead, [Pi](pi.md) or [Aider](aider.md) fits better; if you specifically want the official Kimi loop, this is it. For the Chinese-model-stack sibling that targets DeepSeek + MiMo, see [CodeWhale](codewhale.md); for Xiaomi's own official CLI, see [MiMoCode](mimocode.md).
+Kimi Code is the vendor-official answer to "I want a Claude-Code-style CLI, but Kimi-native." It is the clearest first-party path onto Moonshot's models, with real IDE reach through ACP and a VS Code extension. The caveat is age — it replaced `kimi-cli` only recently (archived September 2026), so the surface is still settling. If you want a provider-neutral base instead, [Pi](pi.md) or [OpenCode](opencode.md) fits better; if you specifically want the official Kimi loop, this is it. For the Chinese-model-stack sibling that targets DeepSeek + MiMo, see [CodeWhale](codewhale.md); for Xiaomi's own official CLI, see [MiMoCode](mimocode.md).

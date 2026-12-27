@@ -11,7 +11,7 @@
 | 项目 | 结论 |
 | --- | --- |
 | 厂商 | Agentic AI Foundation，前身为 Block 主导项目 |
-| 路线 | 跨 desktop、CLI 和 API 的可扩展本地 agent |
+| 路线 | 跨 desktop、CLI 和 ACP 的可扩展本地 agent |
 | 是否开源 | 是 |
 | 最适合 | 既需要代码能力，也需要 extensions、MCP 和共享 desktop / CLI 配置的本地 agent 工作流 |
 | 主要代价 | provider 配置、扩展权限管理，以及它的产品边界不只在 coding 上 |
@@ -28,7 +28,7 @@
 
 - 你只需要一个很窄的 coding assistant。
 - 你想要 fully managed、低运维的云端产品。
-- 你希望项目边界比当前 Block 到 AAIF 的迁移状态更简单清楚。
+- 你想要一个目标单一的项目。这个仓库还包含 oi-kit，一套仍在 alpha 阶段、用来构建 agent 的 Rust 工具包。
 
 ## 能力侧写
 
@@ -43,6 +43,8 @@
 ## 使用代价
 
 复杂度是 Medium。Goose 起步不算难，但当你开始接入 provider、extensions 和更宽的本地能力后，运维味道会明显变重。
+
+**默认不询问就执行。** Goose 默认是[自主模式](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions)，修改或删除文件前不会征求同意。想逐步确认，请改成 Smart Approval 或 Manual Approval。
 
 ## 最后一句
 

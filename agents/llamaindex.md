@@ -6,6 +6,8 @@
 
 One-line take: LlamaIndex is the data framework for building RAG and agentic applications — strongest when your agents need to reason over your own documents and data.
 
+> **Check the direction first.** The framework is still released, but the company says its [primary focus has shifted to LlamaParse](https://github.com/run-llama/llama_index), its document parsing and extraction platform.
+
 ## Quick Read
 
 | Item | Conclusion |
@@ -22,13 +24,13 @@ One-line take: LlamaIndex is the data framework for building RAG and agentic app
 
 - Your agents need to reason over your own data — documents, PDFs, SQL, APIs.
 - You want production-grade RAG with advanced indexing, chunking, and re-ranking.
-- You need 300+ data connectors out of the box.
+- You want ready-made integrations: 300+ packages for models, embeddings, vector stores and data sources.
 - You want agent capabilities (ReAct agents, tool calling) built on top of strong retrieval.
 - You want event-driven Workflows for multi-step agent orchestration with branching and parallel execution.
 
 ## When Not To Pick It
 
-- You need complex stateful multi-agent orchestration with conditional logic and human-in-the-loop. LangGraph is stronger there.
+- You need automatic checkpointing for complex stateful agents. Human confirmation is supported here, but saving and restoring workflow state is left to you. LangGraph is stronger there.
 - You have no retrieval needs and just want a simple prompt chain.
 - You want a visual no-code agent builder. Look at n8n or AutoGPT instead.
 - You want a finished coding agent, not a framework. Look at Claude Code or Cursor instead.
@@ -38,16 +40,16 @@ One-line take: LlamaIndex is the data framework for building RAG and agentic app
 | Dimension | Assessment | Notes |
 | --- | --- | --- |
 | RAG / retrieval | Very strong | Core strength — advanced indexing, chunking, re-ranking |
-| Data connectors | Very strong | 300+ integrations for documents, databases, APIs |
+| Data connectors | Very strong | Part of 300+ integration packages that also cover models, embeddings and vector stores |
 | Agent framework | Strong | ReAct agents, tool calling, Agent Workflows |
 | Workflow orchestration | Medium | Event-driven Workflows engine, but less control than LangGraph |
-| MCP support | Medium | MCP server support added in 2026 |
-| Multi-agent orchestration | Weak | Not the primary design focus |
+| MCP support | Strong | Use MCP tools, or expose workflows as MCP servers |
+| Multi-agent orchestration | Medium | Built-in agent hand-offs and an orchestrator pattern |
 | Visual builder | None | Code-first framework |
 
 ## Operating Cost
 
-Complexity is Medium. The framework itself is free (MIT). Costs come from LLM API calls for both embedding and inference. The real effort is tuning retrieval quality — choosing the right chunking strategy, index type, and re-ranker for your data. Many production systems pair LlamaIndex for retrieval with LangGraph for orchestration.
+Complexity is Medium. The framework itself is free (MIT). Costs come from LLM API calls for both embedding and inference. The real effort is tuning retrieval quality — choosing the right chunking strategy, index type, and re-ranker for your data.
 
 ## Bottom Line
 

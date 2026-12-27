@@ -29,7 +29,7 @@ One-line take: BabyAGI is the pioneering autonomous agent experiment that went v
 - You need anything production-ready. The README explicitly states it is "not meant for production use."
 - You need enterprise support, SLAs, or active community maintenance.
 - You want a polished, feature-rich agent platform. Look at AutoGPT, CrewAI, or LangGraph instead.
-- You need active development — the original 2023 task-loop agent is archived; BabyAGI 2 sees intermittent commits.
+- You need active development — the original 2023 task-loop agent is archived; BabyAGI 2 has had no functional code change since October 2024.
 
 ## Capability Shape
 

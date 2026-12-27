@@ -4,47 +4,55 @@
 [![EN](https://img.shields.io/badge/EN-English-2563eb?style=for-the-badge&labelColor=1d4ed8)](../../agents/openhuman.md)
 [![主页](https://img.shields.io/badge/%E8%BF%94%E5%9B%9E-%E4%B8%BB%E9%A1%B5-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-一句话定位：OpenHuman 是一个围绕个人数据集成搭出来的开源桌面 agent——它把 Gmail、Notion、GitHub、Slack 等 118+ 工具自动同步到本地 Memory Tree，让助手每次开机不必从零认识你。
+一句话：OpenHuman 是一个早期测试阶段的开源助手，能连接 100 多个应用。它运行在你的电脑上，但默认把记忆存到厂商的托管服务里，而且执行操作前不询问。
 
-## 快速看点
+## 一眼判断
 
 | 项目 | 结论 |
 | --- | --- |
-| 厂商 | tinyhumansai（Senami Ekakel） |
-| 路线 | 自托管 / 本地 runtime——生活集成变体 |
-| 开源 | 是（GPL-3.0，Rust + TypeScript on Tauri） |
-| 适合谁 | 想要一个本地控制、隐私优先、已经懂你工作上下文的个人助手 |
-| 主要代价 | 接受 GPL-3.0（比 MIT 更严格），以及一套强意见的数据拉取架构 |
+| 厂商 | tinyhumansai（作者 @senamakel） |
+| 路线 | 个人助手兼 agent harness；自己运行，默认使用托管服务 |
+| 是否开源 | 是（GPL-3.0） |
+| 状态 | 早期 beta |
+| 使用入口 | 桌面应用（macOS、Windows、Linux）、终端、无界面服务器、消息渠道 |
+| 模型 | 厂商托管线路、自己的 provider key，或通过 Ollama、LM Studio、MLX 使用本地模型 |
+| 最适合 | 想在一个助手里连接很多应用，并接受托管后端的人 |
+| 主要代价 | 默认依赖托管服务，beta 阶段功能不稳，安全设置要自己打开 |
 | GitHub 仓库 | https://github.com/tinyhumansai/openhuman |
+
+## 连接账号之前先看
+
+- **记忆会离开你的电脑。** [隐私说明](https://github.com/tinyhumansai/openhuman/blob/main/docs/gitbooks/en/features/privacy-and-security.md)写明，工作区文件和设置留在本机，但记忆不会。记忆存在 CortexDB 里，由厂商托管，或放在你指定的地址；托管服务能读取它存储的内容。两者都不设置，记忆功能就是关闭的。语音输入也会发到线上服务转成文字。
+- **审批默认关闭。** 除了少数强制情况，[操作不经询问就执行](https://github.com/tinyhumansai/openhuman/blob/main/docs/gitbooks/en/features/approval-gate.md)，要设置 `[autonomy] enabled = true` 才会询问。
+- **有仅本地模式。** 它会禁用云端模型、网页工具和应用连接，并且[需要你自己的模型服务](https://github.com/tinyhumansai/openhuman/blob/main/docs/gitbooks/en/features/privacy-mode.md)；想用记忆，还要在同一台电脑上运行自己的 CortexDB。语音输入是例外：仍会发给线上的语音转文字服务，介意的话请关闭语音。
+- **请保持更新。** 项目在 2026 年 10 月公布了 12 个[安全漏洞](https://github.com/tinyhumansai/openhuman/security/advisories)，其中 2 个为严重级别，当前发布版都已修复。
 
 ## 什么时候选它
 
-- 你要一个已经知道你的 Gmail、Notion、GitHub、日历和文件的桌面 agent，而不是每次会话都要手动喂上下文。
-- 你在意隐私：数据留在本机，配合 Ollama 还能整条链路本地化跑。
-- 你想要 Memory Tree（SQLite 里的分层摘要）加上 Obsidian 兼容 wiki——agent 关于你的知识库是透明、可浏览、可编辑的。
-- 你想要 LLM 成本压缩：自带的 "TokenJuice" 层据称在请求送进模型之前就能砍掉 80% 的 token 消耗。
+- 你想让一个助手连上邮件、日历、笔记和聊天，并且能接受其中的托管部分。
+- 你用 Rust 开发，除了应用还想要一个 agent 库。
 
-## 什么时候不选
+## 什么时候别选
 
-- 你要的是"以编码为中心"的 agent——OpenHuman 是个人生活/工作助手，不是 [Claude Code](claude-code.md)、[Aider](aider.md) 这类的对手。
-- 你需要更宽松的许可证（MIT/Apache）。GPL-3.0 会挡掉一些商业集成路径。
-- 你要托管或云服务。OpenHuman 是 Tauri 桌面优先，不是 SaaS 表面。
-- 你只接 1-2 个集成——它的价值随你连入的 118+ 连接器数量放大。
+- 你要求记忆留在本机，又不想自己运行数据库。
+- 你希望一开始就有审批，或者需要稳定的产品。
+- 你需要宽松许可证。GPL-3.0 会限制在闭源产品里的使用。
 
-## 能力轮廓
+## 能力侧写
 
-| 维度 | 评估 | 说明 |
+| 维度 | 判断 | 备注 |
 | --- | --- | --- |
-| 个人数据集成 | 非常强 | 118+ 第三方连接器，每 20 分钟自动拉一次 |
-| 持久记忆 | 强 | SQLite 里的 Memory Tree + Obsidian 兼容 wiki，都可编辑 |
-| 多 LLM 路由 | 强 | 多家云厂商 + Ollama 本地运行全链路 |
-| 语音 / 原生工具 | 中等 | 内置 STT/TTS、文件系统、git、网页搜索 |
-| 编码为中心工作流 | 不是目标 | 编码型 agent（[Claude Code](claude-code.md)、[Aider](aider.md)、[Pi](pi.md)）覆盖那一块 |
+| 应用连接 | 很强 | 通过 Composio 连接 100 多个应用，另有 MCP 和 skills |
+| 记忆 | 强 | 产品核心，存在 CortexDB 里 |
+| 人工审批 | 中 | 有，但默认关闭 |
+| 本地运行 | 中 | 可以做到，但要额外配置，功能也会减少 |
 
-## 使用成本
+## 使用代价
 
-复杂度：中。桌面安装简单，但真正的价值依赖你接入工具、让自动同步循环跑几周才能积累出有意义的 Memory Tree。你还要接受 GPL-3.0 进入你的环境——在商业产品里采用前先看清许可证。
+使用托管服务时复杂度是 Medium；全部自己运行则是 High。
 
-## 底线
+## 最后一句
 
-OpenHuman 是"personal AI super intelligence"作为开源项目实际跑出来的样子：一个桌面 daemon，自动从 118+ 工具拉数据、把内容压成本地 Memory Tree、在云端或本地 LLM 之间路由。2026 年 5 月连续两周强增长之后，它的定位不再模糊——是"自托管 / 本地 runtime"这条路线的生活集成变体，和编码型 agent 不同，也跟 [Hermes Agent](hermes-agent.md)、[Mercury Agent](mercury-agent.md) 这类多通道 runtime 走的方向不一样。
+早期版本使用本地的 “Memory Tree”，很多文章至今还这样介绍，但这套设计[已经移除](https://github.com/tinyhumansai/openhuman/blob/main/docs/gitbooks/en/overview/roadmap.md)。现在应该把 OpenHuman 看成一个代码开源、默认托管的助手。
+
+官方文档对应的是主分支，比这次核查的最新发布版（v0.64.15，2026 年 10 月 9 日）更新，细节可能有出入。

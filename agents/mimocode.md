@@ -31,7 +31,7 @@ One-line take: MiMoCode is Xiaomi's official terminal coding agent — a Claude-
 ## When Not To Pick It
 
 - You need a battle-tested tool — this launched on 2026-06-10 and is still very early; expect rapid change.
-- You want vendor-neutral portability as the headline — MiMoCode supports custom providers, but it is built around the MiMo stack first; [Pi](pi.md) or [Aider](aider.md) is a more neutral base.
+- You want vendor-neutral portability as the headline — MiMoCode supports custom providers, but it is built around the MiMo stack first; [Pi](pi.md) or [OpenCode](opencode.md) is a more neutral base.
 - You need cloud delegation, parallel agents, or detached background runs — that is [Codex](codex.md) or [Devin](devin.md) territory.
 
 ## Capability Shape
@@ -50,4 +50,4 @@ Complexity is Low. Install is a one-line script or `npm install -g @mimo-ai/cli`
 
 ## Bottom Line
 
-MiMoCode is the memory-first entry in the terminal coding-agent field — Xiaomi's official CLI for the MiMo models, built so the agent carries project understanding across sessions rather than starting cold each run. If long-horizon work on a single codebase is your pain point and you are comfortable on a young tool (launched June 2026), it is worth a look; if you need stability or vendor neutrality, [Aider](aider.md) or [Pi](pi.md) is safer. Do not confuse it with [CodeWhale](codewhale.md), the third-party DeepSeek + MiMo TUI; for Moonshot's official Kimi CLI, see [Kimi Code](kimi-code.md).
+MiMoCode is the memory-first entry in the terminal coding-agent field — Xiaomi's official CLI for the MiMo models, built so the agent carries project understanding across sessions rather than starting cold each run. If long-horizon work on a single codebase is your pain point and you are comfortable on a young tool (launched June 2026), it is worth a look; if you need stability or vendor neutrality, [OpenCode](opencode.md) or [Pi](pi.md) is safer. Do not confuse it with [CodeWhale](codewhale.md), the third-party DeepSeek + MiMo TUI; for Moonshot's official Kimi CLI, see [Kimi Code](kimi-code.md).

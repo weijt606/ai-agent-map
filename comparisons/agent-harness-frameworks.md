@@ -16,10 +16,10 @@ Three shapes now sit under this route. **Single-loop harnesses** *are* the loop 
 | --- | --- | --- | --- |
 | [Pi](../agents/pi.md) | MIT (TS) | Terminal-first coding harness with broad LLM provider coverage | Small core + opt-in skills/extensions |
 | [DeepSeek Harness](../agents/deepseek-harness.md) | MIT (TS) | Everything-is-a-plugin harness on the Cordis kernel — model adapter, tool registry, session log and the agent loop are all replaceable from config | **Developer preview** by the project's own label; plugin contracts not frozen |
-| [jcode](../agents/jcode.md) | MIT (Rust) | Fast, low-footprint terminal harness for multi-session workflows, with passive semantic memory | Lean Rust binary — fastest boot / lowest RAM in class |
-| [OpenHands](../agents/openhands.md) | Open source | Full open-source SWE agent (CLI + GUI + cloud option) | Heaviest — closer to a product |
-| [SWE-agent](../agents/swe-agent.md) | MIT (Py) | Research reference behind SWE-bench, single-YAML config | Medium; upstream moving focus to mini-swe-agent |
-| [mini-swe-agent](../agents/mini-swe-agent.md) | MIT (Py) | ~100-line successor; SWE-bench Verified >74% | Tiny — readable in one sitting |
+| [jcode](../agents/jcode.md) | MIT (Rust) | Fast terminal harness for many parallel sessions, with your own model accounts | Lean Rust binary; the project reports fast boot and low RAM |
+| [OpenHands](../agents/openhands.md) | Open source | Self-hosted control center with its own agent, which also runs others (web UI + cloud option) | Heaviest — closer to a product |
+| [SWE-agent](../agents/swe-agent.md) | MIT (Py) | Research agent from the SWE-bench team | Superseded by mini-swe-agent |
+| [mini-swe-agent](../agents/mini-swe-agent.md) | MIT (Py) | Very small agent, recommended by the SWE-agent team; >74% on SWE-bench Verified by its own report | Tiny; the core loop is readable in one sitting |
 | [OpenHarness](../agents/openharness.md) | MIT (Py) | 10-subsystem open harness with anthropics/skills + MCP + 43 tools | Medium; production-shaped, sibling to [CLI-Anything](../agents/cli-anything.md) |
 
 ## Meta-Harnesses
@@ -48,8 +48,8 @@ The reason this is a separate shape and not a footnote on the single-loop list: 
 - Pick by footprint, not by stars. The right harness is the one whose surface area you are willing to maintain.
 - If you want the smallest credible base to fork: [mini-swe-agent](../agents/mini-swe-agent.md).
 - If you want a production-shaped open runtime to self-host: [OpenHarness](../agents/openharness.md).
-- If you want to publish SWE-bench numbers: [SWE-agent](../agents/swe-agent.md) is the canonical reference; mini-swe-agent is the working successor.
-- If you want a terminal-first day-to-day coding harness: [Pi](../agents/pi.md), or [jcode](../agents/jcode.md) if speed, low RAM across many sessions, and built-in passive memory are the priorities.
-- If you want a more complete SWE agent product that is still open source: [OpenHands](../agents/openhands.md).
+- If you want to publish SWE-bench numbers: use [mini-swe-agent](../agents/mini-swe-agent.md); [SWE-agent](../agents/swe-agent.md) only to reproduce older results.
+- If you want a terminal-first day-to-day coding harness: [Pi](../agents/pi.md), or [jcode](../agents/jcode.md) if speed and many parallel sessions are the priorities.
+- If you want a more complete open-source product that can also run other agents: [OpenHands](../agents/openhands.md).
 - If the question is no longer "which harness" but "how do several of them behave under one policy": [Omnigent](../agents/omnigent.md) for one developer across devices, [QM](../agents/qm.md) for a whole team in Slack and the web. Both add a dependency in the middle of your agent loop — take that on when you genuinely run more than one harness, not before.
 - If the agent is a **feature of your product** rather than a tool on your machine — it needs an API, a login, and an approval surface your users can see: [TrueForge](../agents/trueforge.md). The trade is that you now operate Postgres, Redis, and a sandbox provider; the loop is the part you stop operating.

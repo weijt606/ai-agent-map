@@ -4,14 +4,14 @@
 [![EN](https://img.shields.io/badge/EN-English-2563eb?style=for-the-badge&labelColor=1d4ed8)](../../agents/ruflo.md)
 [![主页](https://img.shields.io/badge/%E8%BF%94%E5%9B%9E-%E4%B8%BB%E9%A1%B5-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-一句话定位：Ruflo 是 Claude Code 的多 agent 编排平台——把 orchestration layer 推到跨机器联邦、神经记忆和 100+ 专用 agent 的规模。
+一句话定位：Ruflo 是 Claude Code 和 Codex 的多 agent 编排平台——把 orchestration layer 推到跨机器联邦、向量记忆和约 100 个专用 agent（项目自称）的规模。
 
 ## 快速看点
 
 | 项目 | 结论 |
 | --- | --- |
 | 厂商 | RuvNet（开源，前身 "Claude Flow"） |
-| 路线 | Claude Code 的工作流 / orchestration layer |
+| 路线 | 面向 Claude Code 和 Codex 的工作流 / orchestration layer |
 | 开源 | 是（MIT） |
 | 适合谁 | 需要在多台机器上跑多种专用 agent、要持久记忆和联邦通信的团队 |
 | 主要代价 | 表面积明显比 [oh-my-claudecode](oh-my-claudecode.md) 大——联邦、向量记忆、Web UI、神经架构都在同一个项目里 |
@@ -19,9 +19,9 @@
 
 ## 什么时候选它
 
-- 你已经在用 Claude Code，想往团队 / 跨机器协同 swarm 的方向扩。
+- 你已经在用 Claude Code 或 Codex，想往团队 / 跨机器协同 swarm 的方向扩。
 - 你想一次拿到 HNSW 索引的向量记忆、联邦式 agent 通信、自学习 skill 管道。
-- 你想要 Web UI（flo.ruv.io）和独立的 goal 规划界面（goal.ruv.io）配合 CLI 用。
+- 你想要可自托管的网页聊天界面，以及独立的目标规划界面（goal.ruv.io），配合 CLI 使用。官方演示站 flo.ruv.io 在 2026 年 12 月核查时需要谷歌账号登录。
 
 ## 什么时候不选
 
@@ -33,10 +33,10 @@
 
 | 维度 | 评估 | 说明 |
 | --- | --- | --- |
-| 多 agent 协同 | 非常强 | 100+ 专用 agent，swarm 协调 |
-| 跨机器联邦 | 非常强 | 在不同机器和信任边界之间安全联邦 |
-| 记忆与检索 | 强 | HNSW 索引的向量记忆，加上 "SONA" 神经架构做自学习 |
-| 插件集成 | 强 | 32 个 Claude Code 插件；支持多种 LLM provider |
+| 多 agent 协同 | 非常强 | 项目自称约 100 个专用 agent，swarm 协调 |
+| 跨机器联邦 | 强 | 据项目文档，可以跨机器、跨信任边界联邦 |
+| 记忆与检索 | 强 | HNSW 索引的向量记忆，加上项目称为 "SONA" 的自学习架构；本站没有独立测试 |
+| 插件集成 | 强 | 几十个 Claude Code 插件；支持多种 LLM provider |
 | 单用户轻量使用 | 中 | 能用，但相对简单工作流层是大材小用 |
 
 ## 使用成本
@@ -45,4 +45,4 @@
 
 ## 底线
 
-Ruflo（前身 Claude Flow）是 orchestration layer 朝企业端长出来的样子：跨机器联邦、向量记忆、Web UI、100+ 专用 agent。和 [oh-my-claudecode](oh-my-claudecode.md) 比，它是同一条路线上更重、更野心大的那一端。如果你是单开发者在本地用 Claude Code，oh-my-claudecode 大概率更合适。如果你是团队多人跨机器用 Claude Code，需要跨机协调和持久记忆，那从 Ruflo 开始看。
+Ruflo（前身 Claude Flow）是 orchestration layer 朝企业端长出来的样子：跨机器联邦、向量记忆、Web UI、约 100 个专用 agent。和 [oh-my-claudecode](oh-my-claudecode.md) 比，它是同一条路线上更重、更野心大的那一端。如果你是单开发者在本地用 Claude Code，oh-my-claudecode 大概率更合适。如果你是团队多人跨机器用 Claude Code，需要跨机协调和持久记忆，那从 Ruflo 开始看。

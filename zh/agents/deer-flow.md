@@ -69,7 +69,7 @@ DeerFlow 自称 harness，但本地图把它和 [Agent Zero](agent-zero.md)、[A
 
 ## 和本地图其他条目的关系
 
-对 [DeepSeek Harness](deepseek-harness.md)，差别在于替你决定了多少：`dsh` 把每个部件都做成可替换插件，DeerFlow 交付的是一套有主见的主 agent 设计，想改的话可以"tear it apart"。对 [OpenHands](openhands.md)，两者都在 Web UI 后面跑沙箱里的 agent，但 DeerFlow 的重心是通用的调研与内容工作，而不是软件工程任务。对 [Hermes Agent](hermes-agent.md) 和 [OpenClaw](openclaw.md)，DeerFlow 在渠道、记忆、定时上有重叠，但它把自己定位成长周期任务的 harness，而不是个人助理。
+对 [DeepSeek Harness](deepseek-harness.md)，差别在于替你决定了多少：`dsh` 把每个部件都做成可替换插件，DeerFlow 交付的是一套有主见的主 agent 设计，想改的话可以"tear it apart"。对 [OpenHands](openhands.md)，两者都在 Web UI 后面跑 agent，但 DeerFlow 的重心是通用的调研与内容工作，而不是软件工程任务。对 [Hermes Agent](hermes-agent.md) 和 [OpenClaw](openclaw.md)，DeerFlow 在渠道、记忆、定时上有重叠，但它把自己定位成长周期任务的 harness，而不是个人助理。
 
 ## 结论
 

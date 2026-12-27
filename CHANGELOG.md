@@ -4,6 +4,16 @@
 
 Structural milestones of the map, newest first. The heat tables are refreshed every Wednesday; those routine updates are recorded in the git history and in the "Market events" timeline in [agents/README.md](agents/README.md), not here.
 
+## 2026-12-27 — 30 older profiles checked against official sources
+
+Thirty profiles that had not been updated for more than two months were compared with their projects' own sources; one, LangGraph, needed no change.
+
+- **Shut down or inactive:** [Jules](agents/jules.md) closes on December 31, 2026 and has been taken out of the recommendations. [Aider](agents/aider.md) has had no commits since May 2026, so terminal recommendations now point to [OpenCode](agents/opencode.md).
+- **Rewritten because the product changed:** [OpenHands](agents/openhands.md), [Julep](agents/julep.md), [OpenHuman](agents/openhuman.md), [jcode](agents/jcode.md) and [Mercury Agent](agents/mercury-agent.md).
+- **Renamed:** the page called "Froge Code" is now [Automagik Genie](agents/froge-code.md). No product named Froge Code was found, and the old page mixed two different projects. The address is unchanged.
+- **Safety defaults added** where a tool acts without asking or without a sandbox: [OpenClaw](agents/openclaw.md), [Goose](agents/goose.md), [eve](agents/eve.md) and others.
+- **[Capability matrix](capabilities/matrix.md):** eve deployment control ◐ → ●; Kimi Work human approval ○ → ◐; jcode memory ● → ◐; OpenHuman deployment control ● → ◐ and delivery surfaces ◐ → ●; Mercury delivery surfaces ◐ → ●; Julep re-scored for version 3 (memory ● → ◐, approval ○ → ●, scheduling ● → ◐).
+
 ## 2026-12-27 — Licences checked against their sources
 
 Every profile marked open or partly open was compared with the licence file in its repository, or with the model card for open weights. Corrections: the **[GLM-5.3](agents/glm-5.md)** weights are under a custom GLM-5.3 License, not Apache-2.0, which covers only the GitHub code (5, 5.1, 5.2 and 5.3-Flash are MIT). [AutoGPT](agents/autogpt.md)'s current platform is Polyform Shield. [LiteLLM](agents/litellm.md) and [Flowise](agents/flowise.md) have commercially licensed enterprise code. [Qwen3-Coder](agents/qwen3-coder.md)'s main checkpoints are Apache-2.0. [ml-intern](agents/ml-intern.md) is archived and moved into HuggingChat. [Flowise](agents/flowise.md)'s team announced in August 2026 that it is winding down; this map had missed the announcement.

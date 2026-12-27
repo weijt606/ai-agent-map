@@ -69,7 +69,7 @@ Medium to high. Setup is a wizard (about two minutes by the README's estimate) p
 
 ## Relationship To The Rest Of This Map
 
-Against [DeepSeek Harness](deepseek-harness.md), the difference is how much is decided for you: `dsh` makes every part a replaceable plugin, while DeerFlow ships one opinionated lead-agent design and lets you "tear it apart" if you want. Against [OpenHands](openhands.md), both run sandboxed agents behind a web UI, but DeerFlow's centre is general research and content work rather than software tasks. Against [Hermes Agent](hermes-agent.md) and [OpenClaw](openclaw.md), DeerFlow overlaps on channels, memory and schedules, but it describes itself as a harness for long-horizon tasks, not a personal assistant.
+Against [DeepSeek Harness](deepseek-harness.md), the difference is how much is decided for you: `dsh` makes every part a replaceable plugin, while DeerFlow ships one opinionated lead-agent design and lets you "tear it apart" if you want. Against [OpenHands](openhands.md), both run agents behind a web UI, but DeerFlow's centre is general research and content work rather than software tasks. Against [Hermes Agent](hermes-agent.md) and [OpenClaw](openclaw.md), DeerFlow overlaps on channels, memory and schedules, but it describes itself as a harness for long-horizon tasks, not a personal assistant.
 
 ## Bottom Line
 

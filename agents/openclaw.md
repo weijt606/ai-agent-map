@@ -10,7 +10,7 @@ One-line take: OpenClaw is better understood as a local-first runtime and contro
 
 | Item | Conclusion |
 | --- | --- |
-| Vendor | openclaw |
+| Vendor | OpenClaw Foundation (independent nonprofit) |
 | Route | Self-hosted runtime / gateway |
 | Open source | Yes |
 | Best for | Channels, devices, tools, and long-running assistants |
@@ -43,6 +43,8 @@ One-line take: OpenClaw is better understood as a local-first runtime and contro
 ## Operating Cost
 
 Complexity is High. OpenClaw has a large surface area, and that inevitably comes with more security, routing, permission, and operations work.
+
+**The defaults are open.** Commands run on the host [without approval](https://github.com/openclaw/openclaw/blob/main/docs/tools/exec.md) and [sandboxing is off](https://github.com/openclaw/openclaw/blob/main/docs/gateway/sandboxing.md), so set both before you connect other people or expose it to a network.
 
 ## Bottom Line
 

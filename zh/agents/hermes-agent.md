@@ -15,7 +15,7 @@
 | 是否开源 | 是 |
 | 最适合 | 需要 memory、skills、delegation、消息渠道 |
 | 主要代价 | 需要持续管理权限、工具和记忆 |
-| 官网 | https://hermes-agent.nousresearch.com/docs/ |
+| 官网 | https://hermesagent.com/ |
 | GitHub 仓库 | https://github.com/NousResearch/hermes-agent |
 
 ## 什么时候选它
@@ -28,7 +28,7 @@
 
 - 你只想快速扔一个 coding task 进去。
 - 你不想碰模型、权限、toolsets 和后端配置。
-- 你更想要成熟企业 UI，而不是 CLI 主导体验。
+- 你想要厂商代管的服务。Hermes 现在有桌面端和手机端应用，但 agent 仍要你自己运行和维护。
 
 ## 能力侧写
 

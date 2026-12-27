@@ -16,10 +16,10 @@
 | --- | --- | --- | --- |
 | [Pi](../agents/pi.md) | MIT（TS） | 终端优先的 coding harness，LLM 提供商覆盖面广 | 小核心 + 按需 skills/扩展 |
 | [DeepSeek Harness](../agents/deepseek-harness.md) | MIT（TS） | 建在 Cordis 内核上的"一切皆插件" harness——模型适配层、工具注册表、会话日志与 agent 循环都能从配置替换 | 项目自标 **developer preview**；插件契约未冻结 |
-| [jcode](../agents/jcode.md) | MIT（Rust） | 快、占用小、面向多会话工作流的终端 harness，带被动语义记忆 | 精简 Rust 二进制——同类中启动最快、RAM 最低 |
-| [OpenHands](../agents/openhands.md) | 开源 | 完整的开源 SWE agent（CLI + GUI + 云选项） | 最重——更接近产品 |
-| [SWE-agent](../agents/swe-agent.md) | MIT（Py） | SWE-bench 背后的研究参考实现，单 YAML 配置 | 中等；上游重心转向 mini-swe-agent |
-| [mini-swe-agent](../agents/mini-swe-agent.md) | MIT（Py） | ~100 行的接班版；SWE-bench Verified >74% | 极小——一次就能读完 |
+| [jcode](../agents/jcode.md) | MIT（Rust） | 用自己的模型账号并行跑很多会话的快速终端 harness | 精简 Rust 二进制；项目自报启动快、内存低 |
+| [OpenHands](../agents/openhands.md) | 开源 | 自托管控制台，自带 agent，也能跑其他 agent（网页端 + 云选项） | 最重——更接近产品 |
+| [SWE-agent](../agents/swe-agent.md) | MIT（Py） | SWE-bench 团队的研究型 agent | 已被 mini-swe-agent 取代 |
+| [mini-swe-agent](../agents/mini-swe-agent.md) | MIT（Py） | SWE-agent 团队推荐的极小 agent；自报 SWE-bench Verified >74% | 极小，核心循环一次就能读完 |
 | [OpenHarness](../agents/openharness.md) | MIT（Py） | 10 子系统开放 harness，带 anthropics/skills + MCP + 43 工具 | 中等；生产形态，与 [CLI-Anything](../agents/cli-anything.md) 同门 |
 
 ## 元 harness
@@ -48,8 +48,8 @@
 - 按体量选，不按 star 选。合适的 harness 是那个你愿意长期维护其表面积的。
 - 想要最小可信的 fork 底座：[mini-swe-agent](../agents/mini-swe-agent.md)。
 - 想要生产形态、可自托管的开放 runtime：[OpenHarness](../agents/openharness.md)。
-- 想发表 SWE-bench 成绩：[SWE-agent](../agents/swe-agent.md) 是规范参考，mini-swe-agent 是实际接班者。
-- 想要终端优先的日常 coding harness：[Pi](../agents/pi.md)；如果优先要速度、多会话下的低 RAM、以及内置被动记忆，选 [jcode](../agents/jcode.md)。
-- 想要更完整但仍开源的 SWE agent 产品：[OpenHands](../agents/openhands.md)。
+- 想发表 SWE-bench 成绩：用 [mini-swe-agent](../agents/mini-swe-agent.md)；只有复现旧结果时才用 [SWE-agent](../agents/swe-agent.md)。
+- 想要终端优先的日常 coding harness：[Pi](../agents/pi.md)；如果优先要速度、多会话下的低 RAM，选 [jcode](../agents/jcode.md)。
+- 想要更完整、仍然开源、还能管理其他 agent 的产品：[OpenHands](../agents/openhands.md)。
 - 如果问题已经不是"选哪个 harness"，而是"好几个 harness 怎么在同一套策略下运行"：单个开发者跨设备用 [Omnigent](../agents/omnigent.md)，整个团队在 Slack 和 web 上用 [QM](../agents/qm.md)。两者都会在你的 agent 循环中间加一个依赖——真的同时在跑多个 harness 时再上，不要提前上。
 - 如果这个 agent 是**你产品的一个功能**而不是你机器上的一个工具——它需要 API、需要登录、需要一个你的用户看得见的审批界面：[TrueForge](../agents/trueforge.md)。代价是你从此要运维 Postgres、Redis 和一个沙箱 provider；换来的是循环这部分你不用再运维。

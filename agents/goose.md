@@ -11,7 +11,7 @@ One-line take: Goose is closer to an extensible on-machine agent environment tha
 | Item | Conclusion |
 | --- | --- |
 | Vendor | Agentic AI Foundation, formerly a Block-led project |
-| Route | Extensible local agent across desktop, CLI, and API |
+| Route | Extensible local agent across desktop, CLI, and ACP |
 | Open source | Yes |
 | Best for | Local agent workflows that need code plus extensions, MCP, and shared desktop / CLI config |
 | Main cost | Provider setup, extension permissions, and the product boundary is broader than coding alone |
@@ -28,7 +28,7 @@ One-line take: Goose is closer to an extensible on-machine agent environment tha
 
 - You only need a narrow coding assistant and nothing else.
 - You want a fully managed low-ops cloud product.
-- You want a project boundary that is simpler than the current Block-to-AAIF transition.
+- You want a single-purpose project. The same repository also ships oi-kit, an alpha Rust toolkit for building agents.
 
 ## Capability Shape
 
@@ -43,6 +43,8 @@ One-line take: Goose is closer to an extensible on-machine agent environment tha
 ## Operating Cost
 
 Complexity is Medium. Goose is not especially hard to start, but it becomes more operational as you add providers, extensions, and broader local capabilities.
+
+**It acts without asking by default.** Goose starts in [Autonomous mode](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions), so it can edit or delete files without approval. Switch to Smart or Manual Approval if you want to be asked.
 
 ## Bottom Line
 

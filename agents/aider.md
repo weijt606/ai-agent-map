@@ -15,6 +15,7 @@ One-line take: Aider is for people who want terminal-first AI pair programming t
 | Open source | Yes |
 | Best for | Repo-centric local coding with git-centered review loops |
 | Main cost | API keys, model choice, and terminal ergonomics are part of the operating model |
+| Maintenance | Inactive: no commits since May 2026, and the last PyPI release was in February 2026. No shutdown has been announced |
 | Official website | https://aider.chat/ |
 | GitHub repo | https://github.com/Aider-AI/aider |
 
@@ -28,6 +29,7 @@ One-line take: Aider is for people who want terminal-first AI pair programming t
 
 - You want a polished team UI or a manager-friendly cloud dashboard.
 - You want fully detached background delegation as the main workflow.
+- You need prompt bug fixes, security patches or quick support for new models.
 - You need a broader multi-agent platform instead of a terminal pair programmer.
 
 ## Capability Shape
@@ -46,4 +48,4 @@ Complexity is Medium. Installation is straightforward, but good results still de
 
 ## Bottom Line
 
-Aider is one of the clearest open-source answers to “I want AI pair programming, but I do not want to leave the terminal or give up git discipline.”
+Aider is one of the clearest open-source answers to “I want AI pair programming, but I do not want to leave the terminal or give up git discipline.” Weigh that against a project that has been quiet since May 2026.

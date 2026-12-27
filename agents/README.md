@@ -19,7 +19,7 @@ Think of it as a shortlist directory: understand the route first, then decide wh
 | Agentic skills framework | [Superpowers](superpowers.md), [ECC](ecc.md), [gstack](gstack.md) | Users who want a methodology + composable skills layer that plugs into Claude Code, Codex, Cursor, and other agents |
 | Workflow / orchestration layer | [oh-my-claudecode](oh-my-claudecode.md), [oh-my-codex](oh-my-codex.md), [Ruflo](ruflo.md), [Orca](orca.md), [Paperclip](paperclip.md), [T3 Code](t3-code.md), [Paseo](paseo.md), [herdr](herdr.md), [Paradev](paradev.md) | Users who already like Claude Code or Codex and want stronger teams, skills, and persistent workflow (Ruflo extends this to multi-machine federation); Orca and Paperclip coordinate many different agents at once |
 | Editor-centric AI workflow | [Cursor](cursor.md), [Devin Desktop](windsurf.md), [Google Antigravity](antigravity.md), [TRAE](trae.md), [Continue](continue.md) | Users who want the editor itself to be the main agent surface |
-| Review-first automation | [Cline](cline.md), [GitHub Copilot](github-copilot.md), [Froge Code](froge-code.md), [CoStrict](costrict.md), [Open Code Review](open-code-review.md) | People who want review and human pacing to stay central (CoStrict targets enterprise strict-workflow + private deployment; Open Code Review reviews only, tuned for precision in CI) |
+| Review-first automation | [Cline](cline.md), [GitHub Copilot](github-copilot.md), [Automagik Genie](froge-code.md), [CoStrict](costrict.md), [Open Code Review](open-code-review.md) | People who want review and human pacing to stay central (CoStrict targets enterprise strict-workflow + private deployment; Open Code Review reviews only, tuned for precision in CI) |
 | General-purpose autonomous agent | [AutoGPT](autogpt.md), [Agent Zero](agent-zero.md), [BabyAGI](babyagi.md), [Julep](julep.md), [GenericAgent](generic-agent.md), [ml-intern](ml-intern.md), [WorkBuddy](workbuddy.md), [Kimi Work](kimi-work.md), [DeerFlow](deer-flow.md) | People who want autonomous general-purpose task execution (ml-intern is the ML-specialized variant; WorkBuddy and Kimi Work aim the same loop at desktop knowledge work) |
 | Build-your-own system | [LangChain](langchain.md), [LangGraph](langgraph.md), [CrewAI](crewai.md), [LlamaIndex](llamaindex.md), [Haystack](haystack.md), [Semantic Kernel](semantic-kernel.md), [DSPy](dspy.md), [Pydantic AI](pydantic-ai.md), [eve](eve.md), [Microsoft Agent Framework](microsoft-agent-framework.md) | Teams building their own agent system (eve is the one that also ships channels, schedules, sandboxes, and approval gates) |
 | Runtime and tools | [n8n](n8n.md), [MemGPT](memgpt.md), [Open Interpreter](open-interpreter.md), [LiteLLM](litellm.md), [Flowise](flowise.md), [CodeGraph](codegraph.md), [Graft](graft.md), [CLI-Anything](cli-anything.md), [claude-mem](claude-mem.md), [Graphify](graphify.md), [Understand Anything](understand-anything.md), [Claude Code Router](claude-code-router.md), [CC Switch](cc-switch.md) | Teams needing workflow automation, code execution, LLM gateways, agent context infrastructure, agent-driven CLIs, or visual builders |
@@ -103,7 +103,7 @@ Rank history over time is charted in [rankings/](../rankings/README.md), alongsi
 
 | Project | Category | Open source | One-line fit | Status |
 | --- | --- | --- | --- | --- |
-| [Aider](aider.md) | execution | Yes | Terminal-first AI pair programming with a strong git loop | Verified |
+| [Aider](aider.md) | execution | Yes | Terminal-first AI pair programming with a strong git loop; no commits since May 2026 | Verified |
 | [Claude Code](claude-code.md) | execution | No | Local and IDE-first coding agent | Verified |
 | [Claude Managed Agents](claude-managed-agents.md) | automation | No | Anthropic managed / cloud execution mapping | Mapping documented |
 | [Codex](codex.md) | execution | No (Codex CLI is open source) | Cloud software engineering agent inside ChatGPT | Verified against current product boundary |
@@ -115,9 +115,9 @@ Rank history over time is charted in [rankings/](../rankings/README.md), alongsi
 | [Devin Desktop](windsurf.md) | platform | No | Formerly Windsurf (renamed June 2, 2026): VS Code-derived editor with the Devin Local agent, third-party agents through ACP and a link to Devin in the cloud | Verified 2026-12-27 against Cognition's docs, blog and changelog |
 | [Google Antigravity](antigravity.md) | platform | No | Google's agent-first platform: desktop agent app, `agy` CLI, standalone IDE and six editor extensions on one harness; free weekly tier, Claude on paid plans, quotas unpublished | Verified 2026-10-30 against Google's docs, pricing page and blog |
 | [TRAE](trae.md) | platform | No (separate MIT research CLI: `bytedance/trae-agent`) | ByteDance's AI IDE: IDE and SOLO modes, an Agent window for parallel, cloud and scheduled tasks, web and mobile; international and China editions with different models; CLI only on the China enterprise flagship plan | Verified 2026-10-30 against docs.trae.ai, docs.trae.cn, the pricing page and privacy policy |
-| [OpenHands](openhands.md) | execution | Yes | Open-source software engineering agent | Verified |
+| [OpenHands](openhands.md) | execution | Yes | Self-hosted control center for coding agents, with its own open-source agent | Verified |
 | [Devin](devin.md) | execution | No | Managed end-to-end software engineering execution | Verified |
-| [Jules](jules.md) | automation | No | Google managed cloud coding agent with GitHub and PR flow | Verified against current docs |
+| [Jules](jules.md) | automation | No | Google's cloud coding agent; shuts down December 31, 2026 | Verified |
 | [AI Edge Gallery](ai-edge-gallery.md) | platform | Yes | On-device local assistant sandbox with agent skills and mobile actions | Verified with scope caveat |
 | [Goose](goose.md) | platform | Yes | Extensible local agent across desktop, CLI, and API | Verified |
 | [Hermes Agent](hermes-agent.md) | multi-agent | Yes | Self-hosted environment with memory, skills, and subagents | Verified |
@@ -153,7 +153,7 @@ Rank history over time is charted in [rankings/](../rankings/README.md), alongsi
 | [MemGPT](memgpt.md) | runtime / tools | Yes | Stateful agents with persistent memory (now Letta) | Verified |
 | [Agent Zero](agent-zero.md) | autonomous | Yes | Self-building autonomous agent with dynamic tool creation | Verified |
 | [BabyAGI](babyagi.md) | experimental | Yes | Pioneering autonomous agent experiment — educational | Verified |
-| [Julep](julep.md) | workflow engine | Yes | Temporal-backed durable workflow engine for stateful agents | Verified |
+| [Julep](julep.md) | durable framework | Yes | Python agent flows with enforced approval; release candidate | Verified |
 | [Haystack](haystack.md) | platform | Yes | Production-oriented RAG and agent framework by deepset | Verified |
 | [Semantic Kernel](semantic-kernel.md) | platform | Yes | Microsoft AI orchestration SDK for .NET, Python, Java | Verified |
 | [DSPy](dspy.md) | platform | Yes | Programmatic prompt optimization framework | Verified |
@@ -163,8 +163,8 @@ Rank history over time is charted in [rankings/](../rankings/README.md), alongsi
 | [CC Switch](cc-switch.md) | infrastructure / config switcher | Yes | Desktop app that switches the provider behind coding CLIs, with an optional local proxy and shared MCP, skills and prompts | Verified against the README, SECURITY.md, CHANGELOG, source and v4.0.47 |
 | [Pydantic AI](pydantic-ai.md) | platform | Yes | Type-safe Python agent framework with structured outputs | Verified |
 | [Flowise](flowise.md) | runtime / tools | Apache-2.0, except enterprise code; repository archived | Visual drag-and-drop LLM app and agent builder | Verified |
-| [Froge Code](froge-code.md) | automation | Yes | Currently mapped to Automagik Genie | Public naming is still evolving |
-| [Mercury Agent](mercury-agent.md) | multi-channel runtime | Yes | Permission-hardened self-hosted agent for CLI and Telegram with token budgets | Verified against current repo |
+| [Automagik Genie](froge-code.md) | automation | Yes | Plan, build and independent review inside Claude Code or Codex | Verified 2026-12-27 |
+| [Mercury Agent](mercury-agent.md) | multi-channel runtime | Yes | Personal agent across desktop, terminal and chat apps, with permission modes and a token budget | Verified 2026-12-27 |
 | [nanobot](nanobot.md) | multi-channel runtime | Yes | Small-core self-hosted personal agent: one gateway behind a WebUI, TUI and 18 chat channels, with Dream memory and cron automations | Verified against the repository README, docs and config schema |
 | [CowAgent](cowagent.md) | multi-channel runtime | Yes | Self-hosted personal agent (formerly chatgpt-on-wechat) for a web console, desktop, phone and eleven IM channels including WeChat, Feishu and DingTalk, with file memory, Deep Dream and Self-Evolution | Verified against the repository README, docs, source defaults and latest release |
 | [QwenPaw](qwenpaw.md) | multi-channel runtime | Yes | The AgentScope team's self-hosted personal assistant: Console, TUI and desktop app, chat channels from DingTalk to Slack, three-layer ReMe memory and several agents per instance | Verified against the repository README, docs, source defaults and latest release |
@@ -186,23 +186,23 @@ Rank history over time is charted in [rankings/](../rankings/README.md), alongsi
 | [herdr](herdr.md) | terminal orchestration | Yes | tmux-like terminal workspace in one Rust binary that tracks whether each pane's agent is working, blocked or idle, with a CLI and socket API to start, prompt and wait on agents | Verified against the repository README, docs, source defaults and latest release |
 | [Paradev](paradev.md) | multi-agent orchestration | Yes | Open-source desktop workspace (formerly Superset) that runs Claude Code, Codex and 20 other CLI agents in parallel worktrees; built-in Claude Code and Codex presets skip permission prompts | Verified against the README, LICENSE, CLA, SECURITY.md, in-repo docs, source defaults and desktop-v2.0.13 |
 | [Paperclip](paperclip.md) | multi-agent orchestration | Yes | Self-hosted control plane that runs a team of agents like a company: goal-linked tickets, org chart, budgets, approvals and scheduled routines | Verified against repo README, docs and GitHub metadata, 2026-10-28 |
-| [OpenHuman](openhuman.md) | self-hosted / local runtime | Yes | Open-source desktop life-integration agent with 118+ connectors, local Memory Tree, Ollama support | Verified after two-week trending run |
+| [OpenHuman](openhuman.md) | self-hosted / local runtime | Yes | Early-beta assistant with 100+ app connections; memory is hosted by default | Verified 2026-12-27 |
 | [CodeGraph](codegraph.md) | runtime / agent context | Yes | Pre-indexed code knowledge graph + MCP server for Claude Code, Cursor, Codex CLI, opencode, Hermes Agent | Verified during May 2026 trending surge |
 | [Graft](graft.md) | runtime / agent context | Yes | Code context as linked markdown in the repo, read with plain file tools; MCP optional; one `init` wires Claude Code, Codex, Cursor, Gemini CLI and five more | Verified against repo README and GitHub/npm metadata, 2026-09-24 |
 | [claude-mem](claude-mem.md) | runtime / agent memory | Yes | Bolt-on cross-session memory: hooks capture agent activity, a model compresses it, relevant context is injected next session; paid hosted observer optional | Verified against repo README, docs and GitHub metadata, 2026-10-28 |
 | [Graphify](graphify.md) | runtime / agent context | Yes | Turns a codebase plus its docs, PDFs and media into a provenance-tagged knowledge graph that agents query through a skill, CLI or local MCP server | Verified against repo README, docs and GitHub metadata, 2026-10-28 |
 | [Understand Anything](understand-anything.md) | runtime / agent context | Yes | Agent-built code knowledge graph with a local dashboard for people, skills and an MCP server for agents | Verified against the README, SECURITY.md, skill and MCP server sources and v2.9.8 |
-| [CLI-Anything](cli-anything.md) | runtime / agent-native bridge | Yes | Auto-generates Click-based CLIs for arbitrary software so agents can drive non-API apps | Verified at v1 (May 2026) with HKUDS ownership |
-| [SWE-agent](swe-agent.md) | harness framework / research | Yes | Princeton + Stanford's original SWE-bench harness with single-YAML configuration | Verified against current upstream; team now emphasizes mini-swe-agent |
-| [mini-swe-agent](mini-swe-agent.md) | harness framework / minimal | Yes | ~100-line Python successor to SWE-agent; SWE-bench Verified >74% | Verified against upstream README |
-| [OpenHarness](openharness.md) | harness framework / production | Yes | HKUDS's 10-subsystem open harness with 43+ tools, anthropics/skills, MCP | Verified at v0.1.9 (May 2026) |
-| [jcode](jcode.md) | harness framework / coding | Yes | Rust multi-session coding harness — fastest boot, provider-neutral OAuth, passive semantic memory | Verified July 2026 (10.6k, promoted from watchlist) |
+| [CLI-Anything](cli-anything.md) | runtime / agent-native bridge | Yes | Ready-made and generated command-line tools so agents can drive desktop software | Verified 2026-12-27 |
+| [SWE-agent](swe-agent.md) | harness framework / research | Yes | Research agent from the SWE-bench team, superseded by mini-swe-agent | Verified 2026-12-27 |
+| [mini-swe-agent](mini-swe-agent.md) | harness framework / minimal | Yes | Very small Python agent that the SWE-agent team now recommends | Verified 2026-12-27 |
+| [OpenHarness](openharness.md) | harness framework / research | Yes | Open research harness with 10 subsystems, 43+ tools, skills and MCP | Verified 2026-12-27 |
+| [jcode](jcode.md) | harness framework / coding | Yes | Fast Rust coding agent for many parallel sessions | Verified 2026-12-27 |
 | [TrueForge](trueforge.md) | harness framework / server | Yes | Harness-as-a-server: one loop behind an HTTP API, with catalogs, sandbox-as-a-tool, approvals, subagents, and a published benchmark | Verified against upstream README + docs (added 2026-09) |
 | [eve](eve.md) | platform / agent framework | Yes | Vercel's filesystem-first agent framework — durable execution, per-agent sandboxes, approvals, subagents, evals, channels | Verified against upstream README + launch post (backfill, August 2026) |
 | [Kimi Code](kimi-code.md) | execution | Yes (MIT) | Moonshot AI's official Kimi-native terminal coding CLI (successor to kimi-cli) | Verified against the repository |
 | [MiMoCode](mimocode.md) | execution | Yes (MIT) | Xiaomi's official MiMo terminal coding agent with built-in cross-session memory | Verified against the repository |
 | [Grok Build](grok-build.md) | execution | Apache-2.0 (source-available; no external contributions) | SpaceXAI's official Rust terminal coding agent: full-screen TUI, headless CI mode, ACP editor server | Verified against the repository |
-| [CoStrict](costrict.md) | review-first automation | Yes (Apache-2.0) | Enterprise Cline-lineage coding agent with strict standardized workflow, AI code review, and private deployment | Verified against the repository |
+| [CoStrict](costrict.md) | review-first automation | Extension only (Apache-2.0) | Enterprise coding agent based on Roo Code, with a strict workflow and AI code review | Verified 2026-12-27 |
 | [Open Code Review](open-code-review.md) | review-first automation | Yes (Apache-2.0) | Alibaba's precision-first code-review CLI: deterministic pipeline around the model, plus CI and agent-plugin surfaces | Verified against the repository |
 | [QM](qm.md) | harness framework / multiplayer | Yes (MIT) | Y Combinator's multiplayer agent for Slack and web: per-person and per-room scopes, self-hosted, harness-agnostic | Verified against the repository |
 | [Omnigent](omnigent.md) | harness framework / meta-harness | Yes (Apache-2.0) | Meta-harness that mixes Claude Code, Codex, Cursor, OpenCode, Hermes, and Pi in one session, with policies and cloud sandboxes | Verified against the repository |

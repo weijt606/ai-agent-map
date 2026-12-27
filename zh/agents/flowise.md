@@ -17,7 +17,7 @@
 | 是否开源 | 核心开源：Apache-2.0；`packages/server/src/enterprise` 目录和单独带有版权声明的文件除外，它们是商业许可 |
 | 最适合 | 想不写代码就搭 RAG chatbot 和 agent 流程的团队 |
 | 主要代价 | 复杂流程变脆弱、难调试；控制力不如代码优先框架 |
-| 官网 | https://flowiseai.com |
+| 官网 | https://github.com/FlowiseAI/Flowise |
 | GitHub 仓库 | https://github.com/FlowiseAI/Flowise |
 
 ## 什么时候选它

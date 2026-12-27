@@ -15,7 +15,7 @@ One-line take: Hermes Agent is closer to a long-lived self-hosted working enviro
 | Open source | Yes |
 | Best for | Memory, skills, delegation, messaging, and long-lived workflows |
 | Main cost | Permissions, tools, and memory need ongoing curation |
-| Official website | https://hermes-agent.nousresearch.com/docs/ |
+| Official website | https://hermesagent.com/ |
 | GitHub repo | https://github.com/NousResearch/hermes-agent |
 
 ## When To Pick It
@@ -28,7 +28,7 @@ One-line take: Hermes Agent is closer to a long-lived self-hosted working enviro
 
 - You only want to throw one coding task at a tool and move on.
 - You do not want to manage models, permissions, toolsets, or backends.
-- You want a polished enterprise UI instead of a CLI-led operator experience.
+- You want a vendor-run service. Hermes now has desktop and mobile apps, but you still run and maintain the agent yourself.
 
 ## Capability Shape
 

@@ -34,7 +34,7 @@
 ## 什么时候别选它
 
 - 你想拥有并改造这个循环——许可证允许你 fork，但开发是封闭的、这棵树只是 monorepo 的导出，所以你的改动会永远活在下游。要 fork 就归你，那是 [Pi](pi.md)、[jcode](jcode.md) 或 [OpenHands](openhands.md)。
-- 你把厂商中立当作核心价值。Grok Build 设计上就是登录 SpaceXAI 账号；如果你经常换模型，[Pi](pi.md)、[jcode](jcode.md) 或 [Aider](aider.md) 这种厂商无关的底座更稳。
+- 你把厂商中立当作核心价值。Grok Build 设计上就是登录 SpaceXAI 账号；如果你经常换模型，[Pi](pi.md)、[jcode](jcode.md) 或 [OpenCode](opencode.md) 这种厂商无关的底座更稳。
 - 你今天就需要成熟稳定的界面——这个仓库 2026 年 7 月中旬才公开，还在快速变动。
 - 你需要云端委派、定时后台运行或并行远端 agent——那是 [Codex](codex.md)、[Devin](devin.md) 或 [Claude Managed Agents](claude-managed-agents.md) 的地盘。
 

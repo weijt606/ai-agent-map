@@ -6,6 +6,8 @@
 
 一句话：LlamaIndex 是构建 RAG 和 agentic 应用的数据框架——当你的 agent 需要基于自己的文档和数据推理时，它最强。
 
+> **先看清方向。** 框架仍在发布，但公司表示[重心已转向 LlamaParse](https://github.com/run-llama/llama_index)，它的文档解析与抽取平台。
+
 ## 一眼判断
 
 | 项目 | 结论 |
@@ -22,13 +24,13 @@
 
 - 你的 agent 需要基于自己的数据推理——文档、PDF、SQL、API。
 - 你需要生产级 RAG，带高级索引、chunking 和 re-ranking。
-- 你需要开箱 300+ 数据连接器。
+- 你想要现成的集成：300+ 个包，覆盖模型、embedding、向量库和数据源。
 - 你想在强检索基础上构建 agent 能力（ReAct agent、tool calling）。
 - 你需要事件驱动的 Workflows 做多步 agent 编排，支持分支和并行执行。
 
 ## 什么时候别选
 
-- 你需要复杂的有状态多 agent 编排，带条件逻辑和 human-in-the-loop。LangGraph 在这方面更强。
+- 你需要为复杂的有状态 agent 自动做检查点。这里支持人工确认，但工作流状态的保存和恢复要自己实现，LangGraph 更强。
 - 你没有检索需求，只想做简单的 prompt chain。
 - 你想要可视化的 no-code agent 构建器。看 n8n 或 AutoGPT。
 - 你想要一个成品 coding agent，不是框架。看 Claude Code 或 Cursor。
@@ -38,16 +40,16 @@
 | 维度 | 判断 | 备注 |
 | --- | --- | --- |
 | RAG / 检索 | 很强 | 核心优势——高级索引、chunking、re-ranking |
-| 数据连接器 | 很强 | 300+ 集成，覆盖文档、数据库、API |
+| 数据连接器 | 很强 | 属于 300+ 集成包的一部分，这些包还覆盖模型、embedding 和向量库 |
 | Agent 框架 | 强 | ReAct agent、tool calling、Agent Workflows |
 | 工作流编排 | 中 | 事件驱动 Workflows 引擎，但控制力不如 LangGraph |
-| MCP 支持 | 中 | 2026 年新增 MCP server 支持 |
-| 多 agent 编排 | 弱 | 不是主要设计方向 |
+| MCP 支持 | 强 | 可使用 MCP 工具，也可把 workflow 暴露为 MCP server |
+| 多 agent 编排 | 中 | 内置 agent 交接和 orchestrator 模式 |
 | 可视化构建器 | 无 | 代码优先框架 |
 
 ## 使用代价
 
-复杂度 Medium。框架本身免费（MIT）。成本来自 LLM API 调用（embedding + 推理）。真正的精力在调优检索质量——为你的数据选择合适的 chunking 策略、索引类型和 re-ranker。很多生产系统会把 LlamaIndex 做检索和 LangGraph 做编排配合使用。
+复杂度 Medium。框架本身免费（MIT）。成本来自 LLM API 调用（embedding + 推理）。真正的精力在调优检索质量——为你的数据选择合适的 chunking 策略、索引类型和 re-ranker。
 
 ## 最后一句
 

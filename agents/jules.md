@@ -4,45 +4,50 @@
 [![EN](https://img.shields.io/badge/EN-CURRENT-2563eb?style=for-the-badge&labelColor=1d4ed8)](jules.md)
 [![Home](https://img.shields.io/badge/HOME-README-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-One-line take: Jules is for teams who want Google's managed coding agent to run in the cloud, connect to GitHub, and also expose CLI and API surfaces.
+One-line take: Discontinued. Google is shutting Jules down on December 31, 2026, and set it to go read-only after November 11. Do not start with it; if you used it, export your data first.
 
 ## Quick Read
 
 | Item | Conclusion |
 | --- | --- |
 | Vendor | Google |
-| Route | Managed cloud coding agent with web, CLI, and API surfaces |
+| Route | Managed cloud coding agent (being shut down) |
+| Status | [Announced October 29, 2026](https://jules.google/docs/changelog/): sessions could be finished until November 11, then read-only, then closed on December 31 |
 | Open source | No |
-| Best for | GitHub-connected async coding sessions with PR creation and optional plan approval |
-| Main cost | It is cloud-first, GitHub-bound, and some surfaces are still alpha or evolving |
+| Best for | Nobody new. Existing users only need it to export their history |
+| Main cost | Anything stored only in Jules should be exported before the closing date |
 | Official website | https://jules.google/ |
 
 ## When To Pick It
 
-- You want a managed coding agent that clones repos into a cloud VM and returns PR-ready work.
-- You want web, CLI/TUI, and API surfaces under one Google-managed product.
-- You are comfortable with GitHub as the central repo integration point.
+- Only if you already used it and still need to export your data before it closes.
 
 ## When Not To Pick It
 
-- You need self-hosted, offline, or local-editor-first execution.
-- You want a mature, long-stable API boundary today.
-- You do not want to work through GitHub app style integration and connected repositories.
+- You are choosing a tool now. It closes on December 31, 2026.
 
-## Capability Shape
+## If You Used It
 
-| Dimension | Assessment | Notes |
-| --- | --- | --- |
-| GitHub integration | Very strong | This is central to the operating model |
-| Cloud VM execution | Strong | The managed execution environment is core |
-| Plan approval | Strong | A meaningful control point |
-| CLI / TUI | Medium | Useful, but not the core surface |
-| API automation | Medium | Promising, but still alpha |
+- **Your code is safe.** Google says code, branches and pull requests "already live in GitHub, so they stay where they are".
+- **Export the rest before December 31.** The export covers account settings, environment variables, scheduled tasks, connected repositories, memories, setup scripts and every session with its prompt, plan, activity log and patches.
+- **How.** Run `npm install -g @google/jules`, then `jules login`, open a CLI coding agent in your home directory and paste the export prompt from [Google's announcement](https://jules.google/docs/changelog/). The exported folder can hold secrets from your environment variables, so keep it out of any repository.
 
-## Operating Cost
+## What To Use Instead
 
-Complexity is Medium. Jules removes local setup burden, but it pushes teams into a GitHub-centered, cloud-first workflow and asks them to accept evolving product surfaces.
+Google names no direct replacement. It says what it learned goes into other products, including [Google Antigravity](antigravity.md), whose agents run on your own machine, so it is not a like-for-like swap. For handing over a task and getting a pull request back:
+
+- [Codex](codex.md): cloud tasks as part of OpenAI's coding agent.
+- [Devin](devin.md): a managed cloud agent built around delegation.
+- [GitHub Copilot](github-copilot.md): assign it a GitHub issue and it opens a pull request.
+
+## What It Was
+
+Jules cloned a GitHub repository into a Google-run cloud VM, planned the work, and returned a diff or pull request. It had a web app, a CLI and a REST API that never left alpha.
 
 ## Bottom Line
 
-Jules is worth attention if you want Google's version of managed async coding delegation and you are comfortable with GitHub-linked cloud execution as the default model.
+Jules is part of the history of cloud coding agents, not a choice for 2027. Export what you need and move on.
+
+## Sources
+
+- [Jules changelog, "Jules Turndown" (2026-10-29)](https://jules.google/docs/changelog/) · [Jules docs](https://jules.google/docs/) · [Jules API reference](https://jules.google/docs/api/reference/)

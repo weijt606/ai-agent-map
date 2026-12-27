@@ -4,14 +4,14 @@
 [![EN](https://img.shields.io/badge/EN-CURRENT-2563eb?style=for-the-badge&labelColor=1d4ed8)](ruflo.md)
 [![Home](https://img.shields.io/badge/HOME-README-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-One-line take: Ruflo is a multi-agent orchestration platform for Claude Code — it takes the orchestration layer up to multi-machine federation, neural memory, and 100+ specialized agents.
+One-line take: Ruflo is a multi-agent orchestration platform for Claude Code and Codex — it takes the orchestration layer up to multi-machine federation, vector memory, and about 100 specialized agents by its own count.
 
 ## Quick Read
 
 | Item | Conclusion |
 | --- | --- |
 | Vendor | RuvNet (open source, rebranded from "Claude Flow") |
-| Route | Workflow / orchestration layer for Claude Code |
+| Route | Workflow / orchestration layer for Claude Code and Codex |
 | Open source | Yes (MIT) |
 | Best for | Teams that need to run many specialized agents across machines with persistent memory and federated communication |
 | Main cost | Significantly more surface area than [oh-my-claudecode](oh-my-claudecode.md) — federation, vector memory, web UI, neural architecture all live in the same project |
@@ -19,9 +19,9 @@ One-line take: Ruflo is a multi-agent orchestration platform for Claude Code —
 
 ## When To Pick It
 
-- You already use Claude Code and want to scale up to coordinated swarms across teams or machines.
+- You already use Claude Code or Codex and want to scale up to coordinated swarms across teams or machines.
 - You want vector memory with HNSW indexing, federated agent communication, and a self-learning skill pipeline as one package.
-- You want a web UI (flo.ruv.io) and a separate goal-planning interface (goal.ruv.io) alongside the CLI experience.
+- You want a self-hostable web chat UI and a separate goal-planning interface (goal.ruv.io) alongside the CLI. The hosted demo at flo.ruv.io asked for a Google sign-in when checked in December 2026.
 
 ## When Not To Pick It
 
@@ -33,10 +33,10 @@ One-line take: Ruflo is a multi-agent orchestration platform for Claude Code —
 
 | Dimension | Assessment | Notes |
 | --- | --- | --- |
-| Multi-agent coordination | Very strong | 100+ specialized agents, swarm coordination |
-| Cross-machine federation | Very strong | Secure agent federation across machines and trust boundaries |
-| Memory and retrieval | Strong | Vector memory with HNSW indexing, plus "SONA" neural architecture for self-learning patterns |
-| Plugin integration | Strong | 32 Claude Code plugins; integrates with multiple LLM providers |
+| Multi-agent coordination | Very strong | About 100 specialized agents by its own count, swarm coordination |
+| Cross-machine federation | Strong | Agent federation across machines and trust boundaries, per the project's docs |
+| Memory and retrieval | Strong | Vector memory with HNSW indexing, plus what the project calls the "SONA" self-learning architecture; not independently tested here |
+| Plugin integration | Strong | Dozens of Claude Code plugins; integrates with multiple LLM providers |
 | Lightweight single-user use | Medium | Possible, but overkill compared to simpler workflow layers |
 
 ## Operating Cost
@@ -45,4 +45,4 @@ Complexity is High. Ruflo bundles federation, vector memory, neural-pattern lear
 
 ## Bottom Line
 
-Ruflo (formerly Claude Flow) is what an orchestration layer looks like when it grows toward the enterprise end: multi-machine federation, vector memory, a web UI, and 100+ specialized agents. Compared to [oh-my-claudecode](oh-my-claudecode.md), it is the heavier and more ambitious option in the same route. If you have a single developer running Claude Code locally, oh-my-claudecode is probably the right fit. If you have a team of developers running Claude Code across machines and need cross-machine coordination plus persistent memory, Ruflo is where to start looking.
+Ruflo (formerly Claude Flow) is what an orchestration layer looks like when it grows toward the enterprise end: multi-machine federation, vector memory, a web UI, and about 100 specialized agents. Compared to [oh-my-claudecode](oh-my-claudecode.md), it is the heavier and more ambitious option in the same route. If you have a single developer running Claude Code locally, oh-my-claudecode is probably the right fit. If you have a team of developers running Claude Code across machines and need cross-machine coordination plus persistent memory, Ruflo is where to start looking.

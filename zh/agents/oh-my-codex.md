@@ -15,13 +15,13 @@
 | 是否开源 | 是 |
 | 最适合 | 已经在用 Codex，希望补上可复用 skills、team execution、hooks 和持久运行状态 |
 | 主要代价 | 它不是在“简化 Codex”，而是在 Codex 之上再加一层更厚的工作流与 runtime 概念 |
-| 官网 | https://yeachan-heo.github.io/oh-my-codex-website/ |
+| 官网 | https://oh-my-codex.dev |
 | GitHub 仓库 | https://github.com/Yeachan-Heo/oh-my-codex |
 
 ## 什么时候选它
 
 - 你已经在用 Codex CLI，但想让日常工作流更成体系。
-- 你想用 `$deep-interview`、`$ralplan`、`$team`、`$ralph` 组成更稳定的 clarify-plan-execute loop。
+- 你想用 `$deep-interview`、`$ralplan`、`$ultragoal` 组成稳定的“澄清、规划、执行”流程，需要并行时再加 `$team`（`$ralph` 已在 0.21 移除）。
 - 你想把项目状态、计划、日志和 memory 持久化到 `.omx/`，而不是只靠薄薄一层 CLI。
 
 ## 什么时候别选
@@ -42,7 +42,7 @@
 
 ## 使用代价
 
-复杂度是 Medium。安装和初始化可控，但 OMX 最舒服的路径仍然是熟悉 Codex CLI、Node，以及 macOS / Linux 上的 tmux。它真正的代价是：你要用更厚的一层 operating layer 来换更强 orchestration。
+复杂度是 Medium。安装和初始化可控，但 OMX 最舒服的路径仍然是熟悉 Codex CLI、Node，以及 macOS / Linux 上的 tmux。它真正的代价是：你要用更厚的一层 operating layer 来换更强 orchestration。原生 Windows 和 Codex App 属于次要路径，README 说可能出问题。
 
 ## 最后一句
 

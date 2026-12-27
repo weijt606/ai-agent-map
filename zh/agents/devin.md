@@ -28,6 +28,7 @@
 - 你需要自托管、离线或强内网隔离。
 - 你想深度定制 toolchain、memory policy 或 orchestration。
 - 你的任务本身还很模糊，更多是探索而不是执行。
+- 你想要装在自己电脑上的编辑器。那是 [Devin Desktop](windsurf.md)（原 Windsurf），它也能发起和跟进 Devin 的云端会话。
 
 ## 能力侧写
 

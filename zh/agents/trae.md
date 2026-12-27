@@ -24,7 +24,7 @@ TRAE 是字节跳动的 AI IDE，分成两个版本，账号、模型和套餐�
 
 ## 为什么要收录
 
-本地图之前只在 [Graphify](graphify.md) 里把 TRAE 列为集成对象。编辑器中心这条路线上收了 [Cursor](cursor.md)、[Windsurf](windsurf.md) 和 [Google Antigravity](antigravity.md)，字节跳动一个都没有，而字节已经通过 [豆包](doubao.md) 出现在本地图上。TRAE 是本地图上国内厂商在编辑器中心路线上的产品；腾讯的 [CodeBuddy](codebuddy.md) 归在直接执行型，因为它的竞争点在终端 CLI。
+本地图之前只在 [Graphify](graphify.md) 里把 TRAE 列为集成对象。编辑器中心这条路线上收了 [Cursor](cursor.md)、[Devin Desktop](windsurf.md) 和 [Google Antigravity](antigravity.md)，字节跳动一个都没有，而字节已经通过 [豆包](doubao.md) 出现在本地图上。TRAE 是本地图上国内厂商在编辑器中心路线上的产品；腾讯的 [CodeBuddy](codebuddy.md) 归在直接执行型，因为它的竞争点在终端 CLI。
 
 2026 年的两次调整也让旧的介绍过时了。2026-05-08（v3.5.56），原来分开的 Builder 智能体并进了统一的内置"Agent"，SOLO Coder 改名为 SOLO Agent。10 月，TraeCode（IDE）和 TraeWork（有网页版、桌面版、移动端的 agent 工作台）合并成一个产品，旧的 TraeWork 桌面版会迁移数据，并可以自动卸载。
 
@@ -146,7 +146,7 @@ TRAE 是字节跳动的 AI IDE，分成两个版本，账号、模型和套餐�
 
 ## 和其他条目的关系
 
-- [Cursor](cursor.md) 和 [Windsurf](windsurf.md) 形态最接近：都是从 VS Code 派生、带智能体的编辑器。TRAE 的不同在于独立的 Agent 窗口、移动端、按 token 计量的套餐，以及按地区拆分的模型列表。
+- [Cursor](cursor.md) 和 [Devin Desktop](windsurf.md) 形态最接近：都是从 VS Code 派生、带智能体的编辑器。TRAE 的不同在于独立的 Agent 窗口、移动端、按 token 计量的套餐，以及按地区拆分的模型列表。
 - [Google Antigravity](antigravity.md) 是这条路线上另一个"编辑器加 agent 管理器"的设计。Antigravity 有公开的 CLI 和带 Gemini 的免费档；TRAE 的多厂商模型列表更宽，还有 SOLO 的应用构建集成，但没有公开的 CLI。
 - [CodeBuddy](codebuddy.md) 是腾讯对应的产品线，同样分国际版和国内版。CodeBuddy 的终端 CLI 对个人开放，TRAE 没有。
 - [豆包](doubao.md) 是字节跳动的消费级助手；TRAE 模型列表里的 Seed 系列是字节自己的模型。

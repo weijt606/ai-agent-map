@@ -24,7 +24,7 @@ One-line take: ZCode is Zhipu's desktop agentic development environment — a GU
 
 This map had a real hole on the Chinese vendor side: it profiles [Kimi Code](kimi-code.md), [MiMoCode](mimocode.md), [CodeWhale](codewhale.md), [CoStrict](costrict.md), and [Open Code Review](open-code-review.md), all of which are terminal or CI shaped, and none of which is the tool a GLM-first team actually opens. ZCode is that tool, and it is a different shape from everything above: a **desktop application whose primary object is a task, not a file**.
 
-That distinction is why it sits on the direct-execution route rather than with [Cursor](cursor.md) and [Windsurf](windsurf.md). The editor-centric route is for products where the editor stays the centre of gravity. In ZCode the centre is a goal you hand over and check on.
+That distinction is why it sits on the direct-execution route rather than with [Cursor](cursor.md) and [Devin Desktop](windsurf.md). The editor-centric route is for products where the editor stays the centre of gravity. In ZCode the centre is a goal you hand over and check on.
 
 ## When To Pick It
 

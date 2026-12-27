@@ -4,6 +4,10 @@
 
 记录本仓库的结构性里程碑，新的在前。热度表每周三例行刷新，例行更新见 git 历史和 [agents/README.md](agents/README.md) 的"市场事件"时间线，不在此处逐条记录。
 
+## 2026-12-27：Windsurf 已改名 Devin Desktop
+
+重写了 [Windsurf 档案](agents/windsurf.md)：Cognition 在 2026 年 6 月 2 日把它改名为 Devin Desktop，9 月 8 日移除了 Cascade agent，本地图此前都没有记录。页面地址不变，内容改为说明变了什么、新的本地 agent、通过 ACP 接入第三方 agent、用量额度，以及它和 [Devin](agents/devin.md) 的区别。[能力矩阵](capabilities/matrix.md)里它的**多 agent** 从 ○ 改为 ◐，依据是并行会话、worktree 和预览中的 subagent。
+
 ## 2026-12-27：选型决策图与社交分享图
 
 [从哪里开始](README.md#从哪里开始)和[代码自动化指南](use-cases/coding-automation.md)新增一张决策图：三个问题，逐步缩小该先看哪些编码 agent。中英双语的社交分享图放在 `assets/social-preview.png`，上面没有数量和日期，所以不会过期。

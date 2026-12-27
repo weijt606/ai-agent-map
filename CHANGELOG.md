@@ -4,6 +4,10 @@
 
 Structural milestones of the map, newest first. The heat tables are refreshed every Wednesday; those routine updates are recorded in the git history and in the "Market events" timeline in [agents/README.md](agents/README.md), not here.
 
+## 2026-12-27 — Windsurf is now Devin Desktop
+
+The [Windsurf profile](agents/windsurf.md) is rewritten: Cognition renamed the product Devin Desktop on June 2, 2026 and removed its Cascade agent on September 8, and this map had not recorded either. The page keeps its address. It now covers what changed, the new local agent, third-party agents through ACP, quotas, and how it differs from [Devin](agents/devin.md). In the [capability matrix](capabilities/matrix.md), its **multi-agent** mark goes from ○ to ◐ for parallel sessions, worktrees and preview subagents.
+
 ## 2026-12-27 — Decision chart and social preview card
 
 [Where To Start](README.md#where-to-start) and the [coding automation guide](use-cases/coding-automation.md) now open the choice as a chart: three questions, each narrowing the coding agents to start with. A bilingual social preview card is in `assets/social-preview.png`; it carries no counts or dates, so it does not go stale.

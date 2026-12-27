@@ -29,7 +29,7 @@
 ## 什么时候别选
 
 - 你想要零配置、开箱即用。Copilot 或 Cursor 更简单。
-- 你想要一个独立的 AI 原生 IDE，而不是一个扩展。看 Cursor 或 Windsurf。
+- 你想要一个独立的 AI 原生 IDE，而不是一个扩展。看 [Cursor](cursor.md) 或 [Devin Desktop](windsurf.md)（原 Windsurf）。
 - 你想要最打磨的多文件编辑体验。Cursor 的专用编辑器更集成。
 - 你需要终端优先或 CLI agent 工作流。看 Claude Code 或 Aider。
 

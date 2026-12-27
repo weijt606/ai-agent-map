@@ -35,7 +35,7 @@ The map already profiles Tencent's office agent [WorkBuddy](workbuddy.md) and it
 | CodeBuddy IDE | "Product managers / designers / full-stack developers / programming beginners" | Standalone editor sold as "conversation as programming": PRD generation, Figma-to-code, built-in Supabase and Tencent CloudBase, one-click deploy to CloudStudio or EdgeOne Pages |
 | CodeBuddy Code | "DevOps / operations / SRE / senior developers" | Terminal agent with shell, file and network tools, headless mode, SDKs and IDE bridges |
 
-The IDE is the vibe-coding end and overlaps with [Cursor](cursor.md) and [Windsurf](windsurf.md). The CLI is the part that belongs in the [terminal coding CLI comparison](../comparisons/coding-cli-agents.md), which is why the route above is direct execution.
+The IDE is the vibe-coding end and overlaps with [Cursor](cursor.md) and [Devin Desktop](windsurf.md). The CLI is the part that belongs in the [terminal coding CLI comparison](../comparisons/coding-cli-agents.md), which is why the route above is direct execution.
 
 ## How CodeBuddy Code Compares To The Vendor CLIs
 

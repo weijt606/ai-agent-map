@@ -27,7 +27,7 @@ One-line take: Devin Desktop is the editor that used to be called Windsurf. Cogn
 | Cascade was the built-in agent | Removed in v3.9.19 (September 8, 2026). Devin Local, which shares its harness with Devin CLI, replaces it. Old Cascade conversations no longer open; the September release offered a prompt to continue them in Devin Local |
 | Memories and workflows | Rules and skills. Existing `.windsurf/rules` and `.windsurfrules` files still load |
 | Prompt credits | Usage measured by tokens, since March 2026. Pro has a daily and weekly allowance, Max a weekly one, and Teams draws on a shared credit pool. Enterprise follows its own agreement |
-| Editor-first start screen | The Agent Command Center, which lists local and cloud agent sessions together |
+| Editor-first start screen | The Agent Command Center, which lists local and cloud agent sessions together. The full editor is still there, one switch away |
 | JetBrains plugin | Maintenance mode. Cognition recommends running Devin over ACP instead |
 
 Cognition says plans and access stay the same, and that settings, extensions and keybindings can be migrated on first run. The app's file name also changed (`Devin.app`, `Devin.exe`, `devin`), so managed computers may need a new allowlist entry.

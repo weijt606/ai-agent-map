@@ -27,7 +27,7 @@
 | 内置 agent 是 Cascade | 已在 v3.9.19（2026 年 9 月 8 日）移除，由和 Devin CLI 共用一套 harness 的 Devin Local 取代。旧的 Cascade 对话已打不开；9 月那一版提供过转到 Devin Local 继续的入口 |
 | 记忆和工作流 | 改为规则和 skills。原有的 `.windsurf/rules` 和 `.windsurfrules` 文件仍会读取 |
 | 按 prompt 积分 | 2026 年 3 月起按 token 计算用量。Pro 有每日和每周额度，Max 只有每周额度，Teams 共用一个团队额度池，企业版按各自协议 |
-| 打开先看到编辑器 | 先看到 Agent Command Center，本地和云端的 agent 会话列在一起 |
+| 打开先看到编辑器 | 先看到 Agent Command Center，本地和云端的 agent 会话列在一起。完整的编辑器还在，随时可以切过去 |
 | JetBrains 插件 | 进入维护模式，Cognition 建议改用 ACP 方式接入 Devin |
 
 Cognition 表示原有套餐和权限不变，设置、扩展和快捷键可以在首次启动时迁移。应用文件名也变了（`Devin.app`、`Devin.exe`、`devin`），公司统一管理的电脑可能要更新允许名单。
@@ -45,7 +45,7 @@ Cognition 表示原有套餐和权限不变，设置、扩展和快捷键可以�
 - 你的工作依赖 Cascade 的记忆或工作流。这些要迁移成规则和 skills。Cognition 提供过迁移向导，但我们没能确认当前版本是否还有。
 - 你依赖只在微软扩展市场才有的扩展。先到 Open VSX 查一下有没有。
 - 你主要用 JetBrains 的 IDE。旧插件已经不是官方推荐的方式。
-- 你现在就要完全离线运行。它有隔离网络版本，但还是测试版，文档只面向美国联邦政府部署。
+- 你现在就要完全离线运行。它有隔离网络版本，但还是测试版，官方文档写明只针对联邦机构（federal）部署。
 
 ## 能力侧写
 

@@ -31,7 +31,7 @@ One-line take: CrewAI is a Python framework for orchestrating role-based AI agen
 ## When Not To Pick It
 
 - You want every step drawn as an explicit graph you can pause anywhere. [LangGraph](langgraph.md) is built around that.
-- You want approval on single tool calls. CrewAI's [human feedback](https://docs.crewai.com/en/learn/human-feedback-in-flows) reviews a step's output inside a flow.
+- You want one approval setting that works the same everywhere. CrewAI's [`tools_requiring_approval`](https://docs.crewai.com/en/guides/agents/standalone-agent-projects) pauses only in conversations; crews and flows need a [tool hook](https://docs.crewai.com/en/learn/tool-hooks) or a [feedback step](https://docs.crewai.com/en/learn/human-feedback-in-flows).
 - You need production-grade observability out of the box without paying for the Enterprise tier.
 - You want a finished agent product, not a framework to build your own.
 
@@ -48,7 +48,7 @@ One-line take: CrewAI is a Python framework for orchestrating role-based AI agen
 | Visual builder | Medium | Available on paid Enterprise platform |
 | Workflow control | Strong | Flows: state, branching, routing and event triggers |
 | Save and resume | Strong | Checkpoints for crews, flows and agents; automatic writes are best-effort |
-| Human review | Medium | Feedback steps in flows; webhook-based review on the paid platform |
+| Human review | Medium | Feedback steps in flows; per-tool approval in conversations; tool hooks elsewhere; webhook-based review on the paid platform |
 
 ## Operating Cost
 

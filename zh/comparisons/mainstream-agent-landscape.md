@@ -60,7 +60,7 @@
 | [BabyAGI](../agents/babyagi.md) | 实验性自主 agent | 本地 Python | 实验 | 研究自主 agent 设计模式 | 非生产用——仅供教学 |
 | [Julep](../agents/julep.md) | 持久化 agent 框架 | 自己运行（本地、Temporal 或 DBOS） | Python 代码写流程 | 重视审批和审计、能接受候选版本的 Python 团队 | 候选版本，2026 年 7 月起没有新提交 |
 | [Haystack](../agents/haystack.md) | RAG 和 agent 框架 | 本地 Python 或 deepset Enterprise | 生产 pipeline | 想要显式 pipeline 控制的生产 RAG | 生态比 LangChain 小 |
-| [Semantic Kernel](../agents/semantic-kernel.md) | 企业级 AI 编排 SDK | .NET、Python、Java | 插件驱动编排 | 已有的 Semantic Kernel 应用，以及 Java 团队 | 已由 Microsoft Agent Framework 接替 |
+| [Semantic Kernel](../agents/semantic-kernel.md) | 企业级 AI 编排 SDK | .NET、Python、Java | 插件驱动编排 | 已有的 Semantic Kernel 应用 | 已由 Microsoft Agent Framework 接替 |
 | [DSPy](../agents/dspy.md) | Prompt 优化框架 | 本地 Python | 编译器驱动优化 | 想在规模化场景下用算法优化 prompt | 学习曲线陡，工具链偏研究级 |
 | [Open Interpreter](../agents/open-interpreter.md) | 终端编码 agent | 本机终端，或支持 ACP 的编辑器 | 可切换 harness 的终端循环 | 想用低成本模型和开放模型写代码的开发者 | 已不是早先那个 Python 工具；旧教程不适用 |
 | [LiteLLM](../agents/litellm.md) | LLM API 网关 | 自托管代理 | 基础设施层 | 同时用多家 LLM provider、需要统一访问的团队 | 自托管基础设施开销，高负载下延迟 |

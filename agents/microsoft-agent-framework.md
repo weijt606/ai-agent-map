@@ -48,7 +48,7 @@ Second, and more useful: **AutoGen is the entry a reader would go looking for, a
 
 | Dimension | Assessment | Notes |
 | --- | --- | --- |
-| Multi-language reach | **Very strong** | Python, .NET, and Go — unmatched in this route |
+| Multi-language reach | **Very strong** | Python and .NET, with Go in public preview |
 | Orchestration patterns | Very strong | Sequential, concurrent, handoff, group collaboration as graph patterns |
 | Production concerns | Very strong | Durability, restartability, observability, governance, human-in-the-loop |
 | Provider flexibility | Strong | Microsoft Foundry, Azure OpenAI, OpenAI, GitHub Copilot SDK |

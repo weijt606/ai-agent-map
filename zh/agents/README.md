@@ -139,7 +139,7 @@
 | [Gemini CLI](gemini-cli.md) | execution | 是 | 谷歌的开源终端 agent，内置搜索接地；2026-06-18 起只服务 Code Assist 标准版/企业版与付费 API key，个人用户已转到 Antigravity CLI | 已按仓库 README 核验 |
 | [Qwen Code](qwen-code.md) | execution | 是 | 客户端与权重都开放；多协议且可运行时切换 | 已按仓库 README 核验 |
 | [Browser Use](browser-use.md) | browser | 是 | 把真浏览器交给 agent——浏览器 agent 路线的第一个条目 | 已按仓库 README 核验 |
-| [Microsoft Agent Framework](microsoft-agent-framework.md) | platform | 是 | AutoGen 和 Semantic Kernel 的继任者；Python / .NET / Go 上的生产级多 agent 工作流 | 已按仓库 README 与 AutoGen 维护模式声明核验 |
+| [Microsoft Agent Framework](microsoft-agent-framework.md) | platform | 是 | AutoGen 和 Semantic Kernel 的继任者；生产级多 agent 工作流，支持 Python 和 .NET，Go 为预览版 | 已按仓库 README 与 AutoGen 归档声明核验 |
 | [DeepSeek Harness](deepseek-harness.md) | harness | 是 | 一切皆插件的 agent harness；连 agent 循环本身都能从配置里替换 | 已按仓库 README 与架构文档核验 |
 | [ZCode](zcode.md) | execution | 是（Apache-2.0，2026-09-20 起） | 智谱的桌面 agentic 开发环境，GLM 优先，带长周期 "Goal" 任务 | 已按官网核验；第三方后端支持标注为"据报" |
 | [CodeBuddy](codebuddy.md) | execution | 否 | 腾讯云的编程产品线（插件、CodeBuddy IDE、CodeBuddy Code CLI），Claude Code 式循环，跨厂商模型目录，带私有云版本 | 2026-10-30 按官方文档、npm 与定价页核验；"WorkBuddy 跑在其引擎上"标为推断 |
@@ -230,6 +230,6 @@
 如果项目名称、定位或官方公开边界本身就有歧义，这个目录会直接把歧义写出来，而不是假装已经核验清楚。
 
 - **[OpenCode](opencode.md)** —— 仓库已从 `sst/opencode` 迁到 **`anomalyco/opencode`**。旧路径仍会重定向，star 历史连续；Homebrew tap 与 Nix flake 都指向新组织。同一个项目。
-- **[Microsoft Agent Framework](microsoft-agent-framework.md) 与 AutoGen** —— 微软已把 `microsoft/autogen` **归档**，并把新用户指向 Agent Framework。本目录收录继任者，把 AutoGen 记在那一页里，而不是给一个维护模式的项目一个会被读成"当前推荐"的条目。
+- **[Microsoft Agent Framework](microsoft-agent-framework.md) 与 AutoGen** —— 微软已把 `microsoft/autogen` **归档**，并把新用户指向 Agent Framework。本目录收录继任者，把 AutoGen 记在那一页里，而不是给一个已归档的项目一个会被读成"当前推荐"的条目。
 - **[GLM-5.3](glm-5.md)** —— 一个仓库（`zai-org/GLM-5`）发布整条 GLM-5 线（5、5.1、5.2、5.3、5.3-Flash），所以 profile 覆盖整个系列，标题用当前版本。
 - **[Claude Fable 5.2](claude-fable-5.md)** —— 文件沿用 2026 年 6 月首次收录时的 `claude-fable-5.md` 路径以免既有链接失效，而页面内容覆盖当前的 5.2。

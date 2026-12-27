@@ -4,9 +4,9 @@
 [![EN](https://img.shields.io/badge/EN-CURRENT-2563eb?style=for-the-badge&labelColor=1d4ed8)](semantic-kernel.md)
 [![Home](https://img.shields.io/badge/HOME-README-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-> **Has a successor.** Microsoft says Semantic Kernel ["is now Microsoft Agent Framework"](https://github.com/microsoft/semantic-kernel). It has promised [critical fixes "for the foreseeable future"](https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/), with most new features going to [Microsoft Agent Framework](microsoft-agent-framework.md). Checked 2026-12-28.
+> **Has a successor.** Microsoft says Semantic Kernel ["is now Microsoft Agent Framework"](https://github.com/microsoft/semantic-kernel). It has promised [critical fixes "for the foreseeable future"](https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/), with most new features going to [Microsoft Agent Framework](microsoft-agent-framework.md). The only fixed minimum is one year after Agent Framework 1.0, which was released in April 2026. Checked 2026-12-28.
 
-One-line take: Semantic Kernel is Microsoft's earlier SDK for AI applications. Keep it for existing projects and for Java; start new .NET and Python agents on its successor.
+One-line take: Semantic Kernel is Microsoft's earlier SDK for AI applications. Keep it for existing projects; start new .NET and Python agents on its successor.
 
 ## Quick Read
 
@@ -15,7 +15,7 @@ One-line take: Semantic Kernel is Microsoft's earlier SDK for AI applications. K
 | Vendor | Microsoft |
 | Route | Enterprise AI orchestration SDK |
 | Open source | Yes, MIT |
-| Best for | Teams that already run Semantic Kernel, and Java teams on Azure |
+| Best for | Teams that already run Semantic Kernel |
 | Main cost | Most new features go to its successor, so plan a migration |
 | Official website | https://learn.microsoft.com/semantic-kernel |
 | GitHub repo | https://github.com/microsoft/semantic-kernel |
@@ -23,7 +23,7 @@ One-line take: Semantic Kernel is Microsoft's earlier SDK for AI applications. K
 ## When To Pick It
 
 - You already have a Semantic Kernel application in production.
-- Your stack is Java. Microsoft Agent Framework has no Java version.
+- Your stack is Java and you accept a slow pace. Microsoft Agent Framework has no Java version, but the [Java edition](https://github.com/microsoft/semantic-kernel-java) here was last released in April 2026.
 - You are building on Azure OpenAI and want native, well-maintained connectors.
 - You need a plugin system — modular function groups (prompt-based or native code) that compose and reuse.
 - You need built-in agent framework with multi-agent patterns, tool use, and conversation management.
@@ -55,4 +55,4 @@ Complexity is Medium. Well-documented, enterprise-grade, and strongly typed. The
 
 ## Bottom Line
 
-Semantic Kernel still works and still gets releases, but it is no longer where Microsoft builds. Keep it running if you have it, choose it for Java, and start everything else on [Microsoft Agent Framework](microsoft-agent-framework.md).
+Semantic Kernel still works and still gets releases, but it is no longer where Microsoft builds. Keep it running if you have it. For new Java work, check its release pace first. Start new .NET and Python work on [Microsoft Agent Framework](microsoft-agent-framework.md).

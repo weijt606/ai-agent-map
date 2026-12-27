@@ -31,7 +31,7 @@
 ## 什么时候别选
 
 - 你想把每一步都画成明确的图，并能在任意位置暂停。[LangGraph](langgraph.md) 就是为此设计的。
-- 你想对单次工具调用做审批。CrewAI 的[人工反馈](https://docs.crewai.com/en/learn/human-feedback-in-flows)是在 flow 里审阅某一步的输出。
+- 你想要一个在所有场景都通用的审批开关。CrewAI 的 [`tools_requiring_approval`](https://docs.crewai.com/en/guides/agents/standalone-agent-projects) 只在对话中会暂停等人；crew 和 flow 里要用[工具钩子](https://docs.crewai.com/en/learn/tool-hooks)或[反馈步骤](https://docs.crewai.com/en/learn/human-feedback-in-flows)。
 - 你需要开箱即用的生产级可观测性（需要付费 Enterprise）。
 - 你要的是一个成品 agent 产品，不是搭建用的框架。
 
@@ -48,7 +48,7 @@
 | 可视化构建器 | 中 | 付费 Enterprise 平台提供 |
 | 流程控制 | 强 | Flows：状态、分支、路由和事件触发 |
 | 保存与恢复 | 强 | crew、flow 和 agent 都有检查点；自动写入失败时只记日志，不会中断运行 |
-| 人工审阅 | 中 | flow 里的反馈步骤；付费平台上有基于 webhook 的审阅 |
+| 人工审阅 | 中 | flow 里的反馈步骤；对话中可按工具审批；其他场景用工具钩子；付费平台上有基于 webhook 的审阅 |
 
 ## 使用代价
 

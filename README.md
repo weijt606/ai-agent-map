@@ -91,13 +91,13 @@ Project names link to the upstream GitHub repo. When this map has a written prof
 
 ### Ranking Trend
 
-How the weekly top 10 has shifted since tracking began — each line is one project, breaks mean it fell off the board that week:
+How the weekly top 10 has shifted over the last 12 windows. Each line is one project; a break means it fell off the board that week:
 
 <p align="center">
   <img src="assets/heat-trend-en.svg" alt="Weekly heat ranking trend (bump chart)" width="100%" />
 </p>
 
-And the same windows read as seats per layer — the quantitative version of the skills-wave story the bullets tell in prose:
+And every window since tracking began, read as seats per layer — the quantitative version of the skills-wave story the bullets tell in prose:
 
 <p align="center">
   <img src="assets/heat-composition-en.svg" alt="Weekly top-10 composition by layer (stacked bars)" width="100%" />

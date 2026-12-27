@@ -91,13 +91,13 @@ AI Agent Map 是一个更偏实用、偏可视化的仓库，用来横向比较�
 
 ### 排名趋势
 
-每周 Top 10 自开始追踪以来的名次变化——一条折线一个项目，折线中断表示该周掉出榜单：
+每周 Top 10 最近 12 个窗口的名次变化：一条折线一个项目，折线中断表示该周掉出榜单：
 
 <p align="center">
   <img src="../assets/heat-trend-zh.svg" alt="每周热度排行趋势图（bump chart）" width="100%" />
 </p>
 
-同样的窗口按"每层占几席"来读——就是每周叙事里那条 skills 浪潮故事的量化版：
+再把自开始追踪以来的全部窗口按"每层占几席"来读——就是每周叙事里那条 skills 浪潮故事的量化版：
 
 <p align="center">
   <img src="../assets/heat-composition-zh.svg" alt="每周 Top 10 按层构成（堆叠柱状图）" width="100%" />

@@ -35,7 +35,7 @@
 | [GPT-5.5](../agents/gpt-5.5.md) | 前沿 agentic 模型（参照） | API、用 API key 登录的 Codex、GitHub Copilot | 2026 春季参照点 | 想理清 OpenAI 模型血统的读者 | 2026-10-14 起从 Codex 与 ChatGPT 下线（限 ChatGPT 账号登录）；作血统参照保留，不建议用于新项目 |
 | [oh-my-claudecode](../agents/oh-my-claudecode.md) | 工作流 / orchestration layer | Claude Code 插件、终端、tmux | session 内驱动 + 编排侧流程 | 已经在用 Claude Code，想补上 skills、teams 和更强运行控制 | 前提是你本来就接受 Claude Code 这层基础表面 |
 | [oh-my-codex](../agents/oh-my-codex.md) | 工作流 / orchestration layer | Codex CLI、本地终端、tmux | 本地工作流标准化 | 已经在用 Codex，想补上 teams、hooks 和持久会话状态 | 流程会更厚，而且最好跑在 macOS / Linux + tmux |
-| [Cursor](../agents/cursor.md) | AI 编辑器 / agent 平台 | 编辑器、CLI、cloud、web、mobile | 编辑器中心，可延伸后台委派 | 想把编码和委派收进一个打磨完整的表面 | 产品边界很宽，可能超过一些团队真实需要 |
+| [Grok Build 桌面版（原 Cursor）](../agents/cursor.md) | AI 编辑器 / agent 平台 | 编辑器、cloud、web、mobile；CLI 需另外安装 | 编辑器中心，可延伸后台委派 | 想把编码和委派收进一个打磨完整的表面 | 产品边界很宽，可能超过一些团队真实需要 |
 | [GitHub Copilot](../agents/github-copilot.md) | agent 平台 | VS Code、本地 CLI、cloud、GitHub | 本地到云端切换 | 已经工作在 VS Code / GitHub 生态里 | 最佳体验更依赖生态绑定 |
 | [Cline](../agents/cline.md) | approval-first coding agent | 编辑器、本地终端 | 强审批、强控制 | 想让 agent 很强，但每一步都可把关 | 审批频率会带来摩擦 |
 | [CoStrict](../agents/costrict.md) | 企业 review-first coding agent | VS Code、JetBrains、CLI、私有化部署 | 标准化流程 + 评审关卡 | 需要可审计 AI 编码、代码评审、本地隔离的企业 | 严格流程对单人/快速迭代是负担 |
@@ -80,7 +80,7 @@
 | [SWE-agent](../agents/swe-agent.md) | 研究级 SWE harness | 本地 Python | single-YAML 实验循环 | 复现已发表的 SWE-agent 结果；CTF 只支持 v0.7 | 已被 mini-swe-agent 取代 |
 | [mini-swe-agent](../agents/mini-swe-agent.md) | 极简 SWE harness | 本地 Python | fork-and-modify | 一次看完整个 agent loop、改任何想改的部分 | 故意做得很轻——工具、UI 和可运维性自己补 |
 | [OpenHarness](../agents/openharness.md) | 生产形态开源 harness | 本地 CLI / TUI | 按子系统逐个可审计 | 自托管一个带权限、skills、MCP 的生产级 harness | 比 mini-swe-agent 重；价值取决于你是否真的用上更宽的功能 |
-| [Grok Build](../agents/grok-build.md) | 厂商官方终端 coding agent | 本地终端（Rust TUI）、headless CI、ACP 编辑器 | 高交互；一个二进制三种模式 | 在用 Grok 模型、想要一方 TUI 并要 CI 和编辑器触达的人 | Apache-2.0，但仓库是 monorepo 导出，不接受外部贡献 |
+| [Grok Build 终端版](../agents/grok-build.md) | 厂商官方终端 coding agent | 本地终端、headless CI、ACP 编辑器、cloud send | 高交互，可以交接给云端 agent | 在用 Grok 模型，想用一个命令覆盖终端、CI 和编辑器的人 | 公开源码不含 2.x 版；内置哪些其他厂商的模型取决于套餐 |
 | [QM](../agents/qm.md) | 多人协作 agent harness | Slack、web 应用，自托管在 Fly 或 AWS | 一套部署；按人、按房间各一个隔离作用域 | 想让全公司共用一个 agent、但不共用状态的团队 | 2026 年 7 月下旬才公开；是一套真要运维的部署，而且贡献只收文字提案不收代码 |
 | [Omnigent](../agents/omnigent.md) | 跨其它 harness 的元 harness | 终端、浏览器、手机、macOS 应用、九家云沙箱供应商 | 在一个会话里混用多个 harness | 本来就在跑多个 harness、想要统一策略的开发者 | 自标 alpha；前置依赖链横跨三个语言生态 |
 | [Open Code Review](../agents/open-code-review.md) | 专职代码评审 agent | CLI、四套 CI 系统、Claude Code / Codex / Cursor / OpenCode 插件 | 准确率优先的评审；只留评论，从不动手 | 想在 CI 里用零头的 token 拿到可复现、行级精确评审的团队 | 召回被刻意压得比通用 agent 低，而支撑这个说法的 benchmark 是厂商自跑的 |

@@ -27,7 +27,7 @@
 | 我已经在用 Claude Code，只是想补强 teams、skills 和 orchestration | [oh-my-claudecode](../agents/oh-my-claudecode.md) |
 | 我已经在用 Codex CLI，只是想补上 teams、hooks 和持久 workflow state | [oh-my-codex](../agents/oh-my-codex.md) |
 | 我要 Anthropic 的后台 / 定时 / 管理式路径 | [Claude Managed Agents](../agents/claude-managed-agents.md) |
-| 我要一个覆盖本地编码、后台 agent 和集成的 AI 编辑器 | [Cursor](../agents/cursor.md) |
+| 我要一个覆盖本地编码、后台 agent 和集成的 AI 编辑器 | [Grok Build 桌面版（原 Cursor）](../agents/cursor.md) |
 | 我要一个专用 AI 编辑器，还能跑本地和云端 agent（原 Windsurf） | [Devin Desktop](../agents/windsurf.md) |
 | 我要开源编辑器扩展，模型完全由我自己选 | [Continue](../agents/continue.md) |
 | 我要编辑器内强审批、强控制 | [Cline](../agents/cline.md) |
@@ -58,9 +58,9 @@
 
 | 路线 | 代表项目 | 核心感觉 |
 | --- | --- | --- |
-| 本地协作型 | [Claude Code](../agents/claude-code.md), [Aider](../agents/aider.md), [Kimi Code](../agents/kimi-code.md), [MiMoCode](../agents/mimocode.md), [CodeWhale](../agents/codewhale.md), [OpenCode](../agents/opencode.md), [Gemini CLI](../agents/gemini-cli.md) / [Google Antigravity](../agents/antigravity.md), [Qwen Code](../agents/qwen-code.md), [CodeBuddy](../agents/codebuddy.md), [Grok Build](../agents/grok-build.md), [ZCode](../agents/zcode.md) | 边聊边做，节奏快，操作感强 |
+| 本地协作型 | [Claude Code](../agents/claude-code.md), [Aider](../agents/aider.md), [Kimi Code](../agents/kimi-code.md), [MiMoCode](../agents/mimocode.md), [CodeWhale](../agents/codewhale.md), [OpenCode](../agents/opencode.md), [Gemini CLI](../agents/gemini-cli.md) / [Google Antigravity](../agents/antigravity.md), [Qwen Code](../agents/qwen-code.md), [CodeBuddy](../agents/codebuddy.md), [Grok Build 终端版](../agents/grok-build.md), [ZCode](../agents/zcode.md) | 边聊边做，节奏快，操作感强 |
 | 底层 agent 之上的工作流层 | [oh-my-claudecode](../agents/oh-my-claudecode.md), [oh-my-codex](../agents/oh-my-codex.md), [Ruflo](../agents/ruflo.md), [Orca](../agents/orca.md), [Paperclip](../agents/paperclip.md) | 保留 Claude Code 或 Codex 作为执行引擎，再往上叠可复用 orchestration（Orca 和 Paperclip 同时调度多个不同的 agent） |
-| 编辑器中心工作流 | [Cursor](../agents/cursor.md), [Devin Desktop](../agents/windsurf.md), [Continue](../agents/continue.md), [Google Antigravity](../agents/antigravity.md) | 编辑器本身就是选型的一部分 |
+| 编辑器中心工作流 | [Grok Build 桌面版（原 Cursor）](../agents/cursor.md), [Devin Desktop](../agents/windsurf.md), [Continue](../agents/continue.md), [Google Antigravity](../agents/antigravity.md) | 编辑器本身就是选型的一部分 |
 | 云端委派型 | [Codex](../agents/codex.md), [Devin](../agents/devin.md) | 先交任务，再回来 review |
 | 管理式后台路径 | [Claude Managed Agents](../agents/claude-managed-agents.md) | 更偏定时、后台、程序化 Anthropic 工作流 |
 | review-first 自动化 | [Cline](../agents/cline.md), [GitHub Copilot](../agents/github-copilot.md), [Automagik Genie](../agents/froge-code.md), [CoStrict](../agents/costrict.md), [Open Code Review](../agents/open-code-review.md) | 让 agent 很强，但把合并和节奏留给人（Open Code Review 是纯评审那一端——只留评论，从不落改动） |
@@ -98,7 +98,7 @@
 | GPT-5.5 | 2026 年 4 月发布时 agentic coding benchmark 最高、百万 token 上下文 | 2026-10-14 起从 Codex 与 ChatGPT 下线（限 ChatGPT 账号登录）；作血统参照保留 |
 | oh-my-claudecode | 给 Claude Code 补上 teams、可复用 skills 和更强运行控制 | 你会多背一层工作流，而且仍然依赖 Claude Code |
 | oh-my-codex | 给 Codex 带来更清晰的 clarify-plan-execute operating model | 配置更多、流程更重，而且最佳路径通常离不开 tmux |
-| Cursor | 一个打磨完整的表面把编辑、委派、集成都串起来 | 产品边界更宽，而且闭源属性很明确 |
+| Grok Build 桌面版（原 Cursor） | 一个打磨完整的表面把编辑、委派、集成都串起来 | 产品边界更宽，而且闭源属性很明确 |
 | GitHub Copilot | 本地、CLI、cloud 都能串起来 | 最佳体验更依赖 VS Code / GitHub |
 | Cline | 编辑器内强能力 + 强审批 | 高频审批会带来摩擦 |
 | Devin Desktop（原 Windsurf） | 编辑器加一个统一列表，管理本地、第三方和 Devin 云端 agent | 闭源，有用量限制，扩展默认来自 Open VSX |

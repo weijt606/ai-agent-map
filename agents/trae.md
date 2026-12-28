@@ -24,7 +24,7 @@ One-line take: TRAE is ByteDance's AI IDE, sold as two editions with separate ac
 
 ## Why This Entry Exists
 
-The map listed TRAE only as an integration target in [Graphify](graphify.md). On the editor-centric route it profiled [Cursor](cursor.md), [Devin Desktop](windsurf.md) and [Google Antigravity](antigravity.md), and nothing from ByteDance, which also appears here through [Doubao](doubao.md). TRAE is the editor-centric product of the Chinese vendors on this map; Tencent's [CodeBuddy](codebuddy.md) is filed under direct execution because its terminal CLI is where it competes.
+The map listed TRAE only as an integration target in [Graphify](graphify.md). On the editor-centric route it profiled [Grok Build desktop app (formerly Cursor)](cursor.md), [Devin Desktop](windsurf.md) and [Google Antigravity](antigravity.md), and nothing from ByteDance, which also appears here through [Doubao](doubao.md). TRAE is the editor-centric product of the Chinese vendors on this map; Tencent's [CodeBuddy](codebuddy.md) is filed under direct execution because its terminal CLI is where it competes.
 
 Two changes in 2026 also make older descriptions of TRAE wrong. On 2026-05-08 (v3.5.56) the separate Builder agents were merged into one built-in "Agent" and SOLO Coder was renamed SOLO Agent. In October, TraeCode (the IDE) and TraeWork (the agent workspace with web, desktop and mobile apps) were merged into one product, and the old TraeWork desktop app migrates its data and can uninstall itself.
 
@@ -146,7 +146,7 @@ Read this before choosing TRAE. The terms are spread across four official pages.
 
 ## Relationship To Other Entries
 
-- [Cursor](cursor.md) and [Devin Desktop](windsurf.md) are the closest shapes: VS Code-derived editors with agents. TRAE's differences are the separate Agent window, the mobile client, token-metered plans, and the region-split model list.
+- [Grok Build desktop app (formerly Cursor)](cursor.md) and [Devin Desktop](windsurf.md) are the closest shapes: VS Code-derived editors with agents. TRAE's differences are the separate Agent window, the mobile client, token-metered plans, and the region-split model list.
 - [Google Antigravity](antigravity.md) is the other editor-plus-agent-manager design on this route. Antigravity has a public CLI and a free tier with Gemini; TRAE has a wider multi-vendor model list and SOLO's app-building integrations, but no public CLI.
 - [CodeBuddy](codebuddy.md) is Tencent's equivalent product line, also split into international and China editions. CodeBuddy offers its terminal CLI to individuals; TRAE does not.
 - [Doubao](doubao.md) is ByteDance's consumer assistant; the Seed models in TRAE's lists are ByteDance's own.

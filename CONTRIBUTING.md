@@ -8,6 +8,14 @@ AI Agent Map is not trying to become the longest list of agent links.
 
 The contribution bar is narrower on purpose: if a page does not help readers make a clearer decision, it probably does not belong here.
 
+## Suggest An Agent
+
+You do not have to write a page. [Open the suggestion form](https://github.com/weijt606/ai-agent-map/issues/new?template=suggest-agent.yml), give the official link and say who the agent is for. Makers may suggest their own project; the form asks you to say so.
+
+What happens next: a maintainer checks the official sources, then adds a full profile, adds a short mention, or declines. Listing is free. Payment does not buy a listing, a better assessment or a higher rank. Not every suggestion is added, and there is no fixed reply time.
+
+To correct a page, use the [correction form](https://github.com/weijt606/ai-agent-map/issues/new?template=correction.yml). Both forms are public, so leave out personal data and anything confidential.
+
 ## What To Contribute
 
 - New agent profiles that regularly appear in real-world shortlists.

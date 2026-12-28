@@ -25,7 +25,7 @@
 
 ## 为什么要收录
 
-本地图有一个事实性漏洞。它自己的市场事件时间线在 2026 年 8 月记下 Meta 的 Muse Code"补上第一方编码 CLI 阵营的最后一块"——而这个阵营从头到尾都缺着谷歌那一个。本地图收了 [Claude Code](claude-code.md)、[Codex](codex.md)、[Grok Build](grok-build.md)、[Kimi Code](kimi-code.md)、[MiMoCode](mimocode.md)、[Qwen Code](qwen-code.md)，时间线里也记了 Meta 的 Muse Code，却没有那个 10.9 万 star（2026-10-28）的厂商 CLI 的页面。
+本地图有一个事实性漏洞。它自己的市场事件时间线在 2026 年 8 月记下 Meta 的 Muse Code"补上第一方编码 CLI 阵营的最后一块"——而这个阵营从头到尾都缺着谷歌那一个。本地图收了 [Claude Code](claude-code.md)、[Codex](codex.md)、[Grok Build 终端版](grok-build.md)、[Kimi Code](kimi-code.md)、[MiMoCode](mimocode.md)、[Qwen Code](qwen-code.md)，时间线里也记了 Meta 的 Muse Code，却没有那个 10.9 万 star（2026-10-28）的厂商 CLI 的页面。
 
 它同样在 [CodeGraph](codegraph.md)、[Superpowers](superpowers.md)、[oh-my-claudecode](oh-my-claudecode.md) 里被当作集成对象提到——和藏住 [OpenCode](opencode.md) 的是同一个模式。
 

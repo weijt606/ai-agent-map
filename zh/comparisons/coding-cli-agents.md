@@ -12,7 +12,7 @@
 
 收录范围：前台、单开发者、主要工作是写代码的终端循环。不在此范围、在别处覆盖的：
 
-- **编辑器中心表面** —— [Cursor](../agents/cursor.md)、[Devin Desktop](../agents/windsurf.md)、[Continue](../agents/continue.md)、[TRAE](../agents/trae.md)（编辑器本身是 agent，而不是终端；TRAE CLI 2.0 只开放给国内版企业旗舰版）。
+- **编辑器中心表面** —— [Grok Build 桌面版（原 Cursor）](../agents/cursor.md)、[Devin Desktop](../agents/windsurf.md)、[Continue](../agents/continue.md)、[TRAE](../agents/trae.md)（编辑器本身是 agent，而不是终端；TRAE CLI 2.0 只开放给国内版企业旗舰版）。
 - **云端委派 / 托管执行** —— [Devin](../agents/devin.md)、[Claude Managed Agents](../agents/claude-managed-agents.md)（你交出去再回来查，不是前台循环）。
 - **桌面任务表面** —— [ZCode](../agents/zcode.md)（属于直接执行型，但它是图形界面，不是终端循环）。
 - **可 fork 自有的 harness 框架** —— [Pi](../agents/pi.md)、[jcode](../agents/jcode.md)、[OpenHands](../agents/openhands.md)、[SWE-agent](../agents/swe-agent.md)、[mini-swe-agent](../agents/mini-swe-agent.md)、[OpenHarness](../agents/openharness.md)、[DeepSeek Harness](../agents/deepseek-harness.md)（见 [agent harness 框架对比](agent-harness-frameworks.md)）。Pi 和 jcode 都是终端优先、能写代码，但它们的价值是拥有循环，而不是采用一个厂商产品。
@@ -32,15 +32,15 @@
 | [CodeBuddy Code](../agents/codebuddy.md) | 腾讯云 | 跨厂商内置目录（点名混元/Hy3、DeepSeek），或任意 OpenAI 格式端点 | 闭源（压缩打包代码附一份 MIT 文本） | 同一个 CLI 覆盖国际版、国内版、专有云和私有化部署，与插件和 IDE 共用账号 |
 | [MiMoCode](../agents/mimocode.md) | 小米 | MiMo（MiMo Auto） | TypeScript / MIT | 内置持久跨会话记忆——跨多次运行保留项目理解 |
 | [CodeWhale](../agents/codewhale.md) | codewhale-hq（社区） | 任意——40 多条 provider 路线，默认 DeepSeek | Rust / 开源 | Claude Code 形态，自 Hmbown → codewhale-hq 搬家后 provider 中立；起步时只支持 DeepSeek |
-| [Grok Build](../agents/grok-build.md) | SpaceXAI / xAI | Grok | Rust / Apache-2.0（源码可见） | 一个二进制覆盖三种模式——全屏 TUI、headless CI、以及编辑器可驱动的 ACP server |
+| [Grok Build 终端版](../agents/grok-build.md) | SpaceX（SpaceXSI） | Grok、Composer；其他厂商的模型看套餐，或自己配接口 | 2.x 版起不公开源码；旧版 Rust 源码是 Apache-2.0 | 一个命令覆盖终端、headless CI 和 ACP 编辑器，还能交接给云端 agent |
 
 > 厂商官方 CLI（Claude Code、Codex、Gemini CLI、Antigravity CLI、Qwen Code、Kimi Code、MiMoCode、Grok Build）把模型和循环一起调优。第三方/社区 CLI（OpenCode、Aider、CodeWhale）用这点换取可移植性或特定的成本/模型目标。
 >
-> **这里的"开源"不是一回事。** Aider（Apache-2.0）、Kimi Code 和 MiMoCode（MIT）接受外部贡献。[Grok Build](../agents/grok-build.md) 发的是 Apache-2.0 源码，但它是 SpaceXAI monorepo 的周期性导出，而且**明确不接受外部贡献**——你可以读、可以 fork，但无法合回上游。
+> **这里的"开源"不是一回事。** Aider（Apache-2.0）、Kimi Code 和 MiMoCode（MIT）接受外部贡献。[Grok Build 终端版](../agents/grok-build.md) 有一个公开的 Apache-2.0 仓库，但它是内部仓库的定期副本，**不接受外部贡献**，最后更新于 2026 年 9 月 29 日，早于 2.x 版。能读、能 fork 的只有旧版。
 
 ## 怎么选
 
-1. **从你想跑的模型出发。** 如果你绑定某厂商的模型，它的第一方 CLI 通常是调得最好的路径：Claude → [Claude Code](../agents/claude-code.md)，GPT → [Codex](../agents/codex.md)，Gemini → 个人谷歌账号用 [Antigravity CLI](../agents/antigravity.md)，有 Code Assist 标准版/企业版许可或付费 API key 用 [Gemini CLI](../agents/gemini-cli.md)，Kimi → [Kimi Code](../agents/kimi-code.md)，Qwen → [Qwen Code](../agents/qwen-code.md)，MiMo → [MiMoCode](../agents/mimocode.md)，Grok → [Grok Build](../agents/grok-build.md)，想省钱跑 DeepSeek/MiMo → [CodeWhale](../agents/codewhale.md)。如果你**没有**绑定，[OpenCode](../agents/opencode.md) 是厂商中立的默认。Gemini CLI 的免费档已经不是个人用户的路径：谷歌把这批用户迁到了 [Antigravity CLI](../agents/antigravity.md)，它的免费档按周给额度、不公布具体数字，2026-11-02 起只剩 Gemini 模型。
+1. **从你想跑的模型出发。** 如果你绑定某厂商的模型，它的第一方 CLI 通常是调得最好的路径：Claude → [Claude Code](../agents/claude-code.md)，GPT → [Codex](../agents/codex.md)，Gemini → 个人谷歌账号用 [Antigravity CLI](../agents/antigravity.md)，有 Code Assist 标准版/企业版许可或付费 API key 用 [Gemini CLI](../agents/gemini-cli.md)，Kimi → [Kimi Code](../agents/kimi-code.md)，Qwen → [Qwen Code](../agents/qwen-code.md)，MiMo → [MiMoCode](../agents/mimocode.md)，Grok → [Grok Build 终端版](../agents/grok-build.md)，想省钱跑 DeepSeek/MiMo → [CodeWhale](../agents/codewhale.md)。如果你**没有**绑定，[OpenCode](../agents/opencode.md) 是厂商中立的默认。Gemini CLI 的免费档已经不是个人用户的路径：谷歌把这批用户迁到了 [Antigravity CLI](../agents/antigravity.md)，它的免费档按周给额度、不公布具体数字，2026-11-02 起只剩 Gemini 模型。
 2. **如果模型自由比调优更重要，** 选 provider 中立的底座：要成品 CLI 就用 [OpenCode](../agents/opencode.md)（Aider 从 2026 年 5 月起没有新提交），想拥有循环就上 [Pi](../agents/pi.md) harness。
 3. **如果单仓库长程记忆是痛点，** [MiMoCode](../agents/mimocode.md) 内置的跨会话记忆是最清晰的差异点；否则给任意 CLI 配上 [CodeGraph](../agents/codegraph.md) 或 [Graft](../agents/graft.md) 做代码上下文索引。
 4. **如果你需要云端委派或后台运行，** 这些前台循环都不合适——去 [Codex](../agents/codex.md)（云端那侧） 或 [Devin](../agents/devin.md)。
@@ -49,7 +49,7 @@
 
 - **厂商 CLI 不只是一个模型端点。** Claude Code、Kimi Code、MiMoCode 把 agent 循环、工具和 prompt 围绕自家模型调优——这就是它相对于"拿通用 harness 指向同一个 API"的价值。
 - **MiMoCode 不是 [CodeWhale](../agents/codewhale.md)。** MiMoCode 是小米第一方 CLI；CodeWhale 是社区维护、provider 中立的 Rust TUI（默认 DeepSeek），起步时是 DeepSeek + MiMo 的包装。它们共享一个模型家族，不共享代码库。
-- **Apache-2.0 不等于社区共建。** [Grok Build](../agents/grok-build.md) 顶着一个真实的开源许可证，但那棵树不接受贡献、且从私有 monorepo 同步而来。如果你选开源是为了对路线图有影响力、而不只是读和 fork 的权利，那要看的是贡献政策，不是 LICENSE 文件。
+- **Apache-2.0 不等于社区共建。** [Grok Build 终端版](../agents/grok-build.md) 顶着一个真实的开源许可证，但仓库不接受贡献，而且公开源码停在了 2.x 版之前。如果你选开源是为了对路线图有影响力、而不只是读和 fork 的权利，那要看的是贡献政策，不是 LICENSE 文件。
 - **coding CLI 不是 harness。** 如果你想端到端 fork、审计、拥有循环，那是 [Pi](../agents/pi.md) / [OpenHands](../agents/openhands.md) 的领地，而不是一个照单全收的厂商产品。
 
 想要更全、覆盖所有路线的视角，看[主流 agent 选型矩阵](mainstream-agent-landscape.md)。想要问题优先的走查，看[编码自动化指南](../use-cases/coding-automation.md)。

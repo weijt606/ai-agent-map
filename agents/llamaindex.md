@@ -33,7 +33,7 @@ One-line take: LlamaIndex is the data framework for building RAG and agentic app
 - You need automatic checkpointing for complex stateful agents. Human confirmation is supported here, but saving and restoring workflow state is left to you. LangGraph is stronger there.
 - You have no retrieval needs and just want a simple prompt chain.
 - You want a visual no-code agent builder. Look at n8n or AutoGPT instead.
-- You want a finished coding agent, not a framework. Look at Claude Code or Cursor instead.
+- You want a finished coding agent, not a framework. Look at Claude Code or Grok Build (formerly Cursor) instead.
 
 ## Capability Shape
 

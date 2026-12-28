@@ -21,16 +21,16 @@ One-line take: Continue is the open-source IDE extension that lets you bring any
 ## When To Pick It
 
 - You want full control over which model powers your coding assistant — cloud APIs, local Ollama, or self-hosted endpoints.
-- You work in VS Code or JetBrains and want an open-source alternative to GitHub Copilot or Cursor.
+- You work in VS Code or JetBrains and want an open-source alternative to GitHub Copilot or Grok Build (formerly Cursor).
 - Your team needs to share and distribute custom assistant configs through Continue Hub.
 - You care about data privacy and want to run everything locally without sending code to third-party APIs.
 - You want AI-powered PR checks that run as GitHub status checks via source-controlled rules.
 
 ## When Not To Pick It
 
-- You want a plug-and-play experience with zero configuration. Copilot or Cursor are simpler to start with.
-- You want a standalone AI-native IDE, not an extension. Look at [Cursor](cursor.md) or [Devin Desktop](windsurf.md) (formerly Windsurf) instead.
-- You want the most polished multi-file editing UX out of the box. Cursor's purpose-built editor is more integrated.
+- You want a plug-and-play experience with zero configuration. Copilot or Grok Build (formerly Cursor) are simpler to start with.
+- You want a standalone AI-native IDE, not an extension. Look at [Grok Build desktop app (formerly Cursor)](cursor.md) or [Devin Desktop](windsurf.md) (formerly Windsurf) instead.
+- You want the most polished multi-file editing UX out of the box. The purpose-built editor in Grok Build (formerly Cursor) is more integrated.
 - You need terminal-first or CLI agent workflows. Look at Claude Code or Aider instead.
 
 ## Capability Shape
@@ -40,7 +40,7 @@ One-line take: Continue is the open-source IDE extension that lets you bring any
 | Autocomplete | Strong | Tab completion with any model |
 | Chat | Strong | Inline chat in the editor |
 | Code editing | Strong | Inline edit and refactor |
-| Agent mode | Medium | Agentic workflows available but less mature than Cursor or Cline |
+| Agent mode | Medium | Agentic workflows available but less mature than Grok Build (formerly Cursor) or Cline |
 | Model flexibility | Very strong | Cloud, local, or self-hosted — any provider |
 | Team config | Strong | Hub and Mission Control for distributing assistant settings |
 | CI integration | Medium | PR checks via markdown rules |

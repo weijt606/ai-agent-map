@@ -80,7 +80,7 @@ Muse Code **没有公开仓库**，所以不进本地图的榜单。
 | --- | --- | --- |
 | [Claude Code](../agents/claude-code.md) | 订阅（Pro/Max） + Fable **按量额度**（11 月 9 日起为 5.2） | Anthropic |
 | [Codex](../agents/codex.md) | 打包进 ChatGPT 计划（Free → Pro）；重度 CLI 走 API | OpenAI |
-| [Cursor](../agents/cursor.md) | 订阅 / 席位 | Cursor |
+| [Grok Build 桌面版（原 Cursor）](../agents/cursor.md) | 订阅 / 席位；新套餐里其他厂商的模型从预付余额扣 | SpaceX |
 | [GitHub Copilot](../agents/github-copilot.md) | 订阅 / 席位；随 GitHub Enterprise 提供时从第一个请求起计量（2026-10-28） | GitHub |
 | [Devin](../agents/devin.md) | 托管席位 + 用量 | Cognition |
 | [Aider](../agents/aider.md)、[Cline](../agents/cline.md)、[Continue](../agents/continue.md) | **开源，自带 key** | 直接付模型 provider |
@@ -91,7 +91,7 @@ Muse Code **没有公开仓库**，所以不进本地图的榜单。
 ## 三种计费形态
 
 - **开源 agent，你直接付模型 provider。** Aider、Cline、Pi、jcode、OpenHands 和各 harness 安装不收许可费，你把它们指向一个模型 API。速率限制和 key 都归你管。
-- **打包订阅。** Claude Code、Codex、Cursor、Copilot 把模型用量折进一个计划，重度用量溢出到按量或 API。上限是计划的合理使用条款。
+- **打包订阅。** Claude Code、Codex、Grok Build、Copilot 把模型用量折进一个计划，重度用量溢出到按量或 API。上限是计划的合理使用条款。
 - **按量额度 / 托管用量。** Claude Code 里的 Fable 额度（11 月 9 日起为 5.2），以及 Devin 这类托管产品，按实际干的活计费。
 
 还有一层**运维负担**：RAM、启动时间、自托管的运维工作。性能优先的 harness 把这点摆到明面——比如 [jcode](../agents/jcode.md) 就主打同类最低 RAM、最快启动，好让很多并行会话跑起来。每个 profile 的"使用成本"一节按项目讲这点。

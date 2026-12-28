@@ -12,13 +12,13 @@
 
 | 路线 | 代表项目 | 适合谁 |
 | --- | --- | --- |
-| 直接执行 | [Claude Code](claude-code.md), [Aider](aider.md), [Codex](codex.md), [Kimi Code](kimi-code.md), [MiMoCode](mimocode.md), [CodeWhale](codewhale.md), [ZCode](zcode.md), [CodeBuddy](codebuddy.md), [OpenCode](opencode.md), [Gemini CLI](gemini-cli.md), [Qwen Code](qwen-code.md), [Grok Build](grok-build.md), [Devin](devin.md), [Jules](jules.md), [oh-my-pi](oh-my-pi.md), [cc-haha](cc-haha.md) | 想直接把 coding 任务交给 agent（在[终端编码 CLI agent](../comparisons/coding-cli-agents.md) 里对比） |
+| 直接执行 | [Claude Code](claude-code.md), [Aider](aider.md), [Codex](codex.md), [Kimi Code](kimi-code.md), [MiMoCode](mimocode.md), [CodeWhale](codewhale.md), [ZCode](zcode.md), [CodeBuddy](codebuddy.md), [OpenCode](opencode.md), [Gemini CLI](gemini-cli.md), [Qwen Code](qwen-code.md), [Grok Build 终端版](grok-build.md), [Devin](devin.md), [Jules](jules.md), [oh-my-pi](oh-my-pi.md), [cc-haha](cc-haha.md) | 想直接把 coding 任务交给 agent（在[终端编码 CLI agent](../comparisons/coding-cli-agents.md) 里对比） |
 | Agent harness 框架 | [DeepSeek Harness](deepseek-harness.md), [Pi](pi.md), [jcode](jcode.md), [OpenHands](openhands.md), [SWE-agent](swe-agent.md), [mini-swe-agent](mini-swe-agent.md), [OpenHarness](openharness.md), [QM](qm.md), [Omnigent](omnigent.md), [TrueForge](trueforge.md) | 想自己掌控 loop、工具表面和权限，不直接接受厂商成品（QM 和 Omnigent 在一层之下同时跑多个 harness） |
 | 前沿 agentic 模型 | [Claude Fable 5.2](claude-fable-5.md)、[Claude Opus 5](claude-opus-5.md)、[GPT-6 Astra](gpt-6-astra.md)、[GPT-5.5](gpt-5.5.md) | 在选要接入自己 agent 系统的模型，或在评估 Anthropic / OpenAI 系 agent 能力上限——天花板与其下的默认档是两个独立决策（Claude Code 的默认 Opus 9 月 22 日从 Opus 5 换成 Opus 5.5，12 月 21 日在多数方案上又换成 Opus 5.6） |
 | 开放权重 agentic 模型 | [Kimi K3](kimi-k3.md)、[GLM-5.3](glm-5.md)、[DeepSeek V4](deepseek-v4.md)、[Qwen3-Coder](qwen3-coder.md) | 想在自己托管、自己承担许可的权重上拿到前沿级能力的人；这几个之间，许可的差别比 benchmark 的差别更大 |
 | Agentic skills 框架 | [Superpowers](superpowers.md), [ECC](ecc.md), [gstack](gstack.md) | 想要一套方法论 + 可组合 skills 层、能接到 Claude Code、Codex、Cursor 等 agent 之上 |
 | 工作流 / orchestration layer | [oh-my-claudecode](oh-my-claudecode.md), [oh-my-codex](oh-my-codex.md), [Ruflo](ruflo.md), [Orca](orca.md), [Paperclip](paperclip.md), [T3 Code](t3-code.md), [Paseo](paseo.md), [herdr](herdr.md), [Paradev](paradev.md) | 已经在用 Claude Code 或 Codex，只想补强 teams、skills 和持久工作流（Ruflo 进一步推到跨机器联邦）；Orca 和 Paperclip 同时调度多个不同的 agent |
-| 编辑器中心工作流 | [Cursor](cursor.md), [Devin Desktop](windsurf.md), [Google Antigravity](antigravity.md), [TRAE](trae.md), [Continue](continue.md) | 想让编辑器本身成为 agent 主表面 |
+| 编辑器中心工作流 | [Grok Build 桌面版（原 Cursor）](cursor.md), [Devin Desktop](windsurf.md), [Google Antigravity](antigravity.md), [TRAE](trae.md), [Continue](continue.md) | 想让编辑器本身成为 agent 主表面 |
 | review-first 自动化 | [Cline](cline.md), [GitHub Copilot](github-copilot.md), [Automagik Genie](froge-code.md), [CoStrict](costrict.md), [Open Code Review](open-code-review.md) | 想把 review 和人工节奏留在核心（CoStrict 瞄准企业严格流程 + 私有化部署；Open Code Review 只做评审，为 CI 里的准确率调优） |
 | 通用自主 agent | [AutoGPT](autogpt.md), [Agent Zero](agent-zero.md), [BabyAGI](babyagi.md), [Julep](julep.md), [GenericAgent](generic-agent.md), [ml-intern](ml-intern.md), [WorkBuddy](workbuddy.md), [Kimi Work](kimi-work.md), [DeerFlow](deer-flow.md) | 想要通用自主任务执行（ml-intern 是 ML 工程取向的特化版） |
 | 自建系统 | [LangChain](langchain.md), [LangGraph](langgraph.md), [CrewAI](crewai.md), [LlamaIndex](llamaindex.md), [Haystack](haystack.md), [Semantic Kernel](semantic-kernel.md), [DSPy](dspy.md), [Pydantic AI](pydantic-ai.md), [eve](eve.md), [Microsoft Agent Framework](microsoft-agent-framework.md), [OpenAI Agents SDK](openai-agents-sdk.md), [Google ADK](google-adk.md), [Mastra](mastra.md) | 想自己搭 agent system（eve 和 Mastra 还自带渠道、定时、沙箱和审批） |
@@ -109,7 +109,7 @@
 | [Codex](codex.md) | execution | 否（Codex CLI 开源） | ChatGPT 内的云端软件工程 agent | 已按当前产品边界核验 |
 | [oh-my-claudecode](oh-my-claudecode.md) | multi-agent | 是 | Claude Code 之上的工作流和 orchestration layer | 已核验，附带包名说明 |
 | [oh-my-codex](oh-my-codex.md) | multi-agent | 是 | Codex CLI 之上的工作流和 orchestration layer | 已核验 |
-| [Cursor](cursor.md) | platform | 否 | 覆盖本地编码、集成和后台 agent 的 AI 编辑器 | 已核验 |
+| [Grok Build 桌面版（原 Cursor）](cursor.md) | platform | 否 | 覆盖本地编码、集成和后台 agent 的 AI 编辑器 | 已核验 |
 | [GitHub Copilot](github-copilot.md) | platform | 否 | VS Code / GitHub 里的多表面 agent 平台 | 已核验 |
 | [Cline](cline.md) | execution | 是 | approval-first 编辑器内 coding agent | 已核验 |
 | [Devin Desktop](windsurf.md) | platform | 否 | 原 Windsurf（2026-06-02 改名）：从 VS Code 派生的编辑器，自带 Devin Local agent，可通过 ACP 接入第三方 agent，并能连接云端 Devin | 2026-12-27 按 Cognition 官方文档、博客与更新日志核验 |
@@ -204,7 +204,7 @@
 | [eve](eve.md) | 平台 / agent 框架 | 是 | Vercel 的文件系统优先 agent 框架——持久化执行、每 agent 沙箱、审批、subagent、evals、渠道适配 | 对照上游 README 与发布博文核验（2026-08 补漏收录） |
 | [Kimi Code](kimi-code.md) | execution | 是（MIT） | Moonshot AI 官方、Kimi 原生的终端 coding CLI（kimi-cli 继任者） | 已按仓库核验 |
 | [MiMoCode](mimocode.md) | execution | 是（MIT） | 小米官方的 MiMo 终端 coding agent，内置跨会话记忆 | 已按仓库核验 |
-| [Grok Build](grok-build.md) | execution | Apache-2.0（源码可见；不接受外部贡献） | SpaceXAI 官方的 Rust 终端 coding agent：全屏 TUI、headless CI 模式、ACP 编辑器服务 | 已按仓库核验 |
+| [Grok Build 终端版](grok-build.md) | execution | 仅旧版（Apache-2.0）；公开源码不含 2.x 版 | SpaceX 的终端编码 agent：Grok 和其他厂商的模型、headless、ACP，可交给云端 | 2026-12-28 按官方文档和仓库核验 |
 | [CoStrict](costrict.md) | review-first 自动化 | 仅插件（Apache-2.0） | 基于 Roo Code 的企业 coding agent，含严格流程和 AI 代码评审 | 2026-12-27 已核验 |
 | [Open Code Review](open-code-review.md) | review-first 自动化 | 是（Apache-2.0） | 阿里的准确率优先代码评审 CLI：模型外面包确定性流水线，带 CI 与 agent 插件表面 | 已按仓库核验 |
 | [QM](qm.md) | harness 框架 / 多人协作 | 是（MIT） | Y Combinator 的多人协作 agent，跑在 Slack 和 web：按人和按房间分作用域、自托管、harness 无关 | 已按仓库核验 |
@@ -216,7 +216,7 @@
 | [Claude（Cowork）](claude-cowork.md) | 个人 agent | 否 | Cowork 已并入 Claude 应用——任务可定时、在隔离的云端会话里持续运行，三种命名清楚的审批模式 | 2026-10-21 按一手页面核验 |
 | [Claude Duet](claude-duet.md) | 个人 agent | 否 | Anthropic 独立的主动型 agent 应用：早间简报、每隔几小时查一次你的账号、自己的虚拟机，发送、付款、签字、删除前都要你批准；美国候补名单 | 2026-10-28 按一手页面核验 |
 | [Muse（Meta）](meta-muse.md) | 个人 agent | 否 | Meta 在自家应用和 WhatsApp 里的跑腿 agent——专属云端虚拟机、一次性卡号付款，美国小范围测试，新加坡已开放 | 2026-10-21 按一手页面核验 |
-| [Grok Bot](grok-bot.md) | 个人 agent | 否 | xAI 的一组常驻 Bot，共用 Cursor 云上的一台电脑，可按计划重跑保存的技能 | 2026-10-21 按一手页面核验 |
+| [Grok Bot](grok-bot.md) | 个人 agent | 否 | SpaceX 的一组常驻 Bot，共用 Grok Build（原 Cursor）云上的一台电脑，可按计划重跑保存的技能 | 2026-10-21 按一手页面核验 |
 | [Cue（Manus）](manus-cue.md) | 个人 agent | 否 | Manus 的个人 agent 应用，每个 agent 都有自己的邮箱、电话、钱包和电脑；邀请制抢先体验 | 2026-10-21 按一手页面核验 |
 | [豆包](doubao.md) | 个人 agent | 否 | 字节跳动的助手，带工作任务模式，以及在合作手机上操作其他应用的系统级手机助手（Beta） | 2026-10-21 按一手页面核验 |
 | [千问 App](qwen-app.md) | 个人 agent | 否 | 阿里的消费级应用变成了跑腿 agent——成品交付、定时任务、外卖、酒店和政务 | 2026-10-21 按一手页面核验 |

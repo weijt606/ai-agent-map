@@ -8,6 +8,14 @@ AI Agent Map 不追求变成“最长的 agent 链接列表”。
 
 这个仓库刻意把门槛设窄：如果一页内容不能明显帮助读者更快做选择，那它大概率不该进来。
 
+## 推荐一个 agent
+
+不需要自己写页面。[打开推荐表单](https://github.com/weijt606/ai-agent-map/issues/new?template=suggest-agent.yml)，填上官方链接，说明它适合谁就行。项目作者可以推荐自己的项目，表单里会请你注明。
+
+之后的流程：维护者核对官方资料，然后决定写完整档案、简短提及，或者不收录。收录免费。付费不能换来收录、更好的评价或更高的排名。不是每个推荐都会收录，也没有固定的回复时间。
+
+要更正已有页面，用[更正表单](https://github.com/weijt606/ai-agent-map/issues/new?template=correction.yml)。两个表单的内容都是公开的，请不要填写个人信息或保密内容。
+
 ## 欢迎补什么
 
 - 真正会进入主流 shortlist 的 agent profile。

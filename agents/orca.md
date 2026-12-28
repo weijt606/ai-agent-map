@@ -75,7 +75,7 @@ The **mobile companion** is a remote control, not an editor: it shows every work
 - You want a policy layer that enforces approvals and spend limits across agents. Orca does the opposite by default: it [launches supported agents with their permission-bypass flags](https://orca.dev/docs/agents/supported) unless you choose Manual under Settings → Agents → Agent Permissions. [Omnigent](omnigent.md) puts approval and spend policies in front of every harness.
 - You want to manage agents as a team with goals, budgets and an org chart rather than as worktrees. That is [Paperclip](paperclip.md).
 - You need stable interfaces. Releases land most days (`v1.4.239` to `v1.4.242` shipped Oct 24 to Oct 27, 2026), and the multi-agent orchestration, Cloud VM and Remote Orca Server features carry experimental or beta labels.
-- You want to stay inside your existing editor. Orca is a separate desktop app; see [Cline](cline.md) (inside VS Code) or [Cursor](cursor.md) (an AI-first editor).
+- You want to stay inside your existing editor. Orca is a separate desktop app; see [Cline](cline.md) (inside VS Code) or [Grok Build desktop app (formerly Cursor)](cursor.md) (an AI-first editor).
 
 ## Capability Shape
 

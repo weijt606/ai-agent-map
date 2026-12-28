@@ -48,4 +48,4 @@
 
 ## 底线
 
-OpenHarness 卡在两个极端之间：比 [mini-swe-agent](mini-swe-agent.md)（故意做得很小）重得多，又比 [Cursor](cursor.md)、[Claude Code](claude-code.md) 这类厂商成品轻。10 子系统架构、anthropics/skills 兼容、MCP 支持，让它成为本仓库收录的 harness 里最"基础设施形态"的那一个——如果你想研究一个生产级 agent runtime 怎么搭出来，或者要自己写一个，这是最干净的可 fork 起点。注意它和 [CLI-Anything](cli-anything.md) 是同一个 HKUDS 团队——两个项目处在同一条「让 agent 变得生产原生」的研究线上。
+OpenHarness 卡在两个极端之间：比 [mini-swe-agent](mini-swe-agent.md)（故意做得很小）重得多，又比 [Grok Build 桌面版（原 Cursor）](cursor.md)、[Claude Code](claude-code.md) 这类厂商成品轻。10 子系统架构、anthropics/skills 兼容、MCP 支持，让它成为本仓库收录的 harness 里最"基础设施形态"的那一个——如果你想研究一个生产级 agent runtime 怎么搭出来，或者要自己写一个，这是最干净的可 fork 起点。注意它和 [CLI-Anything](cli-anything.md) 是同一个 HKUDS 团队——两个项目处在同一条「让 agent 变得生产原生」的研究线上。

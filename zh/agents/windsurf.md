@@ -69,7 +69,7 @@ Cognition 表示原有套餐和权限不变，设置、扩展和快捷键可以�
 
 ## 最后一句
 
-把它当成 Devin 的桌面应用来评估，不要套用以前对 Windsurf 的印象：agent、计费方式和首屏都换了。想找最接近的替代，可以拿它和 [Cursor](cursor.md)、[Google Antigravity](antigravity.md) 比。
+把它当成 Devin 的桌面应用来评估，不要套用以前对 Windsurf 的印象：agent、计费方式和首屏都换了。想找最接近的替代，可以拿它和 [Grok Build 桌面版（原 Cursor）](cursor.md)、[Google Antigravity](antigravity.md) 比。
 
 ## 来源
 

@@ -1,63 +1,86 @@
-# Grok Build
+# Grok Build TUI
 
 [![ZH](https://img.shields.io/badge/ZH-%E4%B8%AD%E6%96%87-dc2626?style=for-the-badge&labelColor=991b1b)](../zh/agents/grok-build.md)
 [![EN](https://img.shields.io/badge/EN-CURRENT-2563eb?style=for-the-badge&labelColor=1d4ed8)](grok-build.md)
 [![Home](https://img.shields.io/badge/HOME-README-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-One-line take: Grok Build (`grok`) is SpaceXAI's official terminal coding agent — a Rust, full-screen TUI that edits code, runs shell commands, searches the web, and manages long-running tasks, and that also runs headless in CI or embeds in editors over ACP.
+One-line take: Grok Build TUI is SpaceX's terminal coding agent, run with the `grok` command. Version 2, released on November 30, 2026, joined the older Grok CLI with Cursor's `agent` command. Pick it if you want Grok in the terminal with a way to hand work to the cloud.
 
-> **Naming and boundary:** the binary is `grok`, the product is **Grok Build**, and the repo is [`xai-org/grok-build`](https://github.com/xai-org/grok-build) under the `x.ai` domain — but the README, logo, and docs brand the vendor as **SpaceXAI**. Treat "xAI" and "SpaceXAI" as the same vendor surface. The built artifact is named `xai-grok-pager`; official installs ship it as `grok`.
+> **Two products share one name.** This page covers the `grok` command. The desktop app with the editor is [the former Cursor](cursor.md), a separate install with separate settings and permissions.
 
-> **Source-available, not community-developed.** The Apache-2.0 license is real, but the repo is *synced periodically from the SpaceXAI monorepo* (a `SOURCE_REV` file records the upstream commit), and `CONTRIBUTING.md` states plainly that **external contributions are not accepted**. You can read, fork, and build it; you cannot upstream to it. This is the opposite of the fork-and-own harness bargain.
+> **The public source is not version 2.** `xai-org/grok-build` is Apache-2.0, but it was last updated on September 29, 2026, two months before version 2. It is a periodic copy of an internal repository and does not accept outside contributions. Treat version 2 as closed until newer source appears.
 
 ## Quick Read
 
 | Item | Conclusion |
 | --- | --- |
-| Vendor | SpaceXAI / xAI (`xai-org/grok-build`, x.ai/cli) |
-| Route | Direct execution — vendor-official terminal coding agent |
-| Open source | Apache-2.0 (source-available; external contributions not accepted) |
-| Implementation | Rust |
-| License | Apache-2.0 (first-party code); vendored third-party under original licenses |
-| Models | Grok — browser OAuth to a SpaceXAI account on first launch |
-| Best for | Developers on Grok models who want a fast, first-party TUI with headless CI and editor (ACP) reach |
-| Main cost | Public since mid-July 2026 and vendor-bound; you cannot contribute upstream despite the OSS license |
+| Vendor | SpaceX, under the SpaceXSI brand (earlier xAI, then SpaceXAI) |
+| Route | Direct execution: the vendor's own terminal coding agent |
+| Open source | The older version only: Rust, Apache-2.0, no outside contributions |
+| Models | Grok and Composer. `/model` also lists other vendors' models and open models, depending on your plan. `config.toml` can add a compatible endpoint with your own key |
+| Best for | Developers who want Grok models in the terminal, in scripts or in an editor over ACP |
+| Main cost | Tied to a SpaceXSI account or API key; the current version cannot be read or built from public source |
+| Current version (2026-12-28) | 2.0.25 on the stable update channel (2026-12-18). The newest changelog entry is 2.0.13 (2026-12-05) |
+| Platforms | macOS, Linux with glibc 2.28+, Windows through PowerShell or WSL |
+| Documentation | https://docs.grok.com/build/overview |
 | GitHub repo | https://github.com/xai-org/grok-build |
+
+## What Changed In Version 2
+
+| Older Grok CLI | Version 2 |
+| --- | --- |
+| Its own agent, separate from Cursor's `agent` command | One `grok` command: the Grok interface with an updated version of Cursor's agent underneath |
+| Grok by default; other models only through your own endpoint | The model list also has other vendors' models and open models, if your plan includes them |
+| No handover to the cloud (Cursor's `agent` already had it) | Cloud send passes the session to a cloud agent. Remote Control lets you follow a local session from a phone |
+| Subagents that report to the main agent | Agents can also message each other, and a JavaScript workflow can run many of them |
+
+To update, run `grok update --channel unified` from the older Grok CLI, or `cursor-agent update --channel grok` from the older `agent` command. If `grok --version` starts with `2.`, you have the new one. `grok update --legacy-stable` goes back if you came from the Grok CLI.
 
 ## When To Pick It
 
-- You are already on Grok/SpaceXAI models and want the agent loop and the model shipped by the same team, rather than a third-party harness pointed at an xAI endpoint.
-- You want one binary that covers three modes: an interactive full-screen TUI (mouse-interactive, themeable), **headless** execution for scripting and CI, and an **ACP** agent server so ACP-compatible editors can drive it — the same three-surface shape [Kimi Code](kimi-code.md) offers on the Moonshot side.
-- You want the extension surface the current generation expects — MCP servers, skills, plugins, hooks, slash commands — with sandboxing and workspace checkpoints built into the runtime rather than bolted on.
-- You want a Rust implementation for boot speed and footprint, like [jcode](jcode.md), but from a vendor rather than an independent project.
+- You use Grok models and want the agent and the model from the same vendor.
+- You want one command for interactive work, scripts and CI (`grok -p`), and editors that speak ACP.
+- You start work in the terminal and want to finish it in the cloud or follow it from a phone.
+- You are moving from another tool. `/import-claude`, `/resume-claude` and `/resume-codex` bring over settings or sessions.
 
 ## When Not To Pick It
 
-- You want to own and extend the loop — the license lets you fork, but development is closed and the tree is a monorepo export, so your changes live downstream forever. [Pi](pi.md), [jcode](jcode.md), or [OpenHands](openhands.md) are the fork-and-own picks.
-- You want provider neutrality as the core value. Grok Build authenticates to a SpaceXAI account by design; a provider-agnostic base like [Pi](pi.md), [jcode](jcode.md), or [OpenCode](opencode.md) is safer if you switch models often.
-- You need a mature, stable surface today — the repo has been public only since mid-July 2026 and is moving fast.
-- You need cloud delegation, scheduled background runs, or parallel remote agents — that is [Codex](codex.md), [Devin](devin.md), or [Claude Managed Agents](claude-managed-agents.md) territory.
+- You want to read, change or build what you run. Choose [OpenCode](opencode.md), [Pi](pi.md), [jcode](jcode.md) or [Codex](codex.md).
+- You want a tool that favours no vendor. You can add your own endpoints here, but the account, plan and defaults are SpaceX's. [OpenCode](opencode.md) and [Pi](pi.md) are built around connecting many providers.
+- You are on the free or Plus plan and want the cloud or phone features. Cloud agents and the phone app start at Premium or come with an older paid Cursor plan.
+- You need a settled tool. Version 2 is a month old, and it has its own installer and update channel.
 
 ## Capability Shape
 
 | Dimension | Assessment | Notes |
 | --- | --- | --- |
-| Terminal workflow | Very strong | Full-screen, mouse-interactive TUI with scrollback, modals, theming, slash commands |
-| Code execution | Very strong | Shell execution, file edits, and search as first-class tools; sandboxing and workspace checkpoints in the runtime |
-| Grok model tuning | Very strong | First-party; agent and model ship from the same vendor |
-| Delivery surfaces | Strong | One binary in three modes — interactive TUI, headless (scripting/CI), and ACP agent server for editors |
-| Extensibility | Strong | MCP servers, skills, plugins, hooks — though extensions live beside a tree you cannot upstream to |
-| Provider neutrality | Not the goal | Browser OAuth to a SpaceXAI account is the default and documented path |
-| Community development | Not the goal | Contributions explicitly not accepted; repo is a periodic monorepo sync |
+| Terminal workflow | Very strong | Full-screen interface with plan and ask modes |
+| Code execution | Very strong | Shell, file edits and search, with an optional sandbox |
+| Several agents at once | Strong | Built-in subagents, messages between agents and workflows |
+| Delivery surfaces | Strong | Terminal, headless runs, ACP editors, cloud send and Remote Control |
+| Memory | Medium | Memory across sessions is on by default |
+| Extensibility | Strong | MCP, skills, plugins and hooks |
+| Model choice | Medium | The built-in list depends on the plan; your own endpoints need manual setup |
+| Community development | Not the goal | Outside contributions are not accepted |
+
+## Safety Settings To Check First
+
+- **The sandbox is off by default.** Turn it on with `grok --sandbox workspace`, or `strict` for code you do not trust. On macOS, `strict` and `read-only` do not block network access for the commands it runs.
+- **Auto is the default permission mode.** A classifier approves calls it considers safe. If Auto is not available, Grok asks you. `deny` rules apply in every mode.
+- **Cloud send uploads your changes.** It pushes them to a new branch on `origin`, including uncommitted files, and the branch stays there until you delete it. It skips files that git ignores and common credential files such as `.env`; any other file with a secret in it is sent. The conversation goes along too.
 
 ## Lineage Note
 
-Per the repo's own `THIRD-PARTY-NOTICES` and the crate-local notice in `xai-grok-tools`, Grok Build carries **in-tree source ports of [`openai/codex`](codex.md) and `sst/opencode` (now [`anomalyco/opencode`](opencode.md)) tool implementations**, with the Apache §4(b) change notice attached. That is worth knowing when comparing tool behavior: the tool layer is not a clean-room design, and some of its semantics will feel familiar if you have used Codex.
+The public source states in its third-party notices that it contains tool code ported from [Codex](codex.md) and [OpenCode](opencode.md). Whether that is still so in version 2 cannot be checked from outside.
 
 ## Operating Cost
 
-Complexity is Low–Medium to *use*, higher to *depend on*. Install is a one-line script (`curl -fsSL https://x.ai/cli/install.sh | bash`, or PowerShell on Windows) with prebuilt macOS/Linux/Windows binaries, and first launch handles auth in the browser. Building from source is heavier than most: it needs a pinned Rust toolchain plus **DotSlash** for hermetic tooling (`protoc`), the root `Cargo.toml` is generated and read-only, and Windows source builds are best-effort. The strategic cost is the governance shape — a vendor-controlled tree, public only since mid-July 2026, you cannot contribute to, so every local change is a permanent downstream diff.
+Complexity is Low to Medium. Installing is one command (`curl -fsSL https://x.ai/cli/unified/install.sh | bash`, or the PowerShell version), and the first start opens a browser to sign in. The address `x.ai/cli/install.sh` installs the older version. The larger cost is dependence on one vendor for the account, the plan and the update channel.
 
 ## Bottom Line
 
-Grok Build is the vendor-official answer to "I want a Claude-Code-style terminal agent, but Grok-native and in Rust." It arrived unusually loud — 23k stars and 4.4k forks inside two weeks — and the substance is real: a polished TUI, headless CI mode, ACP editor reach, MCP/skills/plugins/hooks, and sandboxing. Read the governance carefully, though: Apache-2.0 here means *source-available*, not *community-built*, and the model path points at SpaceXAI. If you want the same Rust-grade speed with a loop you actually own, see [jcode](jcode.md) or [Pi](pi.md); for the vendor-official equivalents on other model stacks, see [Codex](codex.md), [Claude Code](claude-code.md), [Kimi Code](kimi-code.md), and [MiMoCode](mimocode.md). For the route-level comparison, see [coding CLI agents](../comparisons/coding-cli-agents.md).
+Version 2 is a much wider tool than the Grok CLI this page used to describe: more models, several agents and a path to the cloud. It is also less open, because the public source stopped before it. For the vendor's own equivalents elsewhere, see [Codex](codex.md), [Claude Code](claude-code.md) and [Kimi Code](kimi-code.md). For all of them side by side, see [coding CLI agents](../comparisons/coding-cli-agents.md).
+
+## Sources
+
+Checked on 2026-12-28 against the vendor's pages and the repository. This page is based on documentation; version 2 was not test-run. [What is new](https://docs.grok.com/build/whats-new) · [Overview](https://docs.grok.com/build/overview) · [Permissions](https://docs.grok.com/build/features/permissions) · [Sandbox](https://docs.grok.com/build/features/sandbox) · [Settings](https://docs.grok.com/build/settings/reference) · [Rename announcement](https://forum.cursor.com/t/cursor-is-now-grok-build/179623) · [Changelog](https://grok.com/product/build/changelog) · [Repository](https://github.com/xai-org/grok-build)

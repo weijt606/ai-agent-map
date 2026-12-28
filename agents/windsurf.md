@@ -69,7 +69,7 @@ Complexity is Medium. The editor is easy to start with. The work is in setting p
 
 ## Bottom Line
 
-Judge it as Devin's desktop app, not as the Windsurf you may have read about: the agent, the billing and the first screen have all changed. If you want the closest alternative, compare it with [Cursor](cursor.md) and [Google Antigravity](antigravity.md).
+Judge it as Devin's desktop app, not as the Windsurf you may have read about: the agent, the billing and the first screen have all changed. If you want the closest alternative, compare it with [Grok Build desktop app (formerly Cursor)](cursor.md) and [Google Antigravity](antigravity.md).
 
 ## Sources
 

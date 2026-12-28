@@ -80,7 +80,7 @@ Four things this tier changes:
 | --- | --- | --- |
 | [Claude Code](../agents/claude-code.md) | Subscription (Pro/Max) + **metered credits** for Fable (5.2 since Nov 9) | Anthropic |
 | [Codex](../agents/codex.md) | Bundled in ChatGPT plans (Free → Pro); API for heavy CLI use | OpenAI |
-| [Cursor](../agents/cursor.md) | Subscription / seat | Cursor |
+| [Grok Build desktop app (formerly Cursor)](../agents/cursor.md) | Subscription / seat; other vendors' models from prepaid credit on the new plans | SpaceX |
 | [GitHub Copilot](../agents/github-copilot.md) | Subscription / seat; where Copilot comes with GitHub Enterprise, metered from the first request (Oct 28 2026) | GitHub |
 | [Devin](../agents/devin.md) | Managed seat + usage | Cognition |
 | [Aider](../agents/aider.md), [Cline](../agents/cline.md), [Continue](../agents/continue.md) | **Open source, bring your own key** | The model provider directly |
@@ -91,7 +91,7 @@ Four things this tier changes:
 ## Three Billing Patterns
 
 - **Open-source agent, you pay the model provider.** Aider, Cline, Pi, jcode, OpenHands and the harnesses install without a licence fee, and you point them at a model API. You own rate limits and keys.
-- **Bundled subscription.** Claude Code, Codex, Cursor, and Copilot fold model usage into a plan, with overflow to metered or API use for heavy use. The limit is the plan's fair-use terms.
+- **Bundled subscription.** Claude Code, Codex, Grok Build and Copilot fold model usage into a plan, with overflow to metered or API use for heavy use. The limit is the plan's fair-use terms.
 - **Metered credits / managed usage.** Fable credits inside Claude Code (5.2 since Nov 9), and managed products like Devin, bill by actual work done.
 
 There is also an **operating burden**: RAM, boot time, and the ops work of self-hosting. Performance-first harnesses make this explicit — [jcode](../agents/jcode.md), for instance, advertises the lowest RAM and fastest boot in its class so many parallel sessions can run. Each profile's "Operating Cost" section covers this per project.

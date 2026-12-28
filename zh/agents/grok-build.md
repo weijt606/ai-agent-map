@@ -1,63 +1,86 @@
-# Grok Build
+# Grok Build 终端版
 
 [![ZH](https://img.shields.io/badge/ZH-CURRENT-dc2626?style=for-the-badge&labelColor=991b1b)](grok-build.md)
 [![EN](https://img.shields.io/badge/EN-English-2563eb?style=for-the-badge&labelColor=1d4ed8)](../../agents/grok-build.md)
 [![主页](https://img.shields.io/badge/%E8%BF%94%E5%9B%9E-%E4%B8%BB%E9%A1%B5-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-一句话判断：Grok Build（`grok`）是 SpaceXAI 官方的终端 coding agent——Rust 写的全屏 TUI，能改代码、跑 shell、搜网页、管理长任务，同时还能在 CI 里 headless 运行、或通过 ACP 嵌进编辑器。
+一句话判断：Grok Build 终端版（Grok Build TUI）是 SpaceX 的终端编码 agent，命令是 `grok`。2026 年 11 月 30 日发布的 2.x 版，把旧 Grok CLI 和 Cursor 的 `agent` 命令合到了一起。想在终端里用 Grok，又想能把活交给云端，可以选它。
 
-> **命名与边界：** 二进制叫 `grok`，产品叫 **Grok Build**，仓库是 [`xai-org/grok-build`](https://github.com/xai-org/grok-build)、域名 `x.ai`——但 README、logo 和文档把厂商标成 **SpaceXAI**。把 "xAI" 和 "SpaceXAI" 当作同一个厂商来看。构建产物名为 `xai-grok-pager`，官方安装包发出来时叫 `grok`。
+> **两个产品共用一个名字。** 本页说的是 `grok` 命令。带编辑器的桌面应用是[原来的 Cursor](cursor.md)，要另外安装，设置和权限也是独立的。
 
-> **源码可见，但不是社区共建。** Apache-2.0 许可是真的，但这个仓库是*从 SpaceXAI monorepo 周期性同步*出来的（根目录 `SOURCE_REV` 文件记录上游 commit），而且 `CONTRIBUTING.md` 明说**不接受外部贡献**。你可以读、可以 fork、可以自己构建；但你无法把改动合回上游。这和"fork 了就归你"的 harness 交易正好相反。
+> **公开的源码不是 2.x 版。** `xai-org/grok-build` 是 Apache-2.0，但最后一次更新是 2026 年 9 月 29 日，比 2.x 版早两个月。它是内部仓库的定期副本，不接受外部贡献。在新源码出现之前，请把 2.x 当成闭源产品看。
 
 ## 速读
 
 | 项目 | 结论 |
 | --- | --- |
-| 厂商 | SpaceXAI / xAI（`xai-org/grok-build`，x.ai/cli） |
-| 路线 | 直接执行——厂商官方终端 coding agent |
-| 开源 | Apache-2.0（源码可见；不接受外部贡献） |
-| 实现 | Rust |
-| 许可证 | Apache-2.0（一方代码）；vendored 三方代码沿用原许可证 |
-| 模型 | Grok——首次启动时浏览器 OAuth 登录 SpaceXAI 账号 |
-| 适合 | 已经在用 Grok 模型、想要一个快速的一方 TUI，并且要 headless CI 和编辑器（ACP）触达的开发者 |
-| 主要代价 | 2026 年 7 月中旬才公开，且绑定厂商；顶着 OSS 许可证但你无法向上游贡献 |
+| 厂商 | SpaceX，品牌名 SpaceXSI（之前叫 xAI，后来叫 SpaceXAI） |
+| 路线 | 直接执行：厂商自己的终端编码 agent |
+| 开源 | 只有旧版：Rust，Apache-2.0，不接受外部贡献 |
+| 模型 | Grok 和 Composer。`/model` 里还会列出其他厂商的模型和开放模型，取决于套餐。也可以在 `config.toml` 里用自己的 key 添加兼容接口 |
+| 适合 | 想在终端、脚本或支持 ACP 的编辑器里用 Grok 模型的开发者 |
+| 主要代价 | 绑定 SpaceXSI 账号或 API key；当前版本无法从公开源码阅读或构建 |
+| 当前版本（2026-12-28） | 稳定更新渠道是 2.0.25（2026-12-18）；更新日志里最新的一条是 2.0.13（2026-12-05） |
+| 平台 | macOS，glibc 2.28+ 的 Linux，Windows 通过 PowerShell 或 WSL |
+| 文档 | https://docs.grok.com/build/overview |
 | GitHub 仓库 | https://github.com/xai-org/grok-build |
+
+## 2.x 版变了什么
+
+| 旧 Grok CLI | 2.x 版 |
+| --- | --- |
+| 用自己的 agent，与 Cursor 的 `agent` 命令各管各的 | 一个 `grok` 命令：Grok 的界面，底层换成更新后的 Cursor agent |
+| 默认只有 Grok，其他模型要自己配接口 | 模型列表里还有其他厂商的模型和开放模型，前提是套餐包含 |
+| 不能交接给云端（Cursor 的 `agent` 当时已经可以） | Cloud send 可以把会话交给云端 agent，Remote Control 可以用手机跟进本地会话 |
+| 子 agent 只向主 agent 汇报 | agent 之间也能互发消息，还可以用 JavaScript workflow 调度多个子 agent |
+
+升级方法：旧 Grok CLI 运行 `grok update --channel unified`，旧 `agent` 命令运行 `cursor-agent update --channel grok`。`grok --version` 以 `2.` 开头就是新版。从 Grok CLI 升级的，可以用 `grok update --legacy-stable` 退回。
 
 ## 什么时候选它
 
-- 你本来就在用 Grok/SpaceXAI 的模型，想要 agent 循环和模型出自同一个团队，而不是拿第三方 harness 去接 xAI 的 endpoint。
-- 你想要一个二进制覆盖三种模式：交互式全屏 TUI（支持鼠标、可换主题）、脚本和 CI 用的 **headless** 执行、以及让 ACP 编辑器来驱动它的 **ACP** agent server——和 [Kimi Code](kimi-code.md) 在月之暗面那边给出的三面形态一样。
-- 你想要这一代该有的扩展面——MCP server、skills、插件、hooks、slash 命令——而且沙箱和工作区 checkpoint 是做进运行时的，不是外挂的。
-- 你想要 Rust 实现带来的启动速度和低占用，像 [jcode](jcode.md) 那样，但来自厂商而不是独立项目。
+- 你在用 Grok 模型，希望 agent 和模型出自同一家。
+- 你想用一个命令覆盖交互使用、脚本和 CI（`grok -p`），以及支持 ACP 的编辑器。
+- 你在终端里开始工作，想在云端做完，或者用手机跟进。
+- 你从别的工具迁移过来。`/import-claude`、`/resume-claude` 和 `/resume-codex` 可以带来设置或会话。
 
 ## 什么时候别选它
 
-- 你想拥有并改造这个循环——许可证允许你 fork，但开发是封闭的、这棵树只是 monorepo 的导出，所以你的改动会永远活在下游。要 fork 就归你，那是 [Pi](pi.md)、[jcode](jcode.md) 或 [OpenHands](openhands.md)。
-- 你把厂商中立当作核心价值。Grok Build 设计上就是登录 SpaceXAI 账号；如果你经常换模型，[Pi](pi.md)、[jcode](jcode.md) 或 [OpenCode](opencode.md) 这种厂商无关的底座更稳。
-- 你今天就需要成熟稳定的界面——这个仓库 2026 年 7 月中旬才公开，还在快速变动。
-- 你需要云端委派、定时后台运行或并行远端 agent——那是 [Codex](codex.md)、[Devin](devin.md) 或 [Claude Managed Agents](claude-managed-agents.md) 的地盘。
+- 你想阅读、修改或自己构建正在运行的程序。看 [OpenCode](opencode.md)、[Pi](pi.md)、[jcode](jcode.md) 或 [Codex](codex.md)。
+- 你想要不偏向任何厂商的工具。这里也能加自己的接口，但账号、套餐和默认设置都是 SpaceX 的。[OpenCode](opencode.md) 和 [Pi](pi.md) 本来就是为接多家厂商设计的。
+- 你用的是免费版或 Plus，却想要云端或手机功能。云端 agent 和手机应用需要 Premium 及以上，或旧的 Cursor 付费套餐。
+- 你需要稳定下来的工具。2.x 才发布一个月，安装脚本和更新渠道都是单独的。
 
 ## 能力形态
 
 | 维度 | 评估 | 说明 |
 | --- | --- | --- |
-| 终端工作流 | 很强 | 全屏、支持鼠标的 TUI，带 scrollback、弹窗、主题、slash 命令 |
-| 代码执行 | 很强 | shell 执行、文件编辑、搜索都是一等工具；沙箱和工作区 checkpoint 内建在运行时里 |
-| Grok 模型调优 | 很强 | 一方出品；agent 和模型出自同一厂商 |
-| 交互面 | 强 | 一个二进制三种模式——交互 TUI、headless（脚本/CI）、以及给编辑器用的 ACP agent server |
-| 扩展性 | 强 | MCP server、skills、插件、hooks——但扩展只能长在一棵你无法向上游提交的树旁边 |
-| 厂商中立 | 非目标 | 浏览器 OAuth 登录 SpaceXAI 账号是默认且文档化的路径 |
-| 社区共建 | 非目标 | 明确不接受贡献；仓库是 monorepo 的周期性同步 |
+| 终端工作流 | 很强 | 全屏界面，有计划模式和问答模式 |
+| 代码执行 | 很强 | shell、文件编辑和搜索，沙箱可选 |
+| 多个 agent | 强 | 内置子 agent、agent 间消息和 workflow |
+| 交互面 | 强 | 终端、headless、ACP 编辑器、cloud send 和 Remote Control |
+| 记忆 | 中 | 跨会话记忆默认开启 |
+| 扩展性 | 强 | MCP、skills、插件和 hooks |
+| 模型选择 | 中 | 内置列表取决于套餐，自己的接口要手动配置 |
+| 社区共建 | 非目标 | 不接受外部贡献 |
+
+## 先检查这几项安全设置
+
+- **沙箱默认关闭。** 用 `grok --sandbox workspace` 打开，不信任的代码用 `strict`。在 macOS 上，`strict` 和 `read-only` 不会拦截它所运行命令的网络访问。
+- **默认的权限模式是 Auto。** 分类器会直接放行它认为安全的调用；Auto 不可用时，Grok 会问你。`deny` 规则在所有模式下都有效。
+- **Cloud send 会上传你的改动。** 它会把改动推到 `origin` 的一个新分支，包括没提交的文件；这个分支要你自己删除。git 忽略的文件和 `.env` 之类的常见凭据文件会跳过，其他文件里的密钥则会一起上传。会话内容也会随之发送。
 
 ## 血缘说明
 
-根据仓库自己的 `THIRD-PARTY-NOTICES` 以及 `xai-grok-tools` 里的 crate 级声明，Grok Build 带有 **[`openai/codex`](codex.md) 和 `sst/opencode`（现为 [`anomalyco/opencode`](opencode.md)）工具实现的 in-tree 源码移植**，并附了 Apache §4(b) 的修改声明。在比较工具行为时这点值得知道：工具层不是净室设计，如果你用过 Codex，它的一些语义会让你觉得眼熟。
+公开源码的第三方声明写明，它包含从 [Codex](codex.md) 和 [OpenCode](opencode.md) 移植来的工具代码。2.x 版是否仍然如此，外部无法核实。
 
 ## 使用成本
 
-*用*起来复杂度低到中，*依赖*它则更高。安装是一行脚本（`curl -fsSL https://x.ai/cli/install.sh | bash`，Windows 用 PowerShell），macOS/Linux/Windows 都有预编译二进制，首次启动在浏览器里完成鉴权。从源码构建比大多数项目重：需要固定版本的 Rust 工具链，外加 **DotSlash** 来跑 hermetic 工具（`protoc`），根 `Cargo.toml` 是生成的、只读，而且 Windows 源码构建属于尽力而为。真正的战略成本是治理形态——一棵 2026 年 7 月中旬才公开、厂商控制、你无法贡献的树，所以每一处本地改动都是永久的下游 diff。
+复杂度低到中。安装是一条命令（`curl -fsSL https://x.ai/cli/unified/install.sh | bash`，Windows 有 PowerShell 版），第一次启动会打开浏览器登录。注意 `x.ai/cli/install.sh` 装的是旧版。更大的成本是账号、套餐和更新渠道都依赖同一家厂商。
 
 ## 结论
 
-Grok Build 是"我想要 Claude-Code 那种终端 agent，但要 Grok 原生、而且是 Rust"这个需求的官方答案。它出场异常响亮——两周内 23k star、4.4k fork——而且内容是实的：打磨过的 TUI、headless CI 模式、ACP 编辑器触达、MCP/skills/插件/hooks，还有沙箱。但要仔细读它的治理：这里的 Apache-2.0 意味着*源码可见*，不是*社区共建*，而且模型路径指向 SpaceXAI。如果你想要同样的 Rust 级速度、但循环真正归你，看 [jcode](jcode.md) 或 [Pi](pi.md)；其他模型栈上的官方对应物，看 [Codex](codex.md)、[Claude Code](claude-code.md)、[Kimi Code](kimi-code.md) 和 [MiMoCode](mimocode.md)。路线级对比见 [coding CLI agent](../comparisons/coding-cli-agents.md)。
+2.x 版比本页以前描述的 Grok CLI 宽得多：模型更多，能跑多个 agent，还能接到云端。它也没以前那么开放，因为公开源码停在了它之前。其他厂商的对应产品，看 [Codex](codex.md)、[Claude Code](claude-code.md) 和 [Kimi Code](kimi-code.md)。放在一起比较，看[终端编码 CLI 对比](../comparisons/coding-cli-agents.md)。
+
+## 来源
+
+2026-12-28 按厂商页面和仓库核对。本页依据文档写成，没有实际运行 2.x 版。[新版说明](https://docs.grok.com/build/whats-new) · [概览](https://docs.grok.com/build/overview) · [权限](https://docs.grok.com/build/features/permissions) · [沙箱](https://docs.grok.com/build/features/sandbox) · [设置](https://docs.grok.com/build/settings/reference) · [改名公告](https://forum.cursor.com/t/cursor-is-now-grok-build/179623) · [更新日志](https://grok.com/product/build/changelog) · [仓库](https://github.com/xai-org/grok-build)

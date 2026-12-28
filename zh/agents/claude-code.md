@@ -4,7 +4,7 @@
 [![EN](https://img.shields.io/badge/EN-English-2563eb?style=for-the-badge&labelColor=1d4ed8)](../../agents/claude-code.md)
 [![主页](https://img.shields.io/badge/%E8%BF%94%E5%9B%9E-%E4%B8%BB%E9%A1%B5-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-一句话：如果你想在终端和 IDE 里高频和 agent 协作写代码，Claude Code 通常是最顺手的起点之一。
+一句话：Claude Code 是 Anthropic 的编程 agent，主要在终端和 IDE 里用，也有桌面版和网页版，能直接读写你的代码、执行命令。适合想边聊边改代码的人；它不开源，权限和运行环境要自己管。
 
 ## 一眼判断
 

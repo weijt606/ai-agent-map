@@ -4,7 +4,7 @@
 [![EN](https://img.shields.io/badge/EN-English-2563eb?style=for-the-badge&labelColor=1d4ed8)](../../agents/openclaw.md)
 [![主页](https://img.shields.io/badge/%E8%BF%94%E5%9B%9E-%E4%B8%BB%E9%A1%B5-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-一句话：OpenClaw 更像一个本地优先的 agent runtime 和 control plane，不像单点 coding 工具那样轻。
+一句话：OpenClaw 是一个自己部署的开源 agent 平台，把 agent 接到聊天软件、浏览器、设备和定时任务上，适合长期运行的助手。它比单纯的编程工具重得多，而且默认直接在主机上执行命令、不需要批准；接入其他人或对外开放之前，先设好审批和沙箱。
 
 ## 一眼判断
 

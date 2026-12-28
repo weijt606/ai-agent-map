@@ -4,7 +4,7 @@
 [![EN](https://img.shields.io/badge/EN-CURRENT-2563eb?style=for-the-badge&labelColor=1d4ed8)](claude-code.md)
 [![Home](https://img.shields.io/badge/HOME-README-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-One-line take: if you want a high-frequency coding loop with an agent inside the terminal and IDE, Claude Code is one of the clearest starting points.
+One-line take: Claude Code is Anthropic's coding agent. It works mainly in your terminal and IDE, with desktop and web versions too, reading and editing your code and running commands. It suits people who want to work on code back and forth with an agent. It is not open source, and you manage permissions and the environment yourself.
 
 ## Quick Read
 

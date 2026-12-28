@@ -4,7 +4,7 @@
 [![EN](https://img.shields.io/badge/EN-CURRENT-2563eb?style=for-the-badge&labelColor=1d4ed8)](openclaw.md)
 [![Home](https://img.shields.io/badge/HOME-README-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-One-line take: OpenClaw is better understood as a local-first runtime and control plane than as a lightweight coding tool.
+One-line take: OpenClaw is an open-source agent platform you host yourself. It connects agents to chat apps, browsers, devices and scheduled jobs, and suits long-running assistants. It is much heavier than a coding tool, and by default it runs commands on the host without asking, so set approvals and sandboxing before you connect other people or expose it to a network.
 
 ## Quick Read
 

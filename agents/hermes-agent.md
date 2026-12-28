@@ -4,7 +4,7 @@
 [![EN](https://img.shields.io/badge/EN-CURRENT-2563eb?style=for-the-badge&labelColor=1d4ed8)](hermes-agent.md)
 [![Home](https://img.shields.io/badge/HOME-README-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-One-line take: Hermes Agent is closer to a long-lived self-hosted working environment than to a one-off task runner.
+One-line take: Hermes Agent is an open-source personal agent from Nous Research. You can host it yourself or run it on the company's paid Hermes Cloud. It is built around long-term memory, skills and delegation, and also handles messaging and scheduled jobs. It suits long-term use rather than one-off tasks, and its permissions, tools and memory need ongoing care.
 
 ## Quick Read
 
@@ -28,7 +28,7 @@ One-line take: Hermes Agent is closer to a long-lived self-hosted working enviro
 
 - You only want to throw one coding task at a tool and move on.
 - You do not want to manage models, permissions, toolsets, or backends.
-- You want a vendor-run service. Hermes now has desktop and mobile apps, but you still run and maintain the agent yourself.
+- You want someone else to look after the agent entirely. [Hermes Cloud](https://hermesagent.com/cloud) can host it, but you still decide its permissions, tools and memory.
 
 ## Capability Shape
 

@@ -39,7 +39,7 @@
 | [eve](../agents/eve.md) | TypeScript | Apache-2.0 | 每个会话都[自带](https://eve.dev/docs/guides/deployment/self-hosting) | 按工具设置 |
 | [Mastra](../agents/mastra.md) | TypeScript | Apache-2.0；`ee/` 目录为商业许可 | 接上存储后，[暂停的工作流](https://mastra.ai/docs/workflows/suspend-and-resume)可以恢复；[agent 的崩溃恢复](https://mastra.ai/docs/harness/durable-agents)在测试阶段，默认关闭 | [按工具或按单次运行设置](https://mastra.ai/docs/agents/human-in-the-loop) |
 | [OpenAI Agents SDK](../agents/openai-agents-sdk.md) | Python、TypeScript | MIT | 等待审批的运行可以存下来；崩溃恢复要接[外部引擎](https://openai.github.io/openai-agents-python/running_agents/#durable-execution-integrations-and-human-in-the-loop) | [按工具设置](https://openai.github.io/openai-agents-python/human_in_the_loop/) |
-| [Google ADK](../agents/google-adk.md) | Python、TypeScript、Java、Go、Kotlin | Apache-2.0 | 开启后，Python、Java（实验性质）和 Kotlin 版可以[恢复运行](https://adk.dev/runtime/resume/) | [按工具设置](https://adk.dev/tools-custom/confirmation/)，但不支持它的数据库和 Google Cloud 会话存储 |
+| [Google ADK](../agents/google-adk.md) | Python、TypeScript、Java、Go、Kotlin | Apache-2.0 | 开启后可以[恢复运行](https://adk.dev/runtime/resume/)；文档只列了 Python、Java（实验性质）和 Kotlin | [按工具设置](https://adk.dev/tools-custom/confirmation/)，但不支持它的数据库和 Google Cloud 会话存储 |
 
 以上所有框架，你自己写的工具默认都会直接执行，除非你设置了审批。少数内置工具默认会先询问，比如 Microsoft Agent Framework 的文件访问工具。启用每个工具前都要确认一下。
 

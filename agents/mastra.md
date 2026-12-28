@@ -55,11 +55,11 @@ One-line take: Mastra is a TypeScript framework for putting agents into a web pr
 
 Medium. A first project starts with one command. Before production, settle these:
 
-- **Usage reporting:** on by default, [on servers too](https://mastra.ai/reference/cli/mastra#telemetry). It can include the models used and token counts. Mastra says this data is not anonymous, because it can be linked to a project. Prompts are not in the documented list. Set `MASTRA_TELEMETRY_DISABLED=1` to stop it.
+- **Usage reporting:** on by default, [on servers too](https://mastra.ai/reference/cli/mastra#telemetry). It can include the models used and token counts. Mastra says this data is not anonymous, because it can be linked to a project. It also says the token reports contain no prompts or replies. Set `MASTRA_TELEMETRY_DISABLED=1` to stop it.
 - **Storage:** the default keeps everything in memory and [loses it when the process ends](https://mastra.ai/docs/storage). Approvals and memory need a real database.
 - **Commands:** the local sandbox runs on your own machine with your application's permissions. Turn on isolation or use a remote sandbox for anything you do not trust.
-- **Updates:** lock exact versions and review changes to them. The project releases often, and June showed why automatic updates are a risk.
+- **Updates:** lock exact versions and review changes to them. The project releases often, and June showed why automatic updates are a risk. Use version 1.76.0 or later of the server package (`@mastra/server`): older ones have a [flaw that needs no login](https://github.com/mastra-ai/mastra/security/advisories/GHSA-8982-g8xm-3x5h) and can expose data between users.
 
 ## Bottom Line
 
-The most complete choice on this map for a TypeScript product that needs workflows and memory. Turn off usage reporting if you must, connect a database, and check the licence before you use access control or resell it. If you would rather describe an agent as a folder of files, compare [eve](eve.md). For the full picture, see [AI agent frameworks compared](../comparisons/agent-frameworks.md).
+A strong choice for a TypeScript product that needs workflows and memory in one package. Turn off usage reporting if you must, connect a database, and check the licence before you use access control or resell it. If you would rather describe an agent as a folder of files, compare [eve](eve.md). For the full picture, see [AI agent frameworks compared](../comparisons/agent-frameworks.md).

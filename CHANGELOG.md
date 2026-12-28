@@ -9,9 +9,9 @@ Structural milestones of the map, newest first. The heat tables are refreshed ev
 Three frameworks that the comparison guide could only mention now have full profiles, which brings the map to 120.
 
 - **[OpenAI Agents SDK](agents/openai-agents-sdk.md):** small and quick to learn. Run records go to OpenAI by default.
-- **[Google ADK](agents/google-adk.md):** five languages. Its approvals do not support the session stores that survive a restart.
+- **[Google ADK](agents/google-adk.md):** five languages. Its documentation says approvals do not work with its database or Google Cloud session stores.
 - **[Mastra](agents/mastra.md):** workflows, memory and channels for TypeScript products. Includes a warning about the malicious packages published in June 2026.
-- **[AI agent frameworks compared](comparisons/agent-frameworks.md)** ranks all three and adds two head-to-head sections.
+- **[AI agent frameworks compared](comparisons/agent-frameworks.md)** now covers all three and adds two head-to-head sections.
 
 ## 2026-12-28 — AI agent frameworks compared
 

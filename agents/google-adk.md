@@ -6,7 +6,7 @@
 
 One-line take: Google ADK (Agent Development Kit) is Google's open-source framework for building agents and multi-step workflows in five languages, tuned for Gemini and Google Cloud.
 
-> **Check approvals before you rely on them.** Google's documentation says [tool confirmation](https://adk.dev/tools-custom/confirmation/#known-limitations) does not support its database session store or its Google Cloud session store. Those are the options that keep a session after a restart. Checked 2026-12-28.
+> **Check approvals before you rely on them.** Google's documentation says [tool confirmation](https://adk.dev/tools-custom/confirmation/#known-limitations) does not support two of its main ways to keep sessions: its database store and its Google Cloud store. Test approvals with the store you plan to use, including after a restart. Checked 2026-12-28.
 
 ## Quick Read
 
@@ -17,7 +17,7 @@ One-line take: Google ADK (Agent Development Kit) is Google's open-source framew
 | Open source | Yes, Apache-2.0 |
 | Languages | Python, TypeScript, Java, Go and Kotlin; features differ by language |
 | Best for | Teams on Google Cloud, or teams that write their backend in Java, Go or Kotlin |
-| Main cost | The ready-made long-term memory services run on Google Cloud; some features are missing or experimental outside Python |
+| Main cost | The managed long-term memory services run on Google Cloud; some features are missing or experimental outside Python |
 | Official website | https://adk.dev/ |
 | GitHub repo | https://github.com/google/adk-python |
 
@@ -31,8 +31,8 @@ One-line take: Google ADK (Agent Development Kit) is Google's open-source framew
 
 ## When Not To Pick It
 
-- You want long-term memory without Google Cloud. In Python, the [built-in local option](https://adk.dev/sessions/memory/) loses everything on restart, and the other two are Google Cloud services.
-- You need crash recovery in TypeScript or Go. [Resume](https://adk.dev/runtime/resume/) is documented for Python, Java (experimental) and Kotlin.
+- You want managed long-term memory without Google Cloud. The [two managed services](https://adk.dev/sessions/memory/) both run there. Python also has a simple local SQLite store, and there are [add-ons for your own database](https://adk.dev/integrations/database-memory/).
+- You need documented crash recovery in TypeScript or Go. [Resume](https://adk.dev/runtime/resume/) is documented for Python, Java (experimental) and Kotlin.
 - You want a visual builder. ADK's own [Visual Builder is deprecated](https://adk.dev/visual-builder/).
 - You want a framework with no tie to a model maker. It accepts [other models](https://adk.dev/agents/models/), but Gemini comes first. See [LangGraph](langgraph.md) or [Pydantic AI](pydantic-ai.md).
 
@@ -43,11 +43,11 @@ One-line take: Google ADK (Agent Development Kit) is Google's open-source framew
 | Tool use | Very strong | Your own functions, MCP, OpenAPI and Google services |
 | Orchestration | Very strong | Graphs, code-driven workflows, and ready sequence, loop and parallel agents |
 | Multi-agent | Very strong | Coordinator with subagents; talks to outside agents over A2A |
-| Memory | Medium | Sessions can go in your own database; lasting memory across sessions relies on Google Cloud |
-| Code execution | Medium | [Google-hosted or container options](https://adk.dev/safety/#sandboxed-code-execution); the local executor in Python is named "unsafe" for a reason |
+| Memory | Medium | Sessions can go in your own database; memory across sessions is a simple local store, an add-on or a Google Cloud service |
+| Code execution | Medium | [Google-hosted options](https://adk.dev/safety/#sandboxed-code-execution), [a GKE sandbox](https://adk.dev/integrations/gke-code-executor/) or a container; the local executor in Python is named "unsafe" for a reason |
 | Human approval | Medium | Per tool, off until you set it; see the storage limit above |
 | Scheduling | Limited | [Ambient agents](https://adk.dev/runtime/ambient-agents/) react to events; you supply the timer |
-| Delivery surfaces | Medium | Built-in API server and a [Slack runner](https://adk.dev/integrations/slack/) for Python |
+| Delivery surfaces | Medium | Built-in API server and a [Slack runner](https://adk.dev/integrations/slack/) and an experimental Teams one for Python |
 | Deployment control | Strong | Google Cloud, or your own container anywhere |
 
 ## Operating Cost
@@ -56,8 +56,8 @@ Medium. The basics are quick, but the language you choose decides which features
 
 - **Repeated actions:** after a resume, a tool can [run more than once](https://adk.dev/runtime/resume/#how-it-works). Protect purchases and messages against repeats.
 - **Development screen:** ADK Web is [for development only](https://adk.dev/runtime/web-interface/).
-- **Updates:** a critical flaw let anyone run code on a server without logging in. It was [fixed in Python 1.28.1](https://github.com/advisories/GHSA-rg7c-g689-fr3x). The TypeScript and Go editions have had their own security fixes, so keep each one current.
-- **Version 2:** [released for Python in May 2026](https://adk.dev/2.0/adk-python/) with breaking changes. Version 1 still received updates in December 2026.
+- **Updates:** a critical flaw in Python versions 1.7.0 to 1.28.0 let anyone run code on a server without logging in. It was [fixed in 1.28.1](https://github.com/advisories/GHSA-rg7c-g689-fr3x). TypeScript had a [critical file-access flaw](https://github.com/google/adk-js/security/advisories/GHSA-8hc4-6xx6-3rh3), fixed in 0.6.0. Go had a [storage mix-up between users](https://github.com/google/adk-go/security/advisories/GHSA-v8g9-9ph5-xcxr), fixed in 1.12.0 and 2.11.0 in December 2026.
+- **Version 2:** [released for Python in May 2026](https://adk.dev/2.0/adk-python/) with breaking changes. Version 1 still received updates in December 2026. The other four languages now have a version 2 as well.
 
 The command-line tool asks before it sends usage data; collection is [off by default](https://adk.dev/runtime/command-line/#usage-telemetry).
 

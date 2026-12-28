@@ -9,7 +9,7 @@
 对比指南里原先只能一笔带过的三个框架，现在有了完整档案，全图共 120 个项目。
 
 - **[OpenAI Agents SDK](agents/openai-agents-sdk.md)：** 轻量、好上手。运行记录默认发给 OpenAI。
-- **[Google ADK](agents/google-adk.md)：** 支持五种语言。它的审批功能不支持重启后还能保留的会话存储。
+- **[Google ADK](agents/google-adk.md)：** 支持五种语言。官方文档写明，审批功能不支持它的数据库和 Google Cloud 会话存储。
 - **[Mastra](agents/mastra.md)：** 给 TypeScript 产品用的工作流、记忆和渠道。档案里提醒了 2026 年 6 月的恶意包事件。
 - **[AI Agent 框架对比](comparisons/agent-frameworks.md)** 把三者都纳入比较，并新增两组两两对比。
 

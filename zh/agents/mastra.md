@@ -55,11 +55,11 @@
 
 中等。一条命令就能建好第一个项目。上线前先处理好这几件事：
 
-- **使用数据上报：** 默认打开，[服务器上也一样](https://mastra.ai/reference/cli/mastra#telemetry)。内容可能包括用了哪些模型、多少 token。Mastra 自己说明这些数据不是匿名的，因为能对应到具体项目。官方列出的内容里没有提示词。设置 `MASTRA_TELEMETRY_DISABLED=1` 可以关闭。
+- **使用数据上报：** 默认打开，[服务器上也一样](https://mastra.ai/reference/cli/mastra#telemetry)。内容可能包括用了哪些模型、多少 token。Mastra 自己说明这些数据不是匿名的，因为能对应到具体项目。官方也说明，token 用量上报不含提示词和回复。设置 `MASTRA_TELEMETRY_DISABLED=1` 可以关闭。
 - **存储：** 默认只放在内存里，[进程一结束就没了](https://mastra.ai/docs/storage)。审批和记忆都需要真正的数据库。
 - **执行命令：** 本地沙箱直接在你的机器上运行，权限和你的应用一样。跑不信任的内容，请打开隔离或改用远程沙箱。
-- **更新：** 锁定具体版本，升级前看清改了什么。这个项目发版很频繁，6 月的事件也说明了自动更新的风险。
+- **更新：** 锁定具体版本，升级前看清改了什么。这个项目发版很频繁，6 月的事件也说明了自动更新的风险。服务器组件（`@mastra/server`）请用 1.76.0 或更新版本：旧版有一个[不用登录就能利用的漏洞](https://github.com/mastra-ai/mastra/security/advisories/GHSA-8982-g8xm-3x5h)，可能让用户之间的数据泄露。
 
 ## 最后一句
 
-TypeScript 产品如果需要工作流和记忆，它是本地图里最完整的选择。按需关掉数据上报，接好数据库；要用权限管理或转售，先查许可证。如果你更想用一个文件夹来描述 agent，可以对比 [eve](eve.md)。完整对比见 [AI Agent 框架对比](../comparisons/agent-frameworks.md)。
+TypeScript 产品如果想在一套框架里同时有工作流和记忆，它是很有力的选择。按需关掉数据上报，接好数据库；要用权限管理或转售，先查许可证。如果你更想用一个文件夹来描述 agent，可以对比 [eve](eve.md)。完整对比见 [AI Agent 框架对比](../comparisons/agent-frameworks.md)。

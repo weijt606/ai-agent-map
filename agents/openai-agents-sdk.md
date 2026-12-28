@@ -6,7 +6,7 @@
 
 One-line take: OpenAI Agents SDK is a small library for building your own agents in Python or TypeScript, with hand-offs between agents, approvals and sandboxes included.
 
-> **Runs are recorded at OpenAI by default.** [Tracing](https://openai.github.io/openai-agents-python/tracing/) is on from the start and includes prompts, replies and tool data. Set `OPENAI_AGENTS_DISABLE_TRACING=1` to turn it off, or `OPENAI_AGENTS_TRACE_INCLUDE_SENSITIVE_DATA=false` to keep the content out. Checked 2026-12-28.
+> **Runs are recorded at OpenAI by default.** [Tracing](https://openai.github.io/openai-agents-python/tracing/) is on from the start on servers and includes prompts, replies and tool data. Set `OPENAI_AGENTS_DISABLE_TRACING=1` to turn it off. To keep tracing but leave that content out, set `OPENAI_AGENTS_TRACE_INCLUDE_SENSITIVE_DATA=false` in Python; in TypeScript, set [`traceIncludeSensitiveData: false`](https://openai.github.io/openai-agents-js/guides/tracing/) in code. Voice recordings have their own setting. Checked 2026-12-28.
 
 ## Quick Read
 
@@ -26,15 +26,15 @@ One-line take: OpenAI Agents SDK is a small library for building your own agents
 - You use OpenAI models and want tools, conversation history and tracing without assembling them yourself.
 - One agent should pass a conversation to another, or call another agent as a tool. [Both patterns](https://openai.github.io/openai-agents-python/multi_agent/) are built in.
 - Some actions need a person's yes. A tool marked [`needs_approval`](https://openai.github.io/openai-agents-python/human_in_the_loop/) pauses the run, and you can save the paused state and continue later.
-- Your agent has to work on files and run commands. [Sandbox agents](https://openai.github.io/openai-agents-python/sandbox_agents/) can run locally, in Docker or on hosted services such as E2B and Modal.
+- Your agent has to work on files and run commands. [Sandbox agents](https://openai.github.io/openai-agents-python/sandbox_agents/) can run locally, in Docker or on [hosted services such as E2B and Modal](https://openai.github.io/openai-agents-python/sandbox/clients/).
 - You are building a voice agent. Realtime and voice agents are part of the library.
 
 ## When Not To Pick It
 
 - You want to draw the exact path of a long process. There is no graph here; you write the order in code. [LangGraph](langgraph.md) is built for that.
-- Runs must survive a crash without extra parts. The documentation points to [Temporal, Dapr, Restate or DBOS](https://openai.github.io/openai-agents-python/running_agents/#durable-execution-integrations-and-human-in-the-loop).
+- Runs must survive a crash without extra parts. The Python documentation points to outside engines such as [Temporal, Dapr, Restate or DBOS](https://openai.github.io/openai-agents-python/running_agents/#durable-execution-integrations-and-human-in-the-loop).
 - You need an API that stays put. The project says minor versions may contain [breaking changes](https://openai.github.io/openai-agents-python/release/).
-- You mainly use other makers' models. They work, but [the adapters are third-party](https://openai.github.io/openai-agents-python/models/#third-party-adapters) and OpenAI's hosted tools are not included.
+- You mainly use other makers' models. [Services that follow OpenAI's API format](https://openai.github.io/openai-agents-python/models/#non-openai-models) can connect directly; others need a third-party adapter that is still in beta. OpenAI's hosted tools are not included.
 - You want a finished coding agent. Use [Codex](codex.md).
 
 ## Capability Shape
@@ -56,10 +56,10 @@ Low to start. Three settings deserve a decision early:
 
 - **Tracing:** on by default. It is not available to organizations with a zero data retention agreement.
 - **Approval for commands:** local shell and file-edit tools [run without asking](https://openai.github.io/openai-agents-python/tools/#approval-for-local-shell-and-file-edits) until you set `needs_approval`.
-- **Isolation:** on Linux, the local sandbox adds no protection from the operating system. Use Docker or a hosted sandbox for anything you do not trust.
+- **Isolation:** the local sandbox adds no protection from the operating system on Linux, or on macOS with the TypeScript version. Python on macOS limits file access but not the network. Use Docker or a hosted sandbox for anything you do not trust.
 
-**A different version 1 is being tested.** The [1.0 alpha](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7) for Python runs the agent through Codex's own loop and has breaking changes. Use 0.x for real work now, and expect to migrate.
+**A different version 1 is being tested.** The [1.0 alpha](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7) for Python runs the agent through Codex's own loop and has breaking changes. The current loop stays available under the name Classic, but your imports must change. Use 0.x for real work now.
 
 ## Bottom Line
 
-The shortest route to your own agent if you already build on OpenAI. Decide about tracing and approvals on the first day, and pin the version. For other options, see [AI agent frameworks compared](../comparisons/agent-frameworks.md).
+A short route to your own agent if you already build on OpenAI. Decide about tracing and approvals on the first day, and pin the version. For other options, see [AI agent frameworks compared](../comparisons/agent-frameworks.md).

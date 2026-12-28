@@ -38,7 +38,7 @@ One-line take: eve is Vercel's open framework for building agents — an agent i
 ## When Not To Pick It
 
 - You want a coding agent. eve builds agents; it does not sit in your terminal editing your repo. Use [Claude Code](claude-code.md), [Codex](codex.md), or [Pi](pi.md) for that.
-- **You want no Vercel-built parts, or a Python stack.** Self-hosting is supported, but the defaults favor Vercel. [LangGraph](langgraph.md), [Pydantic AI](pydantic-ai.md), or a [harness framework](../comparisons/agent-harness-frameworks.md) are more neutral. [Mastra](mastra.md) is the closest TypeScript alternative.
+- **You want no Vercel-built parts, or a Python stack.** Self-hosting is supported, but the defaults favor Vercel. [LangGraph](langgraph.md), [Pydantic AI](pydantic-ai.md), or a [harness framework](../comparisons/agent-harness-frameworks.md) are more neutral. [Mastra](mastra.md) is another TypeScript option that is not tied to Vercel hosting, but its chat channels and model connections use Vercel's open-source libraries.
 - You are not a TypeScript shop. The framework is TS end to end; Python teams should look at [LangGraph](langgraph.md), [CrewAI](crewai.md), or [LlamaIndex](llamaindex.md).
 - You want a graph you control step by step. eve's abstraction is a directory and a durable session, not an explicit state machine — [LangGraph](langgraph.md) is the opposite trade.
 - You need something with a long production track record. It went public in June 2026 and reached 1.0 in November.

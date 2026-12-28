@@ -19,6 +19,7 @@ No leaderboard, no total score, no “ultimate best agent” framing.
 
 - [Mainstream agent selection matrix](mainstream-agent-landscape.md)
 - [Terminal coding CLI agents](coding-cli-agents.md)
+- [Running several coding agents in parallel](parallel-coding-agents.md) — git worktrees, and Orca, T3 Code, Paseo, herdr and Paradev compared
 - [AI agent frameworks](agent-frameworks.md) — LangChain, LangGraph, CrewAI, Pydantic AI and others, for building your own agent
 - [Agent harness frameworks](agent-harness-frameworks.md)
 - [Agent memory approaches](memory-approaches.md) — how projects differ on *how* they remember

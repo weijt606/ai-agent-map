@@ -98,6 +98,8 @@ Orca Bots 随 `v1.4.265` 在 2026 年 11 月 19 日推出，当时标着 beta；
 
 Orca 是给你已有 agent 用的驾驶舱，不是又一个 agent。同时跑好几个 agent 之后会冒出来的那堆活，它都接住了：隔离的 worktree、状态面板、评审、浏览器，还有一部会告诉你哪个跑完了的手机。应用是 MIT，agent 跑在你控制的机器上，不过从 Slack、Discord、GitHub、Linear 或 webhook 找 bot 要依赖 Orca Cloud。有了 Bots，它不再只是驾驶舱：你不在时它也能接活。把 bot 当成拿着你钥匙的新员工来管。选 Orca 是为了把 agent 并排跑起来，或者养一个自己的 bot；需要强制审批的团队不适合。同样是"多个 harness、一层统一"但带策略引擎的，看 [Omnigent](omnigent.md)；想按组织来管 agent、有目标和预算的，看 [Paperclip](paperclip.md)。
 
+具体怎么搭、和同类工具怎么选，见[怎样同时运行多个编码 agent](../comparisons/parallel-coding-agents.md)。
+
 ## 来源
 
 - [stablyai/orca README](https://github.com/stablyai/orca) · [LICENSE](https://github.com/stablyai/orca/blob/main/LICENSE) · [Releases](https://github.com/stablyai/orca/releases) · [v1.4.265，首次推出 Orca Bots](https://github.com/stablyai/orca/releases/tag/v1.4.265) · [中继 README（`cloud/`）](https://github.com/stablyai/orca/blob/main/cloud/README.md)

@@ -80,6 +80,8 @@ Paradev 和 [Orca](orca.md)、[T3 Code](t3-code.md)、[Paseo](paseo.md) 在同�
 
 如果你用 macOS、用自己的订阅跑好几个 CLI agent，想在一个应用里拿到 worktree 隔离、状态、审查和合并，并且愿意在付费套餐里用上自动化和云端工作区，Paradev 很合适。它不是 agent，不是沙箱，也不是记忆层。在让它碰任何重要的东西之前，先把 agent 预设里的绕过参数删掉，想清楚要不要开着分析数据，并把远程访问放在一台只装了你愿意共享内容的机器上。
 
+具体怎么搭、和同类工具怎么选，见[怎样同时运行多个编码 agent](../comparisons/parallel-coding-agents.md)。
+
 ## 来源
 
 - [ParadevAI/Paradev README](https://github.com/ParadevAI/Paradev) · [LICENSE.md](https://github.com/ParadevAI/Paradev/blob/main/LICENSE.md) · [CLA.md](https://github.com/ParadevAI/Paradev/blob/main/CLA.md) · [SECURITY.md](https://github.com/ParadevAI/Paradev/blob/main/SECURITY.md) · [Releases（desktop-v2.0.13，2026-11-30）](https://github.com/ParadevAI/Paradev/releases) · [paradev.com](https://paradev.com)

@@ -98,6 +98,8 @@ Low to start: download a desktop build or `brew install --cask stablyai/orca/orc
 
 Orca is a cockpit for agents you already have, not another agent. It covers the work that piles up once you run several agents at once: isolated worktrees, a status board, review, a browser, and a phone that tells you when something finished. The app is MIT and the agents run on machines you control, though bots reached from Slack, Discord, GitHub, Linear or webhooks depend on Orca Cloud. Bots now make it more than a cockpit: they can take a job while you are away. Treat them as a new employee with your keys, and pick Orca for running agents side by side or for a personal bot, not for a team that needs enforced approvals. For the same "many harnesses, one layer" idea with a policy engine, see [Omnigent](omnigent.md); for managing agents as an organization with goals and budgets, see [Paperclip](paperclip.md).
 
+For the setup and the other tools in this lane, see [running several coding agents in parallel](../comparisons/parallel-coding-agents.md).
+
 ## Sources
 
 - [stablyai/orca README](https://github.com/stablyai/orca) · [LICENSE](https://github.com/stablyai/orca/blob/main/LICENSE) · [Releases](https://github.com/stablyai/orca/releases) · [v1.4.265, which introduced Orca Bots](https://github.com/stablyai/orca/releases/tag/v1.4.265) · [Relay README (`cloud/`)](https://github.com/stablyai/orca/blob/main/cloud/README.md)

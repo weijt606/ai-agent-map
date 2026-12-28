@@ -6,6 +6,8 @@
 
 One-line take: herdr is a terminal workspace manager for coding agents, a single Rust binary that works like tmux but knows which pane holds an agent and whether that agent is working, blocked or idle. You run Claude Code, Codex, OpenCode, Pi and the rest inside it; herdr keeps their terminals alive in a background server, across SSH machines, and gives scripts and other agents a CLI and socket API to start, prompt and wait on them. It ships no agent and no model of its own.
 
+> **Two products, checked 2026-12-28:** this profile covers **Herdr TUI**, the original terminal program. The same team now leads its site with a separate [Herdr desktop app](https://github.com/herdrdev/herdr-app) (Apache-2.0, macOS, Windows and Linux) that has a diff panel and [phone apps](https://herdr.dev/mobile/). The two do not share agents, the phone apps do not support the TUI, and the desktop app sends a daily usage report unless you turn it off.
+
 ## Quick Read
 
 | Item | Conclusion |
@@ -76,6 +78,8 @@ herdr sits in the same lane as [Orca](orca.md): neither ships an agent, both run
 ## Bottom Line
 
 herdr is a good fit if your agents already live in terminals and the problem is keeping them alive, finding the one that is stuck, and letting scripts or other agents hand them work. It is open source, runs entirely on machines you control, and leaves models, billing and permissions to each agent. That last point cuts both ways: herdr tells you an agent is blocked, but it does not decide or enforce anything, so keep each agent's own approval settings where you want them.
+
+For the setup and the other tools in this lane, see [running several coding agents in parallel](../comparisons/parallel-coding-agents.md).
 
 ## Sources
 

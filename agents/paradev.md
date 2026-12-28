@@ -80,6 +80,8 @@ Paradev sits in the same lane as [Orca](orca.md), [T3 Code](t3-code.md) and [Pas
 
 Paradev is a good fit if you are on macOS, run several CLI agents on your own subscriptions, and want worktree isolation, status, review and merge in one app, with automations and cloud workspaces available on paid plans. It is not an agent, not a sandbox and not a memory layer. Before pointing it at anything important, strip the bypass flags from the agent presets, decide whether you want analytics on, and keep remote access on a machine that holds only what you mean to share.
 
+For the setup and the other tools in this lane, see [running several coding agents in parallel](../comparisons/parallel-coding-agents.md).
+
 ## Sources
 
 - [ParadevAI/Paradev README](https://github.com/ParadevAI/Paradev) · [LICENSE.md](https://github.com/ParadevAI/Paradev/blob/main/LICENSE.md) · [CLA.md](https://github.com/ParadevAI/Paradev/blob/main/CLA.md) · [SECURITY.md](https://github.com/ParadevAI/Paradev/blob/main/SECURITY.md) · [Releases (desktop-v2.0.13, 2026-11-30)](https://github.com/ParadevAI/Paradev/releases) · [paradev.com](https://paradev.com)

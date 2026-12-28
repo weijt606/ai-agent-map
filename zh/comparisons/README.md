@@ -19,6 +19,7 @@
 
 - [主流 agent 选型矩阵](mainstream-agent-landscape.md)
 - [终端编码 CLI Agent](coding-cli-agents.md)
+- [怎样同时运行多个编码 agent](parallel-coding-agents.md)——git worktree 的用法，以及 Orca、T3 Code、Paseo、herdr、Paradev 对比
 - [AI Agent 框架对比](agent-frameworks.md)——LangChain、LangGraph、CrewAI、Pydantic AI 等，用来自己搭 agent
 - [Agent Harness 框架对比](agent-harness-frameworks.md)
 - [Agent 记忆方案对比](memory-approaches.md) —— 项目在*怎么*记这件事上的差异

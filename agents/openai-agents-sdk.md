@@ -6,7 +6,7 @@
 
 One-line take: OpenAI Agents SDK is a small library for building your own agents in Python or TypeScript, with hand-offs between agents, approvals and sandboxes included.
 
-> **Runs are recorded at OpenAI by default.** [Tracing](https://openai.github.io/openai-agents-python/tracing/) is on from the start on servers and includes prompts, replies and tool data. Set `OPENAI_AGENTS_DISABLE_TRACING=1` to turn it off. To keep tracing but leave that content out, set `OPENAI_AGENTS_TRACE_INCLUDE_SENSITIVE_DATA=false` in Python; in TypeScript, set [`traceIncludeSensitiveData: false`](https://openai.github.io/openai-agents-js/guides/tracing/) in code. Voice recordings have their own setting. Checked 2026-12-28.
+> **Runs are recorded at OpenAI by default.** [Tracing](https://openai.github.io/openai-agents-python/tracing/) is on from the start, including on your own computer (browsers are the exception), and includes prompts, replies and tool data. Set `OPENAI_AGENTS_DISABLE_TRACING=1` to turn it off. To keep tracing but leave that content out, set `OPENAI_AGENTS_TRACE_INCLUDE_SENSITIVE_DATA=false` in Python; in TypeScript, set [`traceIncludeSensitiveData: false`](https://openai.github.io/openai-agents-js/guides/tracing/) in code. In Python, voice recordings have a separate setting, `trace_include_sensitive_audio_data`. Checked 2026-12-28.
 
 ## Quick Read
 

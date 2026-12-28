@@ -6,7 +6,7 @@
 
 一句话：OpenAI Agents SDK 是一个轻量的库，用 Python 或 TypeScript 搭自己的 agent，自带 agent 之间的交接、审批和沙箱。
 
-> **运行记录默认会发给 OpenAI。** [运行追踪](https://openai.github.io/openai-agents-python/tracing/)在服务器上一开始就是打开的，内容包括提示词、回复和工具数据。设置 `OPENAI_AGENTS_DISABLE_TRACING=1` 可以关闭。如果想保留追踪、但不发送这些内容：Python 版设置 `OPENAI_AGENTS_TRACE_INCLUDE_SENSITIVE_DATA=false`；TypeScript 版要在代码里设置 [`traceIncludeSensitiveData: false`](https://openai.github.io/openai-agents-js/guides/tracing/)。语音录音另有单独的开关。核实日期：2026-12-28。
+> **运行记录默认会发给 OpenAI。** [运行追踪](https://openai.github.io/openai-agents-python/tracing/)一开始就是打开的，在自己电脑上运行也一样（浏览器除外），内容包括提示词、回复和工具数据。设置 `OPENAI_AGENTS_DISABLE_TRACING=1` 可以关闭。如果想保留追踪、但不发送这些内容：Python 版设置 `OPENAI_AGENTS_TRACE_INCLUDE_SENSITIVE_DATA=false`；TypeScript 版要在代码里设置 [`traceIncludeSensitiveData: false`](https://openai.github.io/openai-agents-js/guides/tracing/)。Python 版的语音录音另有单独的开关 `trace_include_sensitive_audio_data`。核实日期：2026-12-28。
 
 ## 一眼判断
 

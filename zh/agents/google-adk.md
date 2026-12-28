@@ -31,7 +31,7 @@
 
 ## 什么时候别选
 
-- 你想要托管的长期记忆，又不想用 Google Cloud。[两种托管服务](https://adk.dev/sessions/memory/)都在 Google Cloud 上。Python 版另有一个简单的本地 SQLite 存储，也有[接自己数据库的扩展](https://adk.dev/integrations/database-memory/)。
+- 你想要托管的长期记忆，又不想用 Google Cloud。[两种托管服务](https://adk.dev/sessions/memory/)都在 Google Cloud 上。Python 和 Go 较新的第 2 版另有一个简单的本地 SQLite 存储；Python 版还有[接自己数据库的扩展](https://adk.dev/integrations/database-memory/)。
 - 你用 TypeScript 或 Go，并且需要有文档支持的崩溃恢复。[恢复功能](https://adk.dev/runtime/resume/)的文档只列了 Python、Java（实验性质）和 Kotlin。
 - 你想要可视化搭建工具。ADK 自己的 [Visual Builder 已弃用](https://adk.dev/visual-builder/)。
 - 你不想和某家模型厂商绑在一起。它能接[其他模型](https://adk.dev/agents/models/)，但优先照顾 Gemini。可以看 [LangGraph](langgraph.md) 或 [Pydantic AI](pydantic-ai.md)。
@@ -56,10 +56,10 @@
 
 - **重复执行：** 恢复运行后，同一个工具[可能执行不止一次](https://adk.dev/runtime/resume/#how-it-works)。付款、发消息这类操作要自己防重复。
 - **开发界面：** ADK Web [只能用于开发](https://adk.dev/runtime/web-interface/)。
-- **及时更新：** Python 1.7.0 到 1.28.0 有一个严重漏洞，任何人不用登录就能在服务器上运行代码，[1.28.1 已修复](https://github.com/advisories/GHSA-rg7c-g689-fr3x)。TypeScript 版有过一个[严重的文件读写漏洞](https://github.com/google/adk-js/security/advisories/GHSA-8hc4-6xx6-3rh3)，0.6.0 已修复。Go 版有过[不同用户的存储文件可能混淆的问题](https://github.com/google/adk-go/security/advisories/GHSA-v8g9-9ph5-xcxr)，2026 年 12 月的 1.12.0 和 2.11.0 已修复。
+- **及时更新：** Python 1.7.0 到 1.28.0 有一个严重漏洞，任何人不用登录就能在服务器上运行代码，[1.28.1 已修复](https://github.com/advisories/GHSA-rg7c-g689-fr3x)。TypeScript 版有过一个[严重漏洞](https://github.com/google/adk-js/security/advisories/GHSA-8hc4-6xx6-3rh3)：如果应用把文件存在磁盘上，又对外开放了 API 服务器，任何人不用登录就能读写文件；0.6.0 已修复。Go 版如果把文件存在 Google Cloud Storage，[不同用户的文件可能混淆](https://github.com/google/adk-go/security/advisories/GHSA-v8g9-9ph5-xcxr)。2026 年 12 月的 1.12.0 和 2.11.0 对新文件已修复；部分旧文件还要按公告说明迁移。
 - **第 2 版：** [Python 版于 2026 年 5 月正式发布](https://adk.dev/2.0/adk-python/)，有不兼容的改动。第 1 版在 2026 年 12 月仍有更新。其他四种语言现在也都有了第 2 版。
 
-命令行工具会先征得同意才上报使用数据，[默认关闭](https://adk.dev/runtime/command-line/#usage-telemetry)。
+命令行工具在你同意之前[不会上报使用数据](https://adk.dev/runtime/command-line/#usage-telemetry)。Python 版第一次运行时会询问，直接按回车就等于同意；不想上报请输入 `n`。
 
 ## 最后一句
 

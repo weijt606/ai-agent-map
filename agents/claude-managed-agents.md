@@ -6,7 +6,7 @@
 
 One-line take: Claude Managed Agents is a named Anthropic API product (in beta): a pre-built, configurable agent harness that runs in managed infrastructure, for long-running and asynchronous work.
 
-> **Correction (2026-10-30):** this profile called "Claude Managed Agents" a repository label for several Anthropic execution paths rather than a product name. Anthropic's docs now describe it as a product in its own right: "Pre-built, configurable agent harness that runs in managed infrastructure", built around agents, environments (an Anthropic-managed cloud sandbox or a self-hosted sandbox), sessions and events, behind the `managed-agents-2026-04-01` beta header and enabled by default for API accounts. It is not eligible for Zero Data Retention or HIPAA BAA coverage. Source: [Claude Managed Agents overview](https://platform.claude.com/docs/en/managed-agents/overview).
+> **Correction (2026-10-30):** this profile called "Claude Managed Agents" a repository label for several Anthropic execution paths rather than a product name. Anthropic's docs now describe it as a product in its own right: "Pre-built, configurable agent harness that runs in managed infrastructure", built around agents, environments (an Anthropic-managed cloud sandbox or a self-hosted sandbox), sessions and events, behind the `managed-agents-2026-04-01` beta header and enabled by default for API accounts. It is not eligible for Zero Data Retention or HIPAA BAA coverage. Source: [Claude Managed Agents overview](https://platform.claude.com/docs/en/managed-agents/overview). **Updated 2026-12-28:** the docs now make one exception for Zero Data Retention, [self-hosted Managed Agents](https://platform.claude.com/docs/en/managed-agents/self-hosted-data-and-access#how-long-data-is-kept), where you run the whole service and store the sessions yourself; HIPAA BAA is still not covered.
 
 ## Quick Read
 
@@ -16,7 +16,7 @@ One-line take: Claude Managed Agents is a named Anthropic API product (in beta):
 | Route | Managed and cloud execution workflow |
 | Open source | No |
 | Best for | Scheduled, background, and programmatic Claude execution |
-| Main cost | Beta (`managed-agents-2026-04-01` header); sessions are stateful and stored server-side, so it is not eligible for Zero Data Retention or HIPAA BAA |
+| Main cost | Beta (`managed-agents-2026-04-01` header); sessions are stateful and stored server-side, so the service Anthropic runs is not eligible for Zero Data Retention or HIPAA BAA |
 | Official website | https://platform.claude.com/docs/en/managed-agents/overview |
 
 ## When To Pick It
@@ -27,7 +27,7 @@ One-line take: Claude Managed Agents is a named Anthropic API product (in beta):
 
 ## When Not To Pick It
 
-- You need Zero Data Retention or HIPAA BAA coverage; Managed Agents is not eligible for either.
+- You need HIPAA BAA coverage, or Zero Data Retention without hosting the whole service yourself. Self-hosting only the sandboxes does not change either.
 - You want highly interactive local coding collaboration.
 - You need an open-source path. Self-hosted sandboxes exist, but the harness and the model stay Anthropic's.
 
@@ -40,6 +40,7 @@ One-line take: Claude Managed Agents is a named Anthropic API product (in beta):
 | Programmability | Strong | The agent SDK is a major entry point |
 | Subagents | Strong | Useful for specialization and isolation |
 | Local interaction | Medium | Not the main reason to look here |
+| Sandbox location | Your choice | Anthropic-managed cloud, or [self-hosted](https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes) on your own machines or a provider's; Anthropic keeps a list of [platform guides](https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes#platform-guides). The agent loop stays with Anthropic in both cases. Hosting the whole service yourself, loop included, is a [separate option](https://platform.claude.com/docs/en/managed-agents/self-hosted) you request from Anthropic |
 
 ## Operating Cost
 

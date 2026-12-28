@@ -24,6 +24,7 @@
 | [Claude（Cowork）](../agents/claude-cowork.md) | Anthropic | Claude 应用；Claude in Chrome | 已并入 Claude（2026-09-16） | 隔离的云端会话；你的电脑；Chrome | Anthropic 当前模型 | ? |
 | [Claude Duet](../agents/claude-duet.md) | Anthropic | 独立应用（iOS、Android）与 claude.ai | 研究预览，候补名单（2026-10-21） | 自己的虚拟机，带浏览器 | 发布时为 Claude Opus 5.5；Opus 5.6 与 Sonnet 5.6 分批上线中 | 仅限美国（预览期） |
 | [Muse](../agents/meta-muse.md) | Meta | 应用（iPhone、Android、Mac、Windows、Apple Watch、Wear OS）、网页、WhatsApp | 2026-09-08 发布；12 月 7 日起欧盟，12 月 16 日起印度 | 带浏览器的专属云端虚拟机；经允许可操作你的 Mac | Muse Spark，以及用 Muse Wonder 训练的专用模型 | 美国、加拿大、日本、新加坡、澳大利亚、英国、欧盟、印度等；须满 18 岁 |
+| [Instinct](../agents/instinct.md) | Spear Street Technology（独立公司） | iMessage、RCS、Telegram、Signal、电话；iPhone 和 Android 应用；WhatsApp 仅限英国、欧洲经济区、以色列、土耳其、巴西 | iPhone 应用 2026-12-16 发布；截至 12 月 11 日仍需邀请（*媒体*） | 厂商只说“手机和电脑”，没说在哪里 | 没有公布；第三方大模型 | 美国、英国、加拿大、印度、日本等地的 App Store；我们查的八个欧盟区没有 |
 | [Grok Bot](../agents/grok-bot.md) | SpaceX（之前叫 xAI） | 桌面 + 移动应用；X 上 `@bot` | Beta（2026-08-11） | Grok Build（原 Cursor）云上一台共享云电脑，位于美国 | 由 Grok Bot 选择，无选择器 | 算力在美国 |
 | [Cue](../agents/manus-cue.md) | Manus | 网页、macOS、Windows、iOS、Android；Apple Messages 和 WhatsApp | 抢先体验，仅限邀请 | 每个 agent 一台电脑 | ? | ? |
 | [豆包](../agents/doubao.md) | 字节跳动 | 应用；合作手机上的系统服务 | 已上线；手机操作为 Beta（2026-09-14，*媒体*） | 字节跳动服务；**你手机的系统层** | 豆包模型 | 中国 |
@@ -44,6 +45,7 @@
 | [Claude（Cowork）](../agents/claude-cowork.md) | ◐ | ● | ● | ◐ | ● | ? | ● | — |
 | [Claude Duet](../agents/claude-duet.md) | ◐ | ● | ● | ○ | ● | ? | ● | — |
 | [Muse](../agents/meta-muse.md) | ● | ● | ● | ◐ | ● | ◐ | ● | — |
+| [Instinct](../agents/instinct.md) | ● | ? | ○ | ? | ○ | ? | ◐ | — |
 | [Grok Bot](../agents/grok-bot.md) | ● | ◐ | ● | ○ | ● | ● | ◐ | — |
 | [Cue](../agents/manus-cue.md) | ● | ? | ◐ | ○ | ◐ | ● | ◐ | — |
 | [豆包](../agents/doubao.md) | ◐ | ● | ● | ● | ? | ? | ◐ | — |
@@ -52,7 +54,7 @@
 | [元宝](../agents/yuanbao.md) | ○ | ● | ? | — | ? | ? | ? | — |
 | [Today](../agents/today-ai.md) | ◐ | ◐ | ● | ◐ | ● | ? | ◐ | — |
 
-几个难打的格子是怎么打的：**你的设备**只有在 agent 操作你手里那部手机上的应用时才给 ●（豆包的系统服务；AutoGLM 的开源框架），能用你的电脑或浏览器给 ◐，只在厂商机器上干活给 ○。**审批控制**在厂商写明了逐动作确认规则或分级授权时给 ●（dots 的自动审查与自定义规则、Gemini 的确认清单、Claude 的三种模式、Duet 对发送/付款/签字/删除的审批和禁止清单、Muse 的 Sentinel），有控制但不完整或较粗时给 ◐（Grok Bot 的 Auto Review 不覆盖所有副作用；Cue 的预算与逐笔付款确认；豆包靠应用级 SAEP 声明；Today 只写了提交表单、下单、付款等"关键步骤"由你确认或接手，可随时接管或停止）。
+几个难打的格子是怎么打的：**你的设备**只有在 agent 操作你手里那部手机上的应用时才给 ●（豆包的系统服务；AutoGLM 的开源框架），能用你的电脑或浏览器给 ◐，只在厂商机器上干活给 ○。**审批控制**在厂商写明了逐动作确认规则或分级授权时给 ●（dots 的自动审查与自定义规则、Gemini 的确认清单、Claude 的三种模式、Duet 对发送/付款/签字/删除的审批和禁止清单、Muse 的 Sentinel），有控制但不完整或较粗时给 ◐（Grok Bot 的 Auto Review 不覆盖所有副作用；Cue 的预算与逐笔付款确认；Instinct 说敏感操作和购买前会先问你，但我们没有找到操作清单或逐项规则的说明；豆包靠应用级 SAEP 声明；Today 只写了提交表单、下单、付款等"关键步骤"由你确认或接手，可随时接管或停止）。
 
 ## 决定大多数选择的三个问题
 
@@ -64,6 +66,7 @@
 
 新的在前。本记录随每周更新刷新；已注明日期的条目不改写。
 
+- **2026-12-28** —— **收录 [Instinct](../agents/instinct.md)**，本页第十四个 agent：独立公司做的个人 agent，在 iMessage、RCS、Telegram、Signal、电话和自家应用里用。它的 App Store 页面说敏感操作和购买前总会先问你，条款则不保证这些确认能防止出错。训练默认开启，可以退出。其余 agent 没有因此复核。
 - **2026-12-28** —— **对照 Meta 自己的页面重读了 Muse。** 它已在英国（11 月 24 日）、欧盟（12 月 7 日）和印度（12 月 16 日，先上 iPhone）开放，Meta 的商业页面还列出另外 16 个国家和地区。Muse Charm（12 月 3 日）是专为它做的设备，Muse Network（12 月 21 日）能把互相信任的人的 Muse 连起来。这次更正：对话默认用于训练，可以关闭，此前本地图写的是 Meta 没有说明；1Password 已经可用。交付成品和定时由 **?** 改为 ●，多 agent 由 **?** 改为 ◐（它会自己启动子 agent），你的设备由 ○ 改为 ◐（能操作 Mac）。这次只重读了 Muse。
 - **2026-12-23** —— **Claude Opus 5.6 与 Sonnet 5.6**（12 月 21 日）正在 [Claude Duet](../agents/claude-duet.md) 里分批上线，Sonnet 5.6 也成了 Claude 免费方案的默认模型。**ChatGPT dots** 可以在"所有人同意"的前提下旁听并转写会议（12 月 22 日），在 macOS 桌面应用里向符合条件的 Business 和 Enterprise 用户分批开放，Enterprise 需要管理员先启用。12 月 17 日 dots 还上了 Apple Watch，面向 18 岁以上、符合条件的 Plus、Pro 和 Business 用户。本页其他 agent 本周没有重读。
 - **2026-12-16** —— **[Skydive](../agents/openai-skydive.md) 写成 profile**，本页第十三个 agent：OpenAI 在 macOS 版 ChatGPT 桌面应用里的实时电脑操作模式（12 月 14 日），面向欧洲经济区、英国、瑞士以外的 Pro 用户和全球的 Business Premium 用户。和本页的云端 agent 不同，它是在你自己的 Mac 上当着你的面干活。**Google 12 月 14 日推出新的 Gemini agent**：一个"Agent"标签页、同一段持续对话，在美国、加拿大、澳大利亚和韩国面向符合条件的用户免费推出；Google 还说 Chat 与 Tasks 会逐步在单独的聊天里"come together"（合并），聊天里的 Chat/Task 切换就会消失；见 [Gemini Task](../agents/gemini-task.md)。本周只重读了这两条，页面其余部分的复核日仍是 2026-11-19。

@@ -13,6 +13,7 @@
 - **[证据记录](capabilities/evidence-records.md)：** 不再计划给每个分数都补记录。分数变化或有人提出异议时才写，记忆这一栏由校验脚本检查。
 - **重读 [Muse](agents/meta-muse.md)：** 已在欧盟、英国、印度等地开放。对话默认用于训练，可以关闭。
 - **个人 agent：** 每份档案都写明适合谁、代价是什么。
+- **新档案：[Instinct](agents/instinct.md)**，独立公司做的个人 agent，120 → 121。它也进入[个人 agent 对比](comparisons/personal-agents.md)。
 
 ## 2026-12-28 — Cursor 改名为 Grok Build
 

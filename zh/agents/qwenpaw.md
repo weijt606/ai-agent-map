@@ -18,7 +18,7 @@
 | 模型与计费 | 自带 provider 密钥，或在本地跑模型。README 在"14+ cloud providers"里列出了 DashScope / Qwen、OpenAI、Anthropic、Google Gemini、DeepSeek、Kimi 和 OpenRouter，另有内置的 QwenPaw Local runtime（llama.cpp）、Ollama 和 LM Studio |
 | 默认模型 | 没有。没有 provider 时，`qwenpaw init --defaults` 会输出"No LLM provider configured"；对云端模型，"QwenPaw will not work until a valid key is set."聊天模型要在 **Settings → Models** 里选。项目还为 agent 任务训练了自家的 QwenPaw-Flash 模型（2B / 4B / 9B / 35B-A3B / 27B） |
 | 最适合 | 想在自己电脑上跑一个个人助手、能从国内外聊天应用里找到它、记忆会随时间积累的个人，或者用 Hub 的小范围可信团队 |
-| 主要代价 | 只有被守卫规则标记的调用才弹审批（默认 `AUTO`），内核沙箱默认关闭（`sandbox_enabled: false`），Console 登录也默认关闭。功能面大、迭代快：v2.3.0 于 2026-11-11 发布，2026-11-23 又出了 v2.3.1 beta |
+| 主要代价 | 只有被守卫规则标记的调用才弹审批（默认 `AUTO`），内核沙箱默认关闭（`sandbox_enabled: false`），Console 登录也默认关闭。功能面大、迭代快：v2.3.0 于 2026-11-11 发布，v2.3.1 于 2026-12-15 发布，2026-12-25 又出了一个修订版 |
 | 文档 | [qwenpaw.agentscope.io/docs](https://qwenpaw.agentscope.io/docs) · [仓库内文档源码](https://github.com/agentscope-ai/QwenPaw/tree/main/website/public/docs) |
 
 ## 它是什么
@@ -28,7 +28,7 @@ README 的概括是 *"Your personal AI assistant — deploy locally or in the cl
 围绕这个 agent，它配了：
 
 - **工具**：shell、带预览和 diff 的统一文件工作区、处理 PDF、Word、Excel 和 PowerPoint 的文档 skill、Browser-use 和 Computer-use（v2.1.0 加入）、MCP 客户端，以及带插件市场的插件系统。Codex 和 Qoder 后端是可选插件。
-- **三层记忆**："live working context, full verbatim history, and a self-evolving personal knowledge base powered by ReMe"。**Auto-Memory** 默认"after every five user turns"运行一次，写成 Markdown 笔记；**Auto-Dream** 再把它们整理进 `digest/` 知识库。它的 cron 任务默认开启，每天 23:00 运行（`dream_cron: "0 23 * * *"`）。文档说"Markdown files are the source of truth"。
+- **三层记忆**："live working context, full verbatim history, and a self-evolving personal knowledge base powered by ReMe"。完整历史默认不会永久保留：超过 30 天的记录会被清除（`history_retention_days: 30`，设为 `0` 则全部保留）。**Auto-Memory** 默认"after every five user turns"运行一次，写成 Markdown 笔记；**Auto-Dream** 再把它们整理进 `digest/` 知识库。它的 cron 任务默认开启，每天 23:00 运行（`dream_cron: "0 23 * * *"`）。文档说"Markdown files are the source of truth"。
 - **定时调度**：cron 任务"support **multiple jobs in parallel**"，每个任务有自己的时间、内容和投递目标；另有 **heartbeat** 定时问候，它的 `enabled` 字段"**Default false**"。
 - **多 agent**：一个实例里跑多个独立 agent，各有自己的人设、记忆、skill 和渠道；一个需手动开启的 **Multi-Agent Collaboration** skill 让它们互相调用；项目内的一次性 subagent（`spawn_subagent`）；以及跑"**master → worker → verifier** pipeline"的 Mission Mode。
 - **双向 ACP**：QwenPaw 可以通过 `delegate_external_agent` 把任务交给外部 runner（内置示例有 `opencode`、`qwen_code`、`claude_code` 和 `codex`），也可以作为 ACP server 供其他客户端接入。文档把 ACP 展开为 Agent Client Protocol；README 的功能表写的是 Agent Communication Protocol。
@@ -54,7 +54,7 @@ README 的概括是 *"Your personal AI assistant — deploy locally or in the cl
 | 维度 | 判断 | 说明 |
 | --- | --- | --- |
 | 交付面 | 很强 | 网页 Console、TUI、桌面应用（Beta）、18 节渠道、REST API、ACP server |
-| 记忆 | 很强 | 基于 ReMe 的三层记忆；Auto-Memory 和每日 Auto-Dream 默认开启；Markdown 是唯一事实来源 |
+| 记忆 | 很强 | 基于 ReMe 的三层记忆；Auto-Memory 和每日 Auto-Dream 默认开启；Markdown 是唯一事实来源；完整对话历史默认只留 30 天 |
 | 工具调用 | 很强 | shell、文件、文档、Browser-use、Computer-use、MCP、skill 和插件市场 |
 | 多 agent | 强 | 每个实例多个独立 agent、需手动开启的协作 skill、一次性 subagent、Mission Mode、ACP 委派 |
 | 定时调度 | 强 | 可并行、带投递目标的 cron 任务；heartbeat 默认关闭 |
@@ -76,5 +76,5 @@ QwenPaw 和 [nanobot](nanobot.md)、[OpenClaw](openclaw.md)、[Hermes Agent](her
 
 ## 来源
 
-- [agentscope-ai/QwenPaw README](https://github.com/agentscope-ai/QwenPaw) · [LICENSE](https://github.com/agentscope-ai/QwenPaw/blob/main/LICENSE) · [SECURITY.md](https://github.com/agentscope-ai/QwenPaw/blob/main/SECURITY.md) · [CONTRIBUTING](https://github.com/agentscope-ai/QwenPaw/blob/main/CONTRIBUTING.md) · [Releases（v2.3.0.post1，2026-11-18；v2.3.1-beta.1，2026-11-23）](https://github.com/agentscope-ai/QwenPaw/releases) · [config schema](https://github.com/agentscope-ai/QwenPaw/blob/main/src/qwenpaw/config/config.py) · [init 命令](https://github.com/agentscope-ai/QwenPaw/blob/main/src/qwenpaw/cli/init_cmd.py)
+- [agentscope-ai/QwenPaw README](https://github.com/agentscope-ai/QwenPaw) · [LICENSE](https://github.com/agentscope-ai/QwenPaw/blob/main/LICENSE) · [SECURITY.md](https://github.com/agentscope-ai/QwenPaw/blob/main/SECURITY.md) · [CONTRIBUTING](https://github.com/agentscope-ai/QwenPaw/blob/main/CONTRIBUTING.md) · [Releases（v2.3.1.post1，2026-12-25）](https://github.com/agentscope-ai/QwenPaw/releases) · [config schema](https://github.com/agentscope-ai/QwenPaw/blob/main/src/qwenpaw/config/config.py) · [init 命令](https://github.com/agentscope-ai/QwenPaw/blob/main/src/qwenpaw/cli/init_cmd.py)
 - 文档：[Security](https://github.com/agentscope-ai/QwenPaw/blob/main/website/public/docs/security.en.md) · [Models](https://github.com/agentscope-ai/QwenPaw/blob/main/website/public/docs/models.en.md) · [Channels](https://qwenpaw.agentscope.io/docs/channels) · [Memory](https://qwenpaw.agentscope.io/docs/memory) · [Cron](https://github.com/agentscope-ai/QwenPaw/blob/main/website/public/docs/cron.en.md) · [Heartbeat](https://qwenpaw.agentscope.io/docs/heartbeat) · [Multi-Agent](https://github.com/agentscope-ai/QwenPaw/blob/main/website/public/docs/multi-agent.en.md) · [ACP Integration](https://github.com/agentscope-ai/QwenPaw/blob/main/website/public/docs/acp-integration.en.md) · [Hub](https://github.com/agentscope-ai/QwenPaw/blob/main/website/public/docs/hub.en.md) · [TUI](https://github.com/agentscope-ai/QwenPaw/blob/main/website/public/docs/tui.en.md) · [Release notes](https://github.com/agentscope-ai/QwenPaw/releases)

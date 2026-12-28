@@ -35,7 +35,7 @@ One-line take: LangGraph is for teams that already know they need durable, state
 | Dimension | Assessment | Notes |
 | --- | --- | --- |
 | Durable execution | Strong | One of the core reasons to use it |
-| Memory | Strong | Good fit for long-running workflows |
+| Memory | Medium | [Checkpointers](https://docs.langchain.com/oss/python/langgraph/checkpointers) save the state of one thread, and [stores](https://docs.langchain.com/oss/python/langgraph/stores) keep data across threads. You attach them yourself and write the code that saves and recalls long-term facts |
 | Human-in-the-loop | Strong | Interrupts and approvals are natural here |
 | Multi-agent orchestration | Strong | Useful for complex collaboration flows |
 | Ready-to-run UX | Low | It is infrastructure, not a finished agent |

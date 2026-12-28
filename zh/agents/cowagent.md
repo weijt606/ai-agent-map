@@ -4,7 +4,7 @@
 [![EN](https://img.shields.io/badge/EN-English-2563eb?style=for-the-badge&labelColor=1d4ed8)](../../agents/cowagent.md)
 [![主页](https://img.shields.io/badge/%E8%BF%94%E5%9B%9E-%E4%B8%BB%E9%A1%B5-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-一句话：CowAgent 是一个自托管的个人 agent，前身是 `chatgpt-on-wechat`，跑在你的电脑或服务器上，在 Web 控制台、桌面客户端、手机 App 和十一个 IM 渠道里回话，其中包括微信、飞书、钉钉、企业微信和 QQ。它在工具循环之上叠了基于文件的记忆、知识库、每晚一次的"Deep Dream"和后台的"Self-Evolution"，还能组建一支 agent 团队。源码或 Docker 安装的默认权限模式是 `full-access`。
+一句话：CowAgent 是一个自托管的个人 agent，前身是 `chatgpt-on-wechat`，跑在你的电脑或服务器上，在 Web 控制台、桌面客户端、手机 App 和十一个 IM 渠道里回话，其中包括微信、飞书、钉钉、企业微信和 QQ。它在工具循环之上叠了基于文件的记忆、知识库、每晚一次的"Deep Dream"和后台的"Self-Evolution"，还能组建一支 agent 团队。从 2.3.1（2026-12-16）起，新安装默认是 `workspace-write`；更早的源码和 Docker 安装如果没改过，仍是 `full-access`。
 
 ## 一眼判断
 
@@ -18,12 +18,12 @@
 | 模型与计费 | 自带 key：模型表列了十一家厂商、CowAgent 和 LinkAI 两个服务，以及一个"Custom"条目，用于"Local models / third-party proxy"。可选的官方路线：CowAgent 模型服务（"a single API key"）、用 ChatGPT 登录走"Codex subscription"，以及内置模型的 CowAgent Cloud 套餐 |
 | 默认模型 | `config-template.json` 和 `config.py` 里是 `deepseek-flash`，所有 API key 都为空。安装脚本有一步"Guided configuration for AI model and channel"，Web 控制台里也能切换 provider |
 | 最适合 | 想要一个常驻在中外 IM 应用里的个人 agent、记忆和知识库能自己长、可能还要几个分工 agent 的人 |
-| 主要代价 | 源码和 Docker 安装默认 `full-access`，而权限模式是"argument-level checks, not an OS sandbox"。不设 `web_password` 的话 Web 控制台没有密码 |
+| 主要代价 | 权限模式只是"argument-level checks, not an OS sandbox"。新安装默认 `workspace-write`（2.3.1 起，2026-12-16），更早的源码和 Docker 安装仍是 `full-access`；可选的操作系统沙箱默认关闭。不设 `web_password` 的话 Web 控制台没有密码 |
 | 文档 | [docs.cowagent.ai](https://docs.cowagent.ai/intro/index) · [仓库 docs](https://github.com/zhayujie/CowAgent/tree/master/docs) · [cowagent.ai](https://cowagent.ai) |
 
 ## 它是什么
 
-README 开头这样写：*"**CowAgent** is your own open-source personal AI agent. It plans tasks proactively, uses tools, skills and MCP, and gets to know you over time through long-term memory, a knowledge base and self-evolution. It's also an open, extensible Agent Harness."* 架构上是一条管线："messages flow in through **Channels**; the **Agent Core** plans and reasons over memory, knowledge, and the available tools and skills; **Models** generate the response, which is sent back through the originating channel."
+README 开头这样写：*"**CowAgent** is your own open-source AI agent. It runs on your computer, phone and server, plans and completes tasks proactively with tools, skills and MCP, and builds up memory and knowledge through long-term memory, a knowledge base and self-evolution. Your data is stored locally and synced across devices. It's also an open, extensible Agent Harness."* 架构上是一条管线："messages flow in through **Channels**; the **Agent Core** plans and reasons over memory, knowledge, and the available tools and skills; **Models** generate the response, which is sent back through the originating channel."
 
 围绕这个循环，它配了：
 
@@ -45,8 +45,12 @@ README 开头这样写：*"**CowAgent** is your own open-source personal AI agen
 
 ## 什么时候不选它
 
-- **你需要在电脑或服务器上的高风险操作前有一道审批。** 三种权限模式（`read-only`、`workspace-write`、`full-access`）只决定放行或拒绝一次调用；文档没有描述桌面端或服务器上的逐操作审批。逐操作的询问只存在于手机 App 的手机能力上："It asks before each action"。
-- 你期望默认就有约束。`agent_permission_mode` 默认 `full-access`；只有全新安装的桌面端和手机端会被设为 `workspace-write`，而"docker/source stay at full-access."SECURITY.md 说这些模式"are argument-level checks, not an OS sandbox"，权限策略代码也写明由 `bash` 启动的程序"can still write wherever the OS lets it."文档的建议是"for strong isolation, run inside a container."
+- **你需要在电脑或服务器上的高风险操作前有一道审批。** 三种权限模式（`read-only`、`workspace-write`、`full-access`）只决定放行或拒绝，不会每一步都来问你。只有几处会先问：手机 App 里的手机能力、computer use 做难以撤销的操作之前，以及后台任务走到你指定的审批点时（后两项是 2.3.1 加的）。另有一个可选设置 `mark_external_content`：agent 读过网页或 MCP 内容之后，再往外发数据要你确认。它默认关闭。
+- 你期望默认就有牢靠的隔离。实际拿到什么，要看你怎么装、什么时候装的：
+  - **新安装**是 `workspace-write`。安装脚本、`config-template.json` 和 Docker compose 文件从 2.3.1（2026-12-16）起都这样设；全新安装的桌面端更早就是了。
+  - **已有的安装**保持原样。配置里没写 `agent_permission_mode` 时，代码默认值是 `full-access`。用源码或 Docker 运行、又没有 `config.json` 时，也是 `full-access`，除非用环境变量 `AGENT_PERMISSION_MODE` 另行指定。
+  - **`workspace-write`** 可以读工作区以外的文件，但只能写当前工作目录、agent 自己的状态目录和系统临时目录。shell 命令照样能跑，不会先问你。CowAgent 会先检查命令行，拒绝 `sudo` 和它看得出要写到别处的命令。这种检查只能尽力而为：脚本或 `python -c` 启动的程序"can still write wherever the OS lets it"，网络访问也不受限制。
+  - **操作系统沙箱**（`agent_security.sandbox`，2.3.1 新增，支持 macOS 和 Linux）能真正限制 shell 命令写到哪里。它默认关闭，对 `full-access` 会话也不起作用。文档仍然建议"for strong isolation, run inside a container."
 - 你打算不加固就对外暴露。`web_password` 默认为空（"empty means no authentication required"）。`web_host` 留空时，没有密码的控制台监听 `127.0.0.1`，设了密码后改为监听 `0.0.0.0`。README 的免责声明写着"only deploy it in trusted environments."
 - 你需要开源版自带角色、工作区和审计日志。README 把"role-based access, audit logs"列在 LinkAI 的企业功能下，而不是开源项目里。
 
@@ -59,22 +63,22 @@ README 开头这样写：*"**CowAgent** is your own open-source personal AI agen
 | 工具调用 | 强 | 文件、shell、浏览器、网页、视觉、scheduler、MCP 和 skill 市场 |
 | 多 agent | 强 | 各有独立工作区的常驻 agent 团队、委派、并行 sub-agent |
 | 定时调度 | 中 | 通过 scheduler 工具做 cron、间隔和一次性任务，外加每晚的记忆任务 |
-| 人工审批 | 弱 | 会话级权限模式；逐操作询问只用于手机能力 |
+| 人工审批 | 弱 | 会话级权限模式；只有手机能力、computer use 的高风险步骤和你给后台任务设的审批点会先问 |
 | 治理 | 中 | MIT、fork 即可提 PR；团队角色和审计通过 LinkAI 提供，不在仓库里 |
 
 ## 使用代价
 
-起步低：一条安装命令（`bash <(curl -fsSL https://cdn.link-ai.tech/code/cow/run.sh)`，Windows 上是 `irm … run.ps1 | iex`）或 `docker compose up -d`，然后打开 `http://localhost:9899`。安装脚本会克隆到 `~/CowAgent`，需要 Python 3.7–3.13（"3.9 recommended"）。桌面客户端内置后端，CowAgent Cloud 不需要服务器。要对外暴露控制台就得多做几步：设置 `web_host` 和 `web_password`、开放 9899 端口，TLS 方面文档推荐用 nginx 反向代理。Docker compose 文件保留了 `AGENT_PERMISSION_MODE: 'full-access'`，注释是"Container is already an isolation boundary"。README 还提醒 Agent 模式"consumes substantially more tokens than regular chat"。2026-09-14（v2.1.9）到 2026-11-26（v2.3.0）之间发了五个版本，`cow update` 会拉取最新代码并重启。
+起步低：一条安装命令（`bash <(curl -fsSL https://cdn.link-ai.tech/code/cow/run.sh)`，Windows 上是 `irm … run.ps1 | iex`）或 `docker compose up -d`，然后打开 `http://localhost:9899`。安装脚本会克隆到 `~/CowAgent`，需要 Python 3.7–3.13（"3.9 recommended"）。桌面客户端内置后端，CowAgent Cloud 不需要服务器。要对外暴露控制台就得多做几步：设置 `web_host` 和 `web_password`、开放 9899 端口，TLS 方面文档推荐用 nginx 反向代理。现在的 Docker compose 文件设的是 `AGENT_PERMISSION_MODE: 'workspace-write'`；2.3.0 及更早的版本写的是 `full-access`，升级时记得看一眼自己那份。README 还提醒 Agent 模式"consumes substantially more tokens than regular chat"。2026-09-14（2.1.9）到 2026-12-16（2.3.1）之间发了六个版本，`cow update` 会拉取最新代码并重启。
 
 ## 和本地图其他条目的关系
 
-CowAgent 和 [nanobot](nanobot.md)、[OpenClaw](openclaw.md)、[Hermes Agent](hermes-agent.md) 在同一条自托管赛道上：一个归你所有的 runtime、多个聊天入口、记忆和定时任务。对 [nanobot](nanobot.md)，它有类似的基于文件的记忆和梦境式整理，也同样没有逐操作审批，但多了有名字的权限模式，以及成员各自保留独立工作区和记忆的 agent 团队；nanobot 的文档则要求跑多个实例来分开记忆。它的渠道列表更偏向国内企业应用和微信系应用，除了自家的 Skill Hub，也能从 ClawHub 安装 skill。
+CowAgent 和 [nanobot](nanobot.md)、[OpenClaw](openclaw.md)、[Hermes Agent](hermes-agent.md) 在同一条自托管赛道上：一个归你所有的 runtime、多个聊天入口、记忆和定时任务。对 [nanobot](nanobot.md)，它有类似的基于文件的记忆和梦境式整理，也同样没有通用的逐操作审批，但多了有名字的权限模式，以及成员各自保留独立工作区和记忆的 agent 团队；nanobot 的文档则要求跑多个实例来分开记忆。它的渠道列表更偏向国内企业应用和微信系应用，除了自家的 Skill Hub，也能从 ClawHub 安装 skill。
 
 ## 结论
 
-如果你想要一个住在自己电脑或服务器上、在微信、飞书、钉钉、QQ、Telegram 或 Slack 里回话的个人 agent 或小型 agent 团队，而且记忆和知识库会自己整理成你读得懂的文件，CowAgent 很合适。它的默认值假定主人可信：源码和 Docker 安装是 `full-access`、控制台没有密码、没有逐操作审批。在把它接给你不完全信任的人之前，先把会话切到 `workspace-write`、设好密码，并放进容器里跑。
+如果你想要一个住在自己电脑或服务器上、在微信、飞书、钉钉、QQ、Telegram 或 Slack 里回话的个人 agent 或小型 agent 团队，而且记忆和知识库会自己整理成你读得懂的文件，CowAgent 很合适。它的默认值假定主人可信：控制台没有密码，没有通用的逐操作审批，写入限制也拦不住 shell 里启动的程序。如果你是在 2.3.1 之前用源码或 Docker 装的，先检查权限模式，它很可能还是 `full-access`。在把它接给你不完全信任的人之前，先设好密码，再打开操作系统沙箱，或者放进容器里跑。
 
 ## 来源
 
-- [zhayujie/CowAgent README](https://github.com/zhayujie/CowAgent) · [LICENSE](https://github.com/zhayujie/CowAgent/blob/master/LICENSE) · [SECURITY.md](https://github.com/zhayujie/CowAgent/blob/master/SECURITY.md) · [CONTRIBUTING.md](https://github.com/zhayujie/CowAgent/blob/master/CONTRIBUTING.md) · [Releases（v2.3.0，2026-11-26）](https://github.com/zhayujie/CowAgent/releases) · [config-template.json](https://github.com/zhayujie/CowAgent/blob/master/config-template.json) · [config.py](https://github.com/zhayujie/CowAgent/blob/master/config.py) · [权限策略](https://github.com/zhayujie/CowAgent/blob/master/agent/permission/policy.py) · [docker-compose.yml](https://github.com/zhayujie/CowAgent/blob/master/docker/docker-compose.yml)
-- 文档：[Architecture](https://docs.cowagent.ai/intro/architecture) · [Choose How to Use](https://docs.cowagent.ai/guide) · [Quick Start](https://docs.cowagent.ai/guide/quick-start) · [Mobile App](https://docs.cowagent.ai/guide/mobile) · [CowAgent Cloud](https://docs.cowagent.ai/guide/cloud) · [Web Console](https://docs.cowagent.ai/channels/web) · [Channels](https://docs.cowagent.ai/channels/index) · [Models](https://docs.cowagent.ai/models/index) · [Long-term Memory](https://docs.cowagent.ai/memory/index) · [Deep Dream](https://docs.cowagent.ai/memory/deep-dream) · [Self-Evolution](https://docs.cowagent.ai/memory/self-evolution) · [Agent Teams](https://docs.cowagent.ai/multi-agent/team) · [Sub-Agent](https://docs.cowagent.ai/multi-agent/subagent) · [Scheduler](https://docs.cowagent.ai/tools/scheduler)
+- [zhayujie/CowAgent README](https://github.com/zhayujie/CowAgent) · [LICENSE](https://github.com/zhayujie/CowAgent/blob/master/LICENSE) · [SECURITY.md](https://github.com/zhayujie/CowAgent/blob/master/SECURITY.md) · [CONTRIBUTING.md](https://github.com/zhayujie/CowAgent/blob/master/CONTRIBUTING.md) · [Releases（2.3.1，2026-12-16）](https://github.com/zhayujie/CowAgent/releases) · [config-template.json](https://github.com/zhayujie/CowAgent/blob/master/config-template.json) · [config.py](https://github.com/zhayujie/CowAgent/blob/master/config.py) · [权限策略](https://github.com/zhayujie/CowAgent/blob/master/agent/permission/policy.py) · [2.3.1 发布说明](https://github.com/zhayujie/CowAgent/releases/tag/2.3.1) · [docker-compose.yml](https://github.com/zhayujie/CowAgent/blob/master/docker/docker-compose.yml)
+- 文档：[Architecture](https://docs.cowagent.ai/intro/architecture) · [Choose How to Use](https://docs.cowagent.ai/guide) · [Quick Start](https://docs.cowagent.ai/guide/quick-start) · [Mobile App](https://docs.cowagent.ai/guide/mobile) · [CowAgent Cloud](https://docs.cowagent.ai/guide/cloud) · [Web Console](https://docs.cowagent.ai/channels/web) · [Channels](https://docs.cowagent.ai/channels/index) · [Models](https://docs.cowagent.ai/models/index) · [Long-term Memory](https://docs.cowagent.ai/memory/index) · [Deep Dream](https://docs.cowagent.ai/memory/deep-dream) · [Self-Evolution](https://docs.cowagent.ai/memory/self-evolution) · [Agent Teams](https://docs.cowagent.ai/multi-agent/team) · [Sub-Agent](https://docs.cowagent.ai/multi-agent/subagent) · [Scheduler](https://docs.cowagent.ai/tools/scheduler) · [Background tasks](https://docs.cowagent.ai/tools/task) · [Computer Use](https://docs.cowagent.ai/tools/computer)

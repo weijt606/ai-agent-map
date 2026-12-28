@@ -4,7 +4,7 @@
 [![EN](https://img.shields.io/badge/EN-CURRENT-2563eb?style=for-the-badge&labelColor=1d4ed8)](agent-zero.md)
 [![Home](https://img.shields.io/badge/HOME-README-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-One-line take: Agent Zero is a general-purpose autonomous agent framework that dynamically creates its own tools, executes code, and learns organically — no predefined pipeline.
+One-line take: Agent Zero is a self-hosted, general-purpose agent with its own Linux workspace, where it uses a terminal, a browser and desktop apps to get work done.
 
 ## Quick Read
 
@@ -13,17 +13,17 @@ One-line take: Agent Zero is a general-purpose autonomous agent framework that d
 | Vendor | Jan Tomasek / agent0ai |
 | Route | General-purpose autonomous agent framework |
 | Open source | Yes |
-| Best for | Developers who want a self-building, model-agnostic autonomous agent with dynamic tool creation |
+| Best for | Developers who want an autonomous agent with a full Linux workspace and their own choice of model |
 | Main cost | Self-hosted only, no enterprise support, requires tuning for precise outputs |
 | Official website | https://www.agent-zero.ai |
 | GitHub repo | https://github.com/agent0ai/agent-zero |
 
 ## When To Pick It
 
-- You want an agent that writes and executes its own tools at runtime instead of following a fixed pipeline.
+- You want an agent that works in its own Linux environment: it can write and run code, browse the web, and edit documents while you watch or step in.
 - You need model flexibility — OpenAI, Anthropic, Groq, Ollama, and more via LiteLLM.
 - You want multi-agent cooperation where the agent spawns sub-agents to divide tasks.
-- You want persistent memory and self-correction across sessions.
+- You want memory that carries over between chats and can be kept separate per project, and you are willing to review and clean it up.
 - You are comfortable self-hosting and tuning.
 
 ## When Not To Pick It
@@ -37,10 +37,10 @@ One-line take: Agent Zero is a general-purpose autonomous agent framework that d
 
 | Dimension | Assessment | Notes |
 | --- | --- | --- |
-| Dynamic tool creation | Very strong | Core design — agent creates its own tools at runtime |
+| Tools and workspace | Very strong | Terminal, browser and desktop apps in one Linux workspace; more tools through plugins or MCP |
 | Autonomous execution | Strong | Multi-step, self-correcting |
 | Multi-agent | Strong | Spawns sub-agents for task division |
-| Persistent memory | Strong | Remembers across sessions |
+| Persistent memory | Medium | Saves and recalls automatically by default, but the project's [memory guide](https://github.com/agent0ai/agent-zero/blob/main/docs/guides/memory.md) says people should review and clean it up |
 | Model agnostic | Very strong | Any provider via LiteLLM |
 | Plugin ecosystem | Medium | Plugin Hub added in recent versions |
 | Enterprise readiness | Weak | No commercial backing or SLA |
@@ -51,4 +51,4 @@ Complexity is Medium to High. Setup is ~10 minutes with Docker + Ollama, but ong
 
 ## Bottom Line
 
-Agent Zero is for developers who want maximum autonomy in their agent — self-building tools, organic learning, no fixed pipeline. The trade-off is clear: no enterprise support, no hosted option, and you own the tuning.
+Agent Zero is for developers who want an autonomous agent with a whole Linux workspace to use, and who are happy to run it themselves. The trade-off is clear: no enterprise support, no hosted option, and you own the tuning.

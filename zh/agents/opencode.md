@@ -23,7 +23,7 @@
 
 ## 为什么要收录
 
-因为它本来就已经在这儿了。[QM](qm.md) 把 OpenCode 列进它能跑的 harness，[Omnigent](omnigent.md) 为它提供适配，[Superpowers](superpowers.md) 有它的插件，[CodeGraph](codegraph.md) 有面向它的 MCP 集成，[Open Code Review](open-code-review.md) 也发了它的插件。五个 profile 把它当基础设施用，却没有一个能链接到解释"它是什么"的页面——直到这一页。
+因为它本来就已经在这儿了。[Omnigent](omnigent.md) 为它提供适配，[Superpowers](superpowers.md) 有它的插件，[CodeGraph](codegraph.md) 有面向它的 MCP 集成，[Open Code Review](open-code-review.md) 也发了它的插件。四个 profile 把它当基础设施用，却没有一个能链接到解释"它是什么"的页面——直到这一页。
 
 这值得点名为一种失效模式：一个项目可以在一张地图自己的正文里变成承重结构，却从未走过这张地图的收录流程。
 
@@ -55,7 +55,7 @@
 
 ## 和本地图其他条目的关系
 
-在 [harness 路线](../comparisons/agent-harness-frameworks.md)上，OpenCode 通常是**被驱动**的那个而不是驱动者：[QM](qm.md) 和 [Omnigent](omnigent.md) 都把它和 Claude Code、Codex 并列着跑。这是关于它究竟是什么的最清楚的信号——一条可靠的、厂商中立的循环，别的层愿意架在它上面。
+在 [harness 路线](../comparisons/agent-harness-frameworks.md)上，OpenCode 通常是**被驱动**的那个而不是驱动者：[Omnigent](omnigent.md) 把它和 Claude Code、Codex 并列着跑。这是关于它究竟是什么的最清楚的信号——一条可靠的、厂商中立的循环，别的层愿意架在它上面。
 
 ## 结论
 

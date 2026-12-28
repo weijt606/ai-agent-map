@@ -6,7 +6,7 @@
 
 一句话判断：TrueForge 是一个你**部署起来、然后用 HTTP 调用**的 agent harness，而不是一个你 fork 下来自己拥有的循环——模型调用、MCP 工具、`SKILL.md` 技能包、沙箱、审批、subagent、会话状态全部跑在一个 server 里，对外暴露聊天 UI、带 TypeScript SDK 的 REST API，以及一个可嵌入的 UI SDK。
 
-> **这条路线上的第三种形态。** 单循环 harness（[Pi](pi.md)、[mini-swe-agent](mini-swe-agent.md)）**就是**那个循环，你靠 fork 来拥有它。元 harness（[QM](qm.md)、[Omnigent](omnigent.md)）在一套策略下驱动好几个别的循环。TrueForge 两者都不是：它只跑**一个**循环，但把这个循环当成一个前面挂着 API 的服务来跑。它优化的单位既不是一个仓库也不是一个人，而是**你产品的后端**。
+> **这条路线上的第三种形态。** 单循环 harness（[Pi](pi.md)、[mini-swe-agent](mini-swe-agent.md)）**就是**那个循环，你靠 fork 来拥有它。元 harness（[Omnigent](omnigent.md)）在一套策略下驱动好几个别的循环。TrueForge 两者都不是：它只跑**一个**循环，但把这个循环当成一个前面挂着 API 的服务来跑。它优化的单位既不是一个仓库也不是一个人，而是**你产品的后端**。
 
 > **它公开了可复现的基准数字，这条路线上几乎没人这么干。** TrueForge 用 DevRev Enterprise-Bench 里 14 个跨系统任务，在同模型、同 MCP server 的条件下把自己和 [Claude Managed Agents](claude-managed-agents.md) 以及 deepagents 做了对比，并把复现用的脚手架放在 `benchmark/` 里。这些数字要当作厂商自测来读——但值得读，因为把竞品对比摆到台面上，比它本该有的频率要罕见得多。
 

@@ -18,6 +18,8 @@
 | 模型 | Agent 上线时为 **Hy3**（腾讯混元）；v2.92.0（2026-11-06）的 App Store 更新说明写"Hy4 模型上线"（没找到腾讯新闻中心公告，Agent 功能是否跑在 Hy4 上没有文档） |
 | 使用条件 | **免费**——腾讯称 Agent 交付"全部免费"；中国区 App Store 免费下载 |
 | 地区 | 中国区 App Store |
+| 最适合 | 免费用中文提要求，直接拿到办公文件成品 |
+| 主要代价 | agent 能做的事较少：跑腿、跨应用操作和定时任务都没有官方说明 |
 | 官方页面 | https://www.tencent.com/zh-hk/tencent-hunyuan-officially-releases-hy3-advancing-agent-capabilities-and-deeper-product-integration/ |
 
 ## 它的位置

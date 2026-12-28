@@ -19,6 +19,8 @@
 | 模型 | **GPT-6.1 Terra**，属于"the GPT-6 model family"：OpenAI 把 Skydive 和 ChatGPT 现有电脑操作功能里的"the same model"（Fast 档的 GPT-6.1 Terra）对比，安全细节写在"the Skydive appendix of the GPT-6.1 Terra system card"里（模型家族见 [GPT-6 Astra profile](gpt-6-astra.md)） |
 | 可用范围 | **Pro**（所有 Pro 档）和 **Business Premium**。用量计入你现有的 ChatGPT 与 Codex 用量额度；Pro 500 多一个"Fastest"速度档 |
 | 地区 | Pro：**不含欧洲经济区、英国和瑞士**；Business Premium：全球 |
+| 最适合 | 在 Mac 上跨应用做重复操作，而且你愿意在旁边看着 |
+| 主要代价 | 它会持续看到你的整个屏幕，而且只能在你的 Mac 上当面干活 |
 | 官方页面 | https://openai.com/index/meet-skydive/ |
 
 ## 它和 ChatGPT dots 的区别

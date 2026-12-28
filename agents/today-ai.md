@@ -19,6 +19,8 @@ One-line take: a personal AI assistant built around "remembers you and helps bef
 | Model | China edition: inference through **Alibaba Cloud Bailian, Tencent Cloud TokenHub and Kingsoft Cloud**, which serve "DeepSeek and other models"; speech through Alibaba Cloud DashScope. International: AI providers "may include" AWS, Anthropic and OpenAI. Neither names the model in use |
 | Access | China edition: the **basic plan is free "permanently"**, and a Pro tier exists (todayai.cn, read 2026-10-31). International App Store in-app purchases: **Pro** and **Ultra**; eligible accounts may get a 7-day Pro trial, Ultra has none |
 | Regions | Mainland China (China edition, mainland phone-number accounts) plus an international edition |
+| Best for | People who want an assistant with memory and daily briefings across phone, desktop and web |
+| Main cost | No detailed public list of what needs your approval, and no public list of connectors |
 | Official page | https://todayai.cn · https://today.ai/?international=1 |
 
 ## What It Is

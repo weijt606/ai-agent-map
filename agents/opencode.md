@@ -23,7 +23,7 @@ One-line take: OpenCode is the largest vendor-neutral open-source coding agent �
 
 ## Why This Entry Exists
 
-Because it was already here. [QM](qm.md) lists OpenCode among the harnesses it runs, [Omnigent](omnigent.md) ships an adapter for it, [Superpowers](superpowers.md) has a plugin for it, [CodeGraph](codegraph.md) has an MCP integration for it, and [Open Code Review](open-code-review.md) ships a plugin for it. Five profiles treat it as infrastructure. None of them could link to a page explaining what it is — until this one.
+Because it was already here. [Omnigent](omnigent.md) ships an adapter for it, [Superpowers](superpowers.md) has a plugin for it, [CodeGraph](codegraph.md) has an MCP integration for it, and [Open Code Review](open-code-review.md) ships a plugin for it. Four profiles treat it as infrastructure. None of them could link to a page explaining what it is — until this one.
 
 That is worth naming as a failure mode: a project can become load-bearing in a map's own text without ever clearing its inclusion process.
 
@@ -55,7 +55,7 @@ That is worth naming as a failure mode: a project can become load-bearing in a m
 
 ## Relationship To The Rest Of This Map
 
-On the [harness route](../comparisons/agent-harness-frameworks.md), OpenCode is usually the thing being *driven* rather than the driver: [QM](qm.md) and [Omnigent](omnigent.md) both run it alongside Claude Code and Codex. That is the clearest signal of what it actually is — a dependable, vendor-neutral loop that other layers are comfortable building on.
+On the [harness route](../comparisons/agent-harness-frameworks.md), OpenCode is usually the thing being *driven* rather than the driver: [Omnigent](omnigent.md) runs it alongside Claude Code and Codex. That is the clearest signal of what it actually is — a dependable, vendor-neutral loop that other layers are comfortable building on.
 
 ## Bottom Line
 

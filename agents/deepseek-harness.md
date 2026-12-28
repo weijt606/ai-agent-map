@@ -21,7 +21,7 @@ One-line take: DeepSeek Harness (`dsh`) is an agent harness with **no privileged
 
 ## Why This Entry Exists
 
-This map's [harness route](../comparisons/agent-harness-frameworks.md) already had three shapes: a loop you fork and own ([Pi](pi.md), [jcode](jcode.md)), a meta-harness that drives other loops ([QM](qm.md), [Omnigent](omnigent.md)), and a harness you deploy and call over HTTP ([TrueForge](trueforge.md)). `dsh` is a fourth: **a harness with no core to fork.**
+This map's [harness route](../comparisons/agent-harness-frameworks.md) already had three shapes: a loop you fork and own ([Pi](pi.md), [jcode](jcode.md)), a meta-harness that drives other loops ([Omnigent](omnigent.md)), and a harness you deploy and call over HTTP ([TrueForge](trueforge.md)). `dsh` is a fourth: **a harness with no core to fork.**
 
 The architecture is built on [Cordis](https://github.com/cordiverse/cordis), a plugin kernel where plugins contribute services, typed events, and reversible effects to a shared context. The project's own architecture doc states it plainly: *"Every part of the product is a plugin, including the model adapter, the tool registry, the session log, and the agent loop itself, so each is replaceable from configuration. There is no privileged core to patch."*
 
@@ -63,7 +63,7 @@ Custom profiles default to live patch reload; `headless`, `sdk`, `sdk-minimal`, 
 
 ## Relationship To The Rest Of This Map
 
-Against [Pi](pi.md) and [jcode](jcode.md), the difference is ownership model: those are loops you fork and own; `dsh` is a tree you compose and patch. Against [QM](qm.md) and [Omnigent](omnigent.md), `dsh` is not a meta-harness — it does not drive Claude Code or Codex, it is the thing being driven. Against [TrueForge](trueforge.md), both expose an SDK and a server, but TrueForge's unit is a deployed service you call over HTTP, while `dsh`'s is a plugin tree you recompose locally.
+Against [Pi](pi.md) and [jcode](jcode.md), the difference is ownership model: those are loops you fork and own; `dsh` is a tree you compose and patch. Against [Omnigent](omnigent.md), `dsh` is not a meta-harness — it does not drive Claude Code or Codex, it is the thing being driven. Against [TrueForge](trueforge.md), both expose an SDK and a server, but TrueForge's unit is a deployed service you call over HTTP, while `dsh`'s is a plugin tree you recompose locally.
 
 ## Bottom Line
 

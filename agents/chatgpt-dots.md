@@ -19,6 +19,8 @@ One-line take: a dot is OpenAI's always-on agent inside ChatGPT — one per pers
 | Model | **GPT-6 Astra** — OpenAI's ceiling model ([profile](gpt-6-astra.md)); OpenAI's dots page now adds **GPT-6.1 Terra** to "the family of frontier models that power dots" (checked 2026-11-11, undated) |
 | Access | Personal access on **Pro**, users over 18 only; Business Premium and Enterprise rolling out (Enterprise off until an admin enables it) |
 | Regions | Pro access **excludes the EEA, the UK and Switzerland**; as of 2026-11-11 Business Premium is "Available in supported ChatGPT regions", and Enterprise, Edu and Healthcare are "Generally available in eligible workspaces" (not UAE-residency workspaces), on by default from Nov 18 2026 unless a workspace opts out |
+| Best for | Ongoing responsibilities that need follow-up across ChatGPT, Slack, Teams and calls |
+| Main cost | It draws on your ChatGPT memory and every enabled plugin; Pro users in the EEA, the UK and Switzerland cannot use it |
 | Official page | https://learn.chatgpt.com/docs/dots |
 
 ## How It Differs From The Rest Of ChatGPT

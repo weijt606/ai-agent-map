@@ -23,7 +23,7 @@ One-line take: DeerFlow is ByteDance's open-source "super agent harness": a lead
 
 ## Why This Entry Exists
 
-DeerFlow calls itself a harness, but this map files it with general-purpose autonomous agents such as [Agent Zero](agent-zero.md) and [AutoGPT](autogpt.md). The map's [harness route](../comparisons/agent-harness-frameworks.md) holds loops you fork and own ([Pi](pi.md), [jcode](jcode.md)), harnesses you compose ([DeepSeek Harness](deepseek-harness.md)) and meta-harnesses that drive other agents ([QM](qm.md), [Omnigent](omnigent.md)). DeerFlow uses the word for something closer to a finished product, a self-hosted application aimed at end-user tasks. Its README describes the change from v1: *"DeerFlow 2.0 is no longer a framework you wire together. It's a super agent harness — batteries included, fully extensible."* Out of the box it ships "a filesystem, memory, skills, sandbox-aware execution, and the ability to plan and spawn sub-agents for complex, multi-step tasks."
+DeerFlow calls itself a harness, but this map files it with general-purpose autonomous agents such as [Agent Zero](agent-zero.md) and [AutoGPT](autogpt.md). The map's [harness route](../comparisons/agent-harness-frameworks.md) holds loops you fork and own ([Pi](pi.md), [jcode](jcode.md)), harnesses you compose ([DeepSeek Harness](deepseek-harness.md)) and a meta-harness that drives other agents ([Omnigent](omnigent.md)). DeerFlow uses the word for something closer to a finished product, a self-hosted application aimed at end-user tasks. Its README describes the change from v1: *"DeerFlow 2.0 is no longer a framework you wire together. It's a super agent harness — batteries included, fully extensible."* Out of the box it ships "a filesystem, memory, skills, sandbox-aware execution, and the ability to plan and spawn sub-agents for complex, multi-step tasks."
 
 The project's own history explains the shape. It started as a Deep Research framework; users then built "data pipelines, generating slide decks, spinning up dashboards, automating content workflows" on it, and the team "rebuilt it from scratch." Version 2 "shares no code with v1."
 
@@ -50,7 +50,7 @@ The project's own history explains the shape. It started as a Deep Research fram
 | Multi-agent | Very strong | The headline: a lead agent spawns scoped sub-agents; durable `batch_task` for large independent item sets |
 | Code execution | Very strong | Local, Docker and Kubernetes sandbox modes plus optional cloud providers; host bash off by default |
 | Delivery surfaces | Very strong | Web workspace, `deerflow` TUI, nine chat-app channels plus a GitHub webhook channel, personal access tokens and an embedded Python client |
-| Memory | Strong | DeerMem long-term memory on by default; Mem0 is an opt-in alternative backend |
+| Memory | Strong | DeerMem long-term memory on by default; Mem0, Honcho and OpenViking are opt-in alternative backends |
 | Scheduling | Medium | `once` / `cron` / `interval` tasks, off by default; the docs still call it a "scheduled-task MVP" |
 | Human approval | Medium | `ask` / `auto` / `full` modes with approval cards, but off unless the operator enables it, and `full` must be added to `allowed_modes` explicitly |
 | Stability | Weak | Three releases since June 2026, each with breaking changes |

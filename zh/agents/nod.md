@@ -33,7 +33,7 @@ README 这样写：*"It chases invoices, preps your calls and cancels trials, on
 - **一台电脑和一个浏览器**：命令以非特权用户在工作区容器里运行；Chromium 在另一个容器里；"Provider keys and the owner access key stay in the server process."工作区能访问公网，但私有和保留地址（包括云元数据）会被拦截。
 - **应用**：通过托管连接接 Gmail、Calendar、Slack、Notion 等，也支持 MCP、HTTP API 和 CLI。对你自己桌面的 [computer use](https://nod.n8n.io/docs/connect/computer-use/) 和本地文件都需要主动开启。
 - **信任检查**：每个操作由一次模型审查判断它是否被你的请求、你批准过的定时任务、你的常设指令或你的规则所允许，并且必须说出依据；服务端再核对这个依据确实是你本人的话。检查器"never sees"工具结果、网页、邮件或文件。**Vault** 在页面上代填密码、验证码和银行卡，不把值返回给模型；付款和花费上限在服务端执行。
-- **记忆**：一份私有笔记文档，分五个区（about、preferences、people、routines、lessons），上限 256 KiB，放在工作区之外。笔记"only from your own messages"和你在设置里写的内容，绝不来自网页或邮件；每小时一次的任务会把过时条目归档而不是删除。Nod 还会写 **learned skills**，也就是针对某个网站或流程的分步操作步骤，"without personal data"。
+- **记忆**：一份私有笔记文档，分五个区（about、preferences、people、routines、lessons），上限 256 KiB，放在工作区之外。笔记"only from your own messages"和你在设置里写的内容，绝不来自网页或收到的邮件。有一个例外：连上 Gmail 后，Nod 会根据你发出的邮件存一条关于写作风格的笔记，不含事实、人名或原句。每小时一次的任务会把过时条目归档而不是删除，但文件达到 256 KiB 时，最早归档的条目会被删掉。Nod 还会写 **learned skills**，也就是针对某个网站或流程的分步操作步骤，"without personal data"。
 - **任务和定时**：较大的活会变成一个保存的任务，"Different sessions run in parallel."定时任务可以一次性或循环执行，Nod 也会自己安排回头检查。私下准备会主动读取已连接的应用并私下起草，但"never changes connected apps"。
 - **Subagent**：`delegate` 工具把请求的一部分拆出去并行跑，各自带一个浏览器标签页；subagent 不能联系主人、连接应用、登录或付款。
 
@@ -53,7 +53,7 @@ README 这样写：*"It chases invoices, preps your calls and cancels trials, on
 - 你不希望任何数据流向厂商。使用数据（功能使用、任务类型、失败、引导问卷答案）对新用户"on by default"，但不含你的消息和回复；可以在 **Settings → Privacy & data** 里关掉 **Share usage data**。托管的应用调用默认经过"n8n's connection service and Composio"。对话 trace 默认关闭。
 - 你需要生产级的保证。FAQ："Its safety check is a model's judgement, and Nod is a research preview."README 里的基准结果跑在 GPT-6.1 Sol 上，并注明"Test results, not a guarantee."
 - 你需要覆盖很多聊天应用。渠道只有 Telegram（只限你和自己 bot 的私聊，不进群）和 WhatsApp。扫码连接 WhatsApp 用的是 Baileys，"an unofficial WhatsApp client, so there's a small risk of account restrictions"。
-- 你需要稳定的接口。版本在 1.0 之前，几乎每天一发：v0.10.6、v0.10.7、v0.10.8 分别发布于 2026-12-01、2026-12-02 和 2026-12-03，从 v0.6.0（2026-11-09）到 v0.10.8 不到一个月。
+- 你需要稳定的接口。版本在 1.0 之前，几乎每天一发：v0.10.6、v0.10.7、v0.10.8 分别发布于 2026-12-01、2026-12-02 和 2026-12-03，从 v0.6.0（2026-11-09）到 v0.11.4（2026-12-24）只用了六周多。
 
 ## 能力形状
 
@@ -82,6 +82,6 @@ Nod 是本地图[个人 agent 对比页](../comparisons/personal-agents.md)上�
 
 ## 来源
 
-- [n8n-io/nod README](https://github.com/n8n-io/nod) · [LICENSE](https://github.com/n8n-io/nod/blob/main/LICENSE) · [NOTICE](https://github.com/n8n-io/nod/blob/main/NOTICE) · [CONTRIBUTING](https://github.com/n8n-io/nod/blob/main/CONTRIBUTING.md) · [Releases（v0.10.8，2026-12-03）](https://github.com/n8n-io/nod/releases) · [nod.n8n.io](https://nod.n8n.io)
+- [n8n-io/nod README](https://github.com/n8n-io/nod) · [LICENSE](https://github.com/n8n-io/nod/blob/main/LICENSE) · [NOTICE](https://github.com/n8n-io/nod/blob/main/NOTICE) · [CONTRIBUTING](https://github.com/n8n-io/nod/blob/main/CONTRIBUTING.md) · [Releases（v0.11.4，2026-12-24）](https://github.com/n8n-io/nod/releases) · [nod.n8n.io](https://nod.n8n.io)
 - 源码：[`src/runtime/tools.ts`](https://github.com/n8n-io/nod/blob/main/src/runtime/tools.ts)（`delegate` subagent 工具）· [`src/server/memory.ts`](https://github.com/n8n-io/nod/blob/main/src/server/memory.ts)
 - 文档：[Approvals and the trust check](https://nod.n8n.io/docs/trust/approvals/) · [Your data and privacy](https://nod.n8n.io/docs/trust/privacy/) · [Sandbox and browser isolation](https://nod.n8n.io/docs/how-it-works/sandbox-and-browser/) · [How memory works](https://nod.n8n.io/docs/how-it-works/memory/) · [Memory](https://nod.n8n.io/docs/use/memory/) · [Schedules](https://nod.n8n.io/docs/use/schedules/) · [Tasks](https://nod.n8n.io/docs/use/tasks/) · [Proactivity](https://nod.n8n.io/docs/how-it-works/proactivity/) · [Task sessions](https://nod.n8n.io/docs/how-it-works/task-sessions/) · [Telegram and WhatsApp](https://nod.n8n.io/docs/use/channels/) · [Models](https://nod.n8n.io/docs/connect/models/) · [Install the desktop app](https://nod.n8n.io/docs/get-started/install-desktop/) · [Host your own server](https://nod.n8n.io/docs/deploy/self-host/) · [Build with n8n](https://nod.n8n.io/docs/use/n8n/)

@@ -4,6 +4,16 @@
 
 记录本仓库的结构性里程碑，新的在前。热度表每周三例行刷新，例行更新见 git 历史和 [agents/README.md](agents/README.md) 的"市场事件"时间线，不在此处逐条记录。
 
+## 2026-12-28 — 20 个 agent 说的“记忆”到底是什么
+
+[20 个 agent 的记忆到底怎么工作](capabilities/memory-records.md)逐个写明存什么、怎么用回来、能不能删，以及读了哪些资料。全部靠读代码和文档，没有实际运行。
+
+- **七个项目的记忆从 ● 改为 ◐：** Agent Zero、LangGraph、MiMoCode、nanobot、OpenHuman、QM 和 Understand Anything。另外 13 个保留 ●。
+- **顺带更正的档案。** [Letta](agents/memgpt.md) 按 Letta Code 重写；[QM](agents/qm.md) 现在只跑 Pi，不再列为元 harness；[Graft](agents/graft.md) 已并入 Trail-code；[CowAgent](agents/cowagent.md) 新安装时默认限制写入范围。
+- **[证据记录](capabilities/evidence-records.md)：** 不再计划给每个分数都补记录。分数变化或有人提出异议时才写，记忆这一栏由校验脚本检查。
+- **重读 [Muse](agents/meta-muse.md)：** 已在欧盟、英国、印度等地开放。对话默认用于训练，可以关闭。
+- **个人 agent：** 每份档案都写明适合谁、代价是什么。
+
 ## 2026-12-28 — Cursor 改名为 Grok Build
 
 SpaceX 在 11 月 30 日给 Cursor 改了名。共用新名字的两份档案已重写，推荐它的对比、指南和表格都同时写出新旧两个名字。

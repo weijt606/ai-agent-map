@@ -13,7 +13,7 @@
 | 路线 | 代表项目 | 适合谁 |
 | --- | --- | --- |
 | 直接执行 | [Claude Code](claude-code.md), [Aider](aider.md), [Codex](codex.md), [Kimi Code](kimi-code.md), [MiMoCode](mimocode.md), [CodeWhale](codewhale.md), [ZCode](zcode.md), [CodeBuddy](codebuddy.md), [OpenCode](opencode.md), [Gemini CLI](gemini-cli.md), [Qwen Code](qwen-code.md), [Grok Build 终端版](grok-build.md), [Devin](devin.md), [Jules](jules.md), [oh-my-pi](oh-my-pi.md), [cc-haha](cc-haha.md) | 想直接把 coding 任务交给 agent（在[终端编码 CLI agent](../comparisons/coding-cli-agents.md) 里对比） |
-| Agent harness 框架 | [DeepSeek Harness](deepseek-harness.md), [Pi](pi.md), [jcode](jcode.md), [OpenHands](openhands.md), [SWE-agent](swe-agent.md), [mini-swe-agent](mini-swe-agent.md), [OpenHarness](openharness.md), [QM](qm.md), [Omnigent](omnigent.md), [TrueForge](trueforge.md) | 想自己掌控 loop、工具表面和权限，不直接接受厂商成品（QM 和 Omnigent 在一层之下同时跑多个 harness） |
+| Agent harness 框架 | [DeepSeek Harness](deepseek-harness.md), [Pi](pi.md), [jcode](jcode.md), [OpenHands](openhands.md), [SWE-agent](swe-agent.md), [mini-swe-agent](mini-swe-agent.md), [OpenHarness](openharness.md), [QM](qm.md), [Omnigent](omnigent.md), [TrueForge](trueforge.md) | 想自己掌控 loop、工具表面和权限，不直接接受厂商成品（Omnigent 在一层之下同时跑多个 harness；QM 让整个公司共用一个 agent） |
 | 前沿 agentic 模型 | [Claude Fable 5.2](claude-fable-5.md)、[Claude Opus 5](claude-opus-5.md)、[GPT-6 Astra](gpt-6-astra.md)、[GPT-5.5](gpt-5.5.md) | 在选要接入自己 agent 系统的模型，或在评估 Anthropic / OpenAI 系 agent 能力上限——天花板与其下的默认档是两个独立决策（Claude Code 的默认 Opus 9 月 22 日从 Opus 5 换成 Opus 5.5，12 月 21 日在多数方案上又换成 Opus 5.6） |
 | 开放权重 agentic 模型 | [Kimi K3](kimi-k3.md)、[GLM-5.3](glm-5.md)、[DeepSeek V4](deepseek-v4.md)、[Qwen3-Coder](qwen3-coder.md) | 想在自己托管、自己承担许可的权重上拿到前沿级能力的人；这几个之间，许可的差别比 benchmark 的差别更大 |
 | Agentic skills 框架 | [Superpowers](superpowers.md), [ECC](ecc.md), [gstack](gstack.md) | 想要一套方法论 + 可组合 skills 层、能接到 Claude Code、Codex、Cursor 等 agent 之上 |
@@ -154,7 +154,7 @@
 | [LlamaIndex](llamaindex.md) | platform | 是 | 数据优先的 RAG 与 agent 框架 | 已核验 |
 | [n8n](n8n.md) | runtime / tools | Fair-code | 带原生 AI agent 节点的可视化工作流自动化 | 已核验 |
 | [MemGPT](memgpt.md) | runtime / tools | 是 | 带持久记忆的有状态 agent（现名 Letta） | 已核验 |
-| [Agent Zero](agent-zero.md) | autonomous | 是 | 自构建自主 agent，动态创建工具 | 已核验 |
+| [Agent Zero](agent-zero.md) | autonomous | 是 | 自托管 agent，自带一台 Linux 工作环境：终端、浏览器和桌面应用 | 已核验 |
 | [BabyAGI](babyagi.md) | experimental | 是 | 开创性自主 agent 实验——教学用 | 已核验 |
 | [Julep](julep.md) | durable framework | 是 | 带强制审批的 Python agent 流程；候选版本 | 已核验 |
 | [Haystack](haystack.md) | platform | 是 | deepset 的生产导向 RAG 和 agent 框架 | 已核验 |
@@ -168,7 +168,7 @@
 | [Flowise](flowise.md) | runtime / tools | Apache-2.0，企业版代码除外；仓库已归档 | 拖拽式 LLM 应用和 agent 可视化构建器 | 已核验 |
 | [Automagik Genie](froge-code.md) | automation | 是 | 在 Claude Code 或 Codex 里完成规划、编写和独立评审 | 2026-12-27 已核验 |
 | [Mercury Agent](mercury-agent.md) | multi-channel runtime | 是 | 覆盖桌面、终端和聊天应用的个人 agent，带权限模式和 token 预算 | 2026-12-27 已核验 |
-| [nanobot](nanobot.md) | multi-channel runtime | 是 | 小内核自托管个人 agent：一个 gateway 接 WebUI、TUI 和 18 个聊天渠道，带 Dream 记忆与 cron 自动化 | 已按仓库 README、文档与配置 schema 核验 |
+| [nanobot](nanobot.md) | multi-channel runtime | 是 | 自托管个人 agent：一个 gateway 接 WebUI、TUI 和 18 个聊天渠道，带 Dream 记忆与 cron 自动化 | 已按仓库 README、文档与配置 schema 核验 |
 | [CowAgent](cowagent.md) | multi-channel runtime | 是 | 自托管个人 agent（前身 chatgpt-on-wechat）：Web 控制台、桌面、手机和包括微信、飞书、钉钉在内的十一个 IM 渠道，带文件记忆、Deep Dream 与 Self-Evolution | 已对照仓库 README、文档、源码默认值和最新发布核实 |
 | [QwenPaw](qwenpaw.md) | multi-channel runtime | 是 | AgentScope 团队的自托管个人助手：Console、TUI 与桌面应用，从钉钉到 Slack 的聊天渠道，基于 ReMe 的三层记忆，一个实例多个 agent | 已对照仓库 README、文档、源码默认值和最新发布核实 |
 | [ZeroClaw](zeroclaw.md) | multi-channel runtime | 是 | 单个 Rust 二进制的自托管 agent runtime：一个 agent 覆盖聊天应用、邮件、语音和 webhook，默认 `supervised` autonomy，中风险操作要等批准 | 已对照仓库 README、文档、源码默认值和最新发布核实 |
@@ -191,8 +191,8 @@
 | [Paperclip](paperclip.md) | 多 agent 编排 | 是 | 自托管控制平面，像管公司一样管 agent 团队：关联目标的工单、组织架构、预算、审批和定时 routine | 2026-10-28 对仓库 README、文档与 GitHub 元数据核验 |
 | [OpenHuman](openhuman.md) | 自托管 / 本地 runtime | 是 | 早期 beta 助手，连接 100 多个应用；记忆默认托管 | 2026-12-27 已核验 |
 | [CodeGraph](codegraph.md) | runtime / agent 上下文 | 是 | 为 Claude Code、Cursor、Codex CLI、opencode、Hermes Agent 服务的预索引代码知识图谱 + MCP server | 2026-05 trending 期间已核验 |
-| [Graft](graft.md) | runtime / agent 上下文 | 是 | 代码上下文写成仓库里互链的 markdown，用普通文件工具就能读；MCP 可选；一条 `init` 接上 Claude Code、Codex、Cursor、Gemini CLI 等八家 | 2026-09-24 对仓库 README 与 GitHub/npm 元数据核验 |
-| [claude-mem](claude-mem.md) | runtime / agent 记忆 | 是 | 外挂式跨会话记忆：hooks 采集 agent 活动、模型压缩、下次会话注入相关上下文；可选付费托管 observer | 2026-10-28 对仓库 README、文档与 GitHub 元数据核验 |
+| [Graft](graft.md) | runtime / agent 上下文 | 是 | 写成互链 markdown 的代码地图，另有给 Claude Code 用的待决事项收件箱、会话共享和经验记录 | 2026-12-28 对仓库和 npm 核验 |
+| [claude-mem](claude-mem.md) | runtime / agent 记忆 | 是 | 外挂式跨会话记忆：hooks 采集 agent 活动、模型压缩、下次会话开始时显示近期工作的索引；可选付费托管 observer | 2026-12-28 对仓库和文档核验 |
 | [Graphify](graphify.md) | runtime / agent 上下文 | 是 | 把代码库连同文档、PDF 和媒体变成带来源标签的知识图谱，agent 通过 skill、CLI 或本地 MCP server 查询 | 2026-10-28 对仓库 README、文档与 GitHub 元数据核验 |
 | [Understand Anything](understand-anything.md) | runtime / agent 上下文 | 是 | 由 agent 建的代码知识图谱，给人看的本地 dashboard，给 agent 用的 skill 和 MCP server | 已对照 README、SECURITY.md、skill 与 MCP server 源码和 v2.9.8 核验 |
 | [CLI-Anything](cli-anything.md) | runtime / agent-native 桥接 | 是 | 现成的和自动生成的命令行工具，让 agent 能驱动桌面软件 | 2026-12-27 已核验 |
@@ -203,11 +203,11 @@
 | [TrueForge](trueforge.md) | harness 框架 / 服务端 | 是 | harness 即服务端：一个循环挂在 HTTP API 后面，带目录化配置、沙箱即工具、审批、subagent，以及公开的 benchmark | 对照上游 README 与文档核验（2026-09 收录） |
 | [eve](eve.md) | 平台 / agent 框架 | 是 | Vercel 的文件系统优先 agent 框架——持久化执行、每 agent 沙箱、审批、subagent、evals、渠道适配 | 对照上游 README 与发布博文核验（2026-08 补漏收录） |
 | [Kimi Code](kimi-code.md) | execution | 是（MIT） | Moonshot AI 官方、Kimi 原生的终端 coding CLI（kimi-cli 继任者） | 已按仓库核验 |
-| [MiMoCode](mimocode.md) | execution | 是（MIT） | 小米官方的 MiMo 终端 coding agent，内置跨会话记忆 | 已按仓库核验 |
+| [MiMoCode](mimocode.md) | execution | 是（MIT） | 小米官方的 MiMo 终端 coding agent，可开启存在本地文件里的跨会话记忆 | 2026-12-28 按仓库核验 |
 | [Grok Build 终端版](grok-build.md) | execution | 仅旧版（Apache-2.0）；公开源码不含 2.x 版 | SpaceX 的终端编码 agent：Grok 和其他厂商的模型、headless、ACP，可交给云端 | 2026-12-28 按官方文档和仓库核验 |
 | [CoStrict](costrict.md) | review-first 自动化 | 仅插件（Apache-2.0） | 基于 Roo Code 的企业 coding agent，含严格流程和 AI 代码评审 | 2026-12-27 已核验 |
 | [Open Code Review](open-code-review.md) | review-first 自动化 | 是（Apache-2.0） | 阿里的准确率优先代码评审 CLI：模型外面包确定性流水线，带 CI 与 agent 插件表面 | 已按仓库核验 |
-| [QM](qm.md) | harness 框架 / 多人协作 | 是（MIT） | Y Combinator 的多人协作 agent，跑在 Slack 和 web：按人和按房间分作用域、自托管、harness 无关 | 已按仓库核验 |
+| [QM](qm.md) | harness 框架 / 多人协作 | 是（MIT） | Y Combinator 的多人协作 agent，跑在 Slack 和 web：按人和按房间分作用域、自托管，用 Pi 运行 | 2026-12-28 按仓库核验 |
 | [Omnigent](omnigent.md) | harness 框架 / 元 harness | 是（Apache-2.0） | 元 harness，在一个会话里混用 Claude Code、Codex、Cursor、OpenCode、Hermes、Pi，带策略与云沙箱 | 已按仓库核验 |
 | [Langfuse](langfuse.md) | 观测 / 评估 | 开放内核（核心 MIT，`ee/` 为商业许可） | 开源的 agent 观测、评估与 prompt 管理（观察 agent，不运行 agent） | 已按仓库核验 |
 | [ChatGPT dots](chatgpt-dots.md) | 个人 agent | 否 | OpenAI 放在 ChatGPT 里的常驻 agent——GPT-6 Astra、自己的云电脑，可在 Slack、Teams 和电话里找到；仅限 Pro，欧洲不可用 | 2026-10-21 按一手页面核验 |
@@ -215,7 +215,7 @@
 | [Gemini Task](gemini-task.md) | 个人 agent | 否 | Gemini 应用的 agent 模式（原 Spark）——在 Google Workspace 与 Chrome 里定时干活，公开列出确认清单 | 2026-10-21 按一手页面核验 |
 | [Claude（Cowork）](claude-cowork.md) | 个人 agent | 否 | Cowork 已并入 Claude 应用——任务可定时、在隔离的云端会话里持续运行，三种命名清楚的审批模式 | 2026-10-21 按一手页面核验 |
 | [Claude Duet](claude-duet.md) | 个人 agent | 否 | Anthropic 独立的主动型 agent 应用：早间简报、每隔几小时查一次你的账号、自己的虚拟机，发送、付款、签字、删除前都要你批准；美国候补名单 | 2026-10-28 按一手页面核验 |
-| [Muse（Meta）](meta-muse.md) | 个人 agent | 否 | Meta 在自家应用和 WhatsApp 里的跑腿 agent——专属云端虚拟机、一次性卡号付款，美国小范围测试，新加坡已开放 | 2026-10-21 按一手页面核验 |
+| [Muse（Meta）](meta-muse.md) | 个人 agent | 否 | Meta 在自家应用和 WhatsApp 里的跑腿 agent——专属云端虚拟机、一次性卡号付款，已在美国、欧盟、英国、印度、日本等地开放 | 2026-12-28 按一手页面核验 |
 | [Grok Bot](grok-bot.md) | 个人 agent | 否 | SpaceX 的一组常驻 Bot，共用 Grok Build（原 Cursor）云上的一台电脑，可按计划重跑保存的技能 | 2026-10-21 按一手页面核验 |
 | [Cue（Manus）](manus-cue.md) | 个人 agent | 否 | Manus 的个人 agent 应用，每个 agent 都有自己的邮箱、电话、钱包和电脑；邀请制抢先体验 | 2026-10-21 按一手页面核验 |
 | [豆包](doubao.md) | 个人 agent | 否 | 字节跳动的助手，带工作任务模式，以及在合作手机上操作其他应用的系统级手机助手（Beta） | 2026-10-21 按一手页面核验 |

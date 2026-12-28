@@ -6,7 +6,7 @@
 
 One-line take: TrueForge is an agent harness you **deploy and call over HTTP** rather than a loop you fork — the model calls, MCP tools, `SKILL.md` packs, sandbox, approvals, subagents, and session state all run inside a server that exposes a chat UI, a REST API with a TypeScript SDK, and an embeddable UI SDK.
 
-> **The third shape on this route.** A single-loop harness ([Pi](pi.md), [mini-swe-agent](mini-swe-agent.md)) *is* the loop, and you own it by forking it. A meta-harness ([QM](qm.md), [Omnigent](omnigent.md)) drives several other loops under one policy. TrueForge is neither: it runs **one** loop, but it runs it as a service with an API in front of it. The unit it optimizes for is not a repository or a person — it is **your product's backend**.
+> **The third shape on this route.** A single-loop harness ([Pi](pi.md), [mini-swe-agent](mini-swe-agent.md)) *is* the loop, and you own it by forking it. A meta-harness ([Omnigent](omnigent.md)) drives several other loops under one policy. TrueForge is neither: it runs **one** loop, but it runs it as a service with an API in front of it. The unit it optimizes for is not a repository or a person — it is **your product's backend**.
 
 > **It publishes reproducible benchmark numbers, which almost nothing on this route does.** TrueForge benchmarks itself against [Claude Managed Agents](claude-managed-agents.md) and deepagents on 14 cross-system tasks from DevRev's Enterprise-Bench, same model and same MCP servers, and ships the harness to reproduce it in `benchmark/`. Read the numbers as a vendor's own benchmark — but read them, because a competitor comparison stated on the record is rarer than it should be.
 

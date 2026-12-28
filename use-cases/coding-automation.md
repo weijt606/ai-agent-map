@@ -15,7 +15,7 @@ That question is no longer the useful one. The better question is: which operati
 | Tight local collaboration in the terminal or IDE | [Claude Code](../agents/claude-code.md) |
 | Open-source terminal agent with free model choice | [OpenCode](../agents/opencode.md) |
 | Vendor-official Kimi-native terminal coding loop | [Kimi Code](../agents/kimi-code.md) |
-| Terminal coding with built-in cross-session memory | [MiMoCode](../agents/mimocode.md) |
+| Terminal coding with project memory in files you can read | [MiMoCode](../agents/mimocode.md) |
 | Claude-Code loop on DeepSeek / MiMo models | [CodeWhale](../agents/codewhale.md) |
 | A fast, provider-neutral terminal harness for many parallel sessions | [jcode](../agents/jcode.md) |
 | Comparing vendor terminal coding CLIs side by side | [terminal coding CLI agents](../comparisons/coding-cli-agents.md) |
@@ -33,7 +33,7 @@ That question is no longer the useful one. The better question is: which operati
 | Strong approval and strong control inside the editor | [Cline](../agents/cline.md) |
 | Enterprise standardized AI coding with review and private deployment | [CoStrict](../agents/costrict.md) |
 | Repeatable, line-accurate code review in CI, without general-agent token cost | [Open Code Review](../agents/open-code-review.md) |
-| Running several harnesses under one approval and spend policy | [Omnigent](../agents/omnigent.md) (one developer) · [QM](../agents/qm.md) (a whole team) |
+| Running several harnesses under one approval and spend policy | [Omnigent](../agents/omnigent.md) |
 | One flow across VS Code, GitHub, local, and cloud | [GitHub Copilot](../agents/github-copilot.md) |
 | One self-hosted UI for several coding agents | [OpenHands](../agents/openhands.md) |
 | Direct issue-to-execution handoff | [Devin](../agents/devin.md) |
@@ -65,7 +65,7 @@ That question is no longer the useful one. The better question is: which operati
 | Managed background path | [Claude Managed Agents](../agents/claude-managed-agents.md) | Scheduled or detached Anthropic workflows |
 | Review-first automation | [Cline](../agents/cline.md), [GitHub Copilot](../agents/github-copilot.md), [Automagik Genie](../agents/froge-code.md), [CoStrict](../agents/costrict.md), [Open Code Review](../agents/open-code-review.md) | Keep humans central while still using powerful agent workflows (Open Code Review is the review-only end — it comments, it never lands changes) |
 | Own-the-loop harness | [Pi](../agents/pi.md), [jcode](../agents/jcode.md), [DeepSeek Harness](../agents/deepseek-harness.md), [OpenHands](../agents/openhands.md), [mini-swe-agent](../agents/mini-swe-agent.md), [OpenHarness](../agents/openharness.md) | Keep the vendor product out — you own the loop, tools, and permissions (see the [harness comparison](../comparisons/agent-harness-frameworks.md)) |
-| Meta-harness over several loops | [Omnigent](../agents/omnigent.md), [QM](../agents/qm.md) | You already run more than one harness and want one place for approval, spend, sandboxing, and session continuity |
+| Meta-harness over several loops | [Omnigent](../agents/omnigent.md) | You already run more than one harness and want one place for approval, spend, sandboxing, and session continuity |
 | Build / self-host | [OpenHands](../agents/openhands.md), [Goose](../agents/goose.md), [Hermes Agent](../agents/hermes-agent.md), [LangChain](../agents/langchain.md), [LangGraph](../agents/langgraph.md) | More flexibility, more environment and operations cost |
 
 ## Steer In A Workbench, Or Wait For A Pull Request?

@@ -6,7 +6,7 @@
 
 One-line take: Graphify turns a project folder (code, plus docs, SQL schemas, configs, PDFs, images and video if you want them) into a knowledge graph saved as files, `graph.json`, `GRAPH_REPORT.md` and `graph.html`, that your coding agent queries through a `/graphify` skill, a CLI or a local MCP server instead of grepping the source. The code pass is local tree-sitter parsing with no model and no vector store; every edge is labelled with where it came from.
 
-> **Two products share the name.** The open-source part is the `graphifyy` package on PyPI (double y; the README warns that other `graphify*` packages are not affiliated), Apache-2.0, runs locally and needs no account. **Graphify Cloud** is a separate hosted service from the same company (Free, Pro, Teams, Enterprise) that keeps one live graph across repositories and adds PR review, formal verification and Sentry/Jira connectors. The README promotes Cloud heavily, including an "80% fewer tokens" figure; the README does not link a method for that number. Everything below is about the local package unless it says Cloud.
+> **Two products share the name.** The open-source part is the `graphifyy` package on PyPI (double y; the README warns that other `graphify*` packages are not affiliated), Apache-2.0, runs locally and needs no account. **Graphify Cloud** is a separate hosted service from the same company (Free, Pro, Teams, Enterprise) that keeps one live graph across repositories and adds PR review, formal verification and Sentry/Jira connectors. The README promotes the hosted service heavily and now calls it simply "Graphify". Everything below is about the local package unless it says Cloud.
 
 ## Quick Read
 
@@ -15,7 +15,7 @@ One-line take: Graphify turns a project folder (code, plus docs, SQL schemas, co
 | Vendor | Graphify Labs (graphify.com; the README carries a Y Combinator S26 badge). The repo was created on 2026-04-03 and later moved into the `Graphify-Labs` org, which was created on 2026-06-28; the old `safishamsi/graphify` path redirects |
 | Route | Runtime and tools — code knowledge graph / agent context layer |
 | Open source | Yes (Apache-2.0); PyPI `graphifyy`, CLI `graphify` |
-| Implementation | Python 3.10+; tree-sitter for code, NetworkX node-link JSON for the graph, Leiden (or NetworkX Louvain fallback) for communities |
+| Implementation | Python 3.11.5 to 3.14; tree-sitter for code, NetworkX node-link JSON for the graph, Leiden (or NetworkX Louvain fallback) for communities |
 | Defining idea | A graph you traverse rather than an embedding index you search: each edge is tagged `EXTRACTED`, `INFERRED` (with a confidence score) or `AMBIGUOUS` |
 | Inputs | Code and configuration (including SQL, Terraform/HCL, package and MCP manifests) parsed locally; Markdown, PDFs, Office files, images and transcribed audio/video added through an optional semantic pass |
 | Models | None for code. The semantic pass uses the assistant's own model when run through the skill, or a configured backend for headless `graphify extract` (Gemini, Kimi, Claude, OpenAI, DeepSeek, Azure OpenAI, Bedrock, Ollama, or the `claude` CLI) |
@@ -33,7 +33,7 @@ The build has separate paths. **Code** is parsed with tree-sitter locally, with 
 
 The project's language counts disagree between its own pages — the README says about 40 languages, the older `docs/how-it-works.md` says 25 — so treat the [Supported inputs](https://docs.graphify.com/concepts/supported-inputs) page as the list, and note that it says coverage "varies by construct".
 
-Querying is three verbs over the saved graph: `query` (a scoped subgraph for a plain-language question, with a token budget), `path A B` (shortest path between two concepts) and `explain` (one node and its connections). A name that matches several nodes is refused with the candidates listed rather than guessed. The same graph is exposed by a **local MCP server** (`graphify-mcp`, ten tools such as `query_graph`, `get_neighbors`, `shortest_path` and `god_nodes`) over stdio, or over Streamable HTTP with an API key for a shared endpoint.
+Querying is three verbs over the saved graph: `query` (a scoped subgraph for a plain-language question, with a token budget), `path A B` (shortest path between two concepts) and `explain` (one node and its connections). A name that matches several nodes is refused with the candidates listed rather than guessed. The same graph is exposed by a **local MCP server** (`graphify-mcp`, thirteen tools such as `query_graph`, `get_neighbors`, `shortest_path` and `god_nodes`) over stdio, or over Streamable HTTP with an API key for a shared endpoint.
 
 To make an assistant use the graph by default, `graphify <platform> install` writes the platform's own mechanism: a hook before search tools on Claude Code and Gemini CLI (and before file reads on Claude Code), instruction files (`AGENTS.md`, `.cursor/rules/` and so on) elsewhere, and a native extension for Pi. An optional work-memory layer records query outcomes (`graphify save-result`, marked `useful`, `dead_end` or `corrected`) and `graphify reflect` turns them into a `LESSONS.md` that later queries can surface.
 
@@ -44,7 +44,7 @@ Keeping it current is your job: `graphify hook install` rebuilds in the backgrou
 All three parse a repository with tree-sitter and hand the result to an existing coding agent. They differ in where the result lives and how the agent reaches it.
 
 - **[CodeGraph](codegraph.md)** stores its index in a local SQLite database (with FTS5) and serves it over MCP; the agent sees it by calling a tool. Its scope is source code.
-- **[Graft](graft.md)** (now Trail Code) writes the graph as linked markdown files in `graft/`, one node per subsystem with `[[wikilinks]]`, which the agent reads with its ordinary file tools; MCP is a second route. `graft/` is gitignored by design, so each developer rebuilds their own copy.
+- **[Graft](graft.md)** (now Trail Code) writes the graph as linked markdown files in `graft/`, one node per subsystem with `[[wikilinks]]`, which the agent reads with its ordinary file tools; MCP is a second route. The map is gitignored by design (it sits in `.trail/cache/` in repos set up with the `trail` command), so each developer rebuilds their own copy.
 - **Graphify** writes a single `graph.json` plus a report and an HTML view, queried through a skill and CLI or through its own MCP server. Its team guide offers committing `graphify-out/graph.json` with a pre-commit hook and a union merge driver, building per clone, or running a shared MCP server. Its scope reaches past code into docs, PDFs, images and media through the optional semantic pass, and every edge carries a provenance tag. A markdown wiki (`--wiki`) and Obsidian export are available, but the graph's native form is JSON, not files the agent browses.
 
 ## When To Pick It
@@ -71,5 +71,5 @@ Graphify is a local, Apache-2.0 context layer that builds a provenance-tagged kn
 
 ## Sources
 
-- [GitHub repository and README](https://github.com/Graphify-Labs/graphify) · [Releases (v0.9.96, Oct 26 2026)](https://github.com/Graphify-Labs/graphify/releases) · [LICENSE (Apache-2.0)](https://github.com/Graphify-Labs/graphify/blob/v8/LICENSE) · [BENCHMARKS.md](https://github.com/Graphify-Labs/graphify/blob/v8/BENCHMARKS.md) · [docs/how-it-works.md](https://github.com/Graphify-Labs/graphify/blob/v8/docs/how-it-works.md)
+- [GitHub repository and README](https://github.com/Graphify-Labs/graphify) · [Releases (v0.9.137, Dec 28 2026)](https://github.com/Graphify-Labs/graphify/releases) · [LICENSE (Apache-2.0)](https://github.com/Graphify-Labs/graphify/blob/v8/LICENSE) · [BENCHMARKS.md](https://github.com/Graphify-Labs/graphify/blob/v8/BENCHMARKS.md) · [docs/how-it-works.md](https://github.com/Graphify-Labs/graphify/blob/v8/docs/how-it-works.md)
 - Docs: [How Graphify works](https://docs.graphify.com/concepts/architecture) · [Supported inputs](https://docs.graphify.com/concepts/supported-inputs) · [Connect the graph MCP server](https://docs.graphify.com/mcp/overview) · [MCP tool reference](https://docs.graphify.com/reference/mcp-tools) · [Serve a graph over HTTP](https://docs.graphify.com/mcp/shared-http) · [Keep the graph current](https://docs.graphify.com/guides/incremental-updates) · [Record useful findings](https://docs.graphify.com/guides/work-memory) · [Share context with your team](https://docs.graphify.com/guides/team-workflows)

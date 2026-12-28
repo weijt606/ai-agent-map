@@ -35,7 +35,7 @@
 | 维度 | 判断 | 备注 |
 | --- | --- | --- |
 | Durable execution | 强 | 核心价值之一 |
-| Memory | 强 | 适合长期运行 workflow |
+| Memory | 中 | [checkpointer](https://docs.langchain.com/oss/python/langgraph/checkpointers) 保存单个对话线程的状态，[store](https://docs.langchain.com/oss/python/langgraph/stores) 跨线程保存数据。两者都要自己接上，长期记忆存什么、什么时候取，也要自己写代码 |
 | Human-in-the-loop | 强 | 审批和中断很自然 |
 | Multi-agent orchestration | 强 | 很适合复杂协作流程 |
 | Ready-to-run UX | 弱 | 它不是成品 agent |

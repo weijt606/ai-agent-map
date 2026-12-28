@@ -30,7 +30,7 @@
 | [Aider](../agents/aider.md) | 开源 | 自带模型 | Python / Apache-2.0 | 以 git 为中心、显式 diff、完全的模型自由；2026 年 5 月起没有新提交 |
 | [Kimi Code](../agents/kimi-code.md) | Moonshot AI | Kimi | TypeScript / MIT | 第一方 Kimi 循环，通过 ACP + VS Code 插件有强 IDE 触达 |
 | [CodeBuddy Code](../agents/codebuddy.md) | 腾讯云 | 跨厂商内置目录（点名混元/Hy3、DeepSeek），或任意 OpenAI 格式端点 | 闭源（压缩打包代码附一份 MIT 文本） | 同一个 CLI 覆盖国际版、国内版、专有云和私有化部署，与插件和 IDE 共用账号 |
-| [MiMoCode](../agents/mimocode.md) | 小米 | MiMo（MiMo Auto） | TypeScript / MIT | 内置持久跨会话记忆——跨多次运行保留项目理解 |
+| [MiMoCode](../agents/mimocode.md) | 小米 | MiMo（MiMo Auto） | TypeScript / MIT | 可选的项目记忆，存在本地文件里；主分支从 2026-12-26 起默认关闭 |
 | [CodeWhale](../agents/codewhale.md) | codewhale-hq（社区） | 任意——40 多条 provider 路线，默认 DeepSeek | Rust / 开源 | Claude Code 形态，自 Hmbown → codewhale-hq 搬家后 provider 中立；起步时只支持 DeepSeek |
 | [Grok Build 终端版](../agents/grok-build.md) | SpaceX（SpaceXSI） | Grok、Composer；其他厂商的模型看套餐，或自己配接口 | 2.x 版起不公开源码；旧版 Rust 源码是 Apache-2.0 | 一个命令覆盖终端、headless CI 和 ACP 编辑器，还能交接给云端 agent |
 
@@ -42,7 +42,7 @@
 
 1. **从你想跑的模型出发。** 如果你绑定某厂商的模型，它的第一方 CLI 通常是调得最好的路径：Claude → [Claude Code](../agents/claude-code.md)，GPT → [Codex](../agents/codex.md)，Gemini → 个人谷歌账号用 [Antigravity CLI](../agents/antigravity.md)，有 Code Assist 标准版/企业版许可或付费 API key 用 [Gemini CLI](../agents/gemini-cli.md)，Kimi → [Kimi Code](../agents/kimi-code.md)，Qwen → [Qwen Code](../agents/qwen-code.md)，MiMo → [MiMoCode](../agents/mimocode.md)，Grok → [Grok Build 终端版](../agents/grok-build.md)，想省钱跑 DeepSeek/MiMo → [CodeWhale](../agents/codewhale.md)。如果你**没有**绑定，[OpenCode](../agents/opencode.md) 是厂商中立的默认。Gemini CLI 的免费档已经不是个人用户的路径：谷歌把这批用户迁到了 [Antigravity CLI](../agents/antigravity.md)，它的免费档按周给额度、不公布具体数字，2026-11-02 起只剩 Gemini 模型。
 2. **如果模型自由比调优更重要，** 选 provider 中立的底座：要成品 CLI 就用 [OpenCode](../agents/opencode.md)（Aider 从 2026 年 5 月起没有新提交），想拥有循环就上 [Pi](../agents/pi.md) harness。
-3. **如果单仓库长程记忆是痛点，** [MiMoCode](../agents/mimocode.md) 内置的跨会话记忆是最清晰的差异点；否则给任意 CLI 配上 [CodeGraph](../agents/codegraph.md) 或 [Graft](../agents/graft.md) 做代码上下文索引。
+3. **如果单仓库长程记忆是痛点，** [MiMoCode](../agents/mimocode.md) 开启记忆后，会把项目记忆存成可以修改的文件；[claude-mem](../agents/claude-mem.md) 能给你已经在用的 CLI 加上记忆；也可以给任意 CLI 配上 [CodeGraph](../agents/codegraph.md) 或 [Graft](../agents/graft.md) 做代码上下文索引。
 4. **如果你需要云端委派或后台运行，** 这些前台循环都不合适——去 [Codex](../agents/codex.md)（云端那侧） 或 [Devin](../agents/devin.md)。
 
 ## 四个别搞混的点

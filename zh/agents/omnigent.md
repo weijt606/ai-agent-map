@@ -61,4 +61,4 @@
 
 ## 结论
 
-Omnigent 回答的是 2026 年一个真问题："指挥"这一层。多数开发者现在装了好几个 harness，却没有一层公共的东西来管审批、花费、沙箱和跨设备的会话连续性。它用不寻常的广度覆盖了这些——六个 harness、九家沙箱供应商、四种表面——并且配了一个策略引擎，正是这一点让它从便利层变成治理层。代价它自己写在包装上：alpha。把它当作你*监督* agent 的地方，还不要当作你依赖的地方。同一个元 harness 思路但面向整个组织而不是单个开发者的版本，见 [QM](qm.md)；想要完全归自己的单 harness 方案，见 [Pi](pi.md)、[jcode](jcode.md) 和 [OpenHarness](openharness.md)。路线级的横向对比见 [agent harness 框架](../comparisons/agent-harness-frameworks.md)。
+Omnigent 回答的是 2026 年一个真问题："指挥"这一层。多数开发者现在装了好几个 harness，却没有一层公共的东西来管审批、花费、沙箱和跨设备的会话连续性。它用不寻常的广度覆盖了这些——六个 harness、九家沙箱供应商、四种表面——并且配了一个策略引擎，正是这一点让它从便利层变成治理层。代价它自己写在包装上：alpha。把它当作你*监督* agent 的地方，还不要当作你依赖的地方。想让整个组织共用一个 agent，而不是一个开发者管很多 agent，见 [QM](qm.md)；想要完全归自己的单 harness 方案，见 [Pi](pi.md)、[jcode](jcode.md) 和 [OpenHarness](openharness.md)。路线级的横向对比见 [agent harness 框架](../comparisons/agent-harness-frameworks.md)。

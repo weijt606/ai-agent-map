@@ -18,6 +18,8 @@ One-line take: Grok Bot is SpaceX's team of always-on agents — several named B
 | Where it runs | **One cloud computer shared by all your Bots** (files, browser sessions, app logins), **in the cloud of Grok Build (formerly Cursor)**, located **in the United States** |
 | Model | Not chosen by you — "Grok Bot manages model selection", with no model picker; each request goes to "a first-party SpaceXSI model or a third-party model" (security page, checked 2026-11-11; it previously said "Cursor manages model selection") |
 | Access | Since Oct 12 2026, included in the X Subscription on **Premium, Super and Ultra**, not on Plus |
+| Best for | Several standing agents with separate jobs that work together in shared chats |
+| Main cost | You cannot see or choose the model, and not every side effect is reviewed |
 | Official page | https://x.ai/news/introducing-grok-bot |
 
 ## Why This Entry Exists

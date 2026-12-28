@@ -14,6 +14,7 @@
 | 路线 | 前沿 agentic 模型——OpenAI 侧当前的天花板 |
 | 是否开源 | 否 |
 | 最适合 | agentic 执行、计算机与浏览器操作、长上下文检索、编码工作流 |
+| 主要代价 | 公开版会拒绝部分网络安全类请求，而且不能自己部署 |
 | 公开版本 | 受限——拒绝部分网络安全类 prompt；进阶能力走 Daybreak Blue 审批 |
 | 官方公告 | https://openai.com/index/gpt-6-astra/ |
 

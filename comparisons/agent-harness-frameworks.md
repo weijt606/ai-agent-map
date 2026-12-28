@@ -8,7 +8,7 @@ A "harness" is the minimal scaffolding around an LLM that turns it into an agent
 
 Current star totals for all ten live in the [rankings boards](../rankings/README.md); this page compares shape, not size.
 
-Three shapes now sit under this route. **Single-loop harnesses** *are* the loop — you fork one and own it. **Meta-harnesses** run several of those loops under one layer, and are what you reach for once "which harness" stops being a single answer. **Harness-as-a-server** runs one loop, but behind an API, and is what you reach for when the agent belongs to your product rather than to your terminal. [DeepSeek Harness](../agents/deepseek-harness.md) is listed with the single-loop harnesses because it runs one loop, but the [capability matrix](../capabilities/matrix.md) treats it as a fourth shape: the loop itself is a plugin you can replace from config.
+Three shapes now sit under this route. **Single-loop harnesses** *are* the loop — you fork one and own it. A **meta-harness** runs several of those loops under one layer, and is what you reach for once "which harness" stops being a single answer. **Harness-as-a-server** runs one loop, but behind an API, and is what you reach for when the agent belongs to your product rather than to your terminal. [DeepSeek Harness](../agents/deepseek-harness.md) is listed with the single-loop harnesses because it runs one loop, but the [capability matrix](../capabilities/matrix.md) treats it as a fourth shape: the loop itself is a plugin you can replace from config.
 
 ## At A Glance
 
@@ -22,13 +22,13 @@ Three shapes now sit under this route. **Single-loop harnesses** *are* the loop 
 | [mini-swe-agent](../agents/mini-swe-agent.md) | MIT (Py) | Very small agent, recommended by the SWE-agent team; >74% on SWE-bench Verified by its own report | Tiny; the core loop is readable in one sitting |
 | [OpenHarness](../agents/openharness.md) | MIT (Py) | 10-subsystem open harness with anthropics/skills + MCP + 43 tools | Medium; production-shaped, sibling to [CLI-Anything](../agents/cli-anything.md) |
 
-## Meta-Harnesses
+## Layers Above A Single Loop
 
-These do not ship a loop of their own. They run the harnesses above (and vendor products like [Claude Code](../agents/claude-code.md) and [Codex](../agents/codex.md)) behind one interface, and add the things a bare loop leaves out: identity, approval policy, sandboxing, scheduling, and a place other people can watch from.
+These add what a bare loop leaves out: identity, approval policy, sandboxing, scheduling, and a place other people can watch from. Omnigent is a true meta-harness: it runs several of the harnesses above, and vendor products like [Claude Code](../agents/claude-code.md) and [Codex](../agents/codex.md), behind one interface. QM puts one Pi-based agent behind a whole company. *(2026-12-28: this map listed QM as a meta-harness, because it used to offer OpenCode, Codex and Claude Code as well. Its README now names only Pi.)*
 
 | Project | License | Runs | The unit it optimizes for | Watch out for |
 | --- | --- | --- | --- | --- |
-| [QM](../agents/qm.md) | MIT (TS) | Pi, OpenCode, Codex, Claude Code | **A company.** Scope = a person, channel, group message, or project, each with its own memory, files, keychain, permissions, crons, and durable sandbox | Public since late July 2026; a real deployment to operate (Postgres, sandboxes, your own cloud account); contributions accepted as written proposals, not code |
+| [QM](../agents/qm.md) | MIT (TS) | Pi | **A company.** Scope = a person, channel, shared chat, or bot, each with its own memory, files, keychain, permissions, crons, and durable sandbox | Public since late July 2026; a real deployment to operate (Postgres, sandboxes, your own cloud account); feature ideas go in a GitHub issue, not a pull request |
 | [Omnigent](../agents/omnigent.md) | Apache-2.0 (Py) | Claude Code, Codex, Cursor, OpenCode, Hermes, Pi, custom YAML agents | **A developer.** Session = the unit; it follows you across terminal, browser, phone, and desktop, and can run in one of nine cloud sandbox providers | Self-declared **alpha**; prerequisite chain spans three language ecosystems (`uv`, Node, tmux, `bwrap` on Linux) |
 
 The distinction that matters when choosing between them: QM assumes **many people share one deployment** and gives each of them isolation; Omnigent assumes **one person drives many agents** and gives them continuity and policy. Neither is a substitute for the other.
@@ -51,5 +51,6 @@ The reason this is a separate shape and not a footnote on the single-loop list: 
 - If you want to publish SWE-bench numbers: use [mini-swe-agent](../agents/mini-swe-agent.md); [SWE-agent](../agents/swe-agent.md) only to reproduce older results.
 - If you want a terminal-first day-to-day coding harness: [Pi](../agents/pi.md), or [jcode](../agents/jcode.md) if speed and many parallel sessions are the priorities.
 - If you want a more complete open-source product that can also run other agents: [OpenHands](../agents/openhands.md).
-- If the question is no longer "which harness" but "how do several of them behave under one policy": [Omnigent](../agents/omnigent.md) for one developer across devices, [QM](../agents/qm.md) for a whole team in Slack and the web. Both add a dependency in the middle of your agent loop — take that on when you genuinely run more than one harness, not before.
+- If the question is no longer "which harness" but "how do several of them behave under one policy": [Omnigent](../agents/omnigent.md). It adds a dependency in the middle of your agent loop, so take it on when you genuinely run more than one harness, not before.
+- If the question is "how does a whole team share one agent in Slack and the web": [QM](../agents/qm.md), as long as Pi suits you as the loop.
 - If the agent is a **feature of your product** rather than a tool on your machine — it needs an API, a login, and an approval surface your users can see: [TrueForge](../agents/trueforge.md). The trade is that you now operate Postgres, Redis, and a sandbox provider; the loop is the part you stop operating.

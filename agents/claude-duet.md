@@ -19,6 +19,8 @@ One-line take: Anthropic's standalone proactive agent, separate from [Claude (Co
 | Model | Designed around **Claude Opus 5.5** at launch; Anthropic says Opus 5.6 and Sonnet 5.6 are rolling out in it (Dec 21 2026) ([benchmarks & billing](../comparisons/benchmarks-and-billing.md)) |
 | Access | Included in **Pro**, **Max** and **Ultra** during the preview, sharing the plan's usage limits; its background checks count against them |
 | Regions | "US only during the research preview" ([help center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)) |
+| Best for | US professionals and small business owners who want an agent to watch inbox, calendar and business tools |
+| Main cost | A waitlisted preview, US only; it checks every few hours, so urgent items can be missed in between |
 | Official page | https://claude.com/resources/articles/claude-duet |
 
 ## How It Differs From Claude (Cowork)

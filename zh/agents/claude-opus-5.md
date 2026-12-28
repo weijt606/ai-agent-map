@@ -16,6 +16,7 @@
 | 路线 | 前沿 agentic 模型——Opus 档，2026-07-24 至 09-22 期间 Mythos 天花板之下真正的默认 |
 | 是否开源 | 否 |
 | 最适合 | 长跑 agent、1M 上下文的整仓工作、多 agent 协同、文档与表格类任务 |
+| 主要代价 | 闭源模型，2026-09-22 起不再是默认模型 |
 | API 模型 id | `claude-opus-5` |
 | 官方公告 | https://www.anthropic.com/news/claude-opus-5 |
 

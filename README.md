@@ -13,6 +13,8 @@ AI Agent Map is a practical, visual-first guide for comparing mainstream AI agen
 
 The goal is simple: help readers get to a sensible shortlist faster.
 
+**Browse it as a website:** [aiagentmap.dev](https://aiagentmap.dev/en/) has the same content with search, filters and side-by-side comparison.
+
 ## What This Repo Is For
 
 - The agent landscape is crowded.

@@ -82,7 +82,7 @@ agent 主要是对话、用工具、互相交接，选 OpenAI Agents SDK。流�
 - **自己设置审批。** 先从会发送、删除、付款或发布的操作开始。
 - **看默认会往外发什么。** CrewAI 默认发送[匿名使用数据](https://docs.crewai.com/en/telemetry)，设置 `CREWAI_DISABLE_TELEMETRY=true` 可以关闭。Haystack [也一样](https://docs.haystack.deepset.ai/docs/telemetry)，关闭方法是设置 `HAYSTACK_TELEMETRY_ENABLED=False`。[eve](https://eve.dev/docs/reference/telemetry)（`EVE_TELEMETRY_DISABLED=1`）和 LangGraph（`LANGGRAPH_CLI_NO_ANALYTICS=1`）的命令行工具默认也会上报使用情况。[Mastra](https://mastra.ai/reference/cli/mastra#telemetry) 在服务器上也会上报，设置 `MASTRA_TELEMETRY_DISABLED=1` 可以关闭。OpenAI Agents SDK 会把[运行记录](https://openai.github.io/openai-agents-python/tracing/)（含提示词和回复）发给 OpenAI，设置 `OPENAI_AGENTS_DISABLE_TRACING=1` 可以关闭。这份清单不一定完整。
 - **锁定版本。** 这些项目变化很快，教程容易过时。
-- **找到收费的边界。** 代码库是开源的，但托管、监控面板和可视化构建器往往是同一家公司的商业产品。
+- **找到收费的边界。** 代码库是开源的（Mastra 的 `ee/` 目录除外），但托管、监控面板和可视化构建器往往是同一家公司的商业产品。
 - **把工具单独写。** 用普通函数或 [MCP](https://modelcontextprotocol.io) 服务来写工具。以后换框架，能带走的就是这部分。
 
 ## 也值得一看

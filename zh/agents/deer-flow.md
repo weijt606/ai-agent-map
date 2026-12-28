@@ -23,7 +23,7 @@
 
 ## 为什么要收录
 
-DeerFlow 自称 harness，但本地图把它和 [Agent Zero](agent-zero.md)、[AutoGPT](autogpt.md) 这类通用自主 agent 放在一起。本地图的 [harness 路线](../comparisons/agent-harness-frameworks.md)收的是你 fork 下来自己拥有的循环（[Pi](pi.md)、[jcode](jcode.md)）、你自己组合的 harness（[DeepSeek Harness](deepseek-harness.md)），以及驱动其他 agent 的 meta-harness（[QM](qm.md)、[Omnigent](omnigent.md)）。DeerFlow 用这个词指的东西更接近成品，是一个面向最终用户任务的自托管应用。README 这样描述它相对 v1 的变化：*"DeerFlow 2.0 is no longer a framework you wire together. It's a super agent harness — batteries included, fully extensible."* 开箱自带"a filesystem, memory, skills, sandbox-aware execution, and the ability to plan and spawn sub-agents for complex, multi-step tasks"。
+DeerFlow 自称 harness，但本地图把它和 [Agent Zero](agent-zero.md)、[AutoGPT](autogpt.md) 这类通用自主 agent 放在一起。本地图的 [harness 路线](../comparisons/agent-harness-frameworks.md)收的是你 fork 下来自己拥有的循环（[Pi](pi.md)、[jcode](jcode.md)）、你自己组合的 harness（[DeepSeek Harness](deepseek-harness.md)），以及驱动其他 agent 的 meta-harness（[Omnigent](omnigent.md)）。DeerFlow 用这个词指的东西更接近成品，是一个面向最终用户任务的自托管应用。README 这样描述它相对 v1 的变化：*"DeerFlow 2.0 is no longer a framework you wire together. It's a super agent harness — batteries included, fully extensible."* 开箱自带"a filesystem, memory, skills, sandbox-aware execution, and the ability to plan and spawn sub-agents for complex, multi-step tasks"。
 
 项目自己的历史解释了这个形态：它起步于 Deep Research 框架，社区随后拿它做"data pipelines, generating slide decks, spinning up dashboards, automating content workflows"，于是团队"rebuilt it from scratch"。2.0 版"shares no code with v1"。
 
@@ -50,7 +50,7 @@ DeerFlow 自称 harness，但本地图把它和 [Agent Zero](agent-zero.md)、[A
 | 多 agent | 很强 | 招牌能力：主 agent 派生作用域受限的 sub-agent；大批独立条目可走持久化的 `batch_task` |
 | 代码执行 | 很强 | Local、Docker、Kubernetes 三种沙箱模式加可选云端 provider；默认关闭宿主机 bash |
 | 交付面 | 很强 | Web 工作台、`deerflow` TUI、九个聊天应用渠道外加一个 GitHub webhook 渠道、个人访问令牌和内嵌 Python 客户端 |
-| 记忆 | 强 | DeerMem 长期记忆默认开启；Mem0 是需主动启用的可选后端 |
+| 记忆 | 强 | DeerMem 长期记忆默认开启；Mem0、Honcho 和 OpenViking 是需主动启用的可选后端 |
 | 定时调度 | 中 | `once` / `cron` / `interval` 任务，默认关闭；文档仍称之为"scheduled-task MVP" |
 | 人工审批 | 中 | 有 `ask` / `auto` / `full` 三种模式和审批卡片，但要运维方主动开启，且 `full` 必须显式加进 `allowed_modes` |
 | 稳定性 | 弱 | 2026 年 6 月以来三次发版，每次都有破坏性变更 |

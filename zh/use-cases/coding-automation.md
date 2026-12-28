@@ -15,7 +15,7 @@
 | 我要在本地终端或 IDE 里高频协作 | [Claude Code](../agents/claude-code.md) |
 | 我要终端优先、模型自由选择的开源 agent | [OpenCode](../agents/opencode.md) |
 | 我要厂商官方、Kimi 原生的终端编码循环 | [Kimi Code](../agents/kimi-code.md) |
-| 我要终端写代码，且内置跨会话记忆 | [MiMoCode](../agents/mimocode.md) |
+| 我要终端写代码，并把项目记忆存成能看懂的文件 | [MiMoCode](../agents/mimocode.md) |
 | 我要在 DeepSeek / MiMo 模型上跑 Claude Code 循环 | [CodeWhale](../agents/codewhale.md) |
 | 我要一个快、provider 中立、能并行跑很多会话的终端 harness | [jcode](../agents/jcode.md) |
 | 我要把各厂商终端编码 CLI 摆一起对比 | [终端编码 CLI agent](../comparisons/coding-cli-agents.md) |
@@ -33,7 +33,7 @@
 | 我要编辑器内强审批、强控制 | [Cline](../agents/cline.md) |
 | 我要企业标准化 AI 编码，带评审和私有化部署 | [CoStrict](../agents/costrict.md) |
 | 我要 CI 里可复现、行级精确的代码评审，又不想付通用 agent 的 token 账 | [Open Code Review](../agents/open-code-review.md) |
-| 我要把好几个 harness 收到同一套审批和花费策略下 | [Omnigent](../agents/omnigent.md)（单个开发者）· [QM](../agents/qm.md)（整个团队） |
+| 我要把好几个 harness 收到同一套审批和花费策略下 | [Omnigent](../agents/omnigent.md) |
 | 我要 VS Code + GitHub 里本地和云端切换 | [GitHub Copilot](../agents/github-copilot.md) |
 | 我要用一个自托管界面管理多个 coding agent | [OpenHands](../agents/openhands.md) |
 | 我要把明确 issue 直接交给 agent 执行 | [Devin](../agents/devin.md) |
@@ -65,7 +65,7 @@
 | 管理式后台路径 | [Claude Managed Agents](../agents/claude-managed-agents.md) | 更偏定时、后台、程序化 Anthropic 工作流 |
 | review-first 自动化 | [Cline](../agents/cline.md), [GitHub Copilot](../agents/github-copilot.md), [Automagik Genie](../agents/froge-code.md), [CoStrict](../agents/costrict.md), [Open Code Review](../agents/open-code-review.md) | 让 agent 很强，但把合并和节奏留给人（Open Code Review 是纯评审那一端——只留评论，从不落改动） |
 | 自己掌控循环的 harness | [Pi](../agents/pi.md), [jcode](../agents/jcode.md), [DeepSeek Harness](../agents/deepseek-harness.md), [OpenHands](../agents/openhands.md), [mini-swe-agent](../agents/mini-swe-agent.md), [OpenHarness](../agents/openharness.md) | 把厂商成品挡在外面——你拥有循环、工具和权限（见 [harness 框架对比](../comparisons/agent-harness-frameworks.md)） |
-| 跨多个循环的元 harness | [Omnigent](../agents/omnigent.md), [QM](../agents/qm.md) | 你本来就在跑不止一个 harness，想要一个统一管审批、花费、沙箱和会话连续性的地方 |
+| 跨多个循环的元 harness | [Omnigent](../agents/omnigent.md) | 你本来就在跑不止一个 harness，想要一个统一管审批、花费、沙箱和会话连续性的地方 |
 | 自建 / 自托管 | [OpenHands](../agents/openhands.md), [Goose](../agents/goose.md), [Hermes Agent](../agents/hermes-agent.md), [LangChain](../agents/langchain.md), [LangGraph](../agents/langgraph.md) | 灵活，但要自己承担环境和运维 |
 
 ## 在工作台里盯着改，还是等 PR 送上门？

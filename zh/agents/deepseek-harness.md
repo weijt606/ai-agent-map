@@ -21,7 +21,7 @@
 
 ## 为什么要收录
 
-本地图的 [harness 路线](../comparisons/agent-harness-frameworks.md)此前有三种形态：你 fork 下来自己拥有的循环（[Pi](pi.md)、[jcode](jcode.md)）、驱动其他循环的 meta-harness（[QM](qm.md)、[Omnigent](omnigent.md)），以及部署起来用 HTTP 调用的 harness（[TrueForge](trueforge.md)）。`dsh` 是第四种：**一个没有内核可 fork 的 harness。**
+本地图的 [harness 路线](../comparisons/agent-harness-frameworks.md)此前有三种形态：你 fork 下来自己拥有的循环（[Pi](pi.md)、[jcode](jcode.md)）、驱动其他循环的 meta-harness（[Omnigent](omnigent.md)），以及部署起来用 HTTP 调用的 harness（[TrueForge](trueforge.md)）。`dsh` 是第四种：**一个没有内核可 fork 的 harness。**
 
 它建在 [Cordis](https://github.com/cordiverse/cordis) 上——一个插件内核，插件向共享 context 贡献服务、类型化事件和可回滚的 effect。项目自己的架构文档说得很直白：*"产品的每一部分都是插件，包括模型适配层、工具注册表、会话日志，以及 agent 循环本身，因此每一部分都可以从配置里替换。没有需要打补丁的特权内核。"*
 
@@ -63,7 +63,7 @@
 
 ## 和本地图其他条目的关系
 
-对 [Pi](pi.md)、[jcode](jcode.md)，差别在所有权模型：那些是你 fork 下来拥有的循环，`dsh` 是你组合并打补丁的一棵树。对 [QM](qm.md)、[Omnigent](omnigent.md)，`dsh` 不是 meta-harness——它不驱动 Claude Code 或 Codex，它就是被驱动的那个。对 [TrueForge](trueforge.md)，两者都提供 SDK 和 server，但 TrueForge 的单位是你部署好、用 HTTP 调用的服务，`dsh` 的单位是你在本地重新组合的插件树。
+对 [Pi](pi.md)、[jcode](jcode.md)，差别在所有权模型：那些是你 fork 下来拥有的循环，`dsh` 是你组合并打补丁的一棵树。对 [Omnigent](omnigent.md)，`dsh` 不是 meta-harness——它不驱动 Claude Code 或 Codex，它就是被驱动的那个。对 [TrueForge](trueforge.md)，两者都提供 SDK 和 server，但 TrueForge 的单位是你部署好、用 HTTP 调用的服务，`dsh` 的单位是你在本地重新组合的插件树。
 
 ## 结论
 

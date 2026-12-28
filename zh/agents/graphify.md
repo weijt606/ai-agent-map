@@ -6,7 +6,7 @@
 
 一句话判断：Graphify 把一个项目目录（代码，愿意的话再加上文档、SQL schema、配置、PDF、图片和视频）变成一张存成文件的知识图谱——`graph.json`、`GRAPH_REPORT.md` 和 `graph.html`——你的编码 agent 通过 `/graphify` skill、CLI 或本地 MCP server 去查它，而不是去 grep 源码。代码那一遍是本地 tree-sitter 解析，不调模型、没有向量库；每条边都标明了来路。
 
-> **同一个名字下有两样东西。** 开源的那部分是 PyPI 上的 `graphifyy` 包（两个 y；README 提醒其他 `graphify*` 包都与它无关），Apache-2.0，本地运行，不需要账号。**Graphify Cloud** 是同一家公司另外提供的托管服务（Free、Pro、Teams、Enterprise），跨仓库维护一张常驻更新的图，另加 PR 审查、形式化验证和 Sentry/Jira 连接器。README 大力推 Cloud，包括一个"token 少 80%"的数字；README 没有给这个数字附上方法说明。下文除非写明 Cloud，说的都是本地包。
+> **同一个名字下有两样东西。** 开源的那部分是 PyPI 上的 `graphifyy` 包（两个 y；README 提醒其他 `graphify*` 包都与它无关），Apache-2.0，本地运行，不需要账号。**Graphify Cloud** 是同一家公司另外提供的托管服务（Free、Pro、Teams、Enterprise），跨仓库维护一张常驻更新的图，另加 PR 审查、形式化验证和 Sentry/Jira 连接器。README 大力推这个托管服务，现在直接叫它"Graphify"。下文除非写明 Cloud，说的都是本地包。
 
 ## 快速判断
 
@@ -15,7 +15,7 @@
 | 厂商 | Graphify Labs（graphify.com；README 上挂着 Y Combinator S26 徽章）。仓库建于 2026-04-03，之后搬进 2026-06-28 才建立的 `Graphify-Labs` 组织；旧的 `safishamsi/graphify` 路径会重定向 |
 | 路线 | 运行时 & 工具——代码知识图谱 / agent 上下文层 |
 | 开源 | 是（Apache-2.0）；PyPI 包 `graphifyy`，CLI 为 `graphify` |
-| 实现 | Python 3.10+；代码用 tree-sitter，图用 NetworkX node-link JSON，社区划分用 Leiden（不可用时退回 NetworkX Louvain） |
+| 实现 | Python 3.11.5 到 3.14；代码用 tree-sitter，图用 NetworkX node-link JSON，社区划分用 Leiden（不可用时退回 NetworkX Louvain） |
 | 核心思想 | 一张拿来遍历的图，而不是拿来检索的 embedding 索引：每条边都标着 `EXTRACTED`、`INFERRED`（带置信分）或 `AMBIGUOUS` |
 | 输入 | 代码与配置（包括 SQL、Terraform/HCL、包清单与 MCP 清单）本地解析；Markdown、PDF、Office 文件、图片以及转写后的音视频经可选的语义那一遍加入 |
 | 模型 | 代码部分不用。语义那一遍在走 skill 时用 assistant 自己的模型，headless 的 `graphify extract` 则用你配置的后端（Gemini、Kimi、Claude、OpenAI、DeepSeek、Azure OpenAI、Bedrock、Ollama，或 `claude` CLI） |
@@ -33,7 +33,7 @@
 
 项目自己的几处页面对语言数量说法不一——README 说约 40 种，较早的 `docs/how-it-works.md` 说 25 种——所以请以 [Supported inputs](https://docs.graphify.com/concepts/supported-inputs) 页面为准，并留意它写着覆盖程度"因语法结构而异"。
 
-查询是在保存好的图上用三个动词：`query`（针对一句大白话问题返回一张限定范围的子图，带 token 预算）、`path A B`（两个概念之间的最短路径）和 `explain`（一个节点及其连接）。一个名字匹配到多个节点时，它会拒绝作答并列出候选，而不是去猜。同一张图也由一个**本地 MCP server**（`graphify-mcp`，十个工具，如 `query_graph`、`get_neighbors`、`shortest_path`、`god_nodes`）对外提供，走 stdio，或者走 Streamable HTTP 并用 API key 做成共享端点。
+查询是在保存好的图上用三个动词：`query`（针对一句大白话问题返回一张限定范围的子图，带 token 预算）、`path A B`（两个概念之间的最短路径）和 `explain`（一个节点及其连接）。一个名字匹配到多个节点时，它会拒绝作答并列出候选，而不是去猜。同一张图也由一个**本地 MCP server**（`graphify-mcp`，十三个工具，如 `query_graph`、`get_neighbors`、`shortest_path`、`god_nodes`）对外提供，走 stdio，或者走 Streamable HTTP 并用 API key 做成共享端点。
 
 要让 assistant 默认就用这张图，`graphify <platform> install` 会写入该平台自己的机制：在 Claude Code 和 Gemini CLI 上是搜索类工具之前的 hook（Claude Code 上读文件前也会触发），在其他平台上是指令文件（`AGENTS.md`、`.cursor/rules/` 等），在 Pi 上是一个原生扩展。另有一层可选的工作记忆，记录查询结果（`graphify save-result`，标为 `useful`、`dead_end` 或 `corrected`），`graphify reflect` 再把它们整理成一份 `LESSONS.md`，供之后的查询提示。
 
@@ -44,7 +44,7 @@
 三者都用 tree-sitter 解析仓库，再把结果交给一个现成的编码 agent。差别在结果放在哪里、agent 怎么拿到。
 
 - **[CodeGraph](codegraph.md)** 把索引存进本地 SQLite 数据库（带 FTS5），通过 MCP 提供；agent 要调工具才看得见。范围是源代码。
-- **[Graft](graft.md)**（现名 Trail Code）把图写成 `graft/` 下互相链接的 markdown 文件，每个子系统一个节点、用 `[[wikilink]]` 相连，agent 用普通文件工具去读；MCP 是第二条路。`graft/` 被有意 gitignore，所以每个开发者各自重建一份。
+- **[Graft](graft.md)**（现名 Trail Code）把图写成 `graft/` 下互相链接的 markdown 文件，每个子系统一个节点、用 `[[wikilink]]` 相连，agent 用普通文件工具去读；MCP 是第二条路。这份图被有意 gitignore（用 `trail` 命令设置过的仓库里，它放在 `.trail/cache/`），所以每个开发者各自重建一份。
 - **Graphify** 写的是一份 `graph.json` 加一份报告和一个 HTML 视图，通过 skill 和 CLI 或它自己的 MCP server 查询。它的团队指南给了三种做法：用 pre-commit hook 加 union 合并驱动把 `graphify-out/graph.json` 提交进仓库、每个 clone 各自构建、或跑一个共享 MCP server。它的范围经可选的语义那一遍延伸到代码之外的文档、PDF、图片和媒体，每条边都带来源标签。它也能导出 markdown wiki（`--wiki`）和 Obsidian，但图的原生形态是 JSON，不是 agent 浏览的文件。
 
 ## 什么时候选它
@@ -71,5 +71,5 @@ Graphify 是一个本地、Apache-2.0 的上下文层：从项目里建出一张
 
 ## 来源
 
-- [GitHub 仓库与 README](https://github.com/Graphify-Labs/graphify) · [Releases（v0.9.96，2026-10-26）](https://github.com/Graphify-Labs/graphify/releases) · [LICENSE（Apache-2.0）](https://github.com/Graphify-Labs/graphify/blob/v8/LICENSE) · [BENCHMARKS.md](https://github.com/Graphify-Labs/graphify/blob/v8/BENCHMARKS.md) · [docs/how-it-works.md](https://github.com/Graphify-Labs/graphify/blob/v8/docs/how-it-works.md)
+- [GitHub 仓库与 README](https://github.com/Graphify-Labs/graphify) · [Releases（v0.9.137，2026-12-28）](https://github.com/Graphify-Labs/graphify/releases) · [LICENSE（Apache-2.0）](https://github.com/Graphify-Labs/graphify/blob/v8/LICENSE) · [BENCHMARKS.md](https://github.com/Graphify-Labs/graphify/blob/v8/BENCHMARKS.md) · [docs/how-it-works.md](https://github.com/Graphify-Labs/graphify/blob/v8/docs/how-it-works.md)
 - 文档：[How Graphify works](https://docs.graphify.com/concepts/architecture) · [Supported inputs](https://docs.graphify.com/concepts/supported-inputs) · [Connect the graph MCP server](https://docs.graphify.com/mcp/overview) · [MCP tool reference](https://docs.graphify.com/reference/mcp-tools) · [Serve a graph over HTTP](https://docs.graphify.com/mcp/shared-http) · [Keep the graph current](https://docs.graphify.com/guides/incremental-updates) · [Record useful findings](https://docs.graphify.com/guides/work-memory) · [Share context with your team](https://docs.graphify.com/guides/team-workflows)

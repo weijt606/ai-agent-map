@@ -43,7 +43,7 @@
 | 维度 | 判断 | 备注 |
 | --- | --- | --- |
 | 应用连接 | 很强 | 通过 Composio 连接 100 多个应用，另有 MCP 和 skills |
-| 记忆 | 强 | 产品核心，存在 CortexDB 里 |
+| 记忆 | 中 | 能记住对话、文档和经验，但要先登录或接上自己的 CortexDB 才会启用。在主分支上，[第一轮对话可能还用不上记忆](https://github.com/tinyhumansai/openhuman/blob/main/docs/gitbooks/en/features/memory.md) |
 | 人工审批 | 中 | 有，但默认关闭 |
 | 本地运行 | 中 | 可以做到，但要额外配置，功能也会减少 |
 

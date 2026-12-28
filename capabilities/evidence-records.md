@@ -6,9 +6,9 @@
 
 The [capability matrix](matrix.md) scores each cell as ● / ◐ / ○ / —. A bare mark ages badly: six months later nobody remembers *what edition* it applied to, *where* it was checked, or *when*. So a reader can't verify it and a maintainer can't dispute it — they can only argue.
 
-This page fixes that. Every matrix cell can carry a compact **evidence record**: the mark stays, but it now travels with the evidence behind it. Cells become checkable, not just readable.
+An **evidence record** fixes that: the mark stays, but the evidence behind it is written down next to it. This page explains the format. The records themselves are in **[how memory works in 20 agents](memory-records.md)**.
 
-> The record schema below comes from **[u/teugent](https://www.reddit.com/user/teugent)**, who raised this in the [r/AI_Agents thread](https://www.reddit.com/r/AI_Agents/comments/1v56023/). Thanks — and if you're reading this, drop your canonical evidence-record schema in that thread so we can align field-for-field.
+> The record schema below comes from **[u/teugent](https://www.reddit.com/user/teugent)**, who raised this in the [r/AI_Agents thread](https://www.reddit.com/r/AI_Agents/comments/1v56023/).
 
 ## The Record Schema
 
@@ -53,7 +53,7 @@ Compare *these four*, not the word "memory."
 
 ## Worked Example: jcode Memory Cell
 
-The template every other memory cell should follow. This record also shows why records need re-checking: [jcode](../agents/jcode.md) replaced its memory recall in 2026, so its `Mem` cell went from ● to **◐** on 2026-12-27.
+This record is also an example of why records need re-checking: [jcode](../agents/jcode.md) replaced its memory recall in 2026, so its `Mem` cell went from ● to **◐** on 2026-12-27.
 
 | Field | Value |
 | --- | --- |
@@ -77,27 +77,19 @@ The template every other memory cell should follow. This record also shows why r
 
 Note how the sub-schema shows where a memory goes and how it is chosen, which the single word "memory" would have buried. That is the whole point.
 
-## Staged Rollout
+## Which Marks Have A Record
 
-Applied cell-by-cell across ~55 rows × 9 columns, all at once, this becomes a data-migration chore and stalls. So it ships in phases, cheapest-and-highest-value first. Each phase is independently useful — the matrix stays shippable after every one.
+| Marks | What backs them |
+| --- | --- |
+| Every ● for memory, plus the seven projects moved to ◐ on 2026-12-28 | A full record in [memory records](memory-records.md) |
+| jcode's memory mark | The worked example above |
+| All other marks | An editorial judgment based on the project's profile and its sources. No separate record |
 
-| Phase | Scope | Why this order |
-| --- | --- | --- |
-| **1** | Add `evidence_type` + `review_date` to every existing cell. | Cheapest, highest value: instantly tells a reader whether a mark is *advertised* or *observed*, and how stale it is — the two questions a bare mark can't answer. |
-| **2** | Add `scope` + `source` + `version` + `recheck_condition`. | Makes cells fully checkable and disputable, and defines when they expire. Heavier per-cell, so it follows the cheap win. |
-| **3** | Expand every memory cell into the lifecycle sub-schema. | Deepest change, narrowest column — do it last, once the record mechanism is proven on the rest. |
-
-### Rollout status
-
-| Phase | Status | Notes |
-| --- | --- | --- |
-| 1 | ⏳ Not started | Tracked in the issue. |
-| 2 | ⏳ Not started | — |
-| 3 | 🟡 Template ready | jcode memory cell worked end-to-end above; remaining memory cells pending. |
+The first plan was to give all of the roughly 850 marks a record. That was dropped on 2026-12-28: filling in dates and evidence types for marks nobody had re-read would look like proof without being proof. Memory came first because the same word covers the widest range of behavior. A record is now written when a mark changes or someone disputes it. `scripts/validate.py` fails if a ● for memory has no complete record, or if a record and its mark disagree.
 
 ## How To Add Or Dispute A Record
 
-- **Add one:** copy the worked-example tables, fill every field, and link the matrix cell to your record's heading — e.g. `[●](evidence-records.md#your-heading)`. Keep the mark visible; the link only *adds* the evidence.
+- **Add one:** copy the worked-example tables, fill every field, and link the matrix cell to your record's heading — e.g. `[●](memory-records.md#your-heading)`. Keep the mark visible; the link only *adds* the evidence.
 - **Dispute one:** open an issue naming the cell and attaching stronger evidence. A `demo` or `source` beats `documentation`; a fresher `review_date` beats a stale one. Because the fields are explicit, the disagreement resolves on evidence instead of opinion.
 
 Keep records lightweight — a filled record block, not a database. The goal is a cell someone can *check*, not a schema someone has to *maintain*.

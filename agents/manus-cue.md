@@ -18,6 +18,8 @@ One-line take: Cue is Manus's standalone app for personal agents in which **each
 | Where it runs | Each agent has its own computer; built "on the same infrastructure as Manus" |
 | Model | Not stated |
 | Access | **Free during early access** with an invite code; the App Store listing (checked Oct 28 2026) adds that "Plus membership is included at no charge" once you have access. Terms after early access not announced |
+| Best for | Errands that involve other people, without exposing your own inbox, number or card |
+| Main cost | Invite only, and its model and regions are not documented |
 | Official page | https://cue.im/ |
 
 ## Why This Entry Exists

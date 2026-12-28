@@ -18,6 +18,8 @@
 | 在哪里跑 | 应用：每位用户一台云手机和一台云电脑，部署在智谱的数据中心——不碰你自己的设备。框架：你的手机，由你的电脑控制 |
 | 模型 | AutoGLM-Phone-9B（中文应用）与 AutoGLM-Phone-9B-Multilingual，发布在 Hugging Face 和 ModelScope |
 | 使用条件 | 中国区 App Store 免费；框架免费 |
+| 最适合 | 不想交出自己的手机，又想让 agent 操作手机应用；或者想在自己的硬件上跑手机 agent |
+| 主要代价 | 近期更新很少；自己跑要打开手机的调试权限 |
 | 官方页面 | https://apps.apple.com/cn/app/id6748391183 · https://github.com/zai-org/Open-AutoGLM |
 
 ## 什么时候选它

@@ -14,6 +14,7 @@ One-line take: GPT-6 Astra is OpenAI's current frontier model, released Septembe
 | Route | Frontier agentic model — the current ceiling on the OpenAI side |
 | Open source | No |
 | Best for | Agentic execution, computer and browser use, long-context retrieval, coding workflows |
+| Main cost | The public version refuses some cybersecurity prompts, and it cannot be self-hosted |
 | Public version | Restricted — rejects some cybersecurity prompts; advanced access gated behind Daybreak Blue |
 | Official announcement | https://openai.com/index/gpt-6-astra/ |
 

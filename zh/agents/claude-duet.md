@@ -19,6 +19,8 @@
 | 模型 | 发布时围绕 **Claude Opus 5.5** 设计；Anthropic 说 Opus 5.6 和 Sonnet 5.6 正在 Duet 里分批上线（2026-12-21）（[基准与计费](../comparisons/benchmarks-and-billing.md)） |
 | 使用条件 | 预览期间含在 **Pro**、**Max** 和 **Ultra** 里，和套餐共用用量额度；它的后台检查也计入额度 |
 | 地区 | "US only during the research preview"（[帮助中心](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)） |
+| 最适合 | 美国的专业人士和小企业主，想让 agent 盯着收件箱、日历和业务工具 |
+| 主要代价 | 仍是凭候补名单开放的预览版，仅限美国；每隔几小时才检查一次，急事可能赶不上 |
 | 官方页面 | https://claude.com/resources/articles/claude-duet |
 
 ## 和 Claude（Cowork）有什么不同

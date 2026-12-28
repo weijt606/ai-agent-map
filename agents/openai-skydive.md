@@ -19,6 +19,8 @@ One-line take: Skydive is OpenAI's real-time computer-use agent in the ChatGPT d
 | Model | **GPT-6.1 Terra**, from "the GPT-6 model family": OpenAI compares Skydive with "the same model" in ChatGPT's existing computer use (GPT-6.1 Terra on the Fast tier), and its safety details are in "the Skydive appendix of the GPT-6.1 Terra system card" ([GPT-6 Astra profile](gpt-6-astra.md) for the family) |
 | Access | **Pro** (all Pro plans) and **Business Premium**. Use draws on your existing ChatGPT and Codex usage limits; Pro 500 adds a "Fastest" speed tier |
 | Regions | Pro: **not in the EEA, the UK or Switzerland**; Business Premium: worldwide |
+| Best for | Repetitive work across desktop apps on a Mac while you watch |
+| Main cost | It sees your whole screen and works only while you are at the Mac |
 | Official page | https://openai.com/index/meet-skydive/ |
 
 ## How It Differs From ChatGPT dots

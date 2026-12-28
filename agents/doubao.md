@@ -19,6 +19,8 @@ One-line take: Doubao is ByteDance's consumer assistant, now in two agent forms 
 | Model | ByteDance's Doubao models; the listing names Seedance for video and no version for the agent |
 | Access | Free basic use, with paid auto-renewing subscriptions: the App Store listing (checked Oct 28 2026) names three paid tiers (标准版, 加强版, 专业版), monthly or annual |
 | Regions | China |
+| Best for | People in China who want an agent that operates the apps on their own phone |
+| Main cost | System-level access to the phone; phone control needs a supported device, and some apps do not allow it |
 | Official pages | https://apps.apple.com/cn/app/id6459478672 · https://o.doubao.com |
 
 ## The Two Forms

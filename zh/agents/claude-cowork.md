@@ -20,6 +20,8 @@
 | 在哪里跑 | 云端任务跑在"Anthropic 服务器上一个隔离的临时环境"里，按会话创建；也可以在你自己的电脑上使用 computer use |
 | 模型 | Anthropic 当前的模型（见 [Opus 5](claude-opus-5.md)、[成本与 benchmark](../comparisons/benchmarks-and-billing.md)） |
 | 使用条件 | 付费套餐：**Pro** 和 **Max** |
+| 最适合 | 在同一个应用里聊天和派活，合上电脑后任务继续跑 |
+| 主要代价 | 操作你自己的电脑时没有沙箱隔离，审批模式要慎重选 |
 | 官方页面 | https://claude.com/resources/articles/cowork-is-now-claude |
 
 本地图另外收录了 Anthropic 的编码 agent（[Claude Code](claude-code.md)）和面向开发者的托管 agent（[Claude Managed Agents](claude-managed-agents.md)）。Claude Tag（Slack 里的 Claude）是 Team 与 Enterprise 产品，所以不在这里。

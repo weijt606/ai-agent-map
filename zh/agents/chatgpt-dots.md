@@ -19,6 +19,8 @@
 | 模型 | **GPT-6 Astra**——OpenAI 的天花板模型（[profile](gpt-6-astra.md)）；OpenAI 的 dots 页面现在把 **GPT-6.1 Terra** 也列进"the family of frontier models that power dots"（2026-11-11 核对，未注明日期） |
 | 使用条件 | 个人可用于 **Pro**，仅限 18 岁以上；Business Premium 与 Enterprise 正在推出（Enterprise 需管理员开启） |
 | 地区 | Pro 不覆盖**欧洲经济区、英国和瑞士**；截至 2026-11-11，Business Premium 是"Available in supported ChatGPT regions"，Enterprise、Edu、Healthcare 是"Generally available in eligible workspaces"（UAE 数据驻留的工作区除外），2026-11-18 起默认开启，除非工作区退出 |
+| 最适合 | 需要长期跟进的事，并在 ChatGPT、Slack、Teams 和电话里随时接上 |
+| 主要代价 | 它会用到你的 ChatGPT 记忆和所有已启用的插件；欧洲经济区、英国、瑞士的 Pro 用户用不了 |
 | 官方页面 | https://learn.chatgpt.com/docs/dots |
 
 ## 它和 ChatGPT 其他部分的区别

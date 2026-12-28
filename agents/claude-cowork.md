@@ -20,6 +20,8 @@ One-line take: Anthropic's personal agent is no longer a separate product — **
 | Where it runs | Cloud tasks run "in an isolated, temporary environment on Anthropic's servers", created for that session; computer use on your own machine is also available |
 | Model | Anthropic's current models (see [Opus 5](claude-opus-5.md), [benchmarks & billing](../comparisons/benchmarks-and-billing.md)) |
 | Access | Paid plans: **Pro** and **Max** |
+| Best for | Chatting and delegating in one app, with work that continues after you close the laptop |
+| Main cost | When it uses your own computer there is no sandbox, so you have to choose the approval mode with care |
 | Official page | https://claude.com/resources/articles/cowork-is-now-claude |
 
 The map profiles Anthropic's coding agent ([Claude Code](claude-code.md)) and its developer-hosted agents ([Claude Managed Agents](claude-managed-agents.md)) separately. Claude Tag (Claude in Slack) is a Team and Enterprise product, so it is not covered here.

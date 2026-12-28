@@ -18,6 +18,8 @@ One-line take: AutoGLM is Zhipu's phone-and-computer-use agent in two forms — 
 | Where it runs | App: one cloud phone and one cloud computer per user, in Zhipu's data centres — your own device is not touched. Framework: your phone, controlled from your machine |
 | Model | AutoGLM-Phone-9B (Chinese apps) and AutoGLM-Phone-9B-Multilingual, published on Hugging Face and ModelScope |
 | Access | App free on the China App Store; framework free |
+| Best for | Operating phone apps without handing over your own phone, or running a phone agent on your own hardware |
+| Main cost | Little recent development; the self-run route needs phone debugging switched on |
 | Official pages | https://apps.apple.com/cn/app/id6748391183 · https://github.com/zai-org/Open-AutoGLM |
 
 ## When To Pick It

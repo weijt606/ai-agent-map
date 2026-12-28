@@ -16,6 +16,7 @@ One-line take: Claude Opus 5 was the model most Claude-based agents actually ran
 | Route | Frontier agentic model — the Opus tier, and the practical default under the Mythos ceiling from July 24 to September 22 2026 |
 | Open source | No |
 | Best for | Long-running agents, whole-repository work at 1M context, multi-agent coordination, document and spreadsheet tasks |
+| Main cost | Closed model, and no longer the default since September 22 2026 |
 | API model id | `claude-opus-5` |
 | Official announcement | https://www.anthropic.com/news/claude-opus-5 |
 

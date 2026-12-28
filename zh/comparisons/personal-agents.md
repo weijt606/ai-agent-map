@@ -23,7 +23,7 @@
 | [Gemini Task](../agents/gemini-task.md) | Google | Gemini 应用里的 Chat/Task 切换；短信和邮件转发（美国） | 已上线，原名 Spark（2026-05-19）；2026-11-17 起在美国、日本、韩国、加拿大、澳大利亚、印度免费 | 远程浏览器/电脑；你的 Chrome | 无套餐和 AI Plus：Hydrogen；Pro：Hydrogen 或 Neon；Ultra：Hydrogen、Neon 或 Carbon；付费套餐可手动选（帮助页） | 不含欧洲经济区、英国、瑞士、尼日利亚 |
 | [Claude（Cowork）](../agents/claude-cowork.md) | Anthropic | Claude 应用；Claude in Chrome | 已并入 Claude（2026-09-16） | 隔离的云端会话；你的电脑；Chrome | Anthropic 当前模型 | ? |
 | [Claude Duet](../agents/claude-duet.md) | Anthropic | 独立应用（iOS、Android）与 claude.ai | 研究预览，候补名单（2026-10-21） | 自己的虚拟机，带浏览器 | 发布时为 Claude Opus 5.5；Opus 5.6 与 Sonnet 5.6 分批上线中 | 仅限美国（预览期） |
-| [Muse](../agents/meta-muse.md) | Meta | 应用（移动端、Mac、Apple Watch）、网页、WhatsApp | 美国小范围测试（2026-09-08）；9 月起北美；日本（10 月 23 日）、新加坡（10 月 27 日）、澳大利亚（2026-11-17） | 带浏览器的专属云端虚拟机 | Muse Spark；用 Muse Wonder 经验训练的"specialized versions"正在推送（11 月 6 日，未点名） | 美国、加拿大、日本、新加坡、澳大利亚 |
+| [Muse](../agents/meta-muse.md) | Meta | 应用（iPhone、Android、Mac、Windows、Apple Watch、Wear OS）、网页、WhatsApp | 2026-09-08 发布；12 月 7 日起欧盟，12 月 16 日起印度 | 带浏览器的专属云端虚拟机；经允许可操作你的 Mac | Muse Spark，以及用 Muse Wonder 训练的专用模型 | 美国、加拿大、日本、新加坡、澳大利亚、英国、欧盟、印度等；须满 18 岁 |
 | [Grok Bot](../agents/grok-bot.md) | SpaceX（之前叫 xAI） | 桌面 + 移动应用；X 上 `@bot` | Beta（2026-08-11） | Grok Build（原 Cursor）云上一台共享云电脑，位于美国 | 由 Grok Bot 选择，无选择器 | 算力在美国 |
 | [Cue](../agents/manus-cue.md) | Manus | 网页、macOS、Windows、iOS、Android；Apple Messages 和 WhatsApp | 抢先体验，仅限邀请 | 每个 agent 一台电脑 | ? | ? |
 | [豆包](../agents/doubao.md) | 字节跳动 | 应用；合作手机上的系统服务 | 已上线；手机操作为 Beta（2026-09-14，*媒体*） | 字节跳动服务；**你手机的系统层** | 豆包模型 | 中国 |
@@ -43,7 +43,7 @@
 | [Gemini Task](../agents/gemini-task.md) | ● | ◐ | ● | ◐ | ◐ | ○ | ● | — |
 | [Claude（Cowork）](../agents/claude-cowork.md) | ◐ | ● | ● | ◐ | ● | ? | ● | — |
 | [Claude Duet](../agents/claude-duet.md) | ◐ | ● | ● | ○ | ● | ? | ● | — |
-| [Muse](../agents/meta-muse.md) | ● | ? | ? | ○ | ● | ? | ● | — |
+| [Muse](../agents/meta-muse.md) | ● | ● | ● | ◐ | ● | ◐ | ● | — |
 | [Grok Bot](../agents/grok-bot.md) | ● | ◐ | ● | ○ | ● | ● | ◐ | — |
 | [Cue](../agents/manus-cue.md) | ● | ? | ◐ | ○ | ◐ | ● | ◐ | — |
 | [豆包](../agents/doubao.md) | ◐ | ● | ● | ● | ? | ? | ◐ | — |
@@ -57,13 +57,14 @@
 ## 决定大多数选择的三个问题
 
 1. **它用谁的身份办事？** 这里几乎每个 agent 都以你的身份登录。[Cue](../agents/manus-cue.md) 给每个 agent 自己的邮箱、电话号码和钱包——对你的账号暴露更少，对它联系的人暴露更多。
-2. **它在谁的机器上干活？** 厂商的云电脑（dots、Duet、Muse、Grok Bot、Cue、AutoGLM 应用、Today），你的浏览器或电脑（Gemini、Claude、dots 连接的电脑、Today 的 Chrome 插件），还是你手机的操作系统（豆包）。离你的设备越近，你交出去的权限越大。
-3. **厂商看不看得到、拿不拿去训练？** 在宣布的 Confidential VM 上线之前，Muse 的运营方仍能接触你的数据；Claude 是否训练由你选，保留期是 5 年对 30 天；Grok Bot 只在 Privacy Mode 下不训练；Gemini Task 要求开启 History（原名"保留活动记录"）；Today 两个版本都写明不用可识别的用户内容训练面向公众的基础模型，中国版数据原则上存在中国大陆，实时语音可能在新加坡处理、需另行同意。好几个产品根本没写这一点——把"没写"也当成一个答案。
+2. **它在谁的机器上干活？** 厂商的云电脑（dots、Duet、Muse、Grok Bot、Cue、AutoGLM 应用、Today），你的浏览器或电脑（Gemini、Claude、dots 连接的电脑、Mac 上的 Muse、Today 的 Chrome 插件），还是你手机的操作系统（豆包）。离你的设备越近，你交出去的权限越大。
+3. **厂商看不看得到、拿不拿去训练？** 默认设置下，Muse 的运营方能接触你的数据，对话也会用于训练，除非你关闭；Claude 是否训练由你选，保留期是 5 年对 30 天；Grok Bot 只在 Privacy Mode 下不训练；Gemini Task 要求开启 History（原名"保留活动记录"）；Today 两个版本都写明不用可识别的用户内容训练面向公众的基础模型，中国版数据原则上存在中国大陆，实时语音可能在新加坡处理、需另行同意。好几个产品根本没写这一点——把"没写"也当成一个答案。
 
 ## 最近变化
 
 新的在前。本记录随每周更新刷新；已注明日期的条目不改写。
 
+- **2026-12-28** —— **对照 Meta 自己的页面重读了 Muse。** 它已在英国（11 月 24 日）、欧盟（12 月 7 日）和印度（12 月 16 日，先上 iPhone）开放，Meta 的商业页面还列出另外 16 个国家和地区。Muse Charm（12 月 3 日）是专为它做的设备，Muse Network（12 月 21 日）能把互相信任的人的 Muse 连起来。这次更正：对话默认用于训练，可以关闭，此前本地图写的是 Meta 没有说明；1Password 已经可用。交付成品和定时由 **?** 改为 ●，多 agent 由 **?** 改为 ◐（它会自己启动子 agent），你的设备由 ○ 改为 ◐（能操作 Mac）。这次只重读了 Muse。
 - **2026-12-23** —— **Claude Opus 5.6 与 Sonnet 5.6**（12 月 21 日）正在 [Claude Duet](../agents/claude-duet.md) 里分批上线，Sonnet 5.6 也成了 Claude 免费方案的默认模型。**ChatGPT dots** 可以在"所有人同意"的前提下旁听并转写会议（12 月 22 日），在 macOS 桌面应用里向符合条件的 Business 和 Enterprise 用户分批开放，Enterprise 需要管理员先启用。12 月 17 日 dots 还上了 Apple Watch，面向 18 岁以上、符合条件的 Plus、Pro 和 Business 用户。本页其他 agent 本周没有重读。
 - **2026-12-16** —— **[Skydive](../agents/openai-skydive.md) 写成 profile**，本页第十三个 agent：OpenAI 在 macOS 版 ChatGPT 桌面应用里的实时电脑操作模式（12 月 14 日），面向欧洲经济区、英国、瑞士以外的 Pro 用户和全球的 Business Premium 用户。和本页的云端 agent 不同，它是在你自己的 Mac 上当着你的面干活。**Google 12 月 14 日推出新的 Gemini agent**：一个"Agent"标签页、同一段持续对话，在美国、加拿大、澳大利亚和韩国面向符合条件的用户免费推出；Google 还说 Chat 与 Tasks 会逐步在单独的聊天里"come together"（合并），聊天里的 Chat/Task 切换就会消失；见 [Gemini Task](../agents/gemini-task.md)。本周只重读了这两条，页面其余部分的复核日仍是 2026-11-19。
 - **2026-11-25** —— **Gemini Task 的前提条件改叫 History。** 谷歌帮助页写"Have History on."，不再提 Keep Activity。**Gemini 4 Neon**（11 月 18 日）正向 Gemini 应用的 Pro 与 Ultra 用户推送。ChatGPT dots 的文档对 11 月 18 日起工作区默认开启仍用将来时，没有带日期的生效说明。

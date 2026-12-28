@@ -4,6 +4,16 @@
 
 Structural milestones of the map, newest first. The heat tables are refreshed every Wednesday; those routine updates are recorded in the git history and in the "Market events" timeline in [agents/README.md](agents/README.md), not here.
 
+## 2026-12-28 — What "memory" means in 20 agents
+
+[How memory works in 20 agents](capabilities/memory-records.md) records what each project stores, how it comes back, whether you can delete it, and what was read to find out. Everything was read, nothing was run.
+
+- **Seven memory marks go from ● to ◐:** Agent Zero, LangGraph, MiMoCode, nanobot, OpenHuman, QM and Understand Anything. Thirteen keep ●.
+- **Profiles corrected along the way.** [Letta](agents/memgpt.md) is rewritten around Letta Code. [QM](agents/qm.md) now runs only Pi, so it is no longer listed as a meta-harness. [Graft](agents/graft.md) is part of Trail-code. [CowAgent](agents/cowagent.md)'s new installs start with limited write access.
+- **[Evidence records](capabilities/evidence-records.md):** the plan to give every mark a record is dropped. A record is added when a mark changes or is disputed, and the validation script checks the memory ones.
+- **[Muse](agents/meta-muse.md) re-read:** now open in the EU, UK, India and more. Training on conversations is on by default, with an opt-out.
+- **Personal agents:** each profile now says who it suits and what it costs you.
+
 ## 2026-12-28 — Cursor is now Grok Build
 
 SpaceX renamed Cursor on November 30. The two profiles that share the new name are rewritten, and the comparisons, guides and tables that recommend it use both names.

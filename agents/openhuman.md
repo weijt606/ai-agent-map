@@ -43,7 +43,7 @@ One-line take: OpenHuman is an early-beta open-source assistant that connects to
 | Dimension | Assessment | Notes |
 | --- | --- | --- |
 | App connections | Very strong | 100+ apps through Composio, plus MCP and skills |
-| Memory | Strong | Central to the product, stored in CortexDB |
+| Memory | Medium | Covers chats, documents and learnings, but is off until you sign in or connect your own CortexDB. On the main branch, [the first turn can start without it](https://github.com/tinyhumansai/openhuman/blob/main/docs/gitbooks/en/features/memory.md) |
 | Human approval | Medium | Available, but off by default |
 | Local operation | Medium | Possible with extra setup and fewer features |
 

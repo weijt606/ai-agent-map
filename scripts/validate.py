@@ -18,11 +18,14 @@ Checks, in order:
      heat table row for row (slug, stars to 0.1k tolerance, gain), window
      dates strictly increase, ranks run 1..depth, every slug has a
      scripts/catalog.json entry, and both trend SVGs carry the latest date.
+  5c. Every core (●) memory mark in capabilities/matrix.md links to a complete
+     evidence record that agrees with it, in both languages.
   6. No leftover TODO/PLACEHOLDER/FIXME markers in tracked markdown
      (warning only).
 
 Exit code 0 = clean, 1 = at least one failure. Run from the repo root.
 """
+import datetime
 import importlib.util
 import json
 import os
@@ -298,14 +301,14 @@ def check_rendered():
 
 
 def check_approval_sentence(groups):
-    """Both home pages say human approval is the scarcest core strength, with counts."""
+    """Both home pages say memory is the scarcest core strength and human approval the next, with counts."""
     rows = [r for _, _, group_rows in groups for r in group_rows]
     counts = {c: sum(r[k] == "●" for r in rows) for k, c in enumerate(groups[0][1])}
-    n, total = counts["Appr"], len(rows)
-    if any(v <= n for c, v in counts.items() if c != "Appr"):
-        errors.append(f"[capability] human approval is no longer the single scarcest core strength: {counts}")
-    for rel, want in [("README.md", f"{n} of {total} scored projects"),
-                      ("zh/README.md", f"{total} 个打分项目里只有 {n} 个")]:
+    n, appr, total = counts["Mem"], counts["Appr"], len(rows)
+    if appr <= n or any(v <= appr for c, v in counts.items() if c not in ("Appr", "Mem")):
+        errors.append(f"[capability] memory and human approval are no longer the two scarcest core strengths, in that order: {counts}")
+    for rel, want in [("README.md", f"{n} of {total} scored projects, with **human approval** next at {appr}"),
+                      ("zh/README.md", f"{total} 个打分项目里只有 {n} 个；其次是**人工审批**，{appr} 个")]:
         with open(os.path.join(ROOT, rel), encoding="utf-8") as fh:
             if not re.search(r"(?<!\d)" + re.escape(want), fh.read()):
                 errors.append(f"[capability] {rel} should say '{want}' above the heatmap")
@@ -338,6 +341,85 @@ def check_matrix_parity():
         errors.append(f"[capability] EN and zh matrices differ: {', '.join(diff[:5])}")
 
 
+RECORD_FIELDS = [
+    "claim", "score", "scope", "source", "version", "review_date", "evidence_type", "recheck_condition",
+    "what_may_be_stored", "what_may_enter_active_context", "how_a_record_is_selected", "can_be_superseded_or_removed",
+]
+EVIDENCE_TYPES = {"documentation", "source", "demo", "benchmark"}
+
+
+def heading_anchor(title):
+    """The anchor GitHub gives a heading: lower case, punctuation dropped, spaces to hyphens."""
+    title = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", title).strip().lower()
+    return re.sub(r"[^\w\- ]", "", title).replace(" ", "-")
+
+
+def check_memory_records():
+    """Every core (●) memory mark links to a complete record, and every linked record agrees with its mark."""
+    seen = {}
+    for lang in ("", "zh/"):
+        base = os.path.join(ROOT, lang, "capabilities")
+        with open(os.path.join(base, "matrix.md"), encoding="utf-8") as fh:
+            rows = [[c.strip() for c in ln.strip().strip("|").split("|")] for ln in fh if ln.startswith("| [")]
+        linked = {}
+        for row in rows:
+            who = f"{lang}{re.search(r'([^/]+)[.]md', row[0]).group(1)}"
+            mark = re.search("[●◐○—]", row[3]).group(0)
+            link = re.search(r"\]\(([\w-]+\.md)#([^)]+)\)", row[3])
+            if not link:
+                if mark == "●":
+                    errors.append(f"[record] {who}: memory is ● but the mark links to no evidence record")
+                continue
+            linked[link.group(1), link.group(2)] = who
+            path = os.path.join(base, link.group(1))
+            if not os.path.exists(path):
+                continue  # check_links reports it
+            with open(path, encoding="utf-8") as fh:
+                sections = re.split(r"^## ", fh.read(), flags=re.M)[1:]
+            body = next((s for s in sections if heading_anchor(s.split("\n", 1)[0]) == link.group(2)), None)
+            if body is None:
+                errors.append(f"[record] {who}: no heading for #{link.group(2)} in {link.group(1)}")
+                continue
+            rec = dict(re.findall(r"^\| `(\w+)` \| *(.*?) *\|$", body, re.M))
+            for field in RECORD_FIELDS:
+                if not rec.get(field):
+                    errors.append(f"[record] {who}: `{field}` is missing or empty")
+            kind = re.search(r"`(\w+)`", rec.get("evidence_type", ""))
+            kind = kind.group(1) if kind else ""
+            date = rec.get("review_date", "")
+            if rec.get("score", " ")[:1] != mark:
+                errors.append(f"[record] {who}: the record says {rec.get('score', '')[:1]!r}, the matrix {mark!r}")
+            if kind not in EVIDENCE_TYPES:
+                errors.append(f"[record] {who}: `evidence_type` must be one of {', '.join(sorted(EVIDENCE_TYPES))}")
+            try:
+                ok = len(date) == 10 and datetime.date.fromisoformat(date) <= datetime.date.today() + datetime.timedelta(days=1)
+            except ValueError:
+                ok = False
+            if not ok:  # one day of slack, because CI runs on UTC
+                errors.append(f"[record] {who}: `review_date` is not a past date: {date!r}")
+            urls = re.findall(r"\((https?://[^)\s]+)\)", rec.get("source", ""))
+            if not urls:
+                errors.append(f"[record] {who}: `source` has no link")
+            seen.setdefault(who.replace("zh/", ""), []).append((mark, kind, date, urls))
+        records = os.path.join(base, "memory-records.md")
+        if os.path.exists(records):
+            with open(records, encoding="utf-8") as fh:
+                text = fh.read()
+                marks = dict(re.findall(r"^\| \[[^\]]+\]\(#([^)]+)\) \| ([●◐○—]) \|", text, re.M))
+                scores = {heading_anchor(b.split("\n", 1)[0]): m.group(1) for b in re.split(r"^## ", text, flags=re.M)[1:]
+                          for m in [re.search(r"^\| `score` \| ([●◐○—])", b, re.M)] if m}
+                if marks != scores:
+                    diff = sorted(k for k in marks.keys() | scores.keys() if marks.get(k) != scores.get(k))
+                    errors.append(f"[record] {lang}capabilities/memory-records.md: overview table and records differ: {', '.join(diff)}")
+                for body in re.split(r"^## ", text, flags=re.M)[1:]:
+                    anchor = heading_anchor(body.split("\n", 1)[0])
+                    if "| `claim` |" in body and ("memory-records.md", anchor) not in linked:
+                        errors.append(f"[record] {lang}capabilities/memory-records.md: no matrix mark links to #{anchor}")
+    for slug, both in seen.items():
+        if len(both) != 2 or both[0] != both[1]:
+            errors.append(f"[record] {slug}: EN and zh records differ in mark, evidence type, date or sources")
+
+
 PLACEHOLDER_RE = re.compile(r"\b(TODO|FIXME|PLACEHOLDER|XXX|TBD)\b")
 
 
@@ -358,6 +440,7 @@ def main():
     check_snapshot_drift(heat_date)
     check_rendered()
     check_matrix_parity()
+    check_memory_records()
     check_placeholders()
 
     for w in warnings:

@@ -19,7 +19,7 @@
 | [Claude Managed Agents](../agents/claude-managed-agents.md) | 管理式自动化路径 | Anthropic 管理式 / 云端执行 | 后台、定时、程序化 | 想把 Claude 跑成后台工作流 | 官方公开边界分散在多个概念里 |
 | [Codex](../agents/codex.md) | 云端委派型 coding agent | 云端隔离环境 + CLI / IDE | 异步委派 | 想丢任务、等结果、看日志和测试证据 | 本地即时协作感弱一些 |
 | [Kimi Code](../agents/kimi-code.md) | 厂商官方终端 coding CLI | 本地终端、ACP 编辑器、VS Code | 高交互 | Kimi 原生的编码循环，IDE/ACP 触达强 | 正从旧版 kimi-cli 迁移中 |
-| [MiMoCode](../agents/mimocode.md) | 记忆优先的终端 coding CLI | 本地终端 | 高交互、长程 | 跨会话记忆重要的单仓库工作 | 2026-06-10 才上线，表面还在快速变 |
+| [MiMoCode](../agents/mimocode.md) | 带文件记忆的终端 coding CLI | 本地终端 | 高交互、长程 | 单仓库的长期工作，记忆能看也能改 | 2026-06-10 才上线，变化很快；主分支从 2026-12-26 起默认关闭记忆 |
 | [CodeWhale](../agents/codewhale.md) | provider 中立的终端 coding agent（起步时只支持 DeepSeek） | 本地终端（Rust TUI） | 高交互 | 在 40 多条 provider 路线或本地模型上跑 Claude Code 循环，默认 DeepSeek | 社区项目；循环质量跟着你接进去的模型走 |
 | [DeepSeek Harness](../agents/deepseek-harness.md) | 插件组合式 agent harness | Web UI、headless、JSON-RPC SDK、ACP server | 组合并打补丁，而不是 fork | 想替换循环里某一个零件、又不想拥有全部的团队 | developer preview；明说会有破坏兼容性的变更 |
 | [ZCode](../agents/zcode.md) | 桌面 agentic 开发环境 | macOS / Windows / Linux 桌面 + IM 远程操控 | 长周期目标，远程查看进度 | GLM 优先、想要任务面而非编辑器的团队 | 自 2026-09-20 起源码以 Apache-2.0 开放（本表此前写作闭源）；最深的能力绑在智谱自家模型上 |
@@ -55,8 +55,8 @@
 | [CrewAI](../agents/crewai.md) | 多 agent 编排框架 | 本地或 CrewAI Cloud | 角色型 crew 协作 | 按角色分工快速搭多 agent 原型 | 每多一个 agent，token 花费就更高；固定步骤顺序要用 Flows |
 | [LlamaIndex](../agents/llamaindex.md) | 数据优先 RAG 与 agent 框架 | 本地或 LlamaCloud | 数据摄取和检索优先 | 需要 agent 基于文档、数据库和 API 推理的应用 | 不是通用 agent 编排器 |
 | [n8n](../agents/n8n.md) | 可视化工作流自动化 | 自托管或 n8n Cloud | 事件驱动工作流 | 带 400+ 真实集成的 AI agent 工作流和可视化构建 | Fair-code license，不是纯 OSI 开源 |
-| [MemGPT](../agents/memgpt.md) | 有状态 agent 平台 | 自托管 Docker 或 Letta Cloud | 长期运行、有状态 | 需要跨会话记忆和不断学习的 agent | 记忆管理会增加额外 LLM 调用；会替换你现有的 agent 栈 |
-| [Agent Zero](../agents/agent-zero.md) | 自主 agent 框架 | 自托管 Docker | 自主自构建 | 想要最大自主性和动态工具创建的开发者 | 无企业支持，无托管选项 |
+| [Letta (MemGPT)](../agents/memgpt.md) | 有状态 agent harness | 终端、网页和聊天应用；本地或 Letta Cloud | 长期运行、有状态 | 需要跨会话记忆和不断学习的 agent | 记忆管理会增加额外 LLM 调用；会替换你现有的 agent 栈 |
+| [Agent Zero](../agents/agent-zero.md) | 自主 agent 框架 | 自托管 Docker | 自主执行，自带 Linux 工作环境 | 想让 agent 有一台自己的电脑的开发者 | 无企业支持，无托管选项 |
 | [BabyAGI](../agents/babyagi.md) | 实验性自主 agent | 本地 Python | 实验 | 研究自主 agent 设计模式 | 非生产用——仅供教学 |
 | [Julep](../agents/julep.md) | 持久化 agent 框架 | 自己运行（本地、Temporal 或 DBOS） | Python 代码写流程 | 重视审批和审计、能接受候选版本的 Python 团队 | 候选版本，2026 年 7 月起没有新提交 |
 | [Haystack](../agents/haystack.md) | RAG 和 agent 框架 | 本地 Python 或 deepset Enterprise | 生产 pipeline | 想要显式 pipeline 控制的生产 RAG | 生态比 LangChain 小 |
@@ -74,14 +74,14 @@
 | [Automagik Genie](../agents/froge-code.md) | review-first 工作流 | 在 Claude Code 或 Codex 里 | 规划、编写、评审，再由人合并 | 值得先规划、再独立评审的改动 | 每次改动都多花步骤、时间和 token |
 | [OpenHuman](../agents/openhuman.md) | 连接很多应用的个人助手 | 桌面、终端或服务器；默认用托管服务 | 常驻 | 想让一个助手连上邮件、日历、笔记和聊天的人 | 早期 beta；默认托管记忆、关闭审批 |
 | [CodeGraph](../agents/codegraph.md) | Agent 上下文基础设施 | 本地 MCP server + SQLite | 一次索引 + 文件实时 watch | 给 Claude Code、Cursor、Codex CLI、opencode、Hermes Agent 做代码问答 | 多了一层索引；只在中到大仓库回本 |
-| [Graft](../agents/graft.md) | Agent 上下文基础设施 | 仓库里互链的 markdown + 可选 MCP | 每次查询先重建，没动过约 3ms | 跨 Claude Code、Codex、Cursor、Gemini CLI 等八家一条命令接入的可读代码上下文 | 0.x 且换名换到一半；图谱被 gitignore，每个同事各自重建 |
+| [Graft](../agents/graft.md) | Agent 上下文基础设施 | 互链的 markdown 文件 + 可选 MCP；Claude Code 里的 `/inbox` 和会话共享 | 每次查询先核对改过的文件 | 给多种编码 agent 用的可读代码上下文，并把决定留给以后的会话 | 0.x，变化很快；代码地图不进 git，每个同事各自重建 |
 | [CLI-Anything](../agents/cli-anything.md) | Agent-native 软件桥接 | 生成 Click PyPI CLI 的 pipeline | 一次生成、持续维护 | 让 agent 驱动那些没有 API 的软件（Blender、GIMP、LibreOffice 等） | 上游应用演进后生成的 CLI 需要重新验证 |
 | [jcode](../agents/jcode.md) | 性能优先的 coding harness | 本地终端（Rust） | 多会话、自己掌控循环 | 用自己的模型账号并行跑很多会话 | 变化快；没有内置沙箱；记忆召回要用远程服务 |
 | [SWE-agent](../agents/swe-agent.md) | 研究级 SWE harness | 本地 Python | single-YAML 实验循环 | 复现已发表的 SWE-agent 结果；CTF 只支持 v0.7 | 已被 mini-swe-agent 取代 |
 | [mini-swe-agent](../agents/mini-swe-agent.md) | 极简 SWE harness | 本地 Python | fork-and-modify | 一次看完整个 agent loop、改任何想改的部分 | 故意做得很轻——工具、UI 和可运维性自己补 |
 | [OpenHarness](../agents/openharness.md) | 生产形态开源 harness | 本地 CLI / TUI | 按子系统逐个可审计 | 自托管一个带权限、skills、MCP 的生产级 harness | 比 mini-swe-agent 重；价值取决于你是否真的用上更宽的功能 |
 | [Grok Build 终端版](../agents/grok-build.md) | 厂商官方终端 coding agent | 本地终端、headless CI、ACP 编辑器、cloud send | 高交互，可以交接给云端 agent | 在用 Grok 模型，想用一个命令覆盖终端、CI 和编辑器的人 | 公开源码不含 2.x 版；内置哪些其他厂商的模型取决于套餐 |
-| [QM](../agents/qm.md) | 多人协作 agent harness | Slack、web 应用，自托管在 Fly 或 AWS | 一套部署；按人、按房间各一个隔离作用域 | 想让全公司共用一个 agent、但不共用状态的团队 | 2026 年 7 月下旬才公开；是一套真要运维的部署，而且贡献只收文字提案不收代码 |
+| [QM](../agents/qm.md) | 多人协作 agent harness | Slack、web 应用，自托管（Docker、Render、Fly 或 AWS） | 一套部署；按人、按房间各一个隔离作用域 | 想让全公司共用一个 agent、但不共用状态的团队 | 2026 年 7 月下旬才公开；是一套真要运维的部署，而且功能建议要提 issue，不收 pull request |
 | [Omnigent](../agents/omnigent.md) | 跨其它 harness 的元 harness | 终端、浏览器、手机、macOS 应用、九家云沙箱供应商 | 在一个会话里混用多个 harness | 本来就在跑多个 harness、想要统一策略的开发者 | 自标 alpha；前置依赖链横跨三个语言生态 |
 | [Open Code Review](../agents/open-code-review.md) | 专职代码评审 agent | CLI、四套 CI 系统、Claude Code / Codex / Cursor / OpenCode 插件 | 准确率优先的评审；只留评论，从不动手 | 想在 CI 里用零头的 token 拿到可复现、行级精确评审的团队 | 召回被刻意压得比通用 agent 低，而支撑这个说法的 benchmark 是厂商自跑的 |
 

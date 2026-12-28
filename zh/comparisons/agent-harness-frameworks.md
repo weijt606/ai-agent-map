@@ -22,13 +22,13 @@
 | [mini-swe-agent](../agents/mini-swe-agent.md) | MIT（Py） | SWE-agent 团队推荐的极小 agent；自报 SWE-bench Verified >74% | 极小，核心循环一次就能读完 |
 | [OpenHarness](../agents/openharness.md) | MIT（Py） | 10 子系统开放 harness，带 anthropics/skills + MCP + 43 工具 | 中等；生产形态，与 [CLI-Anything](../agents/cli-anything.md) 同门 |
 
-## 元 harness
+## 架在单个循环之上的一层
 
-这两个不自带循环。它们把上面那些 harness（以及 [Claude Code](../agents/claude-code.md)、[Codex](../agents/codex.md) 这类厂商产品）收到一个接口背后，并补上裸循环缺的那些东西：身份、审批策略、沙箱、调度，以及一个别人能围观的地方。
+这两个补上了裸循环缺的东西：身份、审批策略、沙箱、调度，以及一个别人能围观的地方。Omnigent 是真正的元 harness：把上面那些 harness 和 [Claude Code](../agents/claude-code.md)、[Codex](../agents/codex.md) 这类厂商产品收到一个接口背后。QM 则让整个公司共用一个基于 Pi 的 agent。*（2026-12-28：本图原先把 QM 也算作元 harness，因为它曾支持 OpenCode、Codex 和 Claude Code；现在它的 README 只写 Pi。）*
 
 | 项目 | 许可证 | 能跑 | 它优化的"单位" | 注意 |
 | --- | --- | --- | --- | --- |
-| [QM](../agents/qm.md) | MIT（TS） | Pi、OpenCode、Codex、Claude Code | **一家公司。** 作用域 = 一个人、频道、群聊或项目，各自拥有记忆、文件、keychain、权限、cron 和常驻沙箱 | 2026 年 7 月下旬才公开；是一套真要运维的部署（Postgres、沙箱、你自己的云账号）；贡献只收文字提案不收代码 |
+| [QM](../agents/qm.md) | MIT（TS） | Pi | **一家公司。** 作用域 = 一个人、频道、共享聊天或 bot，各自拥有记忆、文件、keychain、权限、cron 和常驻沙箱 | 2026 年 7 月下旬才公开；是一套真要运维的部署（Postgres、沙箱、你自己的云账号）；功能建议请提 GitHub issue，不收 pull request |
 | [Omnigent](../agents/omnigent.md) | Apache-2.0（Py） | Claude Code、Codex、Cursor、OpenCode、Hermes、Pi、YAML 自定义 agent | **一个开发者。** 会话是单位；它跟着你在终端、浏览器、手机和桌面之间走，还能跑在九家云沙箱供应商之一上 | 自标 **alpha**；前置依赖链横跨三个语言生态（`uv`、Node、tmux，Linux 上还要 `bwrap`） |
 
 在这两个之间做选择时真正关键的区别：QM 假设的是**很多人共用一套部署**，它给每个人隔离；Omnigent 假设的是**一个人驱动很多 agent**，它给这些 agent 连续性和策略。两者不能互相替代。
@@ -51,5 +51,6 @@
 - 想发表 SWE-bench 成绩：用 [mini-swe-agent](../agents/mini-swe-agent.md)；只有复现旧结果时才用 [SWE-agent](../agents/swe-agent.md)。
 - 想要终端优先的日常 coding harness：[Pi](../agents/pi.md)；如果优先要速度、多会话下的低 RAM，选 [jcode](../agents/jcode.md)。
 - 想要更完整、仍然开源、还能管理其他 agent 的产品：[OpenHands](../agents/openhands.md)。
-- 如果问题已经不是"选哪个 harness"，而是"好几个 harness 怎么在同一套策略下运行"：单个开发者跨设备用 [Omnigent](../agents/omnigent.md)，整个团队在 Slack 和 web 上用 [QM](../agents/qm.md)。两者都会在你的 agent 循环中间加一个依赖——真的同时在跑多个 harness 时再上，不要提前上。
+- 如果问题已经不是"选哪个 harness"，而是"好几个 harness 怎么在同一套策略下运行"：用 [Omnigent](../agents/omnigent.md)。它会在你的 agent 循环中间加一个依赖，真的同时在跑多个 harness 时再上，不要提前上。
+- 如果问题是“整个团队怎么在 Slack 和网页上共用一个 agent”：用 [QM](../agents/qm.md)，前提是你能接受 Pi 作为循环。
 - 如果这个 agent 是**你产品的一个功能**而不是你机器上的一个工具——它需要 API、需要登录、需要一个你的用户看得见的审批界面：[TrueForge](../agents/trueforge.md)。代价是你从此要运维 Postgres、Redis 和一个沙箱 provider；换来的是循环这部分你不用再运维。

@@ -18,6 +18,8 @@
 | 在哪里跑 | **你所有的 Bot 共用一台云端电脑**（文件、浏览器会话、应用登录都共享），**在 Grok Build（原 Cursor）的云上**，位于**美国** |
 | 模型 | 不由你选——"Grok Bot manages model selection"，没有模型选择器；每个请求发往"a first-party SpaceXSI model or a third-party model"（安全页，2026-11-11 核对；原先写的是 Cursor 负责模型选择） |
 | 使用条件 | 2026-10-12 起包含在 X Subscription 的 **Premium、Super、Ultra**，Plus 不含 |
+| 最适合 | 需要几个各管一摊、能在群聊里协作的常驻 agent |
+| 主要代价 | 看不到也选不了模型，而且不是每个副作用都会被审查 |
 | 官方页面 | https://x.ai/news/introducing-grok-bot |
 
 ## 为什么收录

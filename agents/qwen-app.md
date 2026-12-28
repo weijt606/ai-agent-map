@@ -18,6 +18,8 @@ One-line take: Alibaba's Qwen consumer app (千问) has turned into an errand-an
 | Model | Qwen models; the listing does not name a version |
 | Access | Free to download, with paid in-app subscriptions |
 | Regions | China App Store |
+| Best for | People in China who want errands closed inside Alibaba's services, plus finished office files |
+| Main cost | Depends on services in China; what it may do with accounts and payments is not spelled out |
 | Official page | https://apps.apple.com/cn/app/id6466733523 |
 
 ## What The Agent Does

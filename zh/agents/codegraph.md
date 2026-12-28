@@ -21,14 +21,15 @@
 
 - 你已经在用 [Claude Code](claude-code.md)、[Cursor](cursor.md)、[Codex](codex.md) CLI、opencode 或 [Hermes Agent](hermes-agent.md)，CodeGraph 通过 MCP 接入，不用学新 agent 表面。
 - 你的代码库已经大到 agent 每次探索都要烧明显多的 token。
-- 你想要在同一探索负载上拿到可量化的提升——项目方给出的中位数是 token 少 59%、快 49%、工具调用少 70%（真实代码库基准）。
+- 你想要在同一探索负载上拿到可量化的提升——项目方在七个开源仓库上自测，token 少 62%、耗时少 53%、工具调用少 88%（2026-08-05 重测）。
 - 你需要纯本地运行：无外部 API、无云、不传输数据。
 
 ## 什么时候不选
 
 - 你的代码库小到 agent 直接扫一遍就够了，加索引层反而是 overhead。
 - 你用的 agent 还不支持 MCP——没有连接器就没有价值。
-- 你需要覆盖所有冷门语言——CodeGraph 通过 tree-sitter 覆盖 19+ 主流语言，长尾不保证。
+- 你常在较小的上下文窗口里跑长会话。README 说，多轮会话结束时，CodeGraph 返回的代码留在窗口里的量，比 agent 自己读文件多出约 80%。处理的 token 总量少了，但留下来占位置的更多。
+- 你需要覆盖所有冷门语言——CodeGraph 通过 tree-sitter 覆盖 30+ 主流语言，长尾不保证。
 
 ## 能力轮廓
 
@@ -36,13 +37,13 @@
 | --- | --- | --- |
 | 跨 agent 集成 | 非常强 | 对 [Claude Code](claude-code.md)、[Cursor](cursor.md)、[Codex](codex.md) CLI、OpenCode、Gemini、AntiGravity、Kiro、[Hermes Agent](hermes-agent.md) 都有一等公民 MCP plugin |
 | 纯本地运行 | 非常强 | Tree-sitter + SQLite + FTS5，没有任何外部依赖 |
-| 语言覆盖 | 强 | 19+ 语言，包括 TypeScript、Python、Go、Rust、Java |
+| 语言覆盖 | 强 | 30+ 语言，包括 TypeScript、Python、Go、Rust、Java |
 | 实时同步 | 强 | 原生操作系统文件 watcher 保持图谱实时更新 |
 | 影响分析 | 强 | 调用方/被调用方追踪、框架感知的路由识别 |
 
 ## 使用成本
 
-复杂度：低到中。初始索引自动完成；常态成本只是保持数据库存活和 watcher 跑。收益随"这个函数在哪被调用？"这类问题的提问频率放大——小仓库不划算，中到大仓库 token 节省会主导。
+复杂度：低到中。每个项目要先跑一次 `codegraph init` 建索引；之后的常态成本只是保持数据库存活和 watcher 跑。收益随"这个函数在哪被调用？"这类问题的提问频率放大——小仓库不划算，中到大仓库 token 节省会主导。
 
 ## 底线
 

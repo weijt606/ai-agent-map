@@ -27,11 +27,9 @@
 
 上图按组统计了下面各表里的 ●。
 
-## 一个格子背后的证据
+## 分数背后的证据
 
-光一个符号无法核实、也无法反驳——半年后没人记得它当时对应哪个版本、在哪验证、什么时候验证。所以格子可以带一条**[证据记录](evidence-records.md)**：符号还在，但它和 `scope`、`source`、`version`、`review_date`、以及那个用来定分歧的字段 `evidence_type`（`documentation` = 宣传的 vs `source`/`demo`/`benchmark` = 实测的）一起走。记忆格子再进一步拆成生命周期子 schema——因为两个都打 ● 的记忆格子行为可能天差地别。
-
-这一套正分阶段推进；[jcode](../agents/jcode.md) 的记忆格子已跑通全流程作为模板——下表它的 `Mem` 符号链到它的记录。schema、记忆子 schema 和分阶段计划见 **[证据记录](evidence-records.md)**。schema 出自 [u/teugent](https://www.reddit.com/r/AI_Agents/comments/1v56023/)。
+这里的大多数分数是编辑根据各项目档案作出的判断。**记忆**一栏的每个 ● 另外都链接到一条[证据记录](memory-records.md)：存什么、怎么用回来、能不能删、读了哪些代码或文档、什么时候读的。2026-12-28 从 ● 改为 ◐ 的七个项目也附有记录。以后改分数或有人提出异议时，再补新的记录；格式见[证据记录](evidence-records.md)。这个做法来自 [u/teugent](https://www.reddit.com/r/AI_Agents/comments/1v56023/) 的建议。
 
 ## 直接执行型 agent（终端与桌面）
 
@@ -41,7 +39,7 @@
 | [Codex](../agents/codex.md) | ● | ● | ○ | ◐ | ● | ◐ | ◐ | ● | ○ |
 | [Aider](../agents/aider.md) | ◐ | ● | ○ | ○ | — | ● | — | ○ | ◐ |
 | [Kimi Code](../agents/kimi-code.md) | ● | ● | ○ | ○ | — | ◐ | — | ◐ | ◐ |
-| [MiMoCode](../agents/mimocode.md) | ● | ● | ● | ○ | — | ◐ | — | ○ | ◐ |
+| [MiMoCode](../agents/mimocode.md) | ● | ● | [◐](memory-records.md#mimocode) | ○ | — | ◐ | — | ○ | ◐ |
 | [CodeWhale](../agents/codewhale.md) | ● | ● | ○ | ○ | — | ◐ | — | ○ | ◐ |
 | [Grok Build 终端版](../agents/grok-build.md) | ● | ● | ◐ | ◐ | ◐ | ◐ | ○ | ◐ | ○ |
 | [CodeBuddy](../agents/codebuddy.md) | ● | ● | ◐ | ◐ | ◐ | ◐ | ◐ | ● | ● |
@@ -52,7 +50,7 @@
 | [Qwen Code](../agents/qwen-code.md) | ● | ● | ◐ | ◐ | ◐ | ◐ | — | ● | ● |
 | [ZCode](../agents/zcode.md) | ● | ● | ◐ | ◐ | ◐ | ◐ | ○ | ● | ○ |
 
-看点：Claude Code、Codex、[CodeBuddy](../agents/codebuddy.md)、Qwen Code 和 ZCode 在**交互面**上拿 ● *（2026-11-27：此前这里漏了 CodeBuddy）*；Codex（并行云端 agent）和 [oh-my-pi](../agents/oh-my-pi.md)（`task` 工具默认最多同时跑 32 个 subagent）是这组里**多 agent** 的两个 ●；oh-my-pi 的审批是 ◐，因为默认模式是 `yolo`；MiMoCode 是唯一把**记忆**当招牌的（●）；Aider 在显式 diff 的**人工审批**上领先。Grok Build 终端版在厂商 CLI 里**工具调用** + **代码执行**这对组合最强（MCP、skills、插件、hooks、沙箱、工作区 checkpoint），但**部署控制**现在是 ○，因为公开源码停在 2.x 版之前*（2026-12-28：按 2.x 版重新评分，记忆和多 agent 升为 ◐）*。2026-12-03 加入的 [cc-haha](../agents/cc-haha.md) 在循环上的分数和 Claude Code 一样，因为它的引擎就是用 Claude Code 泄露源码改的；它多了**交互面** ●（桌面、手机和八个 IM）和**调度** ◐，**部署控制**是 ○，因为上游代码属于 Anthropic，当前许可也是非商用——考虑它之前先读它的 profile。
+看点：Claude Code、Codex、[CodeBuddy](../agents/codebuddy.md)、Qwen Code 和 ZCode 在**交互面**上拿 ● *（2026-11-27：此前这里漏了 CodeBuddy）*；Codex（并行云端 agent）和 [oh-my-pi](../agents/oh-my-pi.md)（`task` 工具默认最多同时跑 32 个 subagent）是这组里**多 agent** 的两个 ●；oh-my-pi 的审批是 ◐，因为默认模式是 `yolo`；这组里**记忆**没有 ● *（2026-12-28：MiMoCode 改为 ◐，因为主分支现在默认关闭记忆，要手动开启）*；Aider 在显式 diff 的**人工审批**上领先。Grok Build 终端版在厂商 CLI 里**工具调用** + **代码执行**这对组合最强（MCP、skills、插件、hooks、沙箱、工作区 checkpoint），但**部署控制**现在是 ○，因为公开源码停在 2.x 版之前*（2026-12-28：按 2.x 版重新评分，记忆和多 agent 升为 ◐）*。2026-12-03 加入的 [cc-haha](../agents/cc-haha.md) 在循环上的分数和 Claude Code 一样，因为它的引擎就是用 Claude Code 泄露源码改的；它多了**交互面** ●（桌面、手机和八个 IM）和**调度** ◐，**部署控制**是 ○，因为上游代码属于 Anthropic，当前许可也是非商用——考虑它之前先读它的 profile。
 
 2026-09-06 新增四行，而真正把它们分开的那一列是**部署控制**。[OpenCode](../agents/opencode.md) 拿 ●，因为它是 MIT、且不属于任何模型厂商——这也正是别的 harness 愿意架在它上面的原因。[Qwen Code](../agents/qwen-code.md) 同样是 ●，并且是这一组里**交互面**最宽的一行（终端、IDE 插件、桌面、daemon 模式、SDK，以及四个 IM 平台），因为它的客户端*和*权重都开放，还能在运行时换厂商。[Gemini CLI](../agents/gemini-cli.md) 是 ◐：Apache-2.0 的客户端，但绑死一家的模型；2026-06-18 起它不再服务免费用户和 Google AI Pro/Ultra 订阅用户，谷歌把这批人迁到了 [Antigravity](../agents/antigravity.md) 的 CLI。[ZCode](../agents/zcode.md) 是 ○——一个要对厂商服务做认证的桌面客户端（它的源码自 2026-09-20 起已是 Apache-2.0，本矩阵此前把它写成闭源；分数不变，因为一次源码发布本身并不给你一套可自托管的部署）——它也是这一组里**唯一不是终端 CLI** 的条目：它的主对象是一个长跑的 "Goal"，你从微信、飞书或 Telegram 上去看它，这也是为什么在**调度**上它是 ○，而多数终端循环干脆是 —。
 
@@ -66,14 +64,14 @@
 | [SWE-agent](../agents/swe-agent.md) | ● | ● | ○ | ○ | — | ○ | — | ○ | ● |
 | [mini-swe-agent](../agents/mini-swe-agent.md) | ◐ | ● | — | ○ | — | ○ | — | ○ | ● |
 | [OpenHarness](../agents/openharness.md) | ● | ● | ◐ | ● | ◐ | ◐ | ◐ | ◐ | ● |
-| [QM](../agents/qm.md) | ◐ | ● | ● | ● | ◐ | ● | ● | ● | ● |
+| [QM](../agents/qm.md) | ◐ | ● | [◐](memory-records.md#qm) | ● | ◐ | ● | ● | ● | ● |
 | [Omnigent](../agents/omnigent.md) | ● | ● | ○ | ● | ● | ● | ○ | ● | ● |
 | [TrueForge](../agents/trueforge.md) | ● | ● | ○ | ● | ◐ | ● | — | ◐ | ● |
 | [DeepSeek Harness](../agents/deepseek-harness.md) | ● | ● | ○ | ● | ◐ | ● | — | ● | ● |
 
 看点：整条路线由**部署控制**定义（你拥有循环）。jcode 的**记忆**从 ● 改为 ◐ *（2026-12-27）* ，因为自动召回现在依赖远程服务（见[记忆方案](../comparisons/memory-approaches.md)）；单循环 harness 里，OpenHands 和 OpenHarness 的**编排**最重。
 
-两个元 harness 打分面很宽，因为它们补的正是单循环 harness 刻意不做的那一层——而且两者分得很干净。[QM](../agents/qm.md) 是这条路线上唯一把**记忆**、**调度**和**交付表面**同时做成核心的，因为每个作用域自带记忆、cron 以及 Slack/web 的存在感；它的**工具使用**故意只给 ◐（工具面小而固定，靠 skill 扩展而不是靠铺广度）。[Omnigent](../agents/omnigent.md) 则在**多 agent** 上领先——在一个会话里混用多个 harness，包括让一个去评审另一个——而两者都靠策略引擎（而不是逐次编辑弹窗）把**人工审批**做成核心。读这两行时请带上成熟度：QM 才几天大，Omnigent 自标 alpha，所以这些分反映的是它们声明的设计重心，不是实战验证过的行为。
+QM 和 Omnigent 打分面很宽，因为它们补的正是单循环 harness 刻意不做的那一层——而且两者分得很干净。*（2026-12-28：现在只有 Omnigent 算元 harness，QM 只跑 Pi。）*[QM](../agents/qm.md) 是这条路线上唯一把**调度**和**交付表面**同时做成核心的，因为每个作用域自带 cron 以及 Slack/web 的存在感。它的**记忆**是 ◐ *（2026-12-28：原为 ●）*：每个作用域各有一份、默认就能用，但不是项目主打的卖点；它的**工具使用**故意只给 ◐（工具面小而固定，靠 skill 扩展而不是靠铺广度）。[Omnigent](../agents/omnigent.md) 则在**多 agent** 上领先——在一个会话里混用多个 harness，包括让一个去评审另一个——而两者都靠策略引擎（而不是逐次编辑弹窗）把**人工审批**做成核心。读这两行时请带上成熟度：QM 2026 年 7 月才公开，Omnigent 自标 alpha，所以这些分反映的是它们声明的设计重心，不是实战验证过的行为。
 
 [TrueForge](../agents/trueforge.md) 是第三种形态：只有一个循环，但把它当成挂在 HTTP API 后面的服务端来跑。它在**工具使用**和**代码执行**上打分像单循环 harness，在**编排**和**人工审批**上打分像元 harness（这两项在它这里是产品界面，不是调试提示），并且拿到这条路线惯常的**部署控制** ●——它是 MIT、设计上就自托管。两个空格正是它的形状：**完全没有定时原语**，以及**交付面**止步于聊天 UI、API 和一个可嵌入组件，而不是渠道适配器。它的**记忆** ○ 是有意的：持久化会话与压缩属于持久性和上下文工程，不是跨会话学习。成熟度提醒同上——公开六周，版本还是 0.x 的 release candidate。
 
@@ -133,7 +131,7 @@
 | 项目 | Tool | Exec | Mem | Orch | Multi | Appr | Sched | Surf | Deploy |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [LangChain](../agents/langchain.md) | ● | ◐ | ◐ | ● | ◐ | ◐ | ○ | — | ● |
-| [LangGraph](../agents/langgraph.md) | ● | ◐ | ● | ● | ● | ◐ | ◐ | — | ● |
+| [LangGraph](../agents/langgraph.md) | ● | ◐ | [◐](memory-records.md#langgraph) | ● | ● | ◐ | ◐ | — | ● |
 | [CrewAI](../agents/crewai.md) | ● | ◐ | ◐ | ● | ● | ◐ | ○ | — | ● |
 | [LlamaIndex](../agents/llamaindex.md) | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ○ | — | ● |
 | [eve](../agents/eve.md) | ● | ● | ◐ | ● | ● | ● | ● | ● | ● |
@@ -144,9 +142,9 @@
 | [DSPy](../agents/dspy.md) | ◐ | ○ | ○ | ● | ○ | ○ | — | — | ● |
 | [OpenAI Agents SDK](../agents/openai-agents-sdk.md) | ● | ● | ◐ | ◐ | ● | ◐ | — | — | ● |
 | [Google ADK](../agents/google-adk.md) | ● | ◐ | ◐ | ● | ● | ◐ | ○ | ◐ | ● |
-| [Mastra](../agents/mastra.md) | ● | ◐ | ● | ● | ◐ | ◐ | ◐ | ● | ● |
+| [Mastra](../agents/mastra.md) | ● | ◐ | [●](memory-records.md#mastra) | ● | ◐ | ◐ | ◐ | ● | ● |
 
-看点：库这一批里，LangGraph 在持久**记忆**和**多 agent**状态上最强；LlamaIndex 的记忆是数据/检索，不是对话。LangChain、CrewAI、LlamaIndex、Haystack 和 Pydantic AI 的**人工审批**是 ◐（2026-12-28：原为 ○）：官方文档都写明了内置的暂停等人确认的做法，默认不开。更完整的比较见 [AI Agent 框架对比](../comparisons/agent-frameworks.md)。
+看点：库这一批里，LangGraph 在保存状态和**多 agent**上最强。它的**记忆**是 ◐ *（2026-12-28：原为 ●）*，因为提取和召回长期事实的代码要你自己写，而 Mastra 自带现成做法、只需配置；LlamaIndex 的记忆是数据/检索，不是对话。LangChain、CrewAI、LlamaIndex、Haystack 和 Pydantic AI 的**人工审批**是 ◐（2026-12-28：原为 ○）：官方文档都写明了内置的暂停等人确认的做法，默认不开。更完整的比较见 [AI Agent 框架对比](../comparisons/agent-frameworks.md)。
 
 [eve](../agents/eve.md) 是打破这一组形态的那一行，值得当作对照来读。它上面的每一个在**交互面**上都是 **—**，因为库不决定 agent 最后出现在哪里；eve 自带八个以上渠道适配器，所以它是这里唯一一个**交互面**、**定时**、**人工审批**同时为核心的条目（在工具上设置 `approval`，运行就会停下来等人确认；默认关闭）。它的**代码执行** ● 指的是每个 agent 一个沙箱，不是一个辅助工具；**记忆**是 ◐：持久会话能扛过重新部署，跨会话记忆则是可选配置。**部署控制**是 ● *（2026-12-27：原为 ◐）* ，因为官方文档现在除了 Vercel，也写明了怎么在自己的 Node 服务器上自托管。
 
@@ -161,53 +159,53 @@
 | 项目 | Tool | Exec | Mem | Orch | Multi | Appr | Sched | Surf | Deploy |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | [n8n](../agents/n8n.md) | ● | ◐ | ○ | ● | ◐ | ◐ | ● | ◐ | ● |
-| [Letta (MemGPT)](../agents/memgpt.md) | ◐ | ○ | ● | ◐ | ◐ | ○ | ○ | — | ● |
+| [Letta (MemGPT)](../agents/memgpt.md) | ◐ | ○ | [●](memory-records.md#letta-memgpt) | ◐ | ◐ | ○ | ○ | — | ● |
 | [Open Interpreter](../agents/open-interpreter.md) | ● | ● | ○ | ○ | ◐ | ◐ | ○ | ◐ | ● |
 | [Flowise](../agents/flowise.md) | ● | ◐ | ◐ | ● | ◐ | ○ | ◐ | ◐ | ● |
 | [LiteLLM](../agents/litellm.md) | — | — | — | ○ | — | — | — | — | ● |
 | [Claude Code Router](../agents/claude-code-router.md) | ◐ | — | — | ○ | ○ | ○ | — | ◐ | ● |
 | [CC Switch](../agents/cc-switch.md) | ○ | — | — | ○ | — | — | — | ○ | ● |
 | [Langfuse](../agents/langfuse.md) | — | ○ | ○ | — | — | ◐ | ○ | ◐ | ● |
-| [CodeGraph](../agents/codegraph.md) | ◐ | — | ● | — | — | — | — | ◐ | ● |
-| [Graft](../agents/graft.md) | ◐ | — | ● | — | ○ | — | — | ◐ | ● |
-| [claude-mem](../agents/claude-mem.md) | ◐ | — | ● | — | — | — | — | ◐ | ◐ |
-| [Graphify](../agents/graphify.md) | ◐ | — | ● | — | ○ | — | — | ◐ | ● |
-| [Understand Anything](../agents/understand-anything.md) | ◐ | — | ● | — | ○ | — | — | ● | ● |
+| [CodeGraph](../agents/codegraph.md) | ◐ | — | [●](memory-records.md#codegraph) | — | — | — | — | ◐ | ● |
+| [Graft](../agents/graft.md) | ◐ | — | [●](memory-records.md#graft) | — | ○ | — | — | ◐ | ● |
+| [claude-mem](../agents/claude-mem.md) | ◐ | — | [●](memory-records.md#claude-mem) | — | — | — | — | ◐ | ◐ |
+| [Graphify](../agents/graphify.md) | ◐ | — | [●](memory-records.md#graphify) | — | ○ | — | — | ◐ | ● |
+| [Understand Anything](../agents/understand-anything.md) | ◐ | — | [◐](memory-records.md#understand-anything) | — | ○ | — | — | ● | ● |
 | [CLI-Anything](../agents/cli-anything.md) | ● | ◐ | — | — | — | — | — | ◐ | ● |
 
-看点：这组是黏合层，所以形状很偏。n8n 在**调度**（事件/cron 触发）上领先；Letta 是自编辑**记忆**的参照；CodeGraph 与 Graft 的"记忆"都是代码知识图谱（上下文，不是对话）——两者差在存储形态而不是记什么：CodeGraph 用 MCP 供一份 SQLite 索引，Graft 写成 agent 当文件读的互链 markdown，Graphify 写出一份团队可带 union 合并驱动提交的 `graph.json`，并经可选的语义那一遍覆盖文档与媒体；claude-mem 记的是会话历史而不是代码，部署给 ◐ 是因为它的安装器优先推荐托管 observer；LiteLLM 是纯网关——唯一真正的列是**部署控制**。[Langfuse](../agents/langfuse.md) 在这里几乎什么都不得分，而这是设计使然：它*观察* agent 而不行动，所以它真正的列是**部署控制**（自托管免费不限量）和**人工审批**（标注队列、LLM-as-a-judge 评审）——见[观测与评估](../comparisons/observability-and-evals.md)。 2026-12-03 新加的几行里，[Understand Anything](../agents/understand-anything.md) 是唯一一个把给人看的 dashboard 当招牌的上下文层（**交互面** ●），图谱由宿主 agent 自己的模型来写；[Claude Code Router](../agents/claude-code-router.md) 是面向 agent 的 LiteLLM：一个本地桌面网关，按 profile 启动具体的 agent，再把它们的请求在服务商之间路由；[CC Switch](../agents/cc-switch.md) 在一个桌面应用里改写各编码 CLI 的供应商配置，和 LiteLLM 一样主要得分在**部署控制**。
+看点：这组是黏合层，所以形状很偏。n8n 在**调度**（事件/cron 触发）上领先；Letta 是自编辑**记忆**的参照；CodeGraph、Graft 和 Graphify 的"记忆"主要是代码地图（上下文，不是对话）——它们差在存储形态而不是记什么：CodeGraph 用 MCP 供一份 SQLite 索引，Graft 写成 agent 当文件读的互链 markdown，另外还会存下关于过往决定的短笔记，Graphify 写出一份团队可带 union 合并驱动提交的 `graph.json`，并经可选的语义那一遍覆盖文档与媒体；claude-mem 记的是会话历史而不是代码，部署给 ◐ 是因为写笔记那一步要用模型，默认是远程模型；LiteLLM 是纯网关——唯一真正的列是**部署控制**。[Langfuse](../agents/langfuse.md) 在这里几乎什么都不得分，而这是设计使然：它*观察* agent 而不行动，所以它真正的列是**部署控制**（自托管免费不限量）和**人工审批**（标注队列、LLM-as-a-judge 评审）——见[观测与评估](../comparisons/observability-and-evals.md)。 2026-12-03 新加的几行里，[Understand Anything](../agents/understand-anything.md) 是唯一一个把给人看的 dashboard 当招牌的上下文层（**交互面** ●），图谱由宿主 agent 自己的模型来写；[Claude Code Router](../agents/claude-code-router.md) 是面向 agent 的 LiteLLM：一个本地桌面网关，按 profile 启动具体的 agent，再把它们的请求在服务商之间路由；[CC Switch](../agents/cc-switch.md) 在一个桌面应用里改写各编码 CLI 的供应商配置，和 LiteLLM 一样主要得分在**部署控制**。
 
 ## 自托管、多渠道 & 自主
 
 | 项目 | Tool | Exec | Mem | Orch | Multi | Appr | Sched | Surf | Deploy |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| [Hermes Agent](../agents/hermes-agent.md) | ● | ● | ● | ● | ● | ◐ | ◐ | ● | ● |
+| [Hermes Agent](../agents/hermes-agent.md) | ● | ● | [●](memory-records.md#hermes-agent) | ● | ● | ◐ | ◐ | ● | ● |
 | [OpenClaw](../agents/openclaw.md) | ● | ● | ◐ | ● | ● | ◐ | ◐ | ● | ● |
-| [Mercury Agent](../agents/mercury-agent.md) | ● | ◐ | ● | ◐ | ◐ | ● | ● | ● | ● |
+| [Mercury Agent](../agents/mercury-agent.md) | ● | ◐ | [●](memory-records.md#mercury-agent) | ◐ | ◐ | ● | ● | ● | ● |
 | [Goose](../agents/goose.md) | ● | ● | ◐ | ◐ | ◐ | ◐ | ○ | ◐ | ● |
-| [OpenHuman](../agents/openhuman.md) | ● | ○ | ● | ◐ | — | ◐ | ● | ● | ◐ |
+| [OpenHuman](../agents/openhuman.md) | ● | ○ | [◐](memory-records.md#openhuman) | ◐ | — | ◐ | ● | ● | ◐ |
 | [AutoGPT](../agents/autogpt.md) | ● | ◐ | ◐ | ● | ◐ | ○ | ◐ | ◐ | ● |
 | [AI Edge Gallery](../agents/ai-edge-gallery.md) | ◐ | ○ | ○ | — | — | ◐ | — | ◐ | ● |
 | [WorkBuddy](../agents/workbuddy.md) | ● | ◐ | ○ | ● | ● | ○ | ● | ● | ○ |
 | [Kimi Work](../agents/kimi-work.md) | ● | ◐ | ◐ | ● | ● | ◐ | ● | ◐ | ○ |
-| [Agent Zero](../agents/agent-zero.md) | ● | ● | ● | ◐ | ● | ○ | — | ○ | ● |
+| [Agent Zero](../agents/agent-zero.md) | ● | ● | [◐](memory-records.md#agent-zero) | ◐ | ● | ○ | — | ○ | ● |
 | [Julep](../agents/julep.md) | ● | ◐ | ◐ | ● | ◐ | ● | ◐ | ○ | ● |
-| [GenericAgent](../agents/generic-agent.md) | ● | ● | ● | ○ | — | ○ | — | ○ | ● |
+| [GenericAgent](../agents/generic-agent.md) | ● | ● | [●](memory-records.md#genericagent) | ○ | — | ○ | — | ○ | ● |
 | [ml-intern](../agents/ml-intern.md) | ● | ● | ○ | ◐ | — | ○ | — | ○ | ● |
-| [DeerFlow](../agents/deer-flow.md) | ● | ● | ● | ● | ● | ◐ | ◐ | ● | ● |
-| [nanobot](../agents/nanobot.md) | ● | ◐ | ● | ◐ | ◐ | ○ | ● | ● | ● |
-| [CowAgent](../agents/cowagent.md) | ● | ◐ | ● | ◐ | ● | ○ | ◐ | ● | ● |
-| [QwenPaw](../agents/qwenpaw.md) | ● | ◐ | ● | ◐ | ● | ◐ | ◐ | ● | ● |
+| [DeerFlow](../agents/deer-flow.md) | ● | ● | [●](memory-records.md#deerflow) | ● | ● | ◐ | ◐ | ● | ● |
+| [nanobot](../agents/nanobot.md) | ● | ◐ | [◐](memory-records.md#nanobot) | ◐ | ◐ | ○ | ● | ● | ● |
+| [CowAgent](../agents/cowagent.md) | ● | ◐ | [●](memory-records.md#cowagent) | ◐ | ● | ○ | ◐ | ● | ● |
+| [QwenPaw](../agents/qwenpaw.md) | ● | ◐ | [●](memory-records.md#qwenpaw) | ◐ | ● | ◐ | ◐ | ● | ● |
 | [ZeroClaw](../agents/zeroclaw.md) | ● | ● | ◐ | ◐ | ◐ | ● | ◐ | ● | ● |
 | [NanoClaw](../agents/nanoclaw.md) | ● | ● | ◐ | ◐ | ● | ◐ | ◐ | ● | ● |
 | [Rakazo](../agents/rakazo.md) | ● | ● | ◐ | ◐ | ● | ● | ● | ● | ● |
-| [Nod](../agents/nod.md) | ● | ◐ | ● | ◐ | ◐ | ● | ● | ◐ | ● |
+| [Nod](../agents/nod.md) | ● | ◐ | [●](memory-records.md#nod) | ◐ | ◐ | ● | ● | ◐ | ● |
 
-看点：[eve](../agents/eve.md) 现在是全图覆盖面最广的单个 profile（八个 ●；2026-12-27 按自托管文档把部署控制改为 ●）。其次是 Hermes、[QM](../agents/qm.md)、[Omnigent](../agents/omnigent.md)、[DeerFlow](../agents/deer-flow.md)、[Rakazo](../agents/rakazo.md)（各有七个 ●），几乎每个维度都强。*（2026-11-18：这句此前漏了 Omnigent；DeerFlow 是新加的，打分与 Hermes 完全相同，审批和调度要运营者手动开启。）* 另一个新行 [nanobot](../agents/nanobot.md)：**调度**和**记忆**是 ●，因为它的 heartbeat 和 Dream 整理默认开启；审批是 ○，因为它只有访问配对，没有逐个动作的审批。2026-11-27 新加的四行里，[ZeroClaw](../agents/zeroclaw.md) 和 Mercury 一样在**人工审批**上拿 ● *（2026-12-03：这里原写"仅有的两个 ●"，加入 Rakazo 和 Nod 后已不成立）*（默认 `supervised` autonomy，中风险操作会在发起对话的渠道里等批准）；[CowAgent](../agents/cowagent.md) 和 [QwenPaw](../agents/qwenpaw.md) 在**记忆**上拿 ●，CowAgent 的审批是 ○，因为源码和 Docker 安装默认 `full-access`。两者的**调度**是 ◐ 而不是 nanobot 那样的 ●：夜间的记忆任务默认会跑，但面向用户的调度在 CowAgent 里只是一个工具，QwenPaw 的 heartbeat 默认关闭；[NanoClaw](../agents/nanoclaw.md) 把每个 agent 会话放进独立的 Docker 容器。Mercury 把招牌级**人工审批**和**调度**配在一起（权限硬化、常驻）；OpenHuman 把**记忆** + **调度**做成了生活集成的闭环。 2026-12-03 新加的两行里，[Rakazo](../agents/rakazo.md) 给每个 bot 一台自己的 Linux 电脑，群聊里的 bot 可以互相委派，每个空间默认 Auto 审批，上面再叠审批卡片、拦截规则和花费上限；记忆是 ◐，因为按语义召回要接外部记忆服务。[Nod](../agents/nod.md) 在**人工审批**和**记忆**上拿 ● 是同一个原因：服务端信任检查会拦下你原话没覆盖的任何操作，笔记也只从主人自己的消息里写入。
+看点：[eve](../agents/eve.md) 现在是全图覆盖面最广的单个 profile（八个 ●；2026-12-27 按自托管文档把部署控制改为 ●）。其次是 Hermes、[Omnigent](../agents/omnigent.md)、[DeerFlow](../agents/deer-flow.md)、[Rakazo](../agents/rakazo.md)（各有七个 ●），几乎每个维度都强。*（2026-11-18：这句此前漏了 Omnigent；DeerFlow 是新加的，打分与 Hermes 完全相同，审批和调度要运营者手动开启。）* 另一个新行 [nanobot](../agents/nanobot.md)：**调度**是 ●，因为 heartbeat 默认开启；**记忆**是 ◐ *（2026-12-28：原为 ●；Dream 默认运行，但旧笔记没有排序检索，项目也不主打记忆）*；审批是 ○，因为它只有访问配对，没有逐个动作的审批。2026-11-27 新加的四行里，[ZeroClaw](../agents/zeroclaw.md) 和 Mercury 一样在**人工审批**上拿 ● *（2026-12-03：这里原写"仅有的两个 ●"，加入 Rakazo 和 Nod 后已不成立）*（默认 `supervised` autonomy，中风险操作会在发起对话的渠道里等批准）；[CowAgent](../agents/cowagent.md) 和 [QwenPaw](../agents/qwenpaw.md) 在**记忆**上拿 ●，CowAgent 的审批是 ○，因为它的权限模式只会放行或拒绝，不会先问你。两者的**调度**是 ◐ 而不是 nanobot 那样的 ●：夜间的记忆任务默认会跑，但面向用户的调度在 CowAgent 里只是一个工具，QwenPaw 的 heartbeat 默认关闭；[NanoClaw](../agents/nanoclaw.md) 把每个 agent 会话放进独立的 Docker 容器。Mercury 把招牌级**人工审批**和**调度**配在一起（权限硬化、常驻）；OpenHuman 有**调度**，记忆则要登录或接上自己的存储才会开启（◐，2026-12-28）。 2026-12-03 新加的两行里，[Rakazo](../agents/rakazo.md) 给每个 bot 一台自己的 Linux 电脑，群聊里的 bot 可以互相委派，每个空间默认 Auto 审批，上面再叠审批卡片、拦截规则和花费上限；记忆是 ◐，因为按语义召回要接外部记忆服务。[Nod](../agents/nod.md) 在**人工审批**和**记忆**上拿 ● 是同一个原因：服务端信任检查会拦下你原话没覆盖的任何操作，笔记也只从主人自己的消息里写入，唯一例外是从已发 Gmail 学到的一条写作风格笔记。
 
 [WorkBuddy](../agents/workbuddy.md) 与 [Kimi Work](../agents/kimi-work.md) 是本矩阵里第一批桌面知识工作 agent，两行打分几乎一致，是有原因的：它们就是同一套循环，只不过指向文档而不是代码仓库。两者在**编排**、**多 agent**、**调度**上都是 ●——多个专职 agent 并行处理同一个目标，按 cron 或在厂商云里全天候跑——而两者在**部署控制**上都是 ○，这才是诚实的代价。它们是闭源客户端，握着对你文件系统的授权访问，在 Kimi Work 的情形里还握着一个你已经登录的浏览器。**人工审批**上 Kimi Work 是 ◐ *（2026-12-27：原为 ○）* ：默认会在改文件或运行代码前询问，全自动档则从不询问。WorkBuddy 仍是 ○。
 
-2026-09-06 补进来的四个分成两种形态。[Agent Zero](../agents/agent-zero.md) 与 [GenericAgent](../agents/generic-agent.md) 的**记忆**都是 ●，理由不常见——它们是真的在*学*：Agent Zero 跨会话记住，GenericAgent 把每个解决过的任务结晶成一个可复用的 skill，这比一份会话日志更接近这一列的本意。[ml-intern](../agents/ml-intern.md) 打得像一个窄口径的自主编码 agent（工具与执行 ●，多 agent —），读它要连着它自己的定位读：整个设计是为 ML 工程，不是通用工作。[Julep](../agents/julep.md) 是最奇怪也最有用的一行——它是 Temporal 支撑的工作流引擎，所以**调度**与**记忆**核心到这一组里没有第二个能做到，代价是交互面 ○，以及一个**已经不存在的托管选项**。
+2026-09-06 补进来的四个分成两种形态。[Agent Zero](../agents/agent-zero.md) 与 [GenericAgent](../agents/generic-agent.md) 都会把有效的做法存下来，以后再用。GenericAgent 的**记忆**是 ●，因为它就靠保存下来的流程变强；Agent Zero 是 ◐ *（2026-12-28：原为 ●）*，召回虽然自动，但项目现在主打的是 Linux 工作环境。[ml-intern](../agents/ml-intern.md) 打得像一个窄口径的自主编码 agent（工具与执行 ●，多 agent —），读它要连着它自己的定位读：整个设计是为 ML 工程，不是通用工作。[Julep](../agents/julep.md) 是最奇怪也最有用的一行——它是 Temporal 支撑的工作流引擎，所以**调度**与**记忆**核心到这一组里没有第二个能做到，代价是交互面 ○，以及一个**已经不存在的托管选项**。
 
 ## 浏览器 agent
 

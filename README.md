@@ -2,18 +2,26 @@
 
 [![ZH](https://img.shields.io/badge/ZH-%E4%B8%AD%E6%96%87-dc2626?style=for-the-badge&labelColor=991b1b)](zh/README.md)
 [![EN](https://img.shields.io/badge/EN-CURRENT-2563eb?style=for-the-badge&labelColor=1d4ed8)](README.md)
+[![Website](https://img.shields.io/badge/WEBSITE-aiagentmap.dev-0891b2?style=for-the-badge&labelColor=0e7490)](https://aiagentmap.dev/en/)
 [![License](https://img.shields.io/badge/LICENSE-MIT-16a34a?style=for-the-badge&labelColor=166534)](LICENSE)
 [![Agent](https://img.shields.io/badge/AGENT-MAP-d97706?style=for-the-badge&labelColor=92400e)](agents/README.md)
 
 <p align="center">
-	<img src="assets/banner-en.svg" alt="AI Agent Map drawn as a transit diagram: five colored lines, one per decision, radiate from a central title; each station is a route with its profile count and up to two sample projects, beside a board of this week's top star gains" width="100%" />
+	<a href="https://aiagentmap.dev/en/"><img src="assets/banner-en.svg" alt="AI Agent Map drawn as a transit diagram: five colored lines, one per decision, radiate from a central title; each station is a route with its profile count and up to two sample projects, beside a board of this week's top star gains" width="100%" /></a>
 </p>
 
 AI Agent Map is a practical, visual-first guide for comparing mainstream AI agents, agent platforms, runtimes, and orchestration tools.
 
 The goal is simple: help readers get to a sensible shortlist faster.
 
-**Browse it as a website:** [aiagentmap.dev](https://aiagentmap.dev/en/) is built from this repo and adds search, filters and side-by-side comparison.
+**Prefer to click through it?** [aiagentmap.dev](https://aiagentmap.dev/en/) is built from this repo and works on phones too, with no account needed.
+
+| On the website | What you can do |
+| --- | --- |
+| [Find an agent](https://aiagentmap.dev/en/agents/) | Search by name and filter by route or open source |
+| [Compare](https://aiagentmap.dev/en/compare/) | Put two or three agents side by side and share the link |
+| [Open source](https://aiagentmap.dev/en/open-source/) | See open-source projects by use, each with its licence |
+| [Trending](https://aiagentmap.dev/en/heat/) | See which projects gained the most stars this week |
 
 ## What This Repo Is For
 

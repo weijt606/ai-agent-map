@@ -8,7 +8,8 @@ Structural milestones of the map, newest first. The heat tables are refreshed ev
 
 A new guide, [How to run several coding agents in parallel](comparisons/parallel-coding-agents.md), covers git worktrees, what Claude Code and Codex already include, and how Orca, T3 Code, Paseo, herdr and Paradev differ, including which of them run commands without asking.
 
-- **[Paseo](agents/paseo.md):** its tools for starting other agents are now on by default. The profile said they were off.
+- **[Paseo](agents/paseo.md):** its tools for starting other agents are now on by default. The profile said they were off. Codex now starts in Auto-review there, not in a mode that asks you.
+- **[herdr](agents/herdr.md):** notes the separate desktop and phone apps; the profile covers the terminal version.
 
 ## 2026-12-28 — OpenAI Agents SDK, Google ADK and Mastra
 

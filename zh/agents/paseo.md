@@ -18,7 +18,7 @@
 | Agent | 原生集成 Antigravity、Claude Code、Codex、fx、GitHub Copilot、Hoplite、Muse Code、Oh My Pi（默认关闭）、OpenCode 和 Pi；任何支持 [Agent Client Protocol](https://agentclientprotocol.com) 的 agent 都能通过通用适配器接入，应用内目录列出了 Cursor、Gemini CLI、Hermes Agent、Kimi、Qwen Code、goose 等 |
 | 模型与计费 | 用你自己的 agent 订阅或 key。"you install the underlying CLI. Paseo runs it."provider 文档说 Paseo 不会为 Claude Code 或 Codex 额外收费，你套餐的正常额度照常适用 |
 | 默认模型 | 自己没有。每个 agent 由你选 provider 和模型（例如 `paseo run --provider codex/gpt-5.5`），也可以存进 agent profile |
-| 默认安全姿态 | daemon 监听 `127.0.0.1:6767`，没有密码；新安装默认关闭 relay；Paseo 自带的工具默认开启，agent 可以用它们启动其他 agent（`daemon.tools.enabled: true`，截至 2026-12-28）。agent 以 provider 的模式启动：Claude Code 默认 `auto`（"Uses a model classifier to review permission prompts automatically"），走 Bedrock 或 Vertex 时为 `default`（"Always Ask"）；Codex 默认 `auto`（`on-request` 审批、`workspace-write` 沙箱） |
+| 默认安全姿态 | daemon 监听 `127.0.0.1:6767`，没有密码；新安装默认关闭 relay；Paseo 自带的工具默认开启，agent 可以用它们启动其他 agent（`daemon.tools.enabled: true`，截至 2026-12-28）。agent 以 provider 的模式启动：Claude Code 默认 `auto`（"Uses a model classifier to review permission prompts automatically"），走 Bedrock 或 Vertex 时为 `default`（"Always Ask"）；Codex 默认 `auto-review`（`on-request` 审批交给审核 agent，`workspace-write` 沙箱）；Codex CLI 低于 0.115.0 时为 `auto`，由你审批 |
 | 最适合 | 同时跑多个编程 agent（可能来自不同厂商）、想让它们在自己机器上的并行 worktree 里运行、能从手机上管、还能互相委派任务的开发者 |
 | 主要代价 | 离开 localhost 后要维护并保护一个 daemon；自己没有记忆层；每周发好几个版本（2026 年 11 月 1 日到 27 日 GitHub 上发布了 19 个版本，其中 4 个是预发布） |
 
@@ -63,7 +63,7 @@ README 把 Paseo 描述为"an open source agentic development environment for de
 | 协同多 agent | 强 | agent 能跨 provider 启动其他 agent、给它们发消息并收集结果；工具默认开启，可以关掉；CLI 途径只需要 shell 权限 |
 | 定时调度 | 强 | 应用、CLI 和 MCP 里都有 cron 定时任务和 heartbeat；可选的 Hub 提供事件触发 |
 | 审查 | 强 | diff、编辑器、PR 和桌面浏览器在同一个工作区里 |
-| 人工审批 | 中 | 待处理的权限请求可以在任何客户端、CLI 或 MCP 里回应；策略取决于各 provider 的模式：Claude Code 默认是由分类器审查的 `auto`，Codex 默认模式下由用户审批 |
+| 人工审批 | 中 | 待处理的权限请求可以在任何客户端、CLI 或 MCP 里回应；策略取决于各 provider 的模式：Claude Code 默认是由分类器审查的 `auto`，Codex 默认 `auto-review`，由审核 agent 处理符合条件的请求 |
 | 记忆 | 弱 | 自己没有记忆；空闲 agent 一小时后被释放，下一条 prompt"resumes the same conversation" |
 | 治理 | 中 | Apache-2.0，可以端到端自托管，有 `hub.execute` 这类明确的 daemon 权限；决策权在单一维护者手里 |
 
@@ -77,7 +77,7 @@ Paseo 和 [Orca](orca.md) 在同一条赛道上：一个运行你已有 agent �
 
 ## 结论
 
-如果你已经在跑好几个编程 agent，想在一个地方让它们并排运行，在桌前或手机上都能管，还能让 agent 跨厂商互相交接工作，Paseo 很合适。它跑在你自己的机器上，不发遥测，采用 Apache-2.0。安全模型用的是 agent 自己的：Paseo 会转发它们的权限提示，但真正把关操作的是它的默认值（Claude 用分类器审查的 `auto`，Codex 用 `on-request` 加 workspace-write 沙箱）以及你或 Hub 选择的模式。在把它暴露到网络之前，先设好 daemon 密码。
+如果你已经在跑好几个编程 agent，想在一个地方让它们并排运行，在桌前或手机上都能管，还能让 agent 跨厂商互相交接工作，Paseo 很合适。它跑在你自己的机器上，不发遥测，采用 Apache-2.0。安全模型用的是 agent 自己的：Paseo 会转发它们的权限提示，但真正把关操作的是它的默认值（Claude 用分类器审查的 `auto`，Codex 用 `auto-review` 加 workspace-write 沙箱）以及你或 Hub 选择的模式。在把它暴露到网络之前，先设好 daemon 密码。
 
 具体怎么搭、和同类工具怎么选，见[怎样同时运行多个编码 agent](../comparisons/parallel-coding-agents.md)。
 

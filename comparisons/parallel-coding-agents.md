@@ -13,11 +13,11 @@ Checked against each project's documentation and repository on 2026-12-28. We ra
 | Your situation | Start with | Why |
 | --- | --- | --- |
 | Two or three Claude Code sessions | [Claude Code](../agents/claude-code.md) itself | `claude --worktree <name>` gives each session its own copy of the files. Nothing else to install |
-| You work in the Codex desktop app | [Codex](../agents/codex.md) itself | Choose **Worktree** when you start a chat |
+| You use Codex in the ChatGPT desktop app | [Codex](../agents/codex.md) itself | Choose **Worktree** when you start a chat |
 | Agents from different vendors, compared in one window | [Orca](../agents/orca.md) | Desktop app with a worktree per task, diff review and a phone app |
 | One agent should hand work to another | [T3 Code](../agents/t3-code.md) or [Paseo](../agents/paseo.md) | Both let an agent start another one from a different vendor |
-| You want an agent's own permission prompts kept | [Paseo](../agents/paseo.md) | It does not start Claude Code or Codex with prompts switched off |
-| You live in the terminal or on SSH machines | [herdr](../agents/herdr.md) | Works like tmux and shows which agent is waiting for you |
+| You do not want permission checks switched off by default | [Paseo](../agents/paseo.md) or [Herdr TUI](../agents/herdr.md) | Paseo starts Claude Code and Codex in modes where a model reviews risky actions. Herdr TUI leaves each agent's own settings alone |
+| You live in the terminal or on SSH machines | [Herdr TUI](../agents/herdr.md) | Works like tmux and shows which agent is waiting for you |
 | You use a Mac and want review and merge in one app | [Paradev](../agents/paradev.md) | Diff review, pull request checks and merge in the same window |
 
 Start with what your agent already has. Add a tool once you lose track of which session needs you.
@@ -42,13 +42,13 @@ git worktree add ../app-search -b search-page
 
 Open one terminal in each folder and start an agent there. When the work is merged, clean up with `git worktree remove ../app-login`. Git refuses to remove a folder that still has uncommitted changes.
 
-**In the Codex desktop app**, choose **Worktree** below the message box and pick a starting branch ([docs](https://learn.chatgpt.com/docs/environments/git-worktrees)).
+**With Codex in the ChatGPT desktop app**, choose **Worktree** below the message box and pick a starting branch ([docs](https://learn.chatgpt.com/docs/environments/git-worktrees)).
 
 Three things surprise people:
 
-- **Ignored files are missing.** A new worktree has no `.env` and no installed packages. Claude Code, the Codex desktop app, Orca and Paseo all copy the ignored files you list in a `.worktreeinclude` file. Plain git does not.
+- **Ignored files are missing.** A new worktree has no `.env` and no installed packages. Claude Code, Codex in the ChatGPT desktop app, Orca and Paseo all copy the ignored files you list in a `.worktreeinclude` file. Plain git does not.
 - **A branch can be open in only one worktree.** Give every task its own branch.
-- **Claude Code can remove ignored files.** When it cleans up a worktree, files such as `.env` do not count as work to keep. Copy out what you need first.
+- **Cleanup deletes ignored files.** Neither `git worktree remove` nor Claude Code counts files such as `.env` as work to keep. Copy out what you need first.
 
 ## The Five Tools Side By Side
 
@@ -58,9 +58,11 @@ All five are open source and run agents you have already installed and signed in
 | --- | --- | --- | --- | --- |
 | [Orca](../agents/orca.md) | macOS, Windows, Linux | iOS and Android app, in beta | [Not asked](https://orca.dev/docs/agents/supported): agents start with prompts switched off until you choose **Manual** | MIT |
 | [T3 Code](../agents/t3-code.md) | macOS, Windows, Linux | iOS and Android app | [Not asked](https://github.com/pingdotgg/t3code/blob/main/docs/user/permission-modes.md): new threads start in **Full access** | MIT |
-| [Paseo](../agents/paseo.md) | macOS, Windows, Linux | iOS and Android app | Claude Code starts in auto mode, where a model reviews the prompts. Codex asks before it leaves its sandbox | Apache-2.0 |
-| [herdr](../agents/herdr.md) | macOS, Windows, Linux, in a terminal | Through an SSH app | Whatever each agent is set to; herdr adds no rules | Apache-2.0 |
+| [Paseo](../agents/paseo.md) | macOS, Windows, Linux | iOS and Android app | Usually [a model reviews the request](https://github.com/getpaseo/paseo/blob/main/packages/server/src/server/agent/providers/codex-app-server-agent.ts), not you: Claude Code starts in auto mode, Codex in Auto-review. To be asked yourself, choose **Always Ask** (Claude Code) or **Default Permissions** (Codex) | Apache-2.0 |
+| [Herdr TUI](../agents/herdr.md) | macOS, Windows, Linux, in a terminal | Through an SSH app | Whatever each agent is set to; it adds no rules | Apache-2.0 |
 | [Paradev](../agents/paradev.md) | macOS; Linux is experimental | iOS and Android app, on a paid plan | [Not asked](https://github.com/ParadevAI/Paradev/blob/main/apps/docs/content/docs/agents/claude-code.mdx): Claude Code and Codex start with prompts switched off | MIT |
+
+Herdr TUI is the original terminal version of herdr, and the one this page covers. There is also a separate [Herdr desktop app](https://github.com/herdrdev/herdr-app) that can show diffs. Its [phone apps](https://herdr.dev/mobile/) work with the desktop version, not with the TUI.
 
 **A worktree is not a sandbox.** It keeps files apart. The agents still share your computer, your network and every login on it. With prompts switched off, an agent can run any command you could. Change the default first, or run agents on a machine that holds nothing sensitive.
 
@@ -68,26 +70,26 @@ All five are open source and run agents you have already installed and signed in
 
 ### Orca or T3 Code?
 
-Orca if you want to watch: a window per task, a browser beside each agent, notes on the diff. T3 Code if you want to direct: the same conversations on desktop, web and phone, and an agent that can [pass a task to another](https://github.com/pingdotgg/t3code/blob/main/docs/user/subagents.md). Orca has a similar coordinator, but it is [experimental](https://orca.dev/docs/cli/orchestration) and its panel is switched off for now.
+Orca if you want to watch: a worktree per task in one window, a browser beside each agent, notes on the diff. T3 Code if you want to direct: the same conversations on desktop, web and phone, and an agent that can [pass a task to another](https://github.com/pingdotgg/t3code/blob/main/docs/user/subagents.md). Orca has a similar coordinator, but it is [experimental](https://orca.dev/docs/cli/orchestration) and its panel is switched off for now.
 
 ### T3 Code or Paseo?
 
-They are close. Both run a server on your machine, with apps that connect to it. Paseo starts Claude Code and Codex in more careful modes and says it has no telemetry. T3 Code sends [usage events](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md) without prompts or file contents, until you turn that off. In Paseo, agents can [start other agents by default](https://github.com/getpaseo/paseo/blob/main/public-docs/mcp.md); you can switch that off too.
+They are close. Both run a server on your machine, with apps that connect to it. Paseo starts Claude Code and Codex in more careful modes and says it has no telemetry. T3 Code sends [usage events](https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md) without prompts or file contents, until you turn that off; the phone app has its own switches. In Paseo, agents can [start other agents by default](https://github.com/getpaseo/paseo/blob/main/public-docs/mcp.md); you can switch that off too.
 
-### Orca or herdr?
+### Orca or Herdr TUI?
 
-Orca is a desktop app with review built in. herdr stays in the terminal you already use, and its agents keep running when an SSH connection drops. herdr can create worktrees, but it has no diff review.
+Orca is a desktop app with review built in. Herdr TUI stays in the terminal you already use, and its agents keep running when an SSH connection drops. It can create worktrees, but it has no built-in diff review.
 
 ### Why not just Claude Code?
 
-For many people it is enough. Its [agent view](https://code.claude.com/docs/en/agent-view), a research preview, lists background sessions and shows which ones need you. Each session moves to its own worktree before it edits files. [Subagents](https://code.claude.com/docs/en/sub-agents) split up work inside one session. The limit is that [every worker is a Claude session](https://code.claude.com/docs/en/agents). To mix in Codex or OpenCode, you need one of the tools above.
+For many people it is enough. Its [agent view](https://code.claude.com/docs/en/agent-view), a research preview, lists background sessions and shows which ones need you. Each session moves to its own worktree before it edits files. [Subagents](https://code.claude.com/docs/en/sub-agents) split up work inside one session. The limit is that [every worker is a Claude session](https://code.claude.com/docs/en/agents). To mix in Codex or OpenCode, open them in their own worktrees yourself, or use one of the tools above to see them together.
 
 ## How To Split The Work
 
 - **Start with two.** Add a third when you can review two without a queue. Review is usually the bottleneck, not the agents.
 - **Divide by files, not by steps.** "Fix the login form" and "add search" can run together. "Change the database" and "use the new database" cannot.
 - **Begin with reading.** OpenAI's [Codex docs](https://learn.chatgpt.com/docs/agent-configuration/subagents) suggest parallel agents for exploring, testing and sorting issues first, and more care when several agents edit code.
-- **Racing agents works for hard problems.** Give two agents the same task and keep the better result. Orca, T3 Code and Paradev support this directly. You use up your plan's limits on each attempt.
+- **Racing agents works for hard problems.** Give two agents the same task and keep the better result. T3 Code can [send one prompt to several models](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md) at once; Orca, Paseo and Paradev document how to do it. You use up your plan's limits on each attempt.
 - **Merge one branch at a time.** Run the tests after each merge. Worktrees postpone conflicts; they do not remove them.
 
 ## Before You Start

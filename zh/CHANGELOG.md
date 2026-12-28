@@ -8,7 +8,8 @@
 
 新增指南[怎样同时运行多个编码 agent](comparisons/parallel-coding-agents.md)：git worktree 怎么用，Claude Code 和 Codex 自带了什么，以及 Orca、T3 Code、Paseo、herdr、Paradev 有什么不同，包括哪些默认不问就执行命令。
 
-- **[Paseo](agents/paseo.md)：** 用来启动其他 agent 的工具现在默认开启，档案原先写的是关闭。
+- **[Paseo](agents/paseo.md)：** 用来启动其他 agent 的工具现在默认开启，档案原先写的是关闭。它启动 Codex 时默认用 Auto-review，不再由你逐个确认。
+- **[herdr](agents/herdr.md)：** 补充说明另有独立的桌面应用和手机应用，本档案说的是终端版。
 
 ## 2026-12-28 — OpenAI Agents SDK、Google ADK 和 Mastra
 

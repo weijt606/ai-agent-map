@@ -6,6 +6,8 @@
 
 一句话：herdr 是给 coding agent 用的终端工作区管理器，一个 Rust 单文件程序，用起来像 tmux，但它知道哪个 pane 里跑着 agent，也知道这个 agent 是在工作、被卡住还是空闲。你在里面跑 Claude Code、Codex、OpenCode、Pi 等；herdr 把它们的终端保活在后台 server 里，可以跨 SSH 机器，并给脚本和其他 agent 一套 CLI 和 socket API 来启动、发 prompt、等待它们。它自己不带 agent，也不带模型。
 
+> **现在有两个产品（2026-12-28 核实）：** 本档案说的是 **Herdr TUI**，也就是最早的终端程序。同一团队的官网现在主推另一款独立的 [Herdr 桌面应用](https://github.com/herdrdev/herdr-app)（Apache-2.0，支持 macOS、Windows 和 Linux），带 diff 面板和[手机应用](https://herdr.dev/mobile/)。两者不共用 agent，手机应用不支持终端版；桌面应用默认每天发送一次使用报告，可以关掉。
+
 ## 一眼判断
 
 | 项目 | 结论 |

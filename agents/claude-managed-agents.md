@@ -40,6 +40,7 @@ One-line take: Claude Managed Agents is a named Anthropic API product (in beta):
 | Programmability | Strong | The agent SDK is a major entry point |
 | Subagents | Strong | Useful for specialization and isolation |
 | Local interaction | Medium | Not the main reason to look here |
+| Sandbox location | Your choice | Anthropic-managed cloud, or [self-hosted](https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes) on your own machines or a provider's. Some providers document their own setup, such as [Cloudflare](https://developers.cloudflare.com/sandbox/claude-managed-agents/), [Modal](https://github.com/modal-labs/claude-managed-agents-modal-sandbox) and [Depot](https://depot.dev/docs/managed-agents/claude-managed-agents). The agent loop stays with Anthropic either way |
 
 ## Operating Cost
 

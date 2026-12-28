@@ -40,6 +40,7 @@
 | Programmability | 强 | Agent SDK 是重要入口 |
 | Subagents | 强 | 适合做专门分工 |
 | Local interaction | 中 | 不如 Claude Code 那样强调本地协作 |
+| Sandbox location | 可选 | Anthropic 托管的云端，或[自托管](https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes)在自己的机器或第三方平台上。部分平台有自己的接入文档，例如 [Cloudflare](https://developers.cloudflare.com/sandbox/claude-managed-agents/)、[Modal](https://github.com/modal-labs/claude-managed-agents-modal-sandbox) 和 [Depot](https://depot.dev/docs/managed-agents/claude-managed-agents)。无论哪种，agent loop 都在 Anthropic 一侧 |
 
 ## 使用代价
 

@@ -113,7 +113,7 @@ Full stock rankings by category — agents, agent infra, skills, and their verti
 
 ## Beyond The Rank
 
-How many projects in each group treat a capability as a core strength, counted from the matrix. **Human approval** is the scarcest: 14 of 92 scored projects.
+How many projects in each group treat a capability as a core strength, counted from the matrix. **Human approval** is the scarcest: 14 of 95 scored projects.
 
 <p align="center">
   <img src="assets/capability-heatmap-en.svg" alt="Core strengths by agent group and capability dimension (heatmap)" width="100%" />
@@ -155,7 +155,7 @@ The three structural stories shaping selection right now — full records with d
 | Managed background path | [Claude Managed Agents](agents/claude-managed-agents.md) | Someone who needs scheduled, cloud, or detached Anthropic workflows |
 | Consumer personal agent | [ChatGPT dots](agents/chatgpt-dots.md), [Skydive](agents/openai-skydive.md), [Gemini Task](agents/gemini-task.md), [Claude (Cowork)](agents/claude-cowork.md), [Claude Duet](agents/claude-duet.md), [Muse (Meta)](agents/meta-muse.md), [Grok Bot](agents/grok-bot.md), [Cue (Manus)](agents/manus-cue.md), [Doubao](agents/doubao.md), [Qwen app](agents/qwen-app.md), [AutoGLM](agents/autoglm.md), [Yuanbao](agents/yuanbao.md), [Today](agents/today-ai.md) | Someone who wants to hand errands, inboxes, bookings or their phone to an agent sold as a product rather than run as software (see the [personal agents comparison](comparisons/personal-agents.md)) |
 | General-purpose autonomous agent | [AutoGPT](agents/autogpt.md), [Agent Zero](agents/agent-zero.md), [BabyAGI](agents/babyagi.md), [Julep](agents/julep.md), [GenericAgent](agents/generic-agent.md), [ml-intern](agents/ml-intern.md), [WorkBuddy](agents/workbuddy.md), [Kimi Work](agents/kimi-work.md), [DeerFlow](agents/deer-flow.md) | Someone who wants autonomous, general-purpose task execution — ml-intern is the ML-specialized variant, while WorkBuddy and Kimi Work aim the same loop at desktop knowledge work rather than repositories |
-| Build-your-own system | [LangChain](agents/langchain.md), [LangGraph](agents/langgraph.md), [CrewAI](agents/crewai.md), [LlamaIndex](agents/llamaindex.md), [Haystack](agents/haystack.md), [Semantic Kernel](agents/semantic-kernel.md), [DSPy](agents/dspy.md), [Pydantic AI](agents/pydantic-ai.md), [eve](agents/eve.md), [Microsoft Agent Framework](agents/microsoft-agent-framework.md) | Teams building their own agent platform instead of buying one |
+| Build-your-own system | [LangChain](agents/langchain.md), [LangGraph](agents/langgraph.md), [CrewAI](agents/crewai.md), [LlamaIndex](agents/llamaindex.md), [Haystack](agents/haystack.md), [Semantic Kernel](agents/semantic-kernel.md), [DSPy](agents/dspy.md), [Pydantic AI](agents/pydantic-ai.md), [eve](agents/eve.md), [Microsoft Agent Framework](agents/microsoft-agent-framework.md), [OpenAI Agents SDK](agents/openai-agents-sdk.md), [Google ADK](agents/google-adk.md), [Mastra](agents/mastra.md) | Teams building their own agent platform instead of buying one |
 | Runtime and tools | [n8n](agents/n8n.md), [MemGPT](agents/memgpt.md), [Open Interpreter](agents/open-interpreter.md), [LiteLLM](agents/litellm.md), [Flowise](agents/flowise.md), [CodeGraph](agents/codegraph.md), [Trail Code (Graft)](agents/graft.md), [CLI-Anything](agents/cli-anything.md), [claude-mem](agents/claude-mem.md), [Graphify](agents/graphify.md), [Understand Anything](agents/understand-anything.md), [Claude Code Router](agents/claude-code-router.md), [CC Switch](agents/cc-switch.md) | Teams that need workflow automation, code execution, LLM gateways, agent context infrastructure, agent-driven CLIs, or visual builders |
 | Observability and evals | [Langfuse](agents/langfuse.md) | Someone whose agents already run in production and needs to know what they did, what they cost, and whether quality is drifting (see [observability & evaluation](comparisons/observability-and-evals.md)) |
 | Browser agent | [Browser Use](agents/browser-use.md) | Someone whose task lives on a website with no API — a different question from how an agent edits files, because it decides what an agent may do as you on the open web |
@@ -163,7 +163,7 @@ The three structural stories shaping selection right now — full records with d
 
 ## Current Mainstream Coverage
 
-117 profiled projects, grouped by what they are. Expand a group, or browse the full route/coverage tables in [agents/](agents/README.md).
+120 profiled projects, grouped by what they are. Expand a group, or browse the full route/coverage tables in [agents/](agents/README.md).
 
 <details>
 <summary><strong>Coding agents, editors, and orchestration</strong> (42 projects)</summary>
@@ -249,7 +249,7 @@ The three structural stories shaping selection right now — full records with d
 </details>
 
 <details>
-<summary><strong>Frameworks and infrastructure</strong> (26 projects)</summary>
+<summary><strong>Frameworks and infrastructure</strong> (29 projects)</summary>
 
 | Project | Route | One-line positioning |
 | --- | --- | --- |
@@ -278,6 +278,9 @@ The three structural stories shaping selection right now — full records with d
 | [Understand Anything](agents/understand-anything.md) | Runtime and tools | Has your coding agent build a knowledge graph of a codebase (summaries, architectural layers, guided tours) that people explore in a local dashboard and agents query through skills or an MCP server |
 | [Browser Use](agents/browser-use.md) | Browser agent | Gives an agent a real browser — opens pages, clicks, types, fills forms |
 | [Microsoft Agent Framework](agents/microsoft-agent-framework.md) | Build-your-own system | Successor to AutoGen and Semantic Kernel; production multi-agent workflows in Python and .NET, with Go in preview |
+| [OpenAI Agents SDK](agents/openai-agents-sdk.md) | Build-your-own system | OpenAI's small agent library for Python and TypeScript, with hand-offs, approvals and sandboxes; run records go to OpenAI by default |
+| [Google ADK](agents/google-adk.md) | Build-your-own system | Google's agent framework in five languages, with graph workflows; tuned for Gemini and Google Cloud |
+| [Mastra](agents/mastra.md) | Build-your-own system | TypeScript framework for agents in web products: workflows, memory, chat channels and a local test screen |
 | [CLI-Anything](agents/cli-anything.md) | Runtime and tools | Ready-made and generated command-line tools so agents can drive desktop software |
 
 </details>

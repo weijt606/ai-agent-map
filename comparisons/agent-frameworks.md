@@ -19,6 +19,9 @@ Checked against each project's documentation and repository on 2026-12-28. We re
 | .NET, or a company built on Microsoft | [Microsoft Agent Framework](../agents/microsoft-agent-framework.md) | The same framework for .NET and Python, with a long-term support commitment |
 | Answers must come from your own documents | [LlamaIndex](../agents/llamaindex.md) or [Haystack](../agents/haystack.md) | Search over your data is their core, not an add-on. LlamaIndex's company now focuses mainly on document parsing |
 | TypeScript product with chat channels, schedules and approvals | [eve](../agents/eve.md) | Those parts come with the framework |
+| TypeScript web product that needs workflows and memory | [Mastra](../agents/mastra.md) | Both are core parts, and it fits into an existing web app |
+| You already use OpenAI models and want little to learn | [OpenAI Agents SDK](../agents/openai-agents-sdk.md) | A few building blocks: agents, tools, hand-offs, approvals |
+| Google Cloud, or a backend in Java, Go or Kotlin | [Google ADK](../agents/google-adk.md) | Five languages, and deployment guides for Google Cloud |
 
 **You may not need a framework.** Anthropic's [guide to building agents](https://www.anthropic.com/research/building-effective-agents) suggests starting with the model API directly, because many patterns take only a few lines of code. A framework earns its place once you need to save progress, wait for a person, or trace what happened.
 
@@ -34,6 +37,9 @@ Checked against each project's documentation and repository on 2026-12-28. We re
 | [LlamaIndex](../agents/llamaindex.md) | Python | MIT | [You write the save step](https://developers.llamaindex.ai/python/llamaagents/workflows/durable_workflows/), or add its DBOS plugin | [Through workflow events](https://developers.llamaindex.ai/python/framework/understanding/agent/human_in_the_loop/) |
 | [Haystack](../agents/haystack.md) | Python | Apache-2.0 | [Snapshots](https://docs.haystack.deepset.ai/docs/pipeline-breakpoints) at breakpoints and when a run fails; saving them to disk is off by default | [Confirm, change or reject](https://docs.haystack.deepset.ai/docs/human-in-the-loop) a tool call |
 | [eve](../agents/eve.md) | TypeScript | Apache-2.0 | [Built in](https://eve.dev/docs/guides/deployment/self-hosting) for every session | Per tool |
+| [Mastra](../agents/mastra.md) | TypeScript | Apache-2.0; `ee/` folders commercial | [Paused workflows](https://mastra.ai/docs/workflows/suspend-and-resume), once you attach storage; [crash recovery for agents](https://mastra.ai/docs/harness/durable-agents) is in beta and off by default | [Per tool or per run](https://mastra.ai/docs/agents/human-in-the-loop) |
+| [OpenAI Agents SDK](../agents/openai-agents-sdk.md) | Python, TypeScript | MIT | You can save a run that waits for approval; crash recovery needs an [outside engine](https://openai.github.io/openai-agents-python/running_agents/#durable-execution-integrations-and-human-in-the-loop) | [Per tool](https://openai.github.io/openai-agents-python/human_in_the_loop/) |
+| [Google ADK](../agents/google-adk.md) | Python, TypeScript, Java, Go, Kotlin | Apache-2.0 | [Resume](https://adk.dev/runtime/resume/), once you turn it on; documented for Python, Java (experimental) and Kotlin | [Per tool](https://adk.dev/tools-custom/confirmation/), but not with its database or Google Cloud session stores |
 
 In all of them, tools you write yourself run without asking until you require approval. A few built-in tools do ask by default, such as file access in Microsoft Agent Framework. Check each tool you turn on.
 
@@ -57,27 +63,29 @@ Pydantic AI if you want strict types and little hidden behaviour. LangChain if y
 
 Both suit agents that search your documents. LlamaIndex has the wider set of data connections, but the company says its [main focus has moved to LlamaParse](https://github.com/run-llama/llama_index), its document parsing service. Haystack makes every step of the search pipeline visible and replaceable.
 
+### eve or Mastra?
+
+Both are TypeScript frameworks with channels, schedules and approvals. eve describes an agent as a folder of files and saves every session for you; Vercel makes it, and it runs most smoothly there. Mastra gives you workflows, more kinds of memory and a test screen, and you connect the database yourself. Part of Mastra needs a commercial licence, such as role-based access.
+
+### OpenAI Agents SDK or LangGraph?
+
+OpenAI Agents SDK if your agents mostly talk, use tools and pass work to each other. LangGraph if the process has many steps, must follow a set path, or has to continue after a crash.
+
 ## Not For New Projects
 
 - **AutoGen:** Microsoft [archived it](https://github.com/microsoft/autogen) and no longer ships security fixes. Its successor is [Microsoft Agent Framework](../agents/microsoft-agent-framework.md).
-- **[Semantic Kernel](../agents/semantic-kernel.md):** still released, but Microsoft calls Agent Framework its [successor](https://github.com/microsoft/semantic-kernel) and offers a [migration guide](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-semantic-kernel/). Agent Framework has no Java version. Semantic Kernel's [Java edition](https://github.com/microsoft/semantic-kernel-java) still exists, but its last release was in April 2026, so compare it with [Google ADK for Java](https://github.com/google/adk-java) before starting something new.
+- **[Semantic Kernel](../agents/semantic-kernel.md):** still released, but Microsoft calls Agent Framework its [successor](https://github.com/microsoft/semantic-kernel) and offers a [migration guide](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-semantic-kernel/). Agent Framework has no Java version. Semantic Kernel's [Java edition](https://github.com/microsoft/semantic-kernel-java) still exists, but its last release was in April 2026, so compare it with [Google ADK](../agents/google-adk.md), which has a [Java version](https://github.com/google/adk-java), before starting something new.
 
 ## Before You Commit
 
 - **Test a restart.** "Resumes after a crash" often means a step can run twice. Make sure a repeated step does not send a second email or charge a card again.
 - **Set approvals yourself.** Begin with anything that sends, deletes, pays or publishes.
-- **Check what is sent out by default.** CrewAI sends [anonymous usage data](https://docs.crewai.com/en/telemetry) unless you set `CREWAI_DISABLE_TELEMETRY=true`. Haystack [does too](https://docs.haystack.deepset.ai/docs/telemetry), unless you set `HAYSTACK_TELEMETRY_ENABLED=False`. The command-line tools of [eve](https://eve.dev/docs/reference/telemetry) (`EVE_TELEMETRY_DISABLED=1`) and LangGraph (`LANGGRAPH_CLI_NO_ANALYTICS=1`) also report usage by default. This list may not be complete.
+- **Check what is sent out by default.** CrewAI sends [anonymous usage data](https://docs.crewai.com/en/telemetry) unless you set `CREWAI_DISABLE_TELEMETRY=true`. Haystack [does too](https://docs.haystack.deepset.ai/docs/telemetry), unless you set `HAYSTACK_TELEMETRY_ENABLED=False`. The command-line tools of [eve](https://eve.dev/docs/reference/telemetry) (`EVE_TELEMETRY_DISABLED=1`) and LangGraph (`LANGGRAPH_CLI_NO_ANALYTICS=1`) also report usage by default. [Mastra](https://mastra.ai/reference/cli/mastra#telemetry) does so on servers too, unless you set `MASTRA_TELEMETRY_DISABLED=1`. OpenAI Agents SDK sends [run records](https://openai.github.io/openai-agents-python/tracing/), including prompts and replies, to OpenAI unless you set `OPENAI_AGENTS_DISABLE_TRACING=1`. This list may not be complete.
 - **Pin the version.** These projects change fast, and tutorials age quickly.
-- **Find the paid edge.** The libraries are open source. Hosting, monitoring dashboards and visual builders are often separate commercial products from the same company.
+- **Find the paid edge.** The libraries are open source, apart from Mastra's `ee/` folders. Hosting, monitoring dashboards and visual builders are often separate commercial products from the same company.
 - **Keep your tools separate.** Write tools as plain functions or [MCP](https://modelcontextprotocol.io) servers. They are the part you can carry to another framework.
 
 ## Also Worth A Look
-
-We have no full profile for these yet, so they are not ranked above.
-
-- **[OpenAI Agents SDK](https://github.com/openai/openai-agents-python)** (MIT; Python and TypeScript): a lightweight library for one or more agents, with hand-offs, approvals, sessions and sandboxed agents. It also works with other makers' models. [Tracing is on by default](https://openai.github.io/openai-agents-python/tracing/) and sends prompts, replies and tool data to OpenAI; set `OPENAI_AGENTS_DISABLE_TRACING=1` to turn it off.
-- **[Google Agent Development Kit](https://github.com/google/adk-python)** (Apache-2.0; Python, TypeScript, Java, Kotlin and Go): graph workflows, tool confirmation and evaluation. It is tuned for Gemini but takes other models.
-- **[Mastra](https://github.com/mastra-ai/mastra)** (TypeScript): agents plus workflows that can pause and resume. The core is Apache-2.0; code in `ee/` folders needs a commercial licence for production use.
 
 [DSPy](../agents/dspy.md) solves a different problem: it improves prompts by testing them against your examples. It is a Python library, so you can use it alongside the Python frameworks on this page.
 

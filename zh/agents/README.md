@@ -21,7 +21,7 @@
 | 编辑器中心工作流 | [Cursor](cursor.md), [Devin Desktop](windsurf.md), [Google Antigravity](antigravity.md), [TRAE](trae.md), [Continue](continue.md) | 想让编辑器本身成为 agent 主表面 |
 | review-first 自动化 | [Cline](cline.md), [GitHub Copilot](github-copilot.md), [Automagik Genie](froge-code.md), [CoStrict](costrict.md), [Open Code Review](open-code-review.md) | 想把 review 和人工节奏留在核心（CoStrict 瞄准企业严格流程 + 私有化部署；Open Code Review 只做评审，为 CI 里的准确率调优） |
 | 通用自主 agent | [AutoGPT](autogpt.md), [Agent Zero](agent-zero.md), [BabyAGI](babyagi.md), [Julep](julep.md), [GenericAgent](generic-agent.md), [ml-intern](ml-intern.md), [WorkBuddy](workbuddy.md), [Kimi Work](kimi-work.md), [DeerFlow](deer-flow.md) | 想要通用自主任务执行（ml-intern 是 ML 工程取向的特化版） |
-| 自建系统 | [LangChain](langchain.md), [LangGraph](langgraph.md), [CrewAI](crewai.md), [LlamaIndex](llamaindex.md), [Haystack](haystack.md), [Semantic Kernel](semantic-kernel.md), [DSPy](dspy.md), [Pydantic AI](pydantic-ai.md), [eve](eve.md), [Microsoft Agent Framework](microsoft-agent-framework.md) | 想自己搭 agent system（eve 是其中唯一自带渠道、定时、沙箱与审批闸门的） |
+| 自建系统 | [LangChain](langchain.md), [LangGraph](langgraph.md), [CrewAI](crewai.md), [LlamaIndex](llamaindex.md), [Haystack](haystack.md), [Semantic Kernel](semantic-kernel.md), [DSPy](dspy.md), [Pydantic AI](pydantic-ai.md), [eve](eve.md), [Microsoft Agent Framework](microsoft-agent-framework.md), [OpenAI Agents SDK](openai-agents-sdk.md), [Google ADK](google-adk.md), [Mastra](mastra.md) | 想自己搭 agent system（eve 和 Mastra 还自带渠道、定时、沙箱和审批） |
 | 运行时 & 工具 | [n8n](n8n.md), [MemGPT](memgpt.md), [Open Interpreter](open-interpreter.md), [LiteLLM](litellm.md), [Flowise](flowise.md), [CodeGraph](codegraph.md), [Graft](graft.md), [CLI-Anything](cli-anything.md), [claude-mem](claude-mem.md), [Graphify](graphify.md), [Understand Anything](understand-anything.md), [Claude Code Router](claude-code-router.md), [CC Switch](cc-switch.md) | 需要工作流自动化、代码执行、LLM 网关、agent 上下文基础设施、agent 驱动 CLI 或可视化构建器 |
 | 观测与评估 | [Langfuse](langfuse.md) | agent 已经跑在生产上，需要知道它做了什么、花了多少、质量有没有漂移的团队（对比见[观测与评估](../comparisons/observability-and-evals.md)） |
 | 浏览器 agent | [Browser Use](browser-use.md) | 任务活在没有 API 的网站上的人；选型问题是"允许一个 agent 以你的身份在开放互联网上做什么" |
@@ -140,6 +140,9 @@
 | [Qwen Code](qwen-code.md) | execution | 是 | 客户端与权重都开放；多协议且可运行时切换 | 已按仓库 README 核验 |
 | [Browser Use](browser-use.md) | browser | 是 | 把真浏览器交给 agent——浏览器 agent 路线的第一个条目 | 已按仓库 README 核验 |
 | [Microsoft Agent Framework](microsoft-agent-framework.md) | platform | 是 | AutoGen 和 Semantic Kernel 的继任者；生产级多 agent 工作流，支持 Python 和 .NET，Go 为预览版 | 已按仓库 README 与 AutoGen 归档声明核验 |
+| [OpenAI Agents SDK](openai-agents-sdk.md) | platform | 是 | OpenAI 的轻量 agent 开发库，支持 Python 和 TypeScript，带交接、审批和沙箱；运行记录默认发给 OpenAI | 已按官方文档和仓库核验，2026-12-28 |
+| [Google ADK](google-adk.md) | platform | 是 | 谷歌的 agent 开发框架，支持五种语言，有图形工作流；对 Gemini 和 Google Cloud 支持最好 | 已按官方文档和仓库核验，2026-12-28 |
+| [Mastra](mastra.md) | platform | 大部分是（`ee/` 目录为商业许可） | 把 agent 放进网页产品的 TypeScript 框架：工作流、记忆、聊天渠道和本地测试界面 | 已按官方文档和仓库核验，2026-12-28 |
 | [DeepSeek Harness](deepseek-harness.md) | harness | 是 | 一切皆插件的 agent harness；连 agent 循环本身都能从配置里替换 | 已按仓库 README 与架构文档核验 |
 | [ZCode](zcode.md) | execution | 是（Apache-2.0，2026-09-20 起） | 智谱的桌面 agentic 开发环境，GLM 优先，带长周期 "Goal" 任务 | 已按官网核验；第三方后端支持标注为"据报" |
 | [CodeBuddy](codebuddy.md) | execution | 否 | 腾讯云的编程产品线（插件、CodeBuddy IDE、CodeBuddy Code CLI），Claude Code 式循环，跨厂商模型目录，带私有云版本 | 2026-10-30 按官方文档、npm 与定价页核验；"WorkBuddy 跑在其引擎上"标为推断 |

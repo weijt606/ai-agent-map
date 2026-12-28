@@ -4,6 +4,14 @@
 
 Structural milestones of the map, newest first. The heat tables are refreshed every Wednesday; those routine updates are recorded in the git history and in the "Market events" timeline in [agents/README.md](agents/README.md), not here.
 
+## 2026-12-28 — Cursor is now Grok Build
+
+SpaceX renamed Cursor on November 30. The two profiles that share the new name are rewritten, and the comparisons, guides and tables that recommend it use both names.
+
+- **[Grok Build desktop app (formerly Cursor)](agents/cursor.md):** what changed, which plans include other vendors' models, run modes, training, and the October security incident.
+- **[Grok Build TUI](agents/grok-build.md):** now describes version 2. The old profile did not cover other vendors' models or handover to the cloud. Its public source is older than version 2. Its capability scores are updated.
+- **[Suggest an agent](CONTRIBUTING.md#suggest-an-agent):** a short form for suggesting a project, open to its makers too.
+
 ## 2026-12-28 — Running several coding agents in parallel
 
 A new guide, [How to run several coding agents in parallel](comparisons/parallel-coding-agents.md), covers git worktrees, what Claude Code and Codex already include, and how Orca, T3 Code, Paseo, herdr and Paradev differ, including which of them run commands without asking.

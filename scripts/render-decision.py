@@ -54,7 +54,7 @@ CELLS = [
 # one per row: (display name, or "en|zh" where it differs, profile file)
 PICKS = [
     [("Claude Code", "claude-code"), ("OpenCode", "opencode")],
-    [("Cursor", "cursor"), ("Devin Desktop", "windsurf")],
+    [("Grok Build (ex-Cursor)|Grok Build (原 Cursor)", "cursor"), ("Devin Desktop", "windsurf")],
     [("Cline", "cline"), ("CoStrict (teams)|CoStrict（团队）", "costrict")],
     [("Codex", "codex"), ("Devin", "devin")],
     [("Claude Managed Agents", "claude-managed-agents")],

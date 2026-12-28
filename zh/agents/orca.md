@@ -75,7 +75,7 @@ Orca Bots 随 `v1.4.265` 在 2026 年 11 月 19 日推出，当时标着 beta；
 - 你需要一层策略，在所有 agent 前面统一执行审批和花费上限。Orca 的默认做法正相反：除非在 Settings → Agents → Agent Permissions 里选 Manual，它会[带着跳过权限的参数启动受支持的 agent](https://orca.dev/docs/agents/supported)。[Omnigent](omnigent.md) 才是在每个 harness 前面加审批和花费策略的那种。
 - 你想按团队来管 agent，有目标、预算和组织架构，而不是按 worktree 管。那是 [Paperclip](paperclip.md)。
 - 你需要稳定的接口。它几乎每天发版（`v1.4.239` 到 `v1.4.242` 在 2026 年 10 月 24 日到 27 日之间发布），多 agent 编排、Cloud VM 和 Remote Orca Server 都标着 experimental 或 beta。
-- 你想留在现有的编辑器里。Orca 是独立的桌面应用；想在编辑器里直接用 agent，看 [Cline](cline.md)（装在 VS Code 里）或 [Cursor](cursor.md)（AI 优先的编辑器）。
+- 你想留在现有的编辑器里。Orca 是独立的桌面应用；想在编辑器里直接用 agent，看 [Cline](cline.md)（装在 VS Code 里）或 [Grok Build 桌面版（原 Cursor）](cursor.md)（AI 优先的编辑器）。
 
 ## 能力形态
 

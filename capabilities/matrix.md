@@ -43,7 +43,7 @@ This is rolling out in phases; [jcode](../agents/jcode.md)'s memory cell is work
 | [Kimi Code](../agents/kimi-code.md) | ● | ● | ○ | ○ | — | ◐ | — | ◐ | ◐ |
 | [MiMoCode](../agents/mimocode.md) | ● | ● | ● | ○ | — | ◐ | — | ○ | ◐ |
 | [CodeWhale](../agents/codewhale.md) | ● | ● | ○ | ○ | — | ◐ | — | ○ | ◐ |
-| [Grok Build](../agents/grok-build.md) | ● | ● | ○ | ◐ | — | ◐ | ○ | ◐ | ◐ |
+| [Grok Build TUI](../agents/grok-build.md) | ● | ● | ◐ | ◐ | ◐ | ◐ | ○ | ◐ | ○ |
 | [CodeBuddy](../agents/codebuddy.md) | ● | ● | ◐ | ◐ | ◐ | ◐ | ◐ | ● | ● |
 | [OpenCode](../agents/opencode.md) | ● | ● | ○ | ◐ | ○ | ◐ | — | ◐ | ● |
 | [oh-my-pi](../agents/oh-my-pi.md) | ● | ● | ◐ | ◐ | ● | ◐ | ○ | ◐ | ● |
@@ -52,7 +52,7 @@ This is rolling out in phases; [jcode](../agents/jcode.md)'s memory cell is work
 | [Qwen Code](../agents/qwen-code.md) | ● | ● | ◐ | ◐ | ◐ | ◐ | — | ● | ● |
 | [ZCode](../agents/zcode.md) | ● | ● | ◐ | ◐ | ◐ | ◐ | ○ | ● | ○ |
 
-Standouts: Claude Code, Codex, [CodeBuddy](../agents/codebuddy.md), Qwen Code and ZCode take ● on **delivery surfaces** *(2026-11-27: CodeBuddy had been left out of this list)*; MiMoCode is the only entry with **memory** as a headline (●); Codex (parallel cloud agents) and [oh-my-pi](../agents/oh-my-pi.md) (a `task` tool that runs up to 32 subagents at once by default) are the two ● on **multi-agent**; oh-my-pi's approval is ◐ because its default mode is `yolo`; Aider leads on explicit-diff **human approval**. Grok Build is the strongest **tool use** + **code execution** pairing among the vendor CLIs (MCP, skills, plugins, hooks, sandboxing, workspace checkpoints), but note its **deployment control** score reflects a source-available tree that does not accept contributions. [cc-haha](../agents/cc-haha.md), added on 2026-12-03, scores like Claude Code on the loop because its engine is built from Claude Code's leaked source; it adds ● on **delivery surfaces** (desktop, phone and eight IM apps) and ◐ on **scheduling**, and takes ○ on **deployment control** because the upstream code is Anthropic's and the current license is noncommercial — see its profile before considering it.
+Standouts: Claude Code, Codex, [CodeBuddy](../agents/codebuddy.md), Qwen Code and ZCode take ● on **delivery surfaces** *(2026-11-27: CodeBuddy had been left out of this list)*; MiMoCode is the only entry with **memory** as a headline (●); Codex (parallel cloud agents) and [oh-my-pi](../agents/oh-my-pi.md) (a `task` tool that runs up to 32 subagents at once by default) are the two ● on **multi-agent**; oh-my-pi's approval is ◐ because its default mode is `yolo`; Aider leads on explicit-diff **human approval**. Grok Build TUI is the strongest **tool use** + **code execution** pairing among the vendor CLIs (MCP, skills, plugins, hooks, sandboxing, workspace checkpoints), but its **deployment control** is now ○, because the public source stops before version 2 *(2026-12-28: re-scored for version 2; memory and multi-agent moved up to ◐)*. [cc-haha](../agents/cc-haha.md), added on 2026-12-03, scores like Claude Code on the loop because its engine is built from Claude Code's leaked source; it adds ● on **delivery surfaces** (desktop, phone and eight IM apps) and ◐ on **scheduling**, and takes ○ on **deployment control** because the upstream code is Anthropic's and the current license is noncommercial — see its profile before considering it.
 
 Four entries were added on 2026-09-06 and they split the route along **deployment control**, which is the column that actually separates them. [OpenCode](../agents/opencode.md) takes ● because it is MIT and belongs to no model vendor — the reason other harnesses build on it. [Qwen Code](../agents/qwen-code.md) also takes ●, and is the widest row here on **delivery surfaces** (terminal, IDE plugins, desktop, daemon mode, SDKs, and four IM platforms) because the client *and* the weights are open and it switches providers at runtime. [Gemini CLI](../agents/gemini-cli.md) is ◐: an Apache-2.0 client bound to one vendor's models; since 2026-06-18 it no longer serves free or Google AI Pro/Ultra users, whom Google moved to [Antigravity](../agents/antigravity.md)'s CLI. [ZCode](../agents/zcode.md) is ○ — a desktop client that authenticates against the vendor's service (its source has been Apache-2.0 since 2026-09-20, which this matrix previously described as closed; the score is unchanged because the source drop does not by itself give you a self-hosted deployment) — and is the one entry in this group that is **not a terminal CLI**: its primary object is a long-running "Goal" you check on from WeChat, Feishu, or Telegram, which is why it scores ○ on **scheduling** where most terminal loops score —.
 
@@ -83,7 +83,7 @@ The two meta-harnesses score wide because they add the layer the single-loop har
 
 | Project | Tool | Exec | Mem | Orch | Multi | Appr | Sched | Surf | Deploy |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| [Cursor](../agents/cursor.md) | ● | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ● | ○ |
+| [Grok Build desktop app (formerly Cursor)](../agents/cursor.md) | ● | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ● | ○ |
 | [Devin Desktop](../agents/windsurf.md) | ● | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ◐ | ○ |
 | [Google Antigravity](../agents/antigravity.md) | ● | ● | ○ | ● | ● | ◐ | ● | ● | ○ |
 | [TRAE](../agents/trae.md) | ● | ● | ◐ | ● | ◐ | ◐ | ● | ● | ○ |

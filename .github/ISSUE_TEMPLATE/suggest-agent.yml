@@ -1,0 +1,51 @@
+name: Suggest an agent / 推荐一个 agent
+description: Suggest a project for the map. Makers are welcome. / 推荐一个项目，欢迎作者自荐。
+title: "Suggest: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is public. Please leave out personal data and anything confidential. Listing is free, and not every suggestion is added.
+
+        本表单的内容是公开的，请不要填写个人信息或保密内容。收录免费，但不是每个推荐都会收录。
+  - type: input
+    id: name
+    attributes:
+      label: Name / 名称
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Official website or repository / 官网或仓库
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Who is it for, and what does it do better than the alternatives? / 适合谁，比同类强在哪里？
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Known limits, or who should not pick it / 已知的不足，或者谁不该选它
+    validations:
+      required: false
+  - type: textarea
+    id: sources
+    attributes:
+      label: Links that confirm this (docs, license, release notes) / 能证明这些说法的链接（文档、许可证、发布说明）
+    validations:
+      required: false
+  - type: dropdown
+    id: relation
+    attributes:
+      label: Your connection to the project / 你和这个项目的关系
+      options:
+        - I use it or heard of it / 我是用户，或只是听说过
+        - I make it or work for its maker / 我是作者，或在开发它的公司工作
+        - I am paid to promote it / 我收费推广它
+    validations:
+      required: true

@@ -25,7 +25,7 @@ One-line take: Gemini CLI is Google's open-source terminal agent, and it is **no
 
 ## Why This Entry Exists
 
-The map had a factual hole. Its own market-events timeline records Meta's Muse Code as "closing the first-party coding-CLI field" in August 2026 — while the field was missing Google's entry the whole time. This map profiles [Claude Code](claude-code.md), [Codex](codex.md), [Grok Build](grok-build.md), [Kimi Code](kimi-code.md), [MiMoCode](mimocode.md) and [Qwen Code](qwen-code.md), records Meta's Muse Code in its timeline, and had no page for the vendor CLI with 109k stars (2026-10-28).
+The map had a factual hole. Its own market-events timeline records Meta's Muse Code as "closing the first-party coding-CLI field" in August 2026 — while the field was missing Google's entry the whole time. This map profiles [Claude Code](claude-code.md), [Codex](codex.md), [Grok Build TUI](grok-build.md), [Kimi Code](kimi-code.md), [MiMoCode](mimocode.md) and [Qwen Code](qwen-code.md), records Meta's Muse Code in its timeline, and had no page for the vendor CLI with 109k stars (2026-10-28).
 
 It is also referenced as an integration target inside [CodeGraph](codegraph.md), [Superpowers](superpowers.md), and [oh-my-claudecode](oh-my-claudecode.md) — the same pattern that hid [OpenCode](opencode.md).
 

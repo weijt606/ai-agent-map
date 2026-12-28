@@ -22,7 +22,7 @@
 
 ## 为什么要收录
 
-本地图提到 Antigravity 好几次，却一直没有它的页面。[Gemini CLI](gemini-cli.md) 在这一页加入之前写的是"尚未收录"，[Gemini Task](gemini-task.md) 跑在它的 harness 上，[CodeGraph](codegraph.md)、[Omnigent](omnigent.md)、[Graphify](graphify.md)、[ECC](ecc.md)、[Orca](orca.md) 都把它列为集成对象。编辑器中心这条路线上收了 [Cursor](cursor.md) 和 [Devin Desktop](windsurf.md)，谷歌一个都没有。
+本地图提到 Antigravity 好几次，却一直没有它的页面。[Gemini CLI](gemini-cli.md) 在这一页加入之前写的是"尚未收录"，[Gemini Task](gemini-task.md) 跑在它的 harness 上，[CodeGraph](codegraph.md)、[Omnigent](omnigent.md)、[Graphify](graphify.md)、[ECC](ecc.md)、[Orca](orca.md) 都把它列为集成对象。编辑器中心这条路线上收了 [Grok Build 桌面版（原 Cursor）](cursor.md) 和 [Devin Desktop](windsurf.md)，谷歌一个都没有。
 
 这个缺口还盖住了一件影响选型的事。2026-05-19，谷歌开发者博客宣布把 Gemini CLI 并入 Antigravity：从 2026-06-18 起，Gemini CLI 和 Gemini Code Assist 的 IDE 扩展不再为 Google AI Pro、Ultra 订阅用户以及 Gemini Code Assist 个人版的免费用户提供服务。持有 Code Assist Standard 或 Enterprise 许可、或使用付费 Gemini API key 的不受影响。Gemini CLI 自己的配额页顶部现在挂着一条横幅，原文是 "Unpaid tier and Google One users: Gemini CLI was replaced by Antigravity CLI on June 18th, 2026."。对用谷歌技术栈的个人开发者来说，Antigravity 现在就是谷歌自家的编码产品。
 
@@ -124,7 +124,7 @@ IDE 的处境：2.0 发布时，现有 IDE 用户被自动升级到桌面应用�
 
 ## 结论
 
-Antigravity 是谷歌在编辑器中心路线上的答案，2026 年 5 月以后也是谷歌在终端上的答案。它的长处是能看着跑的并行本地 agent、浏览器验证和计划审阅，以及一个真能拿来评估的免费档。代价是：闭源产品绑定 Google 账号，配额没法提前估，不能自带 key，也不能把订阅拿到别的工具里用，而且产品重心已经从 IDE 挪到了 agent 桌面应用。如果你希望编辑器本身始终是重心，下决定前先拿它和 [Cursor](cursor.md)、[Devin Desktop](windsurf.md) 比一比。
+Antigravity 是谷歌在编辑器中心路线上的答案，2026 年 5 月以后也是谷歌在终端上的答案。它的长处是能看着跑的并行本地 agent、浏览器验证和计划审阅，以及一个真能拿来评估的免费档。代价是：闭源产品绑定 Google 账号，配额没法提前估，不能自带 key，也不能把订阅拿到别的工具里用，而且产品重心已经从 IDE 挪到了 agent 桌面应用。如果你希望编辑器本身始终是重心，下决定前先拿它和 [Grok Build 桌面版（原 Cursor）](cursor.md)、[Devin Desktop](windsurf.md) 比一比。
 
 ## 来源
 

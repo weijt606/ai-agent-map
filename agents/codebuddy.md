@@ -35,13 +35,13 @@ The map already profiles Tencent's office agent [WorkBuddy](workbuddy.md) and it
 | CodeBuddy IDE | "Product managers / designers / full-stack developers / programming beginners" | Standalone editor sold as "conversation as programming": PRD generation, Figma-to-code, built-in Supabase and Tencent CloudBase, one-click deploy to CloudStudio or EdgeOne Pages |
 | CodeBuddy Code | "DevOps / operations / SRE / senior developers" | Terminal agent with shell, file and network tools, headless mode, SDKs and IDE bridges |
 
-The IDE is the vibe-coding end and overlaps with [Cursor](cursor.md) and [Devin Desktop](windsurf.md). The CLI is the part that belongs in the [terminal coding CLI comparison](../comparisons/coding-cli-agents.md), which is why the route above is direct execution.
+The IDE is the vibe-coding end and overlaps with [Grok Build desktop app (formerly Cursor)](cursor.md) and [Devin Desktop](windsurf.md). The CLI is the part that belongs in the [terminal coding CLI comparison](../comparisons/coding-cli-agents.md), which is why the route above is direct execution.
 
 ## How CodeBuddy Code Compares To The Vendor CLIs
 
 The loop is the Claude Code shape, and the docs make that obvious: `CODEBUDDY.md` and `AGENTS.md` instruction files, Shift+Tab into plan mode, permission modes named `default`, `acceptEdits`, `plan`, `bypassPermissions` and `auto`, plus hooks, skills, plugins and marketplaces, sub-agents, checkpoints with `/rewind`, and `-p` headless runs. If you know [Claude Code](claude-code.md), there is little to relearn. What differs:
 
-- **Model catalog.** [Claude Code](claude-code.md), [Kimi Code](kimi-code.md), [MiMoCode](mimocode.md) and [Grok Build](grok-build.md) are tuned around their vendor's own model. CodeBuddy's built-in list is multi-vendor and served from Tencent's backend per edition; Tencent's own Hunyuan/Hy3 is one option, not the whole point. It also routes `lite` and `reasoning` sub-tasks to lighter or stronger models automatically.
+- **Model catalog.** [Claude Code](claude-code.md), [Kimi Code](kimi-code.md), and [MiMoCode](mimocode.md) are tuned around their vendor's own model. CodeBuddy's built-in list is multi-vendor and served from Tencent's backend per edition; Tencent's own Hunyuan/Hy3 is one option, not the whole point. It also routes `lite` and `reasoning` sub-tasks to lighter or stronger models automatically.
 - **Deployment editions.** One CLI switches between international, China, iOA, dedicated-cloud and self-hosted backends (`CODEBUDDY_INTERNET_ENVIRONMENT`, plus an enterprise `endpoint`). Enterprises get OAuth client credentials through `apiKeyHelper`.
 - **Chinese messaging reach.** Channels (beta) push WeChat, Telegram and Discord events into a live session, and there is a WeCom bot setup guide. Remote Control (beta) exposes the local session to a phone or browser.
 - **IDE reach.** `codebuddy --acp` runs it as an ACP agent server for Zed; `--ide` attaches it to the VS Code, Cursor, Windsurf and JetBrains plugins over a local MCP connection.

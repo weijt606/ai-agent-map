@@ -35,13 +35,13 @@
 | CodeBuddy IDE | "产品 / 设计师 / 全栈开发 / 编程初学者" | 独立编辑器，主打"对话即编程"：生成 PRD、Figma 转代码、内置 Supabase 和腾讯 CloudBase、一键部署到 CloudStudio 或 EdgeOne Pages |
 | CodeBuddy Code | "DevOps / 运维 / SRE / 资深开发者" | 终端 agent，带 Shell、文件、网络工具，以及无头模式、SDK 和 IDE 桥接 |
 
-IDE 是偏 vibe coding 的那一端，和 [Cursor](cursor.md)、[Devin Desktop](windsurf.md) 有重叠。CLI 才是该放进[终端编码 CLI 对比](../comparisons/coding-cli-agents.md)的部分，所以上面的路线写的是"直接执行"。
+IDE 是偏 vibe coding 的那一端，和 [Grok Build 桌面版（原 Cursor）](cursor.md)、[Devin Desktop](windsurf.md) 有重叠。CLI 才是该放进[终端编码 CLI 对比](../comparisons/coding-cli-agents.md)的部分，所以上面的路线写的是"直接执行"。
 
 ## CodeBuddy Code 和各家厂商 CLI 比起来
 
 循环就是 Claude Code 那一套，文档里一眼能看出来：`CODEBUDDY.md` 和 `AGENTS.md` 指令文件、Shift+Tab 进入计划模式、权限模式叫 `default`、`acceptEdits`、`plan`、`bypassPermissions`、`auto`，还有 hooks、skills、插件与插件市场、子代理、`/rewind` 检查点、`-p` 无头运行。用过 [Claude Code](claude-code.md) 的人几乎不用重新学。不同的地方在这些：
 
-- **模型目录。** [Claude Code](claude-code.md)、[Kimi Code](kimi-code.md)、[MiMoCode](mimocode.md)、[Grok Build](grok-build.md) 都围绕自家模型调校。CodeBuddy 的内置清单跨多家厂商，由腾讯后端按版本下发，腾讯自己的混元/Hy3 只是其中一个选项。它还会把 `lite` 和 `reasoning` 两类子任务自动分给更轻量或更强的模型。
+- **模型目录。** [Claude Code](claude-code.md)、[Kimi Code](kimi-code.md)、[MiMoCode](mimocode.md) 都围绕自家模型调校。CodeBuddy 的内置清单跨多家厂商，由腾讯后端按版本下发，腾讯自己的混元/Hy3 只是其中一个选项。它还会把 `lite` 和 `reasoning` 两类子任务自动分给更轻量或更强的模型。
 - **部署版本。** 同一个 CLI 可以在国际版、国内版、iOA、专有云、私有化几种后端之间切换（`CODEBUDDY_INTERNET_ENVIRONMENT`，再加企业的 `endpoint`）。企业用户可以通过 `apiKeyHelper` 走 OAuth 客户端凭证登录。
 - **国内消息渠道。** Channels（Beta）能把微信、Telegram、Discord 的消息推进正在运行的会话，另有企业微信机器人接入指南。Remote Control（Beta）可以从手机或浏览器访问本机会话。
 - **IDE 触达。** `codebuddy --acp` 把它作为 ACP agent server 给 Zed 用；`--ide` 通过本地 MCP 连接接上 VS Code、Cursor、Windsurf、JetBrains 的插件。

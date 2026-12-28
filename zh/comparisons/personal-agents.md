@@ -24,7 +24,7 @@
 | [Claude（Cowork）](../agents/claude-cowork.md) | Anthropic | Claude 应用；Claude in Chrome | 已并入 Claude（2026-09-16） | 隔离的云端会话；你的电脑；Chrome | Anthropic 当前模型 | ? |
 | [Claude Duet](../agents/claude-duet.md) | Anthropic | 独立应用（iOS、Android）与 claude.ai | 研究预览，候补名单（2026-10-21） | 自己的虚拟机，带浏览器 | 发布时为 Claude Opus 5.5；Opus 5.6 与 Sonnet 5.6 分批上线中 | 仅限美国（预览期） |
 | [Muse](../agents/meta-muse.md) | Meta | 应用（移动端、Mac、Apple Watch）、网页、WhatsApp | 美国小范围测试（2026-09-08）；9 月起北美；日本（10 月 23 日）、新加坡（10 月 27 日）、澳大利亚（2026-11-17） | 带浏览器的专属云端虚拟机 | Muse Spark；用 Muse Wonder 经验训练的"specialized versions"正在推送（11 月 6 日，未点名） | 美国、加拿大、日本、新加坡、澳大利亚 |
-| [Grok Bot](../agents/grok-bot.md) | xAI | 桌面 + 移动应用；X 上 `@bot` | Beta（2026-08-11） | Cursor 云上一台共享云电脑，位于美国 | 由 Grok Bot 选择，无选择器 | 算力在美国 |
+| [Grok Bot](../agents/grok-bot.md) | SpaceX（之前叫 xAI） | 桌面 + 移动应用；X 上 `@bot` | Beta（2026-08-11） | Grok Build（原 Cursor）云上一台共享云电脑，位于美国 | 由 Grok Bot 选择，无选择器 | 算力在美国 |
 | [Cue](../agents/manus-cue.md) | Manus | 网页、macOS、Windows、iOS、Android；Apple Messages 和 WhatsApp | 抢先体验，仅限邀请 | 每个 agent 一台电脑 | ? | ? |
 | [豆包](../agents/doubao.md) | 字节跳动 | 应用；合作手机上的系统服务 | 已上线；手机操作为 Beta（2026-09-14，*媒体*） | 字节跳动服务；**你手机的系统层** | 豆包模型 | 中国 |
 | [千问 App](../agents/qwen-app.md) | 阿里巴巴 | 应用 | 已上线 | 阿里服务及合作服务 | 千问 | 中国 |

@@ -4,6 +4,14 @@
 
 记录本仓库的结构性里程碑，新的在前。热度表每周三例行刷新，例行更新见 git 历史和 [agents/README.md](agents/README.md) 的"市场事件"时间线，不在此处逐条记录。
 
+## 2026-12-28 — Cursor 改名为 Grok Build
+
+SpaceX 在 11 月 30 日给 Cursor 改了名。共用新名字的两份档案已重写，推荐它的对比、指南和表格都同时写出新旧两个名字。
+
+- **[Grok Build 桌面版（原 Cursor）](agents/cursor.md)：** 改了什么、哪些套餐包含其他厂商的模型、运行模式、训练设置，以及 10 月的安全事件。
+- **[Grok Build 终端版](agents/grok-build.md)：** 改为介绍 2.x 版。原档案没有提到其他厂商的模型和云端交接。公开源码早于 2.x 版。能力评分也已更新。
+- **[推荐一个 agent](CONTRIBUTING.md#推荐一个-agent)：** 新增简短表单，项目作者也可以提交。
+
 ## 2026-12-28 — 同时运行多个编码 agent
 
 新增指南[怎样同时运行多个编码 agent](comparisons/parallel-coding-agents.md)：git worktree 怎么用，Claude Code 和 Codex 自带了什么，以及 Orca、T3 Code、Paseo、herdr、Paradev 有什么不同，包括哪些默认不问就执行命令。

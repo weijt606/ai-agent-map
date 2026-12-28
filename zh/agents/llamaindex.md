@@ -33,7 +33,7 @@
 - 你需要为复杂的有状态 agent 自动做检查点。这里支持人工确认，但工作流状态的保存和恢复要自己实现，LangGraph 更强。
 - 你没有检索需求，只想做简单的 prompt chain。
 - 你想要可视化的 no-code agent 构建器。看 n8n 或 AutoGPT。
-- 你想要一个成品 coding agent，不是框架。看 Claude Code 或 Cursor。
+- 你想要一个成品 coding agent，不是框架。看 Claude Code 或 Grok Build（原 Cursor）。
 
 ## 能力侧写
 

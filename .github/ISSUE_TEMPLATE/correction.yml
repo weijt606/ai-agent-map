@@ -1,0 +1,39 @@
+name: Correct a page / 更正页面
+description: Report something wrong or out of date. / 报告错误或过期的内容。
+title: "Correction: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is public. Please leave out personal data and anything confidential.
+
+        本表单的内容是公开的，请不要填写个人信息或保密内容。
+  - type: input
+    id: page
+    attributes:
+      label: Which page? / 哪个页面？
+      placeholder: Link or project name / 链接或项目名
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong, and what is correct? / 哪里不对，正确的是什么？
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official link that confirms it / 能证明的官方链接
+      placeholder: https://
+    validations:
+      required: false
+  - type: dropdown
+    id: relation
+    attributes:
+      label: Do you work for the project or its maker? / 你在为这个项目或它的公司工作吗？
+      options:
+        - "No / 不是"
+        - "Yes / 是"
+    validations:
+      required: true

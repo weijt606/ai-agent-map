@@ -27,7 +27,7 @@ That question is no longer the useful one. The better question is: which operati
 | I already use Claude Code and want teams, skills, and stronger orchestration | [oh-my-claudecode](../agents/oh-my-claudecode.md) |
 | I already use Codex CLI and want teams, hooks, and persistent workflow state | [oh-my-codex](../agents/oh-my-codex.md) |
 | Anthropic background / scheduled / managed path | [Claude Managed Agents](../agents/claude-managed-agents.md) |
-| AI editor that spans local coding, background agents, and integrations | [Cursor](../agents/cursor.md) |
+| AI editor that spans local coding, background agents, and integrations | [Grok Build desktop app (formerly Cursor)](../agents/cursor.md) |
 | Dedicated AI editor that also runs local and cloud agents (formerly Windsurf) | [Devin Desktop](../agents/windsurf.md) |
 | Open-source editor extension with full model freedom | [Continue](../agents/continue.md) |
 | Strong approval and strong control inside the editor | [Cline](../agents/cline.md) |
@@ -58,9 +58,9 @@ That question is no longer the useful one. The better question is: which operati
 
 | Route | Representative projects | What it feels like |
 | --- | --- | --- |
-| Local collaboration | [Claude Code](../agents/claude-code.md), [Aider](../agents/aider.md), [Kimi Code](../agents/kimi-code.md), [MiMoCode](../agents/mimocode.md), [CodeWhale](../agents/codewhale.md), [OpenCode](../agents/opencode.md), [Gemini CLI](../agents/gemini-cli.md) / [Google Antigravity](../agents/antigravity.md), [Qwen Code](../agents/qwen-code.md), [CodeBuddy](../agents/codebuddy.md), [Grok Build](../agents/grok-build.md), [ZCode](../agents/zcode.md) | High interaction, fast iteration, strong operator feel |
+| Local collaboration | [Claude Code](../agents/claude-code.md), [Aider](../agents/aider.md), [Kimi Code](../agents/kimi-code.md), [MiMoCode](../agents/mimocode.md), [CodeWhale](../agents/codewhale.md), [OpenCode](../agents/opencode.md), [Gemini CLI](../agents/gemini-cli.md) / [Google Antigravity](../agents/antigravity.md), [Qwen Code](../agents/qwen-code.md), [CodeBuddy](../agents/codebuddy.md), [Grok Build TUI](../agents/grok-build.md), [ZCode](../agents/zcode.md) | High interaction, fast iteration, strong operator feel |
 | Workflow layer on top of a base agent | [oh-my-claudecode](../agents/oh-my-claudecode.md), [oh-my-codex](../agents/oh-my-codex.md), [Ruflo](../agents/ruflo.md), [Orca](../agents/orca.md), [Paperclip](../agents/paperclip.md) | Keep Claude Code or Codex as the execution engine and add reusable orchestration on top (Orca and Paperclip coordinate several different agents at once) |
-| Editor-centric AI workflow | [Cursor](../agents/cursor.md), [Devin Desktop](../agents/windsurf.md), [Continue](../agents/continue.md), [Google Antigravity](../agents/antigravity.md) | Keep the editor central and make the IDE itself part of the agent choice |
+| Editor-centric AI workflow | [Grok Build desktop app (formerly Cursor)](../agents/cursor.md), [Devin Desktop](../agents/windsurf.md), [Continue](../agents/continue.md), [Google Antigravity](../agents/antigravity.md) | Keep the editor central and make the IDE itself part of the agent choice |
 | Cloud delegation | [Codex](../agents/codex.md), [Devin](../agents/devin.md) | Assign work, come back later, review the result |
 | Managed background path | [Claude Managed Agents](../agents/claude-managed-agents.md) | Scheduled or detached Anthropic workflows |
 | Review-first automation | [Cline](../agents/cline.md), [GitHub Copilot](../agents/github-copilot.md), [Automagik Genie](../agents/froge-code.md), [CoStrict](../agents/costrict.md), [Open Code Review](../agents/open-code-review.md) | Keep humans central while still using powerful agent workflows (Open Code Review is the review-only end — it comments, it never lands changes) |
@@ -98,7 +98,7 @@ Checked against vendor docs on 2026-12-23.
 | GPT-5.5 | Highest agentic coding benchmarks at its April 2026 launch, 1M context | Retired from Codex and ChatGPT for ChatGPT sign-in on Oct 14 2026; kept as the lineage reference |
 | oh-my-claudecode | Claude Code gains teams, reusable skills, and richer runtime control | You add another workflow layer and still depend on Claude Code |
 | oh-my-codex | Codex gets a clearer clarify-plan-execute operating model | More setup, more ceremony, and the best path usually involves tmux |
-| Cursor | One polished surface for editor, delegation, and integrations | Broad product surface and a clearly closed-source boundary |
+| Grok Build desktop app (formerly Cursor) | One polished surface for editor, delegation, and integrations | Broad product surface and a clearly closed-source boundary |
 | GitHub Copilot | Local, CLI, and cloud workflows can live together | Best fit depends heavily on VS Code and GitHub |
 | Cline | Powerful editor-native workflow with explicit approvals | Approval friction is real |
 | Devin Desktop (formerly Windsurf) | An editor plus one list of local, third-party and Devin cloud agents | Closed product, usage limits, extensions from Open VSX |

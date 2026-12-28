@@ -60,6 +60,20 @@
 
 来源：[openai/codex rust-v0.175.0](https://github.com/openai/codex/releases/tag/rust-v0.175.0)、[openai/codex PR 65236](https://github.com/openai/codex/pull/65236)、[openai/codex rust-v0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0)、[Hermes Agent v1.0.0](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0)、[GHSA-rfch-f32v-386j](https://github.com/NousResearch/hermes-agent/security/advisories/GHSA-rfch-f32v-386j)、[Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)、[Copilot model deprecations in December](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)、[MAI-Code-1.1-Flash deprecation](https://blog.github.com/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december/)、[Gemini API changelog](https://aistudio.google.com/docs/changelog)、[google-gemini/gemini-cli models.ts at v0.73.0](https://github.com/google-gemini/gemini-cli/blob/v0.73.0/packages/core/src/config/models.ts)、[Goose v1.62.0](https://github.com/aaif-goose/goose/releases/tag/v1.62.0)、[Claude Code changelog](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)。
 
+## 2026-11-30 —— Cursor 改名为 Grok Build
+
+*12 月 28 日补记，当时的两期都漏了这件事。*
+
+**SpaceX 在 11 月 30 日把 Cursor 改名为 Grok Build**，此前已在 8 月 14 日宣布完成收购。这个名字现在指两个产品：[桌面版](agents/cursor.md)就是原来的 Cursor 编辑器；[`grok` 终端命令](agents/grok-build.md)的 2.x 版，把旧 Grok CLI 和 Cursor 的 `agent` 命令合到了一起。公告说编辑器、agent 会话和第三方模型都和以前一样。
+
+**新套餐对其他厂商的模型另有规定。** 旧 Cursor 套餐原样继续。在 The X Subscription 里，免费版和 Plus 只有 Grok 和 Composer；Premium 及以上才有云端 agent，也才能用 Anthropic、Google、OpenAI 和 Meta 的模型，这些模型要另外付费。OpenAI 原计划停止供应模型，12 月 2 日达成了新协议。
+
+**改名之前出过一次安全事件。** 10 月 29 日，攻击者把假冒的 Claude Code 扩展放进 Cursor 的扩展市场，约 11 小时后才下架。同一攻击者此前已复制了部分客户数据。公司在 11 月 13 日发布了报告。
+
+**对选型的影响：** 现有 Cursor 用户不必搬家。合并到新订阅之前，先看看会失去哪些模型和功能，因为 Grok 和 Grok Build 账号合并后无法撤销。公开的 `xai-org/grok-build` 源码早于 2.x 版，不要因为"开源"而选这个终端工具。
+
+来源：[Rename announcement](https://forum.cursor.com/t/cursor-is-now-grok-build/179623)、[Acquisition announcement](https://cursor.com/blog/joining-spacex)、[What is new in the CLI](https://docs.grok.com/build/whats-new)、[Models and plans](https://docs.grok.com/build/agents-window/models-and-pricing)、[OpenAI agreement, WinBuzzer](https://winbuzzer.com/2026/12/03/openai-deal-keeps-gpt-models-in-spacex-coding-app-xcxwbn/)、[Security report](https://cursor.com/blog/security-incident-update)
+
 ## 2026-11-25 → 12-03 —— 老模型下线，Gemini 4 Argon 被弃用，没有编码 agent 换默认
 
 **Google 12 月 1 日弃用 Gemini 4 Argon。** Gemini API changelog 原文："Effective December 15, 2026, Gemini 4 Argon will no longer be available to select in Google AI Studio." 从那天起，发往 `gemini-4-argon` 的 API 请求 "will automatically route to" `gemini-4-carbon`，两者 API 结构与限流相同。同一天的条目把 `gemini-2.5-pro` 路由到 `gemini-3.8-flash`、`gemini-2.5-flash` 路由到 `gemini-3.5-flash-lite` 的生效日期定在 12 月 1 日。[Gemini CLI](agents/gemini-cli.md) 源码里仍是 `DEFAULT_GEMINI_MODEL = 'gemini-2.5-pro'`（该文件最后一次改动在 11 月 5 日），所以按 Google 的公告，用 Gemini API key 走这个默认的用户现在应该会落到 `gemini-3.8-flash`；公告说的是 API 请求，本图没法从客户端核实路由是否已生效。12 月 2 日 Google 在 Live API 上发布 **Gemini 4 Live**（`gemini-4-live`）和 Gemini 4 Live Translate。它们是实时语音模型，不是编码模型，changelog 也没给基准分数。

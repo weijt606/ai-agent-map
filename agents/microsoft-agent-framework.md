@@ -6,7 +6,7 @@
 
 > *2026-11-18:* `github.com/microsoft/agent-framework` returned 404 at this map's Nov 18 fetch, on both the API and the web page; it is not a redirect, and this map found no announcement. The `agent-framework` package on PyPI (`1.26.0`, Nov 12) still links to it, the docs at [learn.microsoft.com/agent-framework](https://learn.microsoft.com/en-us/agent-framework/) still load, and [`agent-framework-go`](https://github.com/microsoft/agent-framework-go) is still public. The repository links below are left as they were; this map has paused star tracking for it until the repo returns or a new home is confirmed. *2026-11-25:* still 404 at this map's Nov 25 fetch. *2026-12-03:* the repository loads again at this map's Dec 3 fetch, with the same creation date (2025-04-28) and new commits, but its star count restarted at 137 (14,627 at the Nov 11 fetch); this map found no announcement. Star tracking resumes from this fetch.
 
-One-line take: Microsoft Agent Framework is the successor to AutoGen and the reason this map does not profile AutoGen — Microsoft put AutoGen into **maintenance mode** and points new users here.
+One-line take: Microsoft Agent Framework is the successor to both AutoGen and [Semantic Kernel](semantic-kernel.md). Microsoft has **archived AutoGen** and points its users here, which is why this map does not profile it.
 
 ## Quick Read
 
@@ -18,7 +18,7 @@ One-line take: Microsoft Agent Framework is the successor to AutoGen and the rea
 | Open source | Yes (MIT) |
 | Best for | Teams taking multi-agent systems from prototype into production, especially on .NET |
 | Main cost | Enterprise-shaped framework; heavier than a loop you can read in one sitting |
-| Predecessor | **AutoGen** — 60.8k stars, now maintenance mode, community managed |
+| Predecessor | **AutoGen** — [archived](https://github.com/microsoft/autogen), no security fixes; **[Semantic Kernel](semantic-kernel.md)** — still released |
 | Blog | https://devblogs.microsoft.com/agent-framework/ |
 
 ## Why This Entry Exists
@@ -27,7 +27,7 @@ Two reasons.
 
 First, the map's [build-your-own route](../comparisons/agent-harness-frameworks.md) covered LangChain, LangGraph, CrewAI, Semantic Kernel, DSPy, Pydantic AI, and eve — and had nothing from the vendor whose previous framework (AutoGen) was one of the most cited in the category.
 
-Second, and more useful: **AutoGen is the entry a reader would go looking for, and recommending it today would be wrong.** Its README carries a maintenance-mode notice — no new features or enhancements, community managed going forward — and directs new users here, with a published migration guide. This map's contribution rules require separating a current product from a superseded one rather than collapsing them, so the profile goes to the successor and records the lineage.
+Second, and more useful: **AutoGen is the entry a reader would go looking for, and recommending it today would be wrong.** Its README says the project is archived and "no longer actively maintained by Microsoft", and links here. This map's contribution rules require separating a current product from a superseded one rather than collapsing them, so the profile goes to the successor and records the lineage.
 
 ## When To Pick It
 
@@ -48,7 +48,7 @@ Second, and more useful: **AutoGen is the entry a reader would go looking for, a
 
 | Dimension | Assessment | Notes |
 | --- | --- | --- |
-| Multi-language reach | **Very strong** | Python, .NET, and Go — unmatched in this route |
+| Multi-language reach | **Very strong** | Python and .NET, with Go in public preview |
 | Orchestration patterns | Very strong | Sequential, concurrent, handoff, group collaboration as graph patterns |
 | Production concerns | Very strong | Durability, restartability, observability, governance, human-in-the-loop |
 | Provider flexibility | Strong | Microsoft Foundry, Azure OpenAI, OpenAI, GitHub Copilot SDK |
@@ -57,7 +57,7 @@ Second, and more useful: **AutoGen is the entry a reader would go looking for, a
 
 ## Note On AutoGen
 
-AutoGen (`microsoft/autogen`, 60.8k stars, CC-BY-4.0) remains a widely cited multi-agent framework and a large body of existing code. Its current status, in its own words, is maintenance mode: no new features, community managed, with new users directed to this framework and existing users pointed at a migration guide. This map records it here rather than as its own entry, because a profile implies a current recommendation and this one would not be true. If you are evaluating agent frameworks and AutoGen came up in your research, that research is out of date — start here instead.
+AutoGen (`microsoft/autogen`) remains widely cited, and a lot of existing code uses it. Microsoft has since archived the repository: its README says there are no bug fixes, security fixes, new features or support *(checked 2026-12-28; earlier it was in maintenance mode)*. If you still run AutoGen, plan a move. This map records it here rather than as its own entry, because a profile implies a current recommendation and this one would not be true. If you are evaluating agent frameworks and AutoGen came up in your research, that research is out of date — start here instead.
 
 ## Bottom Line
 

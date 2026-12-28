@@ -132,24 +132,24 @@ Standouts: **orchestration** is the reason these exist. oh-my-claudecode, oh-my-
 
 | Project | Tool | Exec | Mem | Orch | Multi | Appr | Sched | Surf | Deploy |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| [LangChain](../agents/langchain.md) | ● | ◐ | ◐ | ● | ◐ | ○ | ○ | — | ● |
+| [LangChain](../agents/langchain.md) | ● | ◐ | ◐ | ● | ◐ | ◐ | ○ | — | ● |
 | [LangGraph](../agents/langgraph.md) | ● | ◐ | ● | ● | ● | ◐ | ◐ | — | ● |
-| [CrewAI](../agents/crewai.md) | ● | ◐ | ◐ | ● | ● | ○ | ○ | — | ● |
-| [LlamaIndex](../agents/llamaindex.md) | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ○ | — | ● |
+| [CrewAI](../agents/crewai.md) | ● | ◐ | ◐ | ● | ● | ◐ | ○ | — | ● |
+| [LlamaIndex](../agents/llamaindex.md) | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ○ | — | ● |
 | [eve](../agents/eve.md) | ● | ● | ◐ | ● | ● | ● | ● | ● | ● |
 | [Microsoft Agent Framework](../agents/microsoft-agent-framework.md) | ● | ◐ | ◐ | ● | ● | ◐ | ○ | — | ● |
 | [Semantic Kernel](../agents/semantic-kernel.md) | ● | ◐ | ◐ | ● | ● | ○ | ○ | — | ● |
-| [Haystack](../agents/haystack.md) | ● | ○ | ◐ | ● | ◐ | ○ | — | ◐ | ● |
-| [Pydantic AI](../agents/pydantic-ai.md) | ● | ○ | ○ | ◐ | ○ | ○ | ○ | — | ● |
+| [Haystack](../agents/haystack.md) | ● | ○ | ◐ | ● | ◐ | ◐ | — | ◐ | ● |
+| [Pydantic AI](../agents/pydantic-ai.md) | ● | ○ | ○ | ◐ | ◐ | ◐ | ○ | — | ● |
 | [DSPy](../agents/dspy.md) | ◐ | ○ | ○ | ● | ○ | ○ | — | — | ● |
 
-Standouts: LangGraph is the strongest of the libraries on durable **memory** and **multi-agent** state; LlamaIndex's memory is data/retrieval, not conversation.
+Standouts: LangGraph is the strongest of the libraries on durable **memory** and **multi-agent** state; LlamaIndex's memory is data/retrieval, not conversation. LangChain, CrewAI, LlamaIndex, Haystack and Pydantic AI are ◐ on **human approval** *(2026-12-28: were ○)*: each now documents a built-in way to pause for a person, off until you set it. For a fuller comparison, see [AI agent frameworks compared](../comparisons/agent-frameworks.md).
 
 [eve](../agents/eve.md) is the row that breaks this group's shape and is worth reading as a contrast. Everything above it scores **—** on delivery surfaces, because a library does not decide where the agent shows up; eve ships eight-plus channel adapters, so it is the only entry here with **delivery surfaces**, **scheduling**, and **human approval** all core (`approval` on a tool pauses the run until a person answers; it is off by default). Its **code execution** ● is a per-agent sandbox rather than a helper tool, and its **memory** is ◐: durable sessions survive a redeploy, and cross-session memory is an optional add-on. **Deployment control** is ● *(2026-12-27: was ◐)* because self-hosting on your own Node server is now documented beside Vercel.
 
-[Microsoft Agent Framework](../agents/microsoft-agent-framework.md) sits with the libraries rather than with eve: **delivery surfaces** is blank for the same reason LangChain's is — it hands you SDKs, not channels. What separates it inside the group is **orchestration** and **multi-agent** as named graph patterns (sequential, concurrent, handoff, group collaboration) across Python, .NET, and Go, plus **human approval** as a first-class production concern rather than an afterthought. Its **scheduling** ○ reflects durability and restartability, which is not the same as a scheduler. Note the succession: this row replaces the AutoGen row this matrix never had, because AutoGen is in maintenance mode.
+[Microsoft Agent Framework](../agents/microsoft-agent-framework.md) sits with the libraries rather than with eve: **delivery surfaces** is blank for the same reason LangChain's is — it hands you SDKs, not channels. What separates it inside the group is **orchestration** and **multi-agent** as named graph patterns (sequential, concurrent, handoff, group collaboration) across Python, .NET, and Go, plus **human approval** as a first-class production concern rather than an afterthought. Its **scheduling** ○ reflects durability and restartability, which is not the same as a scheduler. Note the succession: this row replaces the AutoGen row this matrix never had, because Microsoft has archived AutoGen.
 
-The four libraries backfilled on 2026-09-06 sharpen what this group's blank **delivery surfaces** column actually means. [Semantic Kernel](../agents/semantic-kernel.md) scores like LangGraph on **orchestration** and **multi-agent** (planners plus a first-class agent framework) and is the one entry here whose spread across C#, Python, and Java is the reason to choose it. [Haystack](../agents/haystack.md) is the exception on **delivery surfaces** — Hayhooks exposes pipelines over HTTP and MCP, which none of the other libraries do — while its **code execution** stays ○ because it retrieves and routes rather than runs. [Pydantic AI](../agents/pydantic-ai.md) reads narrow on purpose: its differentiators (type safety, structured outputs, dependency injection) are not columns in this matrix, and its own profile calls multi-agent orchestration a non-goal. [DSPy](../agents/dspy.md) is the least agent-shaped row in the group — **orchestration** ● for composable modules, ◐ on **tool use**, and blanks below, because it is a prompt compiler you point at a pipeline, not a runtime.
+The four libraries backfilled on 2026-09-06 sharpen what this group's blank **delivery surfaces** column actually means. [Semantic Kernel](../agents/semantic-kernel.md) scores like LangGraph on **orchestration** and **multi-agent** (function calling plus an agent framework), but Microsoft now builds its successor, Agent Framework; it is mainly for applications that already use it. [Haystack](../agents/haystack.md) is the exception on **delivery surfaces** — Hayhooks exposes pipelines over HTTP and MCP, which none of the other libraries do — while its **code execution** stays ○ because it retrieves and routes rather than runs. [Pydantic AI](../agents/pydantic-ai.md) reads narrow on purpose: its differentiators (type safety, structured outputs, dependency injection) are not columns in this matrix, and its **multi-agent** is ◐ *(2026-12-28: was ○)* for documented delegation, hand-offs and graphs. [DSPy](../agents/dspy.md) is the least agent-shaped row in the group — **orchestration** ● for composable modules, ◐ on **tool use**, and blanks below, because it is a prompt compiler you point at a pipeline, not a runtime.
 
 ## Runtime, Gateways & Context Infrastructure
 

@@ -52,7 +52,7 @@
 | [LangGraph](../agents/langgraph.md) | 底层 orchestration 框架 | 开源库 | 平台建设型 | 需要持久化、有状态、可恢复 workflow | 设计和运维成本最高 |
 | [Continue](../agents/continue.md) | 开源编辑器 AI 扩展 | VS Code、JetBrains | 编辑器中心、自选模型 | 想要模型自由和开源 IDE 助手的团队 | 模型配置和管理由你自己负责 |
 | [AutoGPT](../agents/autogpt.md) | 自主 agent 平台 | 云平台或自托管 Docker | 自主循环执行 | 可视化 agent 搭建，带市场和多模型支持 | 可靠性仍在追赶；自主循环 token 消耗很快 |
-| [CrewAI](../agents/crewai.md) | 多 agent 编排框架 | 本地或 CrewAI Cloud | 角色型 crew 协作 | 按角色分工快速搭多 agent 原型 | 复杂条件逻辑需要转向 LangGraph |
+| [CrewAI](../agents/crewai.md) | 多 agent 编排框架 | 本地或 CrewAI Cloud | 角色型 crew 协作 | 按角色分工快速搭多 agent 原型 | 每多一个 agent，token 花费就更高；固定步骤顺序要用 Flows |
 | [LlamaIndex](../agents/llamaindex.md) | 数据优先 RAG 与 agent 框架 | 本地或 LlamaCloud | 数据摄取和检索优先 | 需要 agent 基于文档、数据库和 API 推理的应用 | 不是通用 agent 编排器 |
 | [n8n](../agents/n8n.md) | 可视化工作流自动化 | 自托管或 n8n Cloud | 事件驱动工作流 | 带 400+ 真实集成的 AI agent 工作流和可视化构建 | Fair-code license，不是纯 OSI 开源 |
 | [MemGPT](../agents/memgpt.md) | 有状态 agent 平台 | 自托管 Docker 或 Letta Cloud | 长期运行、有状态 | 需要跨会话记忆和不断学习的 agent | 记忆管理会增加额外 LLM 调用；会替换你现有的 agent 栈 |
@@ -60,7 +60,7 @@
 | [BabyAGI](../agents/babyagi.md) | 实验性自主 agent | 本地 Python | 实验 | 研究自主 agent 设计模式 | 非生产用——仅供教学 |
 | [Julep](../agents/julep.md) | 持久化 agent 框架 | 自己运行（本地、Temporal 或 DBOS） | Python 代码写流程 | 重视审批和审计、能接受候选版本的 Python 团队 | 候选版本，2026 年 7 月起没有新提交 |
 | [Haystack](../agents/haystack.md) | RAG 和 agent 框架 | 本地 Python 或 deepset Enterprise | 生产 pipeline | 想要显式 pipeline 控制的生产 RAG | 生态比 LangChain 小 |
-| [Semantic Kernel](../agents/semantic-kernel.md) | 企业级 AI 编排 SDK | .NET、Python、Java | 插件驱动编排 | .NET / Azure 团队需要类型化 AI 编排 | Python 生态不如 LangChain 广 |
+| [Semantic Kernel](../agents/semantic-kernel.md) | 企业级 AI 编排 SDK | .NET、Python、Java | 插件驱动编排 | 已有的 Semantic Kernel 应用 | 已由 Microsoft Agent Framework 接替 |
 | [DSPy](../agents/dspy.md) | Prompt 优化框架 | 本地 Python | 编译器驱动优化 | 想在规模化场景下用算法优化 prompt | 学习曲线陡，工具链偏研究级 |
 | [Open Interpreter](../agents/open-interpreter.md) | 终端编码 agent | 本机终端，或支持 ACP 的编辑器 | 可切换 harness 的终端循环 | 想用低成本模型和开放模型写代码的开发者 | 已不是早先那个 Python 工具；旧教程不适用 |
 | [LiteLLM](../agents/litellm.md) | LLM API 网关 | 自托管代理 | 基础设施层 | 同时用多家 LLM provider、需要统一访问的团队 | 自托管基础设施开销，高负载下延迟 |

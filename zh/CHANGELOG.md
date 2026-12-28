@@ -4,6 +4,15 @@
 
 记录本仓库的结构性里程碑，新的在前。热度表每周三例行刷新，例行更新见 git 历史和 [agents/README.md](agents/README.md) 的"市场事件"时间线，不在此处逐条记录。
 
+## 2026-12-28 — AI agent 框架对比
+
+新增指南 [AI Agent 框架对比](comparisons/agent-frameworks.md)，覆盖 LangChain、LangGraph、CrewAI、Pydantic AI、Microsoft Agent Framework、LlamaIndex、Haystack 和 eve：先选哪个、各自怎么保存进度和等人确认、决定之前要查什么。
+
+- **[Semantic Kernel](agents/semantic-kernel.md)** 写明继任者是 Microsoft Agent Framework。档案里称赞的 Planner，产品早已移除。
+- **AutoGen** 已归档，不再是维护模式；[Microsoft Agent Framework](agents/microsoft-agent-framework.md) 已同步更新。
+- **[CrewAI](agents/crewai.md)** 补上 Flows、检查点和人工反馈。旧页面说它不适合有状态、带分支的任务。
+- **[能力矩阵](capabilities/matrix.md)：** LangChain、CrewAI、LlamaIndex、Haystack 和 Pydantic AI 的人工审批 ○ → ◐；Pydantic AI 的多 agent ○ → ◐。
+
 ## 2026-12-27 — 30 份旧档案对照官方来源核查
 
 把两个多月没有更新的 30 份档案逐个对照了项目自己的来源，只有 LangGraph 不需要改。

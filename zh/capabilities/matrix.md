@@ -132,24 +132,24 @@
 
 | 项目 | Tool | Exec | Mem | Orch | Multi | Appr | Sched | Surf | Deploy |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| [LangChain](../agents/langchain.md) | ● | ◐ | ◐ | ● | ◐ | ○ | ○ | — | ● |
+| [LangChain](../agents/langchain.md) | ● | ◐ | ◐ | ● | ◐ | ◐ | ○ | — | ● |
 | [LangGraph](../agents/langgraph.md) | ● | ◐ | ● | ● | ● | ◐ | ◐ | — | ● |
-| [CrewAI](../agents/crewai.md) | ● | ◐ | ◐ | ● | ● | ○ | ○ | — | ● |
-| [LlamaIndex](../agents/llamaindex.md) | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ○ | — | ● |
+| [CrewAI](../agents/crewai.md) | ● | ◐ | ◐ | ● | ● | ◐ | ○ | — | ● |
+| [LlamaIndex](../agents/llamaindex.md) | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ○ | — | ● |
 | [eve](../agents/eve.md) | ● | ● | ◐ | ● | ● | ● | ● | ● | ● |
 | [Microsoft Agent Framework](../agents/microsoft-agent-framework.md) | ● | ◐ | ◐ | ● | ● | ◐ | ○ | — | ● |
 | [Semantic Kernel](../agents/semantic-kernel.md) | ● | ◐ | ◐ | ● | ● | ○ | ○ | — | ● |
-| [Haystack](../agents/haystack.md) | ● | ○ | ◐ | ● | ◐ | ○ | — | ◐ | ● |
-| [Pydantic AI](../agents/pydantic-ai.md) | ● | ○ | ○ | ◐ | ○ | ○ | ○ | — | ● |
+| [Haystack](../agents/haystack.md) | ● | ○ | ◐ | ● | ◐ | ◐ | — | ◐ | ● |
+| [Pydantic AI](../agents/pydantic-ai.md) | ● | ○ | ○ | ◐ | ◐ | ◐ | ○ | — | ● |
 | [DSPy](../agents/dspy.md) | ◐ | ○ | ○ | ● | ○ | ○ | — | — | ● |
 
-看点：库这一批里，LangGraph 在持久**记忆**和**多 agent**状态上最强；LlamaIndex 的记忆是数据/检索，不是对话。
+看点：库这一批里，LangGraph 在持久**记忆**和**多 agent**状态上最强；LlamaIndex 的记忆是数据/检索，不是对话。LangChain、CrewAI、LlamaIndex、Haystack 和 Pydantic AI 的**人工审批**是 ◐（2026-12-28：原为 ○）：官方文档都写明了内置的暂停等人确认的做法，默认不开。更完整的比较见 [AI Agent 框架对比](../comparisons/agent-frameworks.md)。
 
 [eve](../agents/eve.md) 是打破这一组形态的那一行，值得当作对照来读。它上面的每一个在**交互面**上都是 **—**，因为库不决定 agent 最后出现在哪里；eve 自带八个以上渠道适配器，所以它是这里唯一一个**交互面**、**定时**、**人工审批**同时为核心的条目（在工具上设置 `approval`，运行就会停下来等人确认；默认关闭）。它的**代码执行** ● 指的是每个 agent 一个沙箱，不是一个辅助工具；**记忆**是 ◐：持久会话能扛过重新部署，跨会话记忆则是可选配置。**部署控制**是 ● *（2026-12-27：原为 ◐）* ，因为官方文档现在除了 Vercel，也写明了怎么在自己的 Node 服务器上自托管。
 
-[Microsoft Agent Framework](../agents/microsoft-agent-framework.md) 归在库这一边而不是 eve 那一边：**交互面**空着的理由和 LangChain 一样——它给你的是 SDK，不是渠道。在组内把它区分开的是**编排**与**多 agent**：跨 Python、.NET、Go 的具名图模式（顺序、并发、交接、群体协作），外加把**人工审批**当作一等生产关切而不是事后补丁。它的**调度** ○ 反映的是持久性与可重启，那和一个调度器不是一回事。注意这里的继承关系：这一行替代的是本矩阵从来没有过的 AutoGen 行——因为 AutoGen 已进入维护模式。
+[Microsoft Agent Framework](../agents/microsoft-agent-framework.md) 归在库这一边而不是 eve 那一边：**交互面**空着的理由和 LangChain 一样——它给你的是 SDK，不是渠道。在组内把它区分开的是**编排**与**多 agent**：跨 Python、.NET、Go 的具名图模式（顺序、并发、交接、群体协作），外加把**人工审批**当作一等生产关切而不是事后补丁。它的**调度** ○ 反映的是持久性与可重启，那和一个调度器不是一回事。注意这里的继承关系：这一行替代的是本矩阵从来没有过的 AutoGen 行——因为微软已把 AutoGen 归档。
 
-2026-09-06 补进来的四个库，把这一组**交互面**那一列为什么空着说得更清楚了。[Semantic Kernel](../agents/semantic-kernel.md) 在**编排**与**多 agent**上打得像 LangGraph（planner 加一等的 agent 框架），也是这组里唯一一个"跨 C#、Python、Java"本身就是选它理由的条目。[Haystack](../agents/haystack.md) 是**交互面**上的例外——Hayhooks 把 pipeline 暴露成 HTTP 与 MCP 端点，这是其他库都没有的——而它的**代码执行**仍是 ○，因为它做的是检索与路由，不是运行。[Pydantic AI](../agents/pydantic-ai.md) 这一行窄得有道理：它的差异点（类型安全、结构化输出、依赖注入）根本不是本矩阵的列，而它自己的 profile 就把多 agent 编排写成非目标。[DSPy](../agents/dspy.md) 是这组里最不像 agent 的一行——**编排** ● 是因为模块可组合，**工具使用** ◐，再往下都空着，因为它是你对着 pipeline 用的一个提示词编译器，不是一个运行时。
+2026-09-06 补进来的四个库，把这一组**交互面**那一列为什么空着说得更清楚了。[Semantic Kernel](../agents/semantic-kernel.md) 在**编排**与**多 agent**上打得像 LangGraph（函数调用加 agent 框架），但微软现在主要做它的继任者 Agent Framework；它主要适合已经在用的应用。[Haystack](../agents/haystack.md) 是**交互面**上的例外——Hayhooks 把 pipeline 暴露成 HTTP 与 MCP 端点，这是其他库都没有的——而它的**代码执行**仍是 ○，因为它做的是检索与路由，不是运行。[Pydantic AI](../agents/pydantic-ai.md) 这一行窄得有道理：它的差异点（类型安全、结构化输出、依赖注入）根本不是本矩阵的列，它的**多 agent** 是 ◐（2026-12-28：原为 ○），因为官方文档写明了委派、交接和图。[DSPy](../agents/dspy.md) 是这组里最不像 agent 的一行——**编排** ● 是因为模块可组合，**工具使用** ◐，再往下都空着，因为它是你对着 pipeline 用的一个提示词编译器，不是一个运行时。
 
 ## 运行时、网关 & 上下文基础设施
 

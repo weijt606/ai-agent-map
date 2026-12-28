@@ -4,6 +4,15 @@
 
 Structural milestones of the map, newest first. The heat tables are refreshed every Wednesday; those routine updates are recorded in the git history and in the "Market events" timeline in [agents/README.md](agents/README.md), not here.
 
+## 2026-12-28 — OpenAI Agents SDK, Google ADK and Mastra
+
+Three frameworks that the comparison guide could only mention now have full profiles, which brings the map to 120.
+
+- **[OpenAI Agents SDK](agents/openai-agents-sdk.md):** small and quick to learn. Run records go to OpenAI by default.
+- **[Google ADK](agents/google-adk.md):** five languages. Its approvals do not support the session stores that survive a restart.
+- **[Mastra](agents/mastra.md):** workflows, memory and channels for TypeScript products. Includes a warning about the malicious packages published in June 2026.
+- **[AI agent frameworks compared](comparisons/agent-frameworks.md)** ranks all three and adds two head-to-head sections.
+
 ## 2026-12-28 — AI agent frameworks compared
 
 A new guide, [AI agent frameworks compared](comparisons/agent-frameworks.md), covers LangChain, LangGraph, CrewAI, Pydantic AI, Microsoft Agent Framework, LlamaIndex, Haystack and eve: which to start with, how each saves progress and waits for a person, and what to check before committing.

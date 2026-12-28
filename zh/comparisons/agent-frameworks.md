@@ -19,6 +19,9 @@
 | 用 .NET，或公司以微软技术为主 | [Microsoft Agent Framework](../agents/microsoft-agent-framework.md) | .NET 和 Python 用同一套框架，微软承诺长期支持 |
 | 答案必须来自你自己的文档 | [LlamaIndex](../agents/llamaindex.md) 或 [Haystack](../agents/haystack.md) | 检索你的数据是它们的核心，不是附加功能。LlamaIndex 公司目前的重心在文档解析上 |
 | 用 TypeScript 做产品，要接聊天渠道、定时和审批 | [eve](../agents/eve.md) | 这些部分框架自带 |
+| 用 TypeScript 做网页产品，需要工作流和记忆 | [Mastra](../agents/mastra.md) | 两者都是它的核心，能放进现有的网页应用 |
+| 已经在用 OpenAI 模型，想少学点东西 | [OpenAI Agents SDK](../agents/openai-agents-sdk.md) | 基本概念很少：agent、工具、交接、审批 |
+| 用 Google Cloud，或后端是 Java、Go、Kotlin | [Google ADK](../agents/google-adk.md) | 支持五种语言，并有 Google Cloud 部署指南 |
 
 **你也可能不需要框架。** Anthropic 的[构建 agent 指南](https://www.anthropic.com/research/building-effective-agents)建议先直接调用模型 API，因为很多做法几行代码就能实现。等你需要保存进度、等人确认，或追查运行过程时，框架才值得用。
 
@@ -34,6 +37,9 @@
 | [LlamaIndex](../agents/llamaindex.md) | Python | MIT | [自己写保存步骤](https://developers.llamaindex.ai/python/llamaagents/workflows/durable_workflows/)，或接入它的 DBOS 插件 | [通过工作流事件](https://developers.llamaindex.ai/python/framework/understanding/agent/human_in_the_loop/) |
 | [Haystack](../agents/haystack.md) | Python | Apache-2.0 | 在断点处和运行失败时生成[快照](https://docs.haystack.deepset.ai/docs/pipeline-breakpoints)；默认不写入磁盘 | [确认、修改或拒绝](https://docs.haystack.deepset.ai/docs/human-in-the-loop)工具调用 |
 | [eve](../agents/eve.md) | TypeScript | Apache-2.0 | 每个会话都[自带](https://eve.dev/docs/guides/deployment/self-hosting) | 按工具设置 |
+| [Mastra](../agents/mastra.md) | TypeScript | Apache-2.0；`ee/` 目录为商业许可 | 接上存储后，[暂停的工作流](https://mastra.ai/docs/workflows/suspend-and-resume)可以恢复；[agent 的崩溃恢复](https://mastra.ai/docs/harness/durable-agents)在测试阶段，默认关闭 | [按工具或按单次运行设置](https://mastra.ai/docs/agents/human-in-the-loop) |
+| [OpenAI Agents SDK](../agents/openai-agents-sdk.md) | Python、TypeScript | MIT | 等待审批的运行可以存下来；崩溃恢复要接[外部引擎](https://openai.github.io/openai-agents-python/running_agents/#durable-execution-integrations-and-human-in-the-loop) | [按工具设置](https://openai.github.io/openai-agents-python/human_in_the_loop/) |
+| [Google ADK](../agents/google-adk.md) | Python、TypeScript、Java、Go、Kotlin | Apache-2.0 | 开启后，Python、Java（实验性质）和 Kotlin 版可以[恢复运行](https://adk.dev/runtime/resume/) | [按工具设置](https://adk.dev/tools-custom/confirmation/)，但不支持它的数据库和 Google Cloud 会话存储 |
 
 以上所有框架，你自己写的工具默认都会直接执行，除非你设置了审批。少数内置工具默认会先询问，比如 Microsoft Agent Framework 的文件访问工具。启用每个工具前都要确认一下。
 
@@ -57,27 +63,29 @@
 
 两个都适合需要检索文档的 agent。LlamaIndex 的数据连接更多，但公司说[重心已转向 LlamaParse](https://github.com/run-llama/llama_index)，也就是它的文档解析服务。Haystack 让检索流程的每一步都看得见、换得掉。
 
+### eve 还是 Mastra？
+
+两个都是 TypeScript 框架，都带渠道、定时和审批。eve 用一个文件夹来描述 agent，每个会话都自动保存；它由 Vercel 开发，在 Vercel 上最顺。Mastra 有工作流、更多种记忆和测试界面，数据库要自己接。Mastra 有一部分功能需要商业许可，比如按角色管理权限。
+
+### OpenAI Agents SDK 还是 LangGraph？
+
+agent 主要是对话、用工具、互相交接，选 OpenAI Agents SDK。流程步骤多、必须按固定路径走，或崩溃后要接着跑，选 LangGraph。
+
 ## 新项目不要选
 
 - **AutoGen：** 微软已把它[归档](https://github.com/microsoft/autogen)，不再提供安全修复。继任者是 [Microsoft Agent Framework](../agents/microsoft-agent-framework.md)。
-- **[Semantic Kernel](../agents/semantic-kernel.md)：** 仍在发版，但微软称 Agent Framework 是它的[继任者](https://github.com/microsoft/semantic-kernel)，并提供[迁移指南](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-semantic-kernel/)。Agent Framework 没有 Java 版。Semantic Kernel 的 [Java 版](https://github.com/microsoft/semantic-kernel-java)还在，但最近一次发版是 2026 年 4 月；新项目动手前，先和 [Google ADK 的 Java 版](https://github.com/google/adk-java)比较一下。
+- **[Semantic Kernel](../agents/semantic-kernel.md)：** 仍在发版，但微软称 Agent Framework 是它的[继任者](https://github.com/microsoft/semantic-kernel)，并提供[迁移指南](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-semantic-kernel/)。Agent Framework 没有 Java 版。Semantic Kernel 的 [Java 版](https://github.com/microsoft/semantic-kernel-java)还在，但最近一次发版是 2026 年 4 月；新项目动手前，先和 [Google ADK](../agents/google-adk.md) 的 [Java 版](https://github.com/google/adk-java)比较一下。
 
 ## 决定之前
 
 - **测一次重启。** “崩溃后能恢复”往往意味着某一步可能执行两次。确认重复执行不会多发一封邮件或多扣一次款。
 - **自己设置审批。** 先从会发送、删除、付款或发布的操作开始。
-- **看默认会往外发什么。** CrewAI 默认发送[匿名使用数据](https://docs.crewai.com/en/telemetry)，设置 `CREWAI_DISABLE_TELEMETRY=true` 可以关闭。Haystack [也一样](https://docs.haystack.deepset.ai/docs/telemetry)，关闭方法是设置 `HAYSTACK_TELEMETRY_ENABLED=False`。[eve](https://eve.dev/docs/reference/telemetry)（`EVE_TELEMETRY_DISABLED=1`）和 LangGraph（`LANGGRAPH_CLI_NO_ANALYTICS=1`）的命令行工具默认也会上报使用情况。这份清单不一定完整。
+- **看默认会往外发什么。** CrewAI 默认发送[匿名使用数据](https://docs.crewai.com/en/telemetry)，设置 `CREWAI_DISABLE_TELEMETRY=true` 可以关闭。Haystack [也一样](https://docs.haystack.deepset.ai/docs/telemetry)，关闭方法是设置 `HAYSTACK_TELEMETRY_ENABLED=False`。[eve](https://eve.dev/docs/reference/telemetry)（`EVE_TELEMETRY_DISABLED=1`）和 LangGraph（`LANGGRAPH_CLI_NO_ANALYTICS=1`）的命令行工具默认也会上报使用情况。[Mastra](https://mastra.ai/reference/cli/mastra#telemetry) 在服务器上也会上报，设置 `MASTRA_TELEMETRY_DISABLED=1` 可以关闭。OpenAI Agents SDK 会把[运行记录](https://openai.github.io/openai-agents-python/tracing/)（含提示词和回复）发给 OpenAI，设置 `OPENAI_AGENTS_DISABLE_TRACING=1` 可以关闭。这份清单不一定完整。
 - **锁定版本。** 这些项目变化很快，教程容易过时。
 - **找到收费的边界。** 代码库是开源的，但托管、监控面板和可视化构建器往往是同一家公司的商业产品。
 - **把工具单独写。** 用普通函数或 [MCP](https://modelcontextprotocol.io) 服务来写工具。以后换框架，能带走的就是这部分。
 
 ## 也值得一看
-
-这几个我们还没有完整档案，所以没有放进上面的比较。
-
-- **[OpenAI Agents SDK](https://github.com/openai/openai-agents-python)**（MIT；Python 和 TypeScript）：轻量，适合单个或多个 agent，带交接、审批、会话和沙箱 agent。也能用其他厂商的模型。[运行追踪默认开启](https://openai.github.io/openai-agents-python/tracing/)，会把提示词、回复和工具数据发给 OpenAI；设置 `OPENAI_AGENTS_DISABLE_TRACING=1` 可以关闭。
-- **[Google Agent Development Kit](https://github.com/google/adk-python)**（Apache-2.0；Python、TypeScript、Java、Kotlin 和 Go）：有图式工作流、工具确认和评估。针对 Gemini 优化，也能用其他模型。
-- **[Mastra](https://github.com/mastra-ai/mastra)**（TypeScript）：agent 加上可以暂停和恢复的工作流。核心为 Apache-2.0，`ee/` 目录里的代码用于生产环境需要商业许可。
 
 [DSPy](../agents/dspy.md) 解决的是另一个问题：用你的样例反复测试，自动改进提示词。它是 Python 库，可以和本页的 Python 框架搭配使用。
 

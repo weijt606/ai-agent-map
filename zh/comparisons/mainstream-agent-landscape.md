@@ -67,6 +67,9 @@
 | [Claude Code Router](../agents/claude-code-router.md) | 面向编码 agent 的本地模型网关 | 桌面应用、npm CLI 或 Docker | 基础设施层 | 想让 Claude Code、Codex 等 agent 接自选服务商和模型、并要降级兜底的开发者 | 会改写请求；可选的 MITM 代理和 cookie 导入；主要靠一位维护者 |
 | [CC Switch](../agents/cc-switch.md) | 编码 CLI 的供应商切换器和本地路由 | 本地桌面应用（Tauri） | 配置管理，可选本地代理 | 同时把几个编码 CLI 接到多家供应商或中转的开发者 | 会改写各 agent 的配置文件；不是团队网关；供应商列表里赞助商很多 |
 | [Pydantic AI](../agents/pydantic-ai.md) | 类型安全 agent 框架 | 本地 Python | 类型驱动开发 | 想要类型安全和结构化输出的 Python 团队 | 生态比 LangChain 小 |
+| [OpenAI Agents SDK](../agents/openai-agents-sdk.md) | agent 开发库 | 你的 Python 或 TypeScript 应用 | agent 之间交接，流程用代码写 | 已经在用 OpenAI 模型的团队 | 仍是 0.x 版；运行记录默认发给 OpenAI |
+| [Google ADK](../agents/google-adk.md) | agent 开发框架 | Google Cloud 或自己的容器 | 图形工作流，协调者带子 agent | 用 Google Cloud 的团队，或后端用 Java、Go、Kotlin | 持久记忆要靠 Google Cloud；各语言功能不一样 |
+| [Mastra](../agents/mastra.md) | agent 开发框架 | 你的 TypeScript 应用或独立服务器 | 工作流加带记忆的 agent | TypeScript 网页产品 | 默认上报使用数据；权限管理需要商业许可 |
 | [Flowise](../agents/flowise.md) | 可视化 LLM 应用构建器 | 自托管 | 拖拽可视化 | 已有部署、愿意自己维护分支的团队 | 2026 年 8 月已停止维护；复杂流程在规模化时变脆弱 |
 | [Automagik Genie](../agents/froge-code.md) | review-first 工作流 | 在 Claude Code 或 Codex 里 | 规划、编写、评审，再由人合并 | 值得先规划、再独立评审的改动 | 每次改动都多花步骤、时间和 token |
 | [OpenHuman](../agents/openhuman.md) | 连接很多应用的个人助手 | 桌面、终端或服务器；默认用托管服务 | 常驻 | 想让一个助手连上邮件、日历、笔记和聊天的人 | 早期 beta；默认托管记忆、关闭审批 |

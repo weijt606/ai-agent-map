@@ -38,7 +38,7 @@
 ## 什么时候不要选它
 
 - 你想要一个编码 agent。eve 是用来**造** agent 的，它不待在你的终端里改仓库。那种需求请看 [Claude Code](claude-code.md)、[Codex](codex.md) 或 [Pi](pi.md)。
-- **你不想依赖 Vercel 开发的组件，或者要用 Python。** 自托管受支持，但默认配置偏向 Vercel。[LangGraph](langgraph.md)、[Pydantic AI](pydantic-ai.md) 或 [harness 框架](../comparisons/agent-harness-frameworks.md)更中立。
+- **你不想依赖 Vercel 开发的组件，或者要用 Python。** 自托管受支持，但默认配置偏向 Vercel。[LangGraph](langgraph.md)、[Pydantic AI](pydantic-ai.md) 或 [harness 框架](../comparisons/agent-harness-frameworks.md)更中立。同样用 TypeScript、最接近的替代是 [Mastra](mastra.md)。
 - 你不是 TypeScript 团队。这个框架从头到尾是 TS；Python 团队请看 [LangGraph](langgraph.md)、[CrewAI](crewai.md) 或 [LlamaIndex](llamaindex.md)。
 - 你想一步一步控制状态图。eve 的抽象是"一个目录 + 一个持久会话"，不是显式状态机——[LangGraph](langgraph.md) 是完全相反的取舍。
 - 你需要长期的生产验证。它 2026 年 6 月公开，11 月发布 1.0。

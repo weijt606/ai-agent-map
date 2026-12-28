@@ -46,7 +46,7 @@ GROUPS = [
         ("General-purpose autonomous agent", "通用自主 agent", ["AutoGPT", "WorkBuddy", "Kimi Work"], 9),
     ]),
     ("Build your own", "自建与基础设施", "#1baf7a", [
-        ("Build-your-own system", "自建系统", ["LangChain", "LangGraph", "Agent Framework"], 10),
+        ("Build-your-own system", "自建系统", ["LangChain", "LangGraph", "Agent Framework"], 13),
         ("Runtime and tools", "运行时 & 工具", ["n8n", "Letta", "CodeGraph", "Graft"], 13),
         ("Observability and evals", "观测与评估", ["Langfuse"], 1),
         ("Browser agent", "浏览器 agent", ["Browser Use"], 1),

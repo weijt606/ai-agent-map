@@ -142,6 +142,9 @@
 | [Haystack](../agents/haystack.md) | ● | ○ | ◐ | ● | ◐ | ◐ | — | ◐ | ● |
 | [Pydantic AI](../agents/pydantic-ai.md) | ● | ○ | ○ | ◐ | ◐ | ◐ | ○ | — | ● |
 | [DSPy](../agents/dspy.md) | ◐ | ○ | ○ | ● | ○ | ○ | — | — | ● |
+| [OpenAI Agents SDK](../agents/openai-agents-sdk.md) | ● | ● | ◐ | ◐ | ● | ◐ | — | — | ● |
+| [Google ADK](../agents/google-adk.md) | ● | ◐ | ◐ | ● | ● | ◐ | ○ | ◐ | ● |
+| [Mastra](../agents/mastra.md) | ● | ◐ | ● | ● | ◐ | ◐ | ◐ | ● | ● |
 
 看点：库这一批里，LangGraph 在持久**记忆**和**多 agent**状态上最强；LlamaIndex 的记忆是数据/检索，不是对话。LangChain、CrewAI、LlamaIndex、Haystack 和 Pydantic AI 的**人工审批**是 ◐（2026-12-28：原为 ○）：官方文档都写明了内置的暂停等人确认的做法，默认不开。更完整的比较见 [AI Agent 框架对比](../comparisons/agent-frameworks.md)。
 
@@ -149,7 +152,9 @@
 
 [Microsoft Agent Framework](../agents/microsoft-agent-framework.md) 归在库这一边而不是 eve 那一边：**交互面**空着的理由和 LangChain 一样——它给你的是 SDK，不是渠道。在组内把它区分开的是**编排**与**多 agent**：跨 Python、.NET、Go 的具名图模式（顺序、并发、交接、群体协作），外加把**人工审批**当作一等生产关切而不是事后补丁。它的**调度** ○ 反映的是持久性与可重启，那和一个调度器不是一回事。注意这里的继承关系：这一行替代的是本矩阵从来没有过的 AutoGen 行——因为微软已把 AutoGen 归档。
 
-2026-09-06 补进来的四个库，把这一组**交互面**那一列为什么空着说得更清楚了。[Semantic Kernel](../agents/semantic-kernel.md) 在**编排**与**多 agent**上打得像 LangGraph（函数调用加 agent 框架），但微软现在主要做它的继任者 Agent Framework；它主要适合已经在用的应用。[Haystack](../agents/haystack.md) 是**交互面**上的例外——Hayhooks 把 pipeline 暴露成 HTTP 与 MCP 端点，这是其他库都没有的——而它的**代码执行**仍是 ○，因为它做的是检索与路由，不是运行。[Pydantic AI](../agents/pydantic-ai.md) 这一行窄得有道理：它的差异点（类型安全、结构化输出、依赖注入）根本不是本矩阵的列，它的**多 agent** 是 ◐（2026-12-28：原为 ○），因为官方文档写明了委派、交接和图。[DSPy](../agents/dspy.md) 是这组里最不像 agent 的一行——**编排** ● 是因为模块可组合，**工具使用** ◐，再往下都空着，因为它是你对着 pipeline 用的一个提示词编译器，不是一个运行时。
+2026-09-06 补进来的四个库，把这一组**交互面**那一列为什么空着说得更清楚了。[Semantic Kernel](../agents/semantic-kernel.md) 在**编排**与**多 agent**上打得像 LangGraph（函数调用加 agent 框架），但微软现在主要做它的继任者 Agent Framework；它主要适合已经在用的应用。[Haystack](../agents/haystack.md) 是**交互面**上的例外——Hayhooks 把 pipeline 暴露成 HTTP 与 MCP 端点，这是排在它上面的库都没有的——而它的**代码执行**仍是 ○，因为它做的是检索与路由，不是运行。[Pydantic AI](../agents/pydantic-ai.md) 这一行窄得有道理：它的差异点（类型安全、结构化输出、依赖注入）根本不是本矩阵的列，它的**多 agent** 是 ◐（2026-12-28：原为 ○），因为官方文档写明了委派、交接和图。[DSPy](../agents/dspy.md) 是这组里最不像 agent 的一行——**编排** ● 是因为模块可组合，**工具使用** ◐，再往下都空着，因为它是你对着 pipeline 用的一个提示词编译器，不是一个运行时。
+
+2026-12-28 新增三行。[Mastra](../agents/mastra.md) 和 eve 最接近：聊天渠道是核心，记忆更强，但定时任务可能被跳过，所以**调度**是 ◐。[Google ADK](../agents/google-adk.md) 的**记忆**是 ◐，因为持久记忆服务都在 Google Cloud 上；**交互面**是 ◐，因为自带 API 服务器和 Slack 接入。[OpenAI Agents SDK](../agents/openai-agents-sdk.md) 的**代码执行**是 ●，因为有沙箱 agent；**编排**是 ◐，因为没有流程图。三者的**人工审批**都是 ◐：内置，但默认不开。
 
 ## 运行时、网关 & 上下文基础设施
 

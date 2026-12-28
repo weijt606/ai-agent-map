@@ -4,6 +4,15 @@
 
 记录本仓库的结构性里程碑，新的在前。热度表每周三例行刷新，例行更新见 git 历史和 [agents/README.md](agents/README.md) 的"市场事件"时间线，不在此处逐条记录。
 
+## 2026-12-28 — OpenAI Agents SDK、Google ADK 和 Mastra
+
+对比指南里原先只能一笔带过的三个框架，现在有了完整档案，全图共 120 个项目。
+
+- **[OpenAI Agents SDK](agents/openai-agents-sdk.md)：** 轻量、好上手。运行记录默认发给 OpenAI。
+- **[Google ADK](agents/google-adk.md)：** 支持五种语言。它的审批功能不支持重启后还能保留的会话存储。
+- **[Mastra](agents/mastra.md)：** 给 TypeScript 产品用的工作流、记忆和渠道。档案里提醒了 2026 年 6 月的恶意包事件。
+- **[AI Agent 框架对比](comparisons/agent-frameworks.md)** 把三者都纳入比较，并新增两组两两对比。
+
 ## 2026-12-28 — AI agent 框架对比
 
 新增指南 [AI Agent 框架对比](comparisons/agent-frameworks.md)，覆盖 LangChain、LangGraph、CrewAI、Pydantic AI、Microsoft Agent Framework、LlamaIndex、Haystack 和 eve：先选哪个、各自怎么保存进度和等人确认、决定之前要查什么。

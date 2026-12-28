@@ -703,5 +703,32 @@
     "group": null,
     "profile": "agents/cc-haha.md",
     "scope": "in"
+  },
+  "openai/openai-agents-python": {
+    "display": "OpenAI Agents SDK",
+    "category": "infra",
+    "vertical": null,
+    "group": "framework",
+    "profile": "agents/openai-agents-sdk.md",
+    "scope": "in",
+    "tracked": false
+  },
+  "google/adk-python": {
+    "display": "Google ADK",
+    "category": "infra",
+    "vertical": null,
+    "group": "framework",
+    "profile": "agents/google-adk.md",
+    "scope": "in",
+    "tracked": false
+  },
+  "mastra-ai/mastra": {
+    "display": "Mastra",
+    "category": "infra",
+    "vertical": null,
+    "group": "framework",
+    "profile": "agents/mastra.md",
+    "scope": "in",
+    "tracked": false
   }
 }

@@ -13,7 +13,7 @@ AI Agent Map 是一个更偏实用、偏可视化的仓库，用来横向比较�
 
 目标很简单：帮读者更快得到一个靠谱的 shortlist。
 
-**网站版：** [aiagentmap.dev](https://aiagentmap.dev/zh/) 内容相同，可以搜索、筛选和并排对比。
+**网站版：** [aiagentmap.dev](https://aiagentmap.dev/zh/) 由本仓库内容生成，可以搜索、筛选和并排对比。
 
 ## 这个仓库想解决什么
 

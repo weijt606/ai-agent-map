@@ -4,7 +4,7 @@
 [![EN](https://img.shields.io/badge/EN-English-2563eb?style=for-the-badge&labelColor=1d4ed8)](../../agents/hermes-agent.md)
 [![主页](https://img.shields.io/badge/%E8%BF%94%E5%9B%9E-%E4%B8%BB%E9%A1%B5-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-一句话：Hermes Agent 更像一个需要长期经营的自托管工作环境，而不是只跑一次任务的工具。
+一句话：Hermes Agent 是 Nous Research 的开源个人 agent，可以自己部署，也可以用官方付费的 Hermes Cloud 托管。重点是长期记忆、技能和任务委派，也能接聊天软件和定时任务。它适合长期使用，不适合只跑一次任务；权限、工具和记忆需要持续打理。
 
 ## 一眼判断
 
@@ -28,7 +28,7 @@
 
 - 你只想快速扔一个 coding task 进去。
 - 你不想碰模型、权限、toolsets 和后端配置。
-- 你想要厂商代管的服务。Hermes 现在有桌面端和手机端应用，但 agent 仍要你自己运行和维护。
+- 你想要完全不用自己打理的 agent。[Hermes Cloud](https://hermesagent.com/cloud) 可以代为托管，但权限、工具和记忆仍由你自己决定。
 
 ## 能力侧写
 

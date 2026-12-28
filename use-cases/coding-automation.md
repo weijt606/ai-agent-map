@@ -70,7 +70,7 @@ That question is no longer the useful one. The better question is: which operati
 
 ## Steer In A Workbench, Or Wait For A Pull Request?
 
-Several tools can now run coding agents in parallel, so that alone does not decide much. Ask where your team wants to give direction and do the review.
+Several tools can now run coding agents in parallel, so that alone does not decide much. Ask where your team wants to give direction and do the review. For the setup and the tools, see [running several coding agents in parallel](../comparisons/parallel-coding-agents.md).
 
 | If you want to... | Start with | What to know first |
 | --- | --- | --- |

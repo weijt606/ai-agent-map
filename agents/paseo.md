@@ -18,7 +18,7 @@ One-line take: Paseo is an open-source "agentic development environment" that ru
 | Agents | Native integrations for Antigravity, Claude Code, Codex, fx, GitHub Copilot, Hoplite, Muse Code, Oh My Pi (off by default), OpenCode and Pi; any [Agent Client Protocol](https://agentclientprotocol.com) agent through a generic adapter, with an in-app catalog that lists Cursor, Gemini CLI, Hermes Agent, Kimi, Qwen Code, goose and others |
 | Models and billing | Your own agent subscriptions or keys. "you install the underlying CLI. Paseo runs it." The provider pages say Paseo adds no charge for Claude Code or Codex; your plan's normal limits apply |
 | Default model | None of its own. You pick a provider and model per agent (for example `paseo run --provider codex/gpt-5.5`), or save them in an agent profile |
-| Default safety posture | Daemon listens on `127.0.0.1:6767` with no password; relay off on new installs; Paseo's agent tools off by default (`injectIntoAgents: false`). Agents start in a provider mode: Claude Code in `auto` ("Uses a model classifier to review permission prompts automatically"), or `default` ("Always Ask") under Bedrock or Vertex; Codex in `auto` (`on-request` approvals, `workspace-write` sandbox) |
+| Default safety posture | Daemon listens on `127.0.0.1:6767` with no password; relay off on new installs; Paseo's own tools, which let an agent start other agents, on by default (`daemon.tools.enabled: true`, as of 2026-12-28). Agents start in a provider mode: Claude Code in `auto` ("Uses a model classifier to review permission prompts automatically"), or `default` ("Always Ask") under Bedrock or Vertex; Codex in `auto` (`on-request` approvals, `workspace-write` sandbox) |
 | Best for | A developer who runs several coding agents, possibly from different vendors, and wants them in parallel worktrees on their own machines, reachable from a phone, and able to delegate to each other |
 | Main cost | A daemon to keep running and secure once you leave localhost; no memory layer of its own; a release cadence of several per week (19 GitHub releases from Nov 1 to Nov 27, 2026, four of them pre-releases) |
 
@@ -60,7 +60,7 @@ Around those agents it puts:
 | Parallel execution | Very strong | One worktree per agent, on one machine or several (local, SSH, VPN, relay, Docker) |
 | Agent breadth | Very strong | Ten native integrations plus any ACP agent; the in-app catalog lists over thirty more |
 | Delivery surfaces | Very strong | Desktop on three OSes, native iOS/Android, self-hosted web UI, CLI, TypeScript SDK, voice |
-| Coordinated multi-agent | Strong | Agents launch, message and collect results from other agents across providers; the tool route is off by default, the CLI route needs only shell access |
+| Coordinated multi-agent | Strong | Agents launch, message and collect results from other agents across providers; the tools are on by default and can be switched off; the CLI route needs only shell access |
 | Scheduling | Strong | Cron schedules and heartbeats in the app, CLI and MCP; event triggers through the optional Hub |
 | Review | Strong | Diffs, an editor, pull requests and a desktop browser in the same workspace |
 | Human approval | Medium | Pending permission requests can be answered from any client, CLI or MCP; the policy is each provider's mode: Claude Code starts in classifier-reviewed `auto`, Codex in its default mode with approvals from the user |
@@ -73,11 +73,13 @@ Low to start: download the desktop app and "the daemon starts automatically", wi
 
 ## Relationship To The Rest Of This Map
 
-Paseo sits in the same lane as [Orca](orca.md): a workbench that runs agents you already have, one worktree each, with desktop and phone clients. Orca's built-in coordinator/worker orchestration is labelled experimental; Paseo documents agent-to-agent delegation as a core feature, though its tool injection is off by default. Orca launches supported agents with their permission-bypass flags unless you switch to Manual; Paseo relies on provider modes and routes pending permission requests to its clients, CLI and MCP tools. Against [Paperclip](paperclip.md), Paseo manages agents as workspaces and conversations, not as an organization with goals, budgets and an audit log.
+Paseo sits in the same lane as [Orca](orca.md): a workbench that runs agents you already have, one worktree each, with desktop and phone clients. Orca's built-in coordinator/worker orchestration is labelled experimental; Paseo documents agent-to-agent delegation as a core feature, and its tools are on by default. Orca launches supported agents with their permission-bypass flags unless you switch to Manual; Paseo relies on provider modes and routes pending permission requests to its clients, CLI and MCP tools. Against [Paperclip](paperclip.md), Paseo manages agents as workspaces and conversations, not as an organization with goals, budgets and an audit log.
 
 ## Bottom Line
 
 Paseo is a good fit if you already run several coding agents and want one place to run them side by side, from your desk or your phone, with agents able to hand work to each other across vendors. It runs on machines you own, sends no telemetry, and is Apache-2.0. The safety model is the agents' own: Paseo forwards their permission prompts, but its defaults (Claude in classifier-reviewed `auto`, Codex in `on-request` with a workspace-write sandbox) and any mode you or Hub pick are what actually gate actions. Set a daemon password before you expose it to a network.
+
+For the setup and the other tools in this lane, see [running several coding agents in parallel](../comparisons/parallel-coding-agents.md).
 
 ## Sources
 

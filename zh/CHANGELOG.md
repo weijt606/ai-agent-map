@@ -4,6 +4,12 @@
 
 记录本仓库的结构性里程碑，新的在前。热度表每周三例行刷新，例行更新见 git 历史和 [agents/README.md](agents/README.md) 的"市场事件"时间线，不在此处逐条记录。
 
+## 2026-12-28 — 同时运行多个编码 agent
+
+新增指南[怎样同时运行多个编码 agent](comparisons/parallel-coding-agents.md)：git worktree 怎么用，Claude Code 和 Codex 自带了什么，以及 Orca、T3 Code、Paseo、herdr、Paradev 有什么不同，包括哪些默认不问就执行命令。
+
+- **[Paseo](agents/paseo.md)：** 用来启动其他 agent 的工具现在默认开启，档案原先写的是关闭。
+
 ## 2026-12-28 — OpenAI Agents SDK、Google ADK 和 Mastra
 
 对比指南里原先只能一笔带过的三个框架，现在有了完整档案，全图共 120 个项目。

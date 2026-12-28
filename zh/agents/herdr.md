@@ -77,6 +77,8 @@ herdr 和 [Orca](orca.md) 在同一条赛道上：两者都不自带 agent，都
 
 如果你的 agent 本来就住在终端里，而问题是让它们保持存活、找到卡住的那一个、再让脚本或其他 agent 给它们派活，herdr 很合适。它开源，完全运行在你控制的机器上，把模型、计费和权限都留给每个 agent。最后这一点有两面：herdr 会告诉你某个 agent 卡住了，但它不做决定、也不强制任何东西，所以每个 agent 自己的审批设置要保持在你想要的位置。
 
+具体怎么搭、和同类工具怎么选，见[怎样同时运行多个编码 agent](../comparisons/parallel-coding-agents.md)。
+
 ## 来源
 
 - [herdrdev/herdr README](https://github.com/herdrdev/herdr) · [LICENSE](https://github.com/herdrdev/herdr/blob/master/LICENSE) · [Releases（v0.9.5，2026-10-14）](https://github.com/herdrdev/herdr/releases) · [SKILL.md](https://github.com/herdrdev/herdr/blob/master/skills/herdr/SKILL.md) · [v0.9.5 文档源码](https://github.com/herdrdev/herdr/tree/master/docs/versions/0.9.5/website/src/content/docs)

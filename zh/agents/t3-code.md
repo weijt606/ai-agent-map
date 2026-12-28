@@ -82,6 +82,8 @@ T3 Code 和 [Orca](orca.md) 在同一条赛道上：MIT 的桌面应用加手机
 
 如果你已经在跑 Claude Code 或 Codex，想在自己的硬件上用一个快速的界面管并行 thread、跨 agent 交接、审查和手机审批，T3 Code 很合适。它不是 agent，不是沙箱，也不是记忆层。默认值偏向速度：新 thread 跑在 Full access 下，全权限客户端就等于主机上的一个 shell。在让它碰任何重要的东西之前，先改默认权限模式、打开新设备审批，并考虑上一份 managed policy。
 
+具体怎么搭、和同类工具怎么选，见[怎样同时运行多个编码 agent](../comparisons/parallel-coding-agents.md)。
+
 ## 来源
 
 - [pingdotgg/t3code README](https://github.com/pingdotgg/t3code) · [LICENSE](https://github.com/pingdotgg/t3code/blob/main/LICENSE) · [SECURITY.md](https://github.com/pingdotgg/t3code/blob/main/SECURITY.md) · [Releases（v0.1.13，2026-11-26）](https://github.com/pingdotgg/t3code/releases) · [t3.codes](https://t3.codes)

@@ -77,6 +77,8 @@ herdr sits in the same lane as [Orca](orca.md): neither ships an agent, both run
 
 herdr is a good fit if your agents already live in terminals and the problem is keeping them alive, finding the one that is stuck, and letting scripts or other agents hand them work. It is open source, runs entirely on machines you control, and leaves models, billing and permissions to each agent. That last point cuts both ways: herdr tells you an agent is blocked, but it does not decide or enforce anything, so keep each agent's own approval settings where you want them.
 
+For the setup and the other tools in this lane, see [running several coding agents in parallel](../comparisons/parallel-coding-agents.md).
+
 ## Sources
 
 - [herdrdev/herdr README](https://github.com/herdrdev/herdr) · [LICENSE](https://github.com/herdrdev/herdr/blob/master/LICENSE) · [Releases (v0.9.5, Oct 14 2026)](https://github.com/herdrdev/herdr/releases) · [SKILL.md](https://github.com/herdrdev/herdr/blob/master/skills/herdr/SKILL.md) · [v0.9.5 docs source](https://github.com/herdrdev/herdr/tree/master/docs/versions/0.9.5/website/src/content/docs)

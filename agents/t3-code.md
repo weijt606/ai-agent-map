@@ -82,6 +82,8 @@ T3 Code sits in the same lane as [Orca](orca.md): an MIT desktop app plus phone 
 
 T3 Code is a good fit if you already run Claude Code or Codex and want one fast interface for parallel threads, cross-agent hand-offs, review, and approvals from your phone, on hardware you own. It is not an agent, not a sandbox, and not a memory layer. The defaults favour speed: new threads run in Full access and a full-scope client equals a shell on the host. Set the default permission mode, turn on new-device approval, and consider a managed policy before you point it at anything important.
 
+For the setup and the other tools in this lane, see [running several coding agents in parallel](../comparisons/parallel-coding-agents.md).
+
 ## Sources
 
 - [pingdotgg/t3code README](https://github.com/pingdotgg/t3code) · [LICENSE](https://github.com/pingdotgg/t3code/blob/main/LICENSE) · [SECURITY.md](https://github.com/pingdotgg/t3code/blob/main/SECURITY.md) · [Releases (v0.1.13, 2026-11-26)](https://github.com/pingdotgg/t3code/releases) · [t3.codes](https://t3.codes)

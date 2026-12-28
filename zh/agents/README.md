@@ -27,7 +27,7 @@
 | 浏览器 agent | [Browser Use](browser-use.md) | 任务活在没有 API 的网站上的人；选型问题是"允许一个 agent 以你的身份在开放互联网上做什么" |
 | 自托管 / 本地 runtime | [AI Edge Gallery](ai-edge-gallery.md), [Goose](goose.md), [Hermes Agent](hermes-agent.md), [OpenClaw](openclaw.md), [Mercury Agent](mercury-agent.md), [OpenHuman](openhuman.md), [nanobot](nanobot.md), [CowAgent](cowagent.md), [QwenPaw](qwenpaw.md), [ZeroClaw](zeroclaw.md), [NanoClaw](nanoclaw.md), [Rakazo](rakazo.md), [Nod](nod.md) | 需要端侧隐私、本地控制、扩展、渠道、runtime ownership 或个人数据生活集成 |
 | 管理式后台路径 | [Claude Managed Agents](claude-managed-agents.md) | 需要云端、定时、后台执行 |
-| 消费级个人 agent | [ChatGPT dots](chatgpt-dots.md), [Skydive](openai-skydive.md), [Gemini Task](gemini-task.md), [Claude（Cowork）](claude-cowork.md), [Claude Duet](claude-duet.md), [Muse（Meta）](meta-muse.md), [Grok Bot](grok-bot.md), [Cue（Manus）](manus-cue.md), [豆包](doubao.md), [千问 App](qwen-app.md), [AutoGLM](autoglm.md), [元宝](yuanbao.md), [Today](today-ai.md) | 想把跑腿、收件箱或手机交给闭源消费级产品的人；对比见[个人 agent](../comparisons/personal-agents.md) |
+| 消费级个人 agent | [ChatGPT dots](chatgpt-dots.md), [Skydive](openai-skydive.md), [Gemini Task](gemini-task.md), [Claude（Cowork）](claude-cowork.md), [Claude Duet](claude-duet.md), [Muse（Meta）](meta-muse.md), [Instinct](instinct.md), [Grok Bot](grok-bot.md), [Cue（Manus）](manus-cue.md), [豆包](doubao.md), [千问 App](qwen-app.md), [AutoGLM](autoglm.md), [元宝](yuanbao.md), [Today](today-ai.md) | 想把跑腿、收件箱或手机交给闭源消费级产品的人；对比见[个人 agent](../comparisons/personal-agents.md) |
 
 ## 近期热门快照
 
@@ -216,6 +216,7 @@
 | [Claude（Cowork）](claude-cowork.md) | 个人 agent | 否 | Cowork 已并入 Claude 应用——任务可定时、在隔离的云端会话里持续运行，三种命名清楚的审批模式 | 2026-10-21 按一手页面核验 |
 | [Claude Duet](claude-duet.md) | 个人 agent | 否 | Anthropic 独立的主动型 agent 应用：早间简报、每隔几小时查一次你的账号、自己的虚拟机，发送、付款、签字、删除前都要你批准；美国候补名单 | 2026-10-28 按一手页面核验 |
 | [Muse（Meta）](meta-muse.md) | 个人 agent | 否 | Meta 在自家应用和 WhatsApp 里的跑腿 agent——专属云端虚拟机、一次性卡号付款，已在美国、欧盟、英国、印度、日本等地开放 | 2026-12-28 按一手页面核验 |
+| [Instinct](instinct.md) | 个人 agent | 否 | 独立公司做的个人 agent，在 iMessage、RCS、Telegram、Signal 或自家应用里发消息、打电话就能用——预订、下单、付账单，并称购买前会先问你；默认用于训练，可退出 | 2026-12-28 按一手页面核验 |
 | [Grok Bot](grok-bot.md) | 个人 agent | 否 | SpaceX 的一组常驻 Bot，共用 Grok Build（原 Cursor）云上的一台电脑，可按计划重跑保存的技能 | 2026-10-21 按一手页面核验 |
 | [Cue（Manus）](manus-cue.md) | 个人 agent | 否 | Manus 的个人 agent 应用，每个 agent 都有自己的邮箱、电话、钱包和电脑；邀请制抢先体验 | 2026-10-21 按一手页面核验 |
 | [豆包](doubao.md) | 个人 agent | 否 | 字节跳动的助手，带工作任务模式，以及在合作手机上操作其他应用的系统级手机助手（Beta） | 2026-10-21 按一手页面核验 |

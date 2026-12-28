@@ -93,14 +93,14 @@
 <text x="154" y="616" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">ECC</text>
 <text x="640" y="641" font-size="18" font-weight="700" fill="#8a2657" text-anchor="middle">把日常交给 agent</text>
 <circle cx="640" cy="536" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
-<text x="640" y="542" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">13</text>
+<text x="640" y="542" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">14</text>
 <text x="640" y="578" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="middle">个人 agent</text>
 <text x="640" y="597" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">ChatGPT dots</text>
 <text x="640" y="616" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">Gemini Task</text>
 <rect x="456" y="262" width="368" height="136" rx="26" fill="#0b0b0b" stroke="#fff" stroke-width="6"/>
 <text x="640" y="334" font-size="54" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="-1.5">AI Agent Map</text>
 <text x="640" y="369" font-size="18" font-weight="500" fill="#d5d7dc" text-anchor="middle">从这里出发，找到适合你的那个</text>
-<text x="46" y="418" font-size="18" font-weight="700" fill="#0b0b0b" text-anchor="start">120 个项目 · 16 条路线 · 5 类决策</text>
+<text x="46" y="418" font-size="18" font-weight="700" fill="#0b0b0b" text-anchor="start">121 个项目 · 16 条路线 · 5 类决策</text>
 <text x="46" y="444" font-size="15" font-weight="400" fill="#4a4946" text-anchor="start">站内数字 = 收录项目数</text>
 <text x="46" y="467" font-size="15" font-weight="400" fill="#4a4946" text-anchor="start">更新于 2026-12-23</text>
 <rect x="972" y="200" width="268" height="166" rx="10" fill="#16181d"/>

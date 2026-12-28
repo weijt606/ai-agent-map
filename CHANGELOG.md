@@ -13,6 +13,7 @@ Structural milestones of the map, newest first. The heat tables are refreshed ev
 - **[Evidence records](capabilities/evidence-records.md):** the plan to give every mark a record is dropped. A record is added when a mark changes or is disputed, and the validation script checks the memory ones.
 - **[Muse](agents/meta-muse.md) re-read:** now open in the EU, UK, India and more. Training on conversations is on by default, with an opt-out.
 - **Personal agents:** each profile now says who it suits and what it costs you.
+- **New profile: [Instinct](agents/instinct.md)**, an independent personal agent, 120 → 121. It also joins the [personal agents comparison](comparisons/personal-agents.md).
 
 ## 2026-12-28 — Cursor is now Grok Build
 

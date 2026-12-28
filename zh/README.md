@@ -2,18 +2,26 @@
 
 [![ZH](https://img.shields.io/badge/ZH-CURRENT-dc2626?style=for-the-badge&labelColor=991b1b)](README.md)
 [![EN](https://img.shields.io/badge/EN-English-2563eb?style=for-the-badge&labelColor=1d4ed8)](../README.md)
+[![Website](https://img.shields.io/badge/%E7%BD%91%E7%AB%99-aiagentmap.dev-0891b2?style=for-the-badge&labelColor=0e7490)](https://aiagentmap.dev/zh/)
 [![License](https://img.shields.io/badge/LICENSE-MIT-16a34a?style=for-the-badge&labelColor=166534)](../LICENSE)
 [![Agent](https://img.shields.io/badge/AGENT-MAP-d97706?style=for-the-badge&labelColor=92400e)](agents/README.md)
 
 <p align="center">
-	<img src="../assets/banner-zh.svg" alt="画成地铁线路图的 AI Agent Map：五条彩色线路从中央标题向外发散，对应五类决策，每个站是一条路线，标有收录项目数和最多两个代表项目，旁边的发车牌是本周涨星最快的项目" width="100%" />
+	<a href="https://aiagentmap.dev/zh/"><img src="../assets/banner-zh.svg" alt="画成地铁线路图的 AI Agent Map：五条彩色线路从中央标题向外发散，对应五类决策，每个站是一条路线，标有收录项目数和最多两个代表项目，旁边的发车牌是本周涨星最快的项目" width="100%" /></a>
 </p>
 
 AI Agent Map 是一个更偏实用、偏可视化的仓库，用来横向比较主流 AI agent、agent 平台、runtime 和 orchestration 工具。
 
 目标很简单：帮读者更快得到一个靠谱的 shortlist。
 
-**网站版：** [aiagentmap.dev](https://aiagentmap.dev/zh/) 由本仓库内容生成，可以搜索、筛选和并排对比。
+**想直接在网页上查？** [aiagentmap.dev](https://aiagentmap.dev/zh/) 由本仓库内容生成，手机上也能用，不用注册。
+
+| 网站页面 | 可以做什么 |
+| --- | --- |
+| [找 agent](https://aiagentmap.dev/zh/agents/) | 按名称搜索，按路线或是否开源筛选 |
+| [对比](https://aiagentmap.dev/zh/compare/) | 把两三个 agent 并排比较，并分享链接 |
+| [开源](https://aiagentmap.dev/zh/open-source/) | 按用途查看开源项目和各自的许可证 |
+| [热度](https://aiagentmap.dev/zh/heat/) | 查看本周涨星最多的项目 |
 
 ## 这个仓库想解决什么
 

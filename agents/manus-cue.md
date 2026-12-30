@@ -24,7 +24,7 @@ One-line take: Cue is Manus's standalone app for personal agents in which **each
 
 ## Why This Entry Exists
 
-Every other agent here borrows *your* identity: it signs in as you, sends from your mailbox, pays with your card. Cue gives the agent **an identity of its own**. That is a different design decision with different consequences, and it is worth having on the map as the far end of the spectrum.
+Most agents here borrow *your* identity: they sign in as you, send from your mailbox and pay with your card. Some, such as ChatGPT dots and Grok Bot, can also have their own email address. Cue goes furthest and gives the agent **a full identity of its own**, with a phone number and a wallet. That is a different design decision with different consequences, and it is worth having on the map as the far end of the spectrum.
 
 ## When To Pick It
 
@@ -40,7 +40,7 @@ Every other agent here borrows *your* identity: it signs in as you, sends from y
 
 ## Permissions And Data
 
-Manus's launch post says you set the budget and the direction; it does not document an approval model, retention or training terms for Cue. The App Store listing links to Manus's general privacy policy. Treat this as an early-access product whose governance is not yet written down. (Update, Oct 28 2026: the App Store description now says Cue completes "purchases and payments with your approval" — "You confirm the payment" — that automations "can run on a schedule or respond to supported events and conditions", and that "Memory and Dream" keep preferences; retention and training terms are still not stated.)
+Manus's launch post says you set the budget and the direction; it does not document an approval model, retention or training terms for Cue. At launch, the App Store listing linked to Manus's general privacy policy, and its governance was not yet written down. (Update, Oct 28 2026: the App Store description now says Cue completes "purchases and payments with your approval" — "You confirm the payment" — that automations "can run on a schedule or respond to supported events and conditions", and that "Memory and Dream" keep preferences; retention and training terms are still not stated.) **Update, Dec 30 2026:** Cue now has [its own privacy policy](https://cue.im/privacy) (updated Dec 21). It says your conversations, prompts and outputs may be used to train its models unless you opt out in your account settings, or, where the law requires it, only if you opt in.
 
 ## Bottom Line
 

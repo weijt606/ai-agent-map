@@ -32,7 +32,7 @@ README 把 Paseo 描述为"an open source agentic development environment for de
 - **开发工作流**："Edit files, review diffs, open pull requests, and run terminals, in split panes you arrange how you want"，桌面应用里还有内置浏览器。
 - **编排**："Agents in Paseo can create worktrees, launch other agents, and talk to them, across providers."途径是 Paseo 工具（原生下发或走 MCP），或者在 shell 里调用 `paseo` CLI。
 - **定时任务和 heartbeat**：schedule"starts a new agent for you on a cron cadence"；heartbeat"sends a recurring prompt back into one existing agent so it can reassess and continue the same conversation."
-- **语音**：听写（默认开启）和语音模式（开启前默认关闭）。语音默认在本地运行，也可以选 OpenAI。
+- **语音**：听写（默认开启）和语音模式（开启前默认关闭）。语音默认在本地运行。`v0.23.0`（2026-12-28）起，朗读回复不再支持 OpenAI 官方的文字转语音接口，要用本地或兼容 OpenAI 的端点；OpenAI 的语音转文字仍可用。
 - **插件**：插件"run on the daemon and show up in every client you connect"，可以加界面、挂到 agent 生命周期上、回应权限请求，或新增一个 provider。
 - **Hub**（可选）：一个独立服务，"sits above your daemons so external events, schedules, and webhooks can start agents on those machines"。触发来源包括 GitHub、Linear、Slack、Discord、定时任务和 webhook，触发器可以放在 `.paseo/triggers/*.yml` 里。Hub 开源、可自托管；另有托管版 Hub，提供免费的 Free 套餐和付费的 Pro 套餐。
 

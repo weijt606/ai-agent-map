@@ -32,7 +32,7 @@ Around those agents it puts:
 - **A development workflow**: "Edit files, review diffs, open pull requests, and run terminals, in split panes you arrange how you want", plus a built-in browser in the desktop app.
 - **Orchestration**: "Agents in Paseo can create worktrees, launch other agents, and talk to them, across providers." They do this through Paseo tools (delivered natively or over MCP) or by calling the `paseo` CLI from a shell.
 - **Schedules and heartbeats**: a schedule "starts a new agent for you on a cron cadence"; a heartbeat "sends a recurring prompt back into one existing agent so it can reassess and continue the same conversation."
-- **Voice**: dictation (on by default) and a voice mode (off until enabled). Speech runs locally by default, with OpenAI as an option.
+- **Voice**: dictation (on by default) and a voice mode (off until enabled). Speech runs locally by default. Since `v0.23.0` (Dec 28 2026) spoken replies no longer work with OpenAI's own text-to-speech API and need a local or OpenAI-compatible endpoint; OpenAI speech-to-text remains.
 - **Plugins**: they "run on the daemon and show up in every client you connect", and can add UI, hook into the agent lifecycle, answer permissions, or add a provider.
 - **Hub** (optional): a separate service that "sits above your daemons so external events, schedules, and webhooks can start agents on those machines". Triggers come from GitHub, Linear, Slack, Discord, schedules and webhooks, and can live in `.paseo/triggers/*.yml`. Hub is open source and self-hostable; there is also a hosted Hub with a Free plan and a paid Pro plan.
 

@@ -11,6 +11,10 @@
 - 它进入工作流编排层、[能力矩阵](capabilities/matrix.md)和[同时运行多个编码 agent](comparisons/parallel-coding-agents.md)指南。
 - 档案写明哪些操作不会问你，以及 Alma 自己的 agent 在服务器版上默认直接执行。内容来自阅读文档和代码，没有实际运行。
 
+## 2026-12-30 — 个人 agent 页重读
+
+[个人 agent 对比](comparisons/personal-agents.md)按各家自己的页面重读了一遍，相关档案一并更正。改动最大的是 [ChatGPT dots](agents/chatgpt-dots.md)、[Skydive](agents/openai-skydive.md)、[Gemini Task](agents/gemini-task.md) 和 [Claude Duet](agents/claude-duet.md)，逐条见该页的更新记录。
+
 ## 2026-12-28 — 20 个 agent 说的“记忆”到底是什么
 
 [20 个 agent 的记忆到底怎么工作](capabilities/memory-records.md)逐个写明存什么、怎么用回来、能不能删，以及读了哪些资料。全部靠读代码和文档，没有实际运行。

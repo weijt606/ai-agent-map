@@ -710,8 +710,7 @@
     "vertical": null,
     "group": "framework",
     "profile": "agents/openai-agents-sdk.md",
-    "scope": "in",
-    "tracked": false
+    "scope": "in"
   },
   "google/adk-python": {
     "display": "Google ADK",
@@ -719,8 +718,7 @@
     "vertical": null,
     "group": "framework",
     "profile": "agents/google-adk.md",
-    "scope": "in",
-    "tracked": false
+    "scope": "in"
   },
   "mastra-ai/mastra": {
     "display": "Mastra",
@@ -728,8 +726,7 @@
     "vertical": null,
     "group": "framework",
     "profile": "agents/mastra.md",
-    "scope": "in",
-    "tracked": false
+    "scope": "in"
   },
   "yetone/alma": {
     "display": "Alma",
@@ -737,7 +734,6 @@
     "vertical": null,
     "group": "orchestration",
     "profile": "agents/alma.md",
-    "scope": "in",
-    "tracked": false
+    "scope": "in"
   }
 }

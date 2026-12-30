@@ -12,7 +12,7 @@ One-line take: Orca is an open-source desktop app for running several coding age
 | --- | --- |
 | Vendor | Stably AI (`stablyai/orca`, orca.dev, formerly onorca.dev; "Backed by Y Combinator"). The LICENSE file names Lovecast Inc. as copyright holder |
 | Route | Workflow / orchestration layer, across many CLI agents rather than on top of one |
-| Repository | [`stablyai/orca`](https://github.com/stablyai/orca): MIT, TypeScript, 206.8k stars as of 2026-12-23 |
+| Repository | [`stablyai/orca`](https://github.com/stablyai/orca): MIT, TypeScript, 223.3k stars as of 2026-12-30 |
 | Open source | Yes (MIT). The desktop app, the mobile app, and the relay that pairs them are all in the repo |
 | Form factor | Desktop app for macOS, Windows and Linux; iOS and Android companion app (beta); Orca Bots, reachable from chat apps; a headless `orca serve` runtime; an `orca` CLI |
 | Agents | "Works with any CLI agent": the README lists over thirty, including Claude Code, Codex, Grok, Cursor, GitHub Copilot, Antigravity, OpenCode, Pi, Hermes Agent, Goose, Kimi, Qwen Code and DeepSeek Harness |
@@ -88,7 +88,7 @@ The **mobile companion** is a remote control, not an editor: it shows every work
 | Coordinated multi-agent | Medium | Bots hand work to workers and to each other in group chats; the separate coordinator/worker protocol is still experimental |
 | Scheduling | Strong | Preset, cron and RRULE automations, plus event triggers for bots; they need the computer to be awake |
 | Memory | Medium | Each bot keeps its own Markdown memory; ordinary worktree sessions still leave `CLAUDE.md` and `AGENTS.md` to the agents |
-| Governance | Weak | Review points exist (diff annotations sent back to the agent, "waiting on you" notifications), but no cross-agent approval or budget policy; new agent launches skip permission prompts and bots start in Full access unless you change it |
+| Governance | Weak | Review points exist (diff annotations sent back to the agent, "waiting on you" notifications), but no cross-agent budget policy; since `v1.4.322` (Dec 24 2026) a team rule can turn off Full access for its members (it covers agents Orca launches, not ones started by hand in a shell or whose own settings turn approvals off), and without one new agent launches skip permission prompts and bots start in Full access unless you change it |
 
 ## Operating Cost
 

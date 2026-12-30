@@ -14,7 +14,7 @@ One-line take: Alma is an open-source app for computer and phone that shows the 
 | --- | --- |
 | Vendor | An individual developer, [`yetone`](https://github.com/yetone), who wrote nearly all of the commits |
 | Route | Workflow / orchestration layer, with its own agent built in |
-| Repository | [`yetone/alma`](https://github.com/yetone/alma): MIT, 8,080 stars as of 2026-12-30. The public repository was created on 2026-12-24; its first commit is from August 2025, with steady work since November 2025 |
+| Repository | [`yetone/alma`](https://github.com/yetone/alma): MIT, 8,202 stars as of 2026-12-30. The public repository was created on 2026-12-24; its first commit is from August 2025, with steady work since November 2025 |
 | Open source | Yes (MIT): desktop app, server, iOS and Android apps. The [relay](https://github.com/yetone/alma-relay) is MIT too and can be self-hosted |
 | Form factor | Desktop app for macOS, Windows and Linux; Android app (APK); iPhone app in beta through TestFlight; [Alma Server](https://github.com/yetone/alma/blob/main/website/docs-src/guide/server.md) for a Linux machine or Docker, with a web interface |
 | Agents | Reads the sessions of Claude Code, Codex, Pi, oh-my-pi, Antigravity, OpenCode, Grok Build and CodeBuddy Code as chats. "Any other agent shows as its live terminal." |

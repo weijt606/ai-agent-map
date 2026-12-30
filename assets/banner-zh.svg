@@ -102,16 +102,16 @@
 <text x="640" y="369" font-size="18" font-weight="500" fill="#d5d7dc" text-anchor="middle">从这里出发，找到适合你的那个</text>
 <text x="46" y="418" font-size="18" font-weight="700" fill="#0b0b0b" text-anchor="start">122 个项目 · 16 条路线 · 5 类决策</text>
 <text x="46" y="444" font-size="15" font-weight="400" fill="#4a4946" text-anchor="start">站内数字 = 收录项目数</text>
-<text x="46" y="467" font-size="15" font-weight="400" fill="#4a4946" text-anchor="start">更新于 2026-12-23</text>
+<text x="46" y="467" font-size="15" font-weight="400" fill="#4a4946" text-anchor="start">更新于 2026-12-30</text>
 <rect x="972" y="200" width="268" height="166" rx="10" fill="#16181d"/>
 <text x="990" y="230" font-size="16" font-weight="600" fill="#c9ccd3" text-anchor="start">本周涨星最快</text>
 <line x1="990" x2="1222" y1="243" y2="243" stroke="#343841"/>
 <text x="990" y="267" font-size="16" font-weight="600" fill="#ffffff" text-anchor="start">Orca</text>
-<text x="1222" y="267" font-size="16" font-weight="700" fill="#ffc53d" text-anchor="end">+18,559</text>
+<text x="1222" y="267" font-size="16" font-weight="700" fill="#ffc53d" text-anchor="end">+16,535</text>
 <line x1="990" x2="1222" y1="279" y2="279" stroke="#343841"/>
 <text x="990" y="303" font-size="16" font-weight="600" fill="#ffffff" text-anchor="start">T3 Code</text>
-<text x="1222" y="303" font-size="16" font-weight="700" fill="#ffc53d" text-anchor="end">+6,720</text>
+<text x="1222" y="303" font-size="16" font-weight="700" fill="#ffc53d" text-anchor="end">+7,902</text>
 <line x1="990" x2="1222" y1="315" y2="315" stroke="#343841"/>
 <text x="990" y="339" font-size="16" font-weight="600" fill="#ffffff" text-anchor="start">mattpocock/skills</text>
-<text x="1222" y="339" font-size="16" font-weight="700" fill="#ffc53d" text-anchor="end">+6,612</text>
+<text x="1222" y="339" font-size="16" font-weight="700" fill="#ffc53d" text-anchor="end">+5,080</text>
 </svg>

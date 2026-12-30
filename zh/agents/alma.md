@@ -14,7 +14,7 @@
 | --- | --- |
 | 厂商 | 个人开发者 [`yetone`](https://github.com/yetone)，几乎所有提交都出自这个账号 |
 | 路线 | 工作流 / 编排层，同时自带一个 agent |
-| 仓库 | [`yetone/alma`](https://github.com/yetone/alma)：MIT，截至 2026-12-30 共 8,080 star。公开仓库创建于 2026-12-24，第一次提交在 2025 年 8 月，2025 年 11 月起持续开发 |
+| 仓库 | [`yetone/alma`](https://github.com/yetone/alma)：MIT，截至 2026-12-30 共 8,202 star。公开仓库创建于 2026-12-24，第一次提交在 2025 年 8 月，2025 年 11 月起持续开发 |
 | 是否开源 | 是（MIT）：桌面应用、服务器、iOS 和 Android 应用。[中继](https://github.com/yetone/alma-relay)也是 MIT，可以自己部署 |
 | 形态 | macOS、Windows、Linux 桌面应用；Android 应用（APK）；iPhone 应用通过 TestFlight 测试；[Alma Server](https://github.com/yetone/alma/blob/main/website/docs-src/guide/server.md) 可装在 Linux 机器或 Docker 里，带网页界面 |
 | Agent | Claude Code、Codex、Pi、oh-my-pi、Antigravity、OpenCode、Grok Build 和 CodeBuddy Code 的会话显示成聊天；其他 agent 显示为实时终端 |

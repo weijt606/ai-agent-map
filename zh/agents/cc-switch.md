@@ -15,7 +15,7 @@
 | 仓库 | [`farion1231/cc-switch`](https://github.com/farion1231/cc-switch)：MIT，Rust（Tauri 2）加 React 前端，截至 2026-12-03 共 158,975 star（仓库创建于 2025-08-04） |
 | 是否开源 | 是（MIT）。贡献方面："Before developing a new feature, please open an issue to discuss the approach first" |
 | 形态 | Windows 10+、macOS 12+、Linux（x86_64 或 ARM64，glibc 2.35+，WebKitGTK 4.1）桌面应用，带系统托盘切换器。README 说没有官方 CLI 或无界面版本，推荐社区维护的 CC Switch CLI |
-| 管理的工具 | README 标题点名十二个：Claude Code、Claude Desktop、Codex、Gemini CLI、Grok Build、OpenCode、OpenClaw、Hermes Agent、Pi、MiniMax Code、Kimi Code 和 Oh My Pi。功能表里还多了 CodeBuddy、Qoder CLI 和 GitHub Copilot CLI。源码的 `AppType` 列表有十九个，另外还覆盖 DeepSeek Harness、Antigravity、WorkBuddy 和 ZCode |
+| 管理的工具 | 二十个，README 和源码的 `AppType` 列表一致（`v4.0.65`，2026 年 12 月）：Claude Code、Claude Desktop、Codex、Gemini CLI、Grok Build、OpenCode、OpenClaw、Hermes Agent、Pi、MiniMax Code、Kimi Code、DeepSeek Harness、Antigravity、Oh My Pi、GitHub Copilot CLI、WorkBuddy、CodeBuddy CLI、ZCode、Qoder CLI 和 Step Code |
 | 模型与计费 | 没有自己的服务。用你自己的 key、中转账号或官方订阅，从 90 多个供应商预设里选或填自定义端点。本地兼容 OpenAI 的模型服务要走路由模式 |
 | 默认安全姿态 | 开箱是**直连**模式：只改写各工具配置里的端点、key 和模型字段，每个文件第一次改写前先备份。本地路由默认关闭，开启后默认监听 `127.0.0.1:15721`；SECURITY.md 提醒，如果你改了地址，它"may be bound to a non-loopback interface"。在路由请求离开本机前遮掉密钥和个人信息的隐私过滤器默认关闭 |
 | 最适合 | 在好几个编码 CLI、好几家供应商或中转之间来回切、受够了手改 JSON、TOML、YAML 和 `.env` 文件的开发者 |
@@ -28,9 +28,9 @@ README 直接写了它要解决的问题："AI coding tools like Claude Code, Co
 
 它有三种连接模式：
 
-- **直连**：把供应商的端点、key 和模型写进工具自己的配置，工具直接连供应商。Claude Code、Claude Desktop、Codex、Gemini CLI 和 Grok Build 同一时间只有一个生效的供应商。OpenCode、OpenClaw、Hermes、Pi 等是**共存**型工具：多个供应商一起写进去，在工具里自己选。
-- **路由**（Claude Code、Codex、Gemini CLI、Grok Build 和 Antigravity）：让工具指向本地代理，key 写成占位符 `PROXY_MANAGED`。代理在 Anthropic Messages、OpenAI Chat Completions、OpenAI Responses 和 Gemini Native 之间互转，所以"you can use GPT in Claude Code and Claude in Codex"。每个工具可以配一条带熔断器的故障转移队列。
-- **聚合**（Claude Code、Codex 和 Antigravity）：把几家供应商的模型放进客户端的同一个模型列表，每个请求发给你选中那个模型的供应商。README 注明聚合"doesn't provide failover"。
+- **直连**：把供应商的端点、key 和模型写进工具自己的配置，工具直接连供应商。Claude Code、Claude Desktop、Codex、Gemini CLI、Grok Build 和 Antigravity 同一时间只有一个生效的供应商。OpenCode、OpenClaw、Hermes、Pi 等是**共存**型工具：多个供应商一起写进去，在工具里自己选。
+- **路由**（Claude Code、Claude Desktop、Codex、Gemini CLI、Grok Build 和 Antigravity）：让工具指向本地代理，key 写成占位符 `PROXY_MANAGED`。代理在 Anthropic Messages、OpenAI Chat Completions、OpenAI Responses 和 Gemini Native 之间互转，所以"you can use GPT in Claude Code and Claude in Codex"。除 Claude Desktop 外，每个工具可以配一条带熔断器的故障转移队列。
+- **聚合**（Claude Code、Claude Desktop、Codex 和 Antigravity）：把几家供应商的模型放进客户端的同一个模型列表，每个请求发给你选中那个模型的供应商。README 注明聚合"doesn't provide failover"。
 
 围绕这些，它还配了：把服务器同步到各工具的 MCP 面板；skill 安装器（搜 skills.sh、GitHub 仓库或 ZIP 包）；按工具分开的提示词库，负责写 `CLAUDE.md`、`AGENTS.md` 或 `GEMINI.md`；能把供应商、MCP、skill 和提示词一起切换的**项目**；跨工具的会话阅读器；从本地会话日志读出来的用量和额度统计；以及安装、升级各个 CLI 的**应用**页。从 v4.0.47 起，走 WebDAV 或 S3 的云同步可以先在本机加密再上传。
 
@@ -54,8 +54,8 @@ README 直接写了它要解决的问题："AI coding tools like Claude Code, Co
 | 维度 | 判断 | 说明 |
 | --- | --- | --- |
 | 供应商切换 | 很强 | 90 多个预设，一键和托盘切换，项目可以整套切换 |
-| 协议转换与故障转移 | 强 | 四种 API 格式；每个工具一条带熔断器的故障转移队列；路由只覆盖五个工具，不是全部 |
-| 工具覆盖面 | 很强 | README 点名十二个工具，源码里有十九种应用类型 |
+| 协议转换与故障转移 | 强 | 四种 API 格式；每个工具一条带熔断器的故障转移队列（Claude Desktop 除外）；路由只覆盖二十个工具里的六个 |
+| 工具覆盖面 | 很强 | README 和源码里都是二十个工具 |
 | MCP、skill 与提示词 | 强 | 定义一次、按工具同步；按工具写提示词文件，写之前先把旧内容存回库里 |
 | 用量可见性 | 强 | 即使不走路由，也能从本地会话日志读出 token、缓存命中和额度 |
 | Agent 能力 | 不是目标 | 不执行任务 |
@@ -63,7 +63,7 @@ README 直接写了它要解决的问题："AI coding tools like Claude Code, Co
 
 ## 使用代价
 
-起步低：macOS 上 `brew install --cask cc-switch`（已签名并经 Apple 公证），Windows 上 MSI 或便携 ZIP，Linux 上 `.deb`、`.rpm` 或 AppImage。首次启动会把现有的 Claude Code、Codex、Gemini CLI 和 Grok Build 配置导入成一个叫 `default` 的供应商，随时能切回去。它保存的所有东西都在 `~/.cc-switch/`：一个 SQLite 数据库，存供应商、MCP、提示词、skill 和用量记录；已登录账号的 OAuth 凭据文件；每天一次的备份（保留最近 10 份）；以及 `backups/live-first-write/` 下的原始配置文件。不设加密密钥时，云同步按明文上传这个数据库。持续的成本来自路由模式：工具的配置这时指向 `127.0.0.1`，所以应用得一直开着（退出时会先把直连供应商写回去）；模型变了的话，Codex、Gemini CLI 和 Grok Build 可能要重启；WSL2 要切到 mirrored 网络才能连上代理。README 和 SECURITY.md 都没有描述遥测；SECURITY.md 说"no project-operated cloud backend"，应用会拉取模型定价数据和供应商头像。发版很勤：v4.0.45 到 v4.0.47 在 2026-11-29 到 2026-12-02 之间发出。
+起步低：macOS 上 `brew install --cask cc-switch`（已签名并经 Apple 公证），Windows 上 MSI 或便携 ZIP，Linux 上 `.deb`、`.rpm` 或 AppImage。首次启动会把现有的 Claude Code、Codex、Gemini CLI、Grok Build 和 Antigravity 配置导入成一个叫 `default` 的供应商，随时能切回去。它保存的所有东西都在 `~/.cc-switch/`：一个 SQLite 数据库，存供应商、MCP、提示词、skill 和用量记录；已登录账号的 OAuth 凭据文件；每天一次的备份（保留最近 10 份）；以及 `backups/live-first-write/` 下的原始配置文件。不设加密密钥时，云同步按明文上传这个数据库。持续的成本来自路由模式：工具的配置这时指向 `127.0.0.1`，所以应用得一直开着（退出时会先把直连供应商写回去）；模型变了的话，Codex、Gemini CLI 和 Grok Build 可能要重启；WSL2 要切到 mirrored 网络才能连上代理。README 和 SECURITY.md 都没有描述遥测；SECURITY.md 说"no project-operated cloud backend"，应用会拉取模型定价数据和供应商头像。发版很勤：v4.0.45 到 v4.0.47 在 2026-11-29 到 2026-12-02 之间发出。
 
 ## 和本地图其他条目的关系
 
@@ -75,7 +75,7 @@ CC Switch 和 [LiteLLM](litellm.md) 同在运行时这一层，但站在两头�
 
 ## 来源
 
-- [farion1231/cc-switch README](https://github.com/farion1231/cc-switch) · [中文 README](https://github.com/farion1231/cc-switch/blob/main/README_ZH.md) · [LICENSE (MIT)](https://github.com/farion1231/cc-switch/blob/main/LICENSE) · [SECURITY.md](https://github.com/farion1231/cc-switch/blob/main/SECURITY.md) · [Releases（v4.0.47，2026-12-02）](https://github.com/farion1231/cc-switch/releases) · [v4.0.47 发布说明](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.47-en.md) · [CHANGELOG](https://github.com/farion1231/cc-switch/blob/main/CHANGELOG.md) · [ccswitch.io](https://ccswitch.io)
+- [farion1231/cc-switch README](https://github.com/farion1231/cc-switch) · [中文 README](https://github.com/farion1231/cc-switch/blob/main/README_ZH.md) · [LICENSE (MIT)](https://github.com/farion1231/cc-switch/blob/main/LICENSE) · [SECURITY.md](https://github.com/farion1231/cc-switch/blob/main/SECURITY.md) · [Releases（v4.0.65，2026-12-29）](https://github.com/farion1231/cc-switch/releases) · [v4.0.47 发布说明](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.47-en.md) · [CHANGELOG](https://github.com/farion1231/cc-switch/blob/main/CHANGELOG.md) · [ccswitch.io](https://ccswitch.io)
 - 源码：[`app_config.rs`](https://github.com/farion1231/cc-switch/blob/main/src-tauri/src/app_config.rs)（`AppType` 列表）· [`database/schema.rs`](https://github.com/farion1231/cc-switch/blob/main/src-tauri/src/database/schema.rs)（代理默认值：`proxy_enabled` 0，`listen_address` `127.0.0.1`，`listen_port` 15721）· [`proxy/privacy_filter/mod.rs`](https://github.com/farion1231/cc-switch/blob/main/src-tauri/src/proxy/privacy_filter/mod.rs) · [`claudeProviderPresets.ts`](https://github.com/farion1231/cc-switch/blob/main/src/config/claudeProviderPresets.ts)（`isPartner` 标记）
 - 文档：[User manual](https://github.com/farion1231/cc-switch/blob/main/docs/user-manual/en/README.md) · [Using GPT in Claude Code](https://github.com/farion1231/cc-switch/blob/main/docs/guides/claude-codex-routing-guide-en.md) · [DeepSeek Harness 接入](https://github.com/farion1231/cc-switch/blob/main/docs/deepseek-harness-integration-zh.md)
 - GitHub API（`gh api repos/farion1231/cc-switch`），2026-12-03 读取：star、许可证、创建日期、未归档、默认分支 `main`

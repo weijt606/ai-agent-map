@@ -15,7 +15,7 @@ One-line take: Doubao is ByteDance's consumer assistant, now in two agent forms 
 | Open source | No |
 | Form factor | Doubao app (iOS, Android, PC, web); **Doubao Phone Assistant** as a system service on partner mobile devices |
 | Status | Work-task mode and the "Ask Doubao before you buy" (买前问豆包) shopping assistant shipped in app v15.4.0 (**Oct 19 2026**). The phone assistant is listed in Doubao's own account terms as a system service on partner devices |
-| Where it runs | App: ByteDance's service. Phone assistant: on the partner phone, operating its apps |
+| Where it runs | App: a cloud computer run by ByteDance, or your own computer. Phone assistant: on the partner phone, operating its apps |
 | Model | ByteDance's Doubao models; the listing names Seedance for video and no version for the agent |
 | Access | Free basic use, with paid auto-renewing subscriptions: the App Store listing (checked Oct 28 2026) names three paid tiers (标准版, 加强版, 专业版), monthly or annual |
 | Regions | China |
@@ -25,9 +25,13 @@ One-line take: Doubao is ByteDance's consumer assistant, now in two agent forms 
 
 ## The Two Forms
 
-**Work-task mode (工作任务模式)** — per the App Store description, it "understands the request and executes automatically" with built-in Office and professional skills, and **supports scheduled tasks**, handing off complex work in one step.
+**Work-task mode (工作任务模式)** — per the App Store description, it "understands the request and executes automatically" with built-in Office and professional skills, and **supports scheduled tasks**, handing off complex work in one step. Doubao's [notice for this mode](https://www.doubao.com/legal/DoubaoAgentModeNotice) says a task runs either on a cloud computer or on your own computer, where it starts in a local sandbox. On your computer you pick one of three modes: always ask, ask when needed (before risky actions, as judged by a safety model), or allow everything. High-risk steps such as moving funds, identity checks and security settings need a manual confirmation.
 
 **Doubao Phone Assistant (豆包手机助手)** — Doubao's account terms (updated Sept 10 2026) list "the Doubao Phone Assistant and other system services on partner mobile smart devices" as part of the Doubao account system. IT之家, citing ByteDance's press release, reports that the consumer version was released on **Sept 14 2026**, first on the nubia NaviX Ultra (on sale Sept 16); that "operate the phone" (操作手机) opens as a **Beta**; and that a **Screen Automation Operation Declaration Protocol (SAEP)** lets third-party apps declare whether they allow or refuse AI screen automation — with a 30-day public notice period — and that the assistant will not automate apps that refuse. This map has not found the protocol text itself on a first-party page.
+
+## Permissions And Data
+
+Doubao's [privacy policy](https://www.doubao.com/legal/privacy) (updated Dec 21 2026, in force since Dec 28) says it can remember and summarize useful details from your chats, and that you can switch memory off or manage what it has stored. On the personal edition, your input and its replies may be used for model training after de-identification, unless you turn off "帮助模型改进效果" (help improve the model) under Settings → Privacy and permissions.
 
 ## When To Pick It
 

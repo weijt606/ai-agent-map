@@ -2407,6 +2407,76 @@
           "gain": 1978
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "window_start": "2026-12-23",
+      "window_end": "2026-12-30",
+      "source_commit": "",
+      "depth": 10,
+      "note": "",
+      "entries": [
+        {
+          "rank": 1,
+          "slug": "stablyai/orca",
+          "stars": 223295,
+          "gain": 16535
+        },
+        {
+          "rank": 2,
+          "slug": "pingdotgg/t3code",
+          "stars": 117234,
+          "gain": 7902
+        },
+        {
+          "rank": 3,
+          "slug": "mattpocock/skills",
+          "stars": 360928,
+          "gain": 5080
+        },
+        {
+          "rank": 4,
+          "slug": "affaan-m/ecc",
+          "stars": 331776,
+          "gain": 4602
+        },
+        {
+          "rank": 5,
+          "slug": "deepseek-ai/deepseek-harness",
+          "stars": 302421,
+          "gain": 3339
+        },
+        {
+          "rank": 6,
+          "slug": "obra/superpowers",
+          "stars": 345620,
+          "gain": 2982
+        },
+        {
+          "rank": 7,
+          "slug": "anthropics/skills",
+          "stars": 213539,
+          "gain": 2414
+        },
+        {
+          "rank": 8,
+          "slug": "graphify-labs/graphify",
+          "stars": 166551,
+          "gain": 2335
+        },
+        {
+          "rank": 9,
+          "slug": "anomalyco/opencode",
+          "stars": 237667,
+          "gain": 2173
+        },
+        {
+          "rank": 10,
+          "slug": "alibaba/open-code-review",
+          "stars": 62346,
+          "gain": 2138
+        }
+      ]
     }
   ],
   "raw": [
@@ -8301,6 +8371,347 @@
         "xiaomimimo/mimo-code": {
           "stars": 13808,
           "gain": -5
+        }
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "stars": {
+        "stablyai/orca": {
+          "stars": 223295,
+          "gain": 16535
+        },
+        "pingdotgg/t3code": {
+          "stars": 117234,
+          "gain": 7902
+        },
+        "mattpocock/skills": {
+          "stars": 360928,
+          "gain": 5080
+        },
+        "affaan-m/ecc": {
+          "stars": 331776,
+          "gain": 4602
+        },
+        "deepseek-ai/deepseek-harness": {
+          "stars": 302421,
+          "gain": 3339
+        },
+        "obra/superpowers": {
+          "stars": 345620,
+          "gain": 2982
+        },
+        "anthropics/skills": {
+          "stars": 213539,
+          "gain": 2414
+        },
+        "graphify-labs/graphify": {
+          "stars": 166551,
+          "gain": 2335
+        },
+        "anomalyco/opencode": {
+          "stars": 237667,
+          "gain": 2173
+        },
+        "alibaba/open-code-review": {
+          "stars": 62346,
+          "gain": 2138
+        },
+        "nousresearch/hermes-agent": {
+          "stars": 277570,
+          "gain": 1951
+        },
+        "earendil-works/pi": {
+          "stars": 130533,
+          "gain": 1754
+        },
+        "farion1231/cc-switch": {
+          "stars": 165051,
+          "gain": 1604
+        },
+        "paperclipai/paperclip": {
+          "stars": 125319,
+          "gain": 1454
+        },
+        "addyosmani/agent-skills": {
+          "stars": 127441,
+          "gain": 1058
+        },
+        "hkuds/cli-anything": {
+          "stars": 76426,
+          "gain": 963
+        },
+        "n8n-io/n8n": {
+          "stars": 215986,
+          "gain": 950
+        },
+        "garrytan/gstack": {
+          "stars": 146424,
+          "gain": 929
+        },
+        "openai/codex": {
+          "stars": 140608,
+          "gain": 846
+        },
+        "knowifylab/understand-anything": {
+          "stars": 98266,
+          "gain": 826
+        },
+        "berriai/litellm": {
+          "stars": 66377,
+          "gain": 789
+        },
+        "bytedance/deer-flow": {
+          "stars": 87495,
+          "gain": 761
+        },
+        "tauricresearch/tradingagents": {
+          "stars": 127875,
+          "gain": 740
+        },
+        "anthropics/claude-code": {
+          "stars": 160927,
+          "gain": 731
+        },
+        "k-dense-ai/scientific-agent-skills": {
+          "stars": 62162,
+          "gain": 686
+        },
+        "thedotmack/claude-mem": {
+          "stars": 124569,
+          "gain": 652
+        },
+        "ruvnet/ruflo": {
+          "stars": 85632,
+          "gain": 621
+        },
+        "herdrdev/herdr": {
+          "stars": 56862,
+          "gain": 613
+        },
+        "getpaseo/paseo": {
+          "stars": 29286,
+          "gain": 574
+        },
+        "imbad0202/academic-research-skills": {
+          "stars": 62137,
+          "gain": 567
+        },
+        "colbymchenry/codegraph": {
+          "stars": 81445,
+          "gain": 506
+        },
+        "openhands/openhands": {
+          "stars": 96679,
+          "gain": 503
+        },
+        "browser-use/browser-use": {
+          "stars": 124663,
+          "gain": 486
+        },
+        "1jehuang/jcode": {
+          "stars": 24269,
+          "gain": 412
+        },
+        "openclaw/openclaw": {
+          "stars": 397056,
+          "gain": 401
+        },
+        "elie222/rakazo": {
+          "stars": 12839,
+          "gain": 385
+        },
+        "can1357/oh-my-pi": {
+          "stars": 42216,
+          "gain": 369
+        },
+        "langchain-ai/langgraph": {
+          "stars": 46985,
+          "gain": 294
+        },
+        "aaif-goose/goose": {
+          "stars": 58372,
+          "gain": 270
+        },
+        "n8n-io/nod": {
+          "stars": 8173,
+          "gain": 239
+        },
+        "crewaiinc/crewai": {
+          "stars": 62394,
+          "gain": 230
+        },
+        "langfuse/langfuse": {
+          "stars": 39201,
+          "gain": 228
+        },
+        "langchain-ai/langchain": {
+          "stars": 151335,
+          "gain": 208
+        },
+        "google-gemini/gemini-cli": {
+          "stars": 110395,
+          "gain": 193
+        },
+        "swe-agent/mini-swe-agent": {
+          "stars": 11007,
+          "gain": 189
+        },
+        "anthropics/financial-services": {
+          "stars": 42359,
+          "gain": 175
+        },
+        "qwenlm/qwen-code": {
+          "stars": 31684,
+          "gain": 143
+        },
+        "agentscope-ai/qwenpaw": {
+          "stars": 38830,
+          "gain": 141
+        },
+        "hkuds/nanobot": {
+          "stars": 51083,
+          "gain": 139
+        },
+        "significant-gravitas/autogpt": {
+          "stars": 188820,
+          "gain": 137
+        },
+        "cline/cline": {
+          "stars": 72437,
+          "gain": 125
+        },
+        "rohitg00/agentmemory": {
+          "stars": 31185,
+          "gain": 122
+        },
+        "zhayujie/cowagent": {
+          "stars": 48588,
+          "gain": 117
+        },
+        "paradevai/paradev": {
+          "stars": 17769,
+          "gain": 110
+        },
+        "xai-org/grok-build": {
+          "stars": 28473,
+          "gain": 93
+        },
+        "tinyhumansai/openhuman": {
+          "stars": 43386,
+          "gain": 91
+        },
+        "microsoft/agent-framework": {
+          "stars": 546,
+          "gain": 84
+        },
+        "omnigent-ai/omnigent": {
+          "stars": 11985,
+          "gain": 77
+        },
+        "aider-ai/aider": {
+          "stars": 50650,
+          "gain": 76
+        },
+        "musistudio/claude-code-router": {
+          "stars": 38756,
+          "gain": 69
+        },
+        "letta-ai/letta": {
+          "stars": 25871,
+          "gain": 62
+        },
+        "zai-org/zcode": {
+          "stars": 9331,
+          "gain": 62
+        },
+        "humanlayer/12-factor-agents": {
+          "stars": 27838,
+          "gain": 51
+        },
+        "zeroclaw-labs/zeroclaw": {
+          "stars": 33942,
+          "gain": 47
+        },
+        "run-llama/llama_index": {
+          "stars": 53417,
+          "gain": 42
+        },
+        "moonshotai/kimi-code": {
+          "stars": 8521,
+          "gain": 41
+        },
+        "hkuds/openharness": {
+          "stars": 16380,
+          "gain": 41
+        },
+        "yc-software/qm": {
+          "stars": 16740,
+          "gain": 41
+        },
+        "openinterpreter/openinterpreter": {
+          "stars": 69157,
+          "gain": 38
+        },
+        "nanmicoder/cc-haha": {
+          "stars": 15954,
+          "gain": 37
+        },
+        "vercel/eve": {
+          "stars": 6349,
+          "gain": 35
+        },
+        "continuedev/continue": {
+          "stars": 36752,
+          "gain": 30
+        },
+        "swe-agent/swe-agent": {
+          "stars": 21051,
+          "gain": 29
+        },
+        "trailhq/trail-code": {
+          "stars": 11895,
+          "gain": 28
+        },
+        "nanocoai/nanoclaw": {
+          "stars": 31372,
+          "gain": 26
+        },
+        "flowiseai/flowise": {
+          "stars": 55631,
+          "gain": 7
+        },
+        "codewhale-hq/codewhale": {
+          "stars": 41316,
+          "gain": 5
+        },
+        "zgsm-ai/costrict": {
+          "stars": 4474,
+          "gain": 4
+        },
+        "xiaomimimo/mimo-code": {
+          "stars": 13811,
+          "gain": 3
+        },
+        "truefoundry/trueforge": {
+          "stars": 7364,
+          "gain": -2
+        },
+        "openai/openai-agents-python": {
+          "stars": 31668,
+          "gain": null
+        },
+        "google/adk-python": {
+          "stars": 22883,
+          "gain": null
+        },
+        "mastra-ai/mastra": {
+          "stars": 30424,
+          "gain": null
+        },
+        "yetone/alma": {
+          "stars": 8202,
+          "gain": null
         }
       }
     }

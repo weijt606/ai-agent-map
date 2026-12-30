@@ -13,9 +13,9 @@ One-line take: Grok Bot is SpaceX's team of always-on agents — several named B
 | Vendor | SpaceX, under the SpaceXSI brand (earlier xAI) |
 | Route | Consumer personal agent |
 | Open source | No |
-| Form factor | Desktop app (macOS, Windows, Linux), mobile app (iPhone, iPad, Android); tag `@bot` on X, not in every region yet |
+| Form factor | Desktop app (macOS, Windows, Linux), mobile app (iPhone, iPad, Apple Watch, Android); also in Slack, and in Microsoft Teams through a shared Team Bot; tag `@bot` on X, not in every region yet |
 | Status | Beta since **Aug 11 2026**; an enterprise offering followed on Sept 3 |
-| Where it runs | **One cloud computer shared by all your Bots** (files, browser sessions, app logins), **in the cloud of Grok Build (formerly Cursor)**, located **in the United States** |
+| Where it runs | **One cloud computer shared by all your Bots** (files, browser sessions, app logins), **in the cloud of Grok Build (formerly Cursor)**, located **in the United States**. A Bot runs commands on your own desktop only if you allow it |
 | Model | Not chosen by you — "Grok Bot manages model selection", with no model picker; each request goes to "a first-party SpaceXSI model or a third-party model" (security page, checked 2026-11-11; it previously said "Cursor manages model selection") |
 | Access | Since Oct 12 2026, included in the X Subscription on **Premium, Super and Ultra**, not on Plus |
 | Best for | Several standing agents with separate jobs that work together in shared chats |
@@ -40,7 +40,7 @@ It is built as "agents as teammates": several named Bots that share one computer
 
 ## Permissions And Data
 
-A Bot acts as the signed-in member, with no credentials of its own. Actions that need approval show the proposed operation and its inputs, with **Allow once**, **Always allow** (saves a matching rule) or **Deny**. Training: "with Privacy Mode enabled, customer data is not used for training" — the promise is tied to Privacy Mode, not unconditional.
+A personal Bot acts as the signed-in member and "has no accounts of its own except an email address" ([security page](https://docs.grok.com/grok-bot/security.md)). Shared Team Bots are the exception: they can also use connectors and secrets that the owner or a Manager added. Actions that need approval show the proposed operation and its inputs, with **Allow once**, **Always allow** (saves a matching rule) or **Deny**. Training: "with Privacy Mode enabled, customer data is not used for training" — the promise is tied to Privacy Mode, not unconditional.
 
 ## Bottom Line
 

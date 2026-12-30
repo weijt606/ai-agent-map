@@ -13,7 +13,7 @@ One-line take: Alibaba's Qwen consumer app (千问) has turned into an errand-an
 | Vendor | Alibaba (App Store seller: Shanghai Zhixin Puhui Technology) |
 | Route | Consumer personal agent |
 | Open source | No (the Qwen *models* are largely open-weights; see [Qwen Code](qwen-code.md), [Qwen3-Coder](qwen3-coder.md)) |
-| Form factor | iOS and Android app, web |
+| Form factor | iOS and Android app, PC app (Windows, Mac), web |
 | Status | Shipping; agent features listed in the current App Store description (v7.4.9, Oct 20 2026) |
 | Model | Qwen models; the listing does not name a version |
 | Access | Free to download, with paid in-app subscriptions |
@@ -32,6 +32,10 @@ From the app's own description:
 - **Agent plaza (智能体广场)** — official brand agents you call with an @ in the conversation.
 
 **Qwen Go! (千问Go!)**, a personal agent for errands such as claims and refunds, was reported by Chinese media on Oct 13 2026 as a waitlist-only feature inside the app. This map has not found a first-party page for it and records it as announced, not shipped.
+
+## Memory And Data
+
+The [privacy policy](https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20231011201849846/20231011201849846.html) (updated Dec 10 2026, in force since Dec 17) documents a memory feature and a "refer to chat history" feature, both also used for office tasks. It says saved memories are not used for model training. A small, de-identified random sample of other input may be used to evaluate and improve the models. You can withdraw in the app: under Settings → Customer service, enter 撤回模型训练 (withdraw from model training), or in some versions use Settings → Privacy and security → 模型改进计划 (model improvement plan). Voice and video calls have a separate switch.
 
 ## When To Pick It
 

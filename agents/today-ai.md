@@ -31,7 +31,7 @@ Today calls itself a personal assistant "that actually knows you — and acts be
 - **Proactive**: morning and evening briefings built from what you share and authorize, follow-ups on unfinished items, and reminders or suggested next steps "at the right time". The site shows recurring jobs such as "Email triage, every 2h" and "Weekdays at 9:00"; the App Store descriptions say scheduled tasks can run when you need them.
 - **Execution**: it can "plan the work, use tools, check progress, and report back", with several tasks running in the background while you do something else. Connectors cover "calendar, mail, notes, and files to messaging, project tools" (site); the China App Store lists email, calendar, documents, reading, office platforms and fitness services. Community Skills run inside Today. Besides the app, you can reach it "through supported messaging channels".
 
-The mobile tab bar is Chat, Today, Memories, Tasks, plus a fifth tab called Spark in the China edition and Capabilities internationally.
+The mobile tab bar is Chat, Today, Memories, Tasks, plus a fifth tab called Spark in the China edition and Capabilities internationally. In the international iOS app, v1.28.0 (Nov 26 2026) moved Tasks to your profile page.
 
 ## When To Pick It
 

@@ -12,7 +12,7 @@
 | --- | --- |
 | 厂商 | Stably AI（`stablyai/orca`，orca.dev，原 onorca.dev；官网写"Backed by Y Combinator"）。LICENSE 文件里的版权方是 Lovecast Inc. |
 | 路线 | 工作流 / orchestration layer，横跨多个 CLI agent，而不是架在某一个之上 |
-| 仓库 | [`stablyai/orca`](https://github.com/stablyai/orca)：MIT，TypeScript，截至 2026-12-23 共 206.8k star |
+| 仓库 | [`stablyai/orca`](https://github.com/stablyai/orca)：MIT，TypeScript，截至 2026-12-30 共 223.3k star |
 | 开源 | 是（MIT）。桌面应用、手机应用，以及把两者配对起来的中继服务都在仓库里 |
 | 形态 | macOS、Windows、Linux 桌面应用；iOS 和 Android 配套应用（beta）；可从聊天软件里找到的 Orca Bots；无界面的 `orca serve` 运行时；`orca` CLI |
 | 支持的 agent | "Works with any CLI agent"：README 列了三十多个，包括 Claude Code、Codex、Grok、Cursor、GitHub Copilot、Antigravity、OpenCode、Pi、Hermes Agent、Goose、Kimi、Qwen Code 和 DeepSeek Harness |
@@ -88,7 +88,7 @@ Orca Bots 随 `v1.4.265` 在 2026 年 11 月 19 日推出，当时标着 beta；
 | 多 agent 协同 | 中 | bot 会把活交给 worker，也能在群聊里互相交接；另一套协调者 / worker 协议仍是 experimental |
 | 调度 | 强 | 预设、cron 和 RRULE 自动化，bot 还支持事件触发；前提是电脑醒着 |
 | 记忆 | 中 | 每个 bot 有自己的 Markdown 记忆；普通 worktree 会话仍把 `CLAUDE.md` 和 `AGENTS.md` 交给 agent 自己管 |
-| 治理 | 弱 | 有评审节点（把 diff 批注发回给 agent、"等你处理"的通知），但没有跨 agent 的审批或预算策略；新启动的 agent 默认跳过权限确认，bot 默认从 Full access 开始，都要自己改 |
+| 治理 | 弱 | 有评审节点（把 diff 批注发回给 agent、"等你处理"的通知），但没有跨 agent 的预算策略；`v1.4.322`（2026-12-24）起团队可以用规则关掉成员的 Full access（只管由 Orca 启动的 agent，管不到在 shell 里手动启动的，也管不到自身设置里关掉审批的），没设规则时，新启动的 agent 默认跳过权限确认，bot 默认从 Full access 开始，都要自己改 |
 
 ## 使用成本
 

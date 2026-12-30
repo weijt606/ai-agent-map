@@ -37,7 +37,7 @@ GROUPS = [
         ("Direct execution", "直接执行", ["Claude Code", "Codex", "OpenCode"], 16),
         ("Editor-centric AI workflow", "编辑器中心", ["Grok Build", "Devin Desktop", "Antigravity"], 5),
         ("Review-first automation", "评审优先自动化", ["Cline", "GitHub Copilot"], 5),
-        ("Workflow / orchestration layer", "工作流编排层", ["oh-my-claudecode", "oh-my-codex", "Ruflo"], 9),
+        ("Workflow / orchestration layer", "工作流编排层", ["oh-my-claudecode", "oh-my-codex", "Ruflo"], 10),
         ("Managed background path", "管理式后台路径", ["Claude Managed Agents"], 1),
     ]),
     ("Own the loop", "自己掌控循环", "#eb6834", [

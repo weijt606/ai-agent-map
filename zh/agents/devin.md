@@ -14,6 +14,7 @@
 | 路线 | 托管式端到端软件工程执行 |
 | 是否开源 | 否 |
 | 最适合 | 明确 bug、issue、PR 级开发任务 |
+| 近况 | Cognition 2026-12-16 宣布[收购 Zellic 和 V12](https://cognition.ai/blog/zellic-joining-cognition)，前者是安全研究公司，后者是它的自动化安全系统 |
 | 主要代价 | 自定义和控制边界更少 |
 | 官网 | https://devin.ai/ |
 

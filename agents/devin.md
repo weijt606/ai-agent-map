@@ -14,6 +14,7 @@ One-line take: Devin fits teams with clearly scoped engineering work that they w
 | Route | Managed end-to-end software engineering execution |
 | Open source | No |
 | Best for | Clear bugs, issues, and PR-sized feature work |
+| Recent | Cognition said on Dec 16 2026 that it is [acquiring Zellic and V12](https://cognition.ai/blog/zellic-joining-cognition), a security research firm and its autonomous security system |
 | Main cost | Less room for self-hosting and deep customization |
 | Official website | https://devin.ai/ |
 

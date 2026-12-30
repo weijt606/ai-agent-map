@@ -8,7 +8,7 @@
 
 每一行只回答一件事：它更适合拿来解决什么问题。
 
-这张表没有收进每一个 profile。有几条路线另有专门的对比页，就留在那边：9 月以来补进的终端编码 CLI，比如 [OpenCode](../agents/opencode.md)、[Gemini CLI](../agents/gemini-cli.md)、[Qwen Code](../agents/qwen-code.md) 和 [Google Antigravity](../agents/antigravity.md) 的 CLI，见[终端编码 CLI 对比](coding-cli-agents.md)；[Pi](../agents/pi.md)、[TrueForge](../agents/trueforge.md) 和几个元 harness 见 [agent harness 框架对比](agent-harness-frameworks.md)；消费级个人 agent 见[个人 agent 对比](personal-agents.md)；[Langfuse](../agents/langfuse.md) 见[观测与评估](observability-and-evals.md)。skills 框架、较新的编排层（[Ruflo](../agents/ruflo.md)、[Orca](../agents/orca.md)、[Paperclip](../agents/paperclip.md)、[Paradev](../agents/paradev.md)）以及其余项目，按路线列在 [agents 目录](../agents/README.md)里。
+这张表没有收进每一个 profile。有几条路线另有专门的对比页，就留在那边：9 月以来补进的终端编码 CLI，比如 [OpenCode](../agents/opencode.md)、[Gemini CLI](../agents/gemini-cli.md)、[Qwen Code](../agents/qwen-code.md) 和 [Google Antigravity](../agents/antigravity.md) 的 CLI，见[终端编码 CLI 对比](coding-cli-agents.md)；[Pi](../agents/pi.md)、[TrueForge](../agents/trueforge.md) 和几个元 harness 见 [agent harness 框架对比](agent-harness-frameworks.md)；消费级个人 agent 见[个人 agent 对比](personal-agents.md)；[Langfuse](../agents/langfuse.md) 见[观测与评估](observability-and-evals.md)。skills 框架、较新的编排层（[Ruflo](../agents/ruflo.md)、[Orca](../agents/orca.md)、[Paperclip](../agents/paperclip.md)、[Paradev](../agents/paradev.md)、[Alma](../agents/alma.md)）以及其余项目，按路线列在 [agents 目录](../agents/README.md)里。
 
 ## 一页式横向对比
 

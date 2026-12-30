@@ -32,7 +32,7 @@
 <text x="154" y="75" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">Cline</text>
 <text x="154" y="94" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">GitHub Copilot</text>
 <circle cx="64" cy="226" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
-<text x="64" y="232" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">9</text>
+<text x="64" y="232" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">10</text>
 <text x="94" y="213" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="start">Orchestration</text>
 <text x="94" y="232" font-size="15" font-weight="400" fill="#4a4946" text-anchor="start">oh-my-claudecode</text>
 <text x="94" y="251" font-size="15" font-weight="400" fill="#4a4946" text-anchor="start">oh-my-codex</text>
@@ -100,18 +100,18 @@
 <rect x="456" y="262" width="368" height="136" rx="26" fill="#0b0b0b" stroke="#fff" stroke-width="6"/>
 <text x="640" y="334" font-size="54" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="-1.5">AI Agent Map</text>
 <text x="640" y="369" font-size="18" font-weight="500" fill="#d5d7dc" text-anchor="middle">Start here. Pick the one that fits.</text>
-<text x="46" y="418" font-size="18" font-weight="700" fill="#0b0b0b" text-anchor="start">121 profiles · 16 routes · 5 decisions</text>
+<text x="46" y="418" font-size="18" font-weight="700" fill="#0b0b0b" text-anchor="start">122 profiles · 16 routes · 5 decisions</text>
 <text x="46" y="444" font-size="15" font-weight="400" fill="#4a4946" text-anchor="start">Number in a station = profiles</text>
-<text x="46" y="467" font-size="15" font-weight="400" fill="#4a4946" text-anchor="start">Updated 2026-12-23</text>
+<text x="46" y="467" font-size="15" font-weight="400" fill="#4a4946" text-anchor="start">Updated 2026-12-30</text>
 <rect x="972" y="200" width="268" height="166" rx="10" fill="#16181d"/>
 <text x="990" y="230" font-size="16" font-weight="600" fill="#c9ccd3" text-anchor="start">Top star gains this week</text>
 <line x1="990" x2="1222" y1="243" y2="243" stroke="#343841"/>
 <text x="990" y="267" font-size="16" font-weight="600" fill="#ffffff" text-anchor="start">Orca</text>
-<text x="1222" y="267" font-size="16" font-weight="700" fill="#ffc53d" text-anchor="end">+18,559</text>
+<text x="1222" y="267" font-size="16" font-weight="700" fill="#ffc53d" text-anchor="end">+16,535</text>
 <line x1="990" x2="1222" y1="279" y2="279" stroke="#343841"/>
 <text x="990" y="303" font-size="16" font-weight="600" fill="#ffffff" text-anchor="start">T3 Code</text>
-<text x="1222" y="303" font-size="16" font-weight="700" fill="#ffc53d" text-anchor="end">+6,720</text>
+<text x="1222" y="303" font-size="16" font-weight="700" fill="#ffc53d" text-anchor="end">+7,902</text>
 <line x1="990" x2="1222" y1="315" y2="315" stroke="#343841"/>
 <text x="990" y="339" font-size="16" font-weight="600" fill="#ffffff" text-anchor="start">mattpocock/skills</text>
-<text x="1222" y="339" font-size="16" font-weight="700" fill="#ffc53d" text-anchor="end">+6,612</text>
+<text x="1222" y="339" font-size="16" font-weight="700" fill="#ffc53d" text-anchor="end">+5,080</text>
 </svg>

@@ -4,6 +4,17 @@
 
 Structural milestones of the map, newest first. The heat tables are refreshed every Wednesday; those routine updates are recorded in the git history and in the "Market events" timeline in [agents/README.md](agents/README.md), not here.
 
+## 2026-12-30 — New profile: Alma
+
+[Alma](agents/alma.md) shows the coding agents you already run as chats on your computer and phone, and has an agent of its own. The map now has 122 profiles.
+
+- It joins the workflow / orchestration layer, the [capability matrix](capabilities/matrix.md) and the guide to [running several coding agents in parallel](comparisons/parallel-coding-agents.md).
+- The profile says what runs without asking, and that on the server version Alma's own agent runs its tools without asking by default. It was read, not run.
+
+## 2026-12-30 — Personal agents page re-read
+
+The [personal agents comparison](comparisons/personal-agents.md) was read again against the vendors' own pages, and the profiles behind it were corrected. The biggest changes are to [ChatGPT dots](agents/chatgpt-dots.md), [Skydive](agents/openai-skydive.md), [Gemini Task](agents/gemini-task.md) and [Claude Duet](agents/claude-duet.md). The page's log lists each one.
+
 ## 2026-12-28 — What "memory" means in 20 agents
 
 [How memory works in 20 agents](capabilities/memory-records.md) records what each project stores, how it comes back, whether you can delete it, and what was read to find out. Everything was read, nothing was run.

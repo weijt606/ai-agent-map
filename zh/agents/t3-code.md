@@ -12,12 +12,12 @@
 | --- | --- |
 | 厂商 | T3 Tools, Inc.（GitHub 组织 `pingdotgg`；官网 [t3.codes](https://t3.codes)）。LICENSE 里的版权方是"T3 Tools Inc." |
 | 路线 | 工作流 / 编排层，横跨多个编码 agent，而不是叠在某一个之上 |
-| 仓库 | [`pingdotgg/t3code`](https://github.com/pingdotgg/t3code)：MIT，TypeScript，截至 2026-11-27 共 81,794 star（仓库创建于 2026-02-08） |
+| 仓库 | [`pingdotgg/t3code`](https://github.com/pingdotgg/t3code)：MIT，TypeScript，截至 2026-12-30 共 117,234 star（仓库创建于 2026-02-08） |
 | 是否开源 | 是（MIT），但 README 说许可证"applies **only to the source code**"；fork 必须换成自己的品牌。贡献方面："Small, focused fixes are the most likely to be merged. Features need an approved discussion first." |
 | 形态 | macOS、Windows、Linux 桌面应用；一个 `t3` CLI，启动 server 并打开网页版；托管网页客户端 `app.t3.codes`；iOS 和 Android 应用 |
-| Agent | Claude Code、Codex、Cursor、OpenCode、Grok Build、Antigravity、Kiro、Pi、Muse Code、fx，"and any [ACP](https://github.com/pingdotgg/t3code/blob/main/docs/user/providers-acp.md) agent"（GitHub Copilot 通过 ACP Registry 添加） |
+| Agent | Claude Code、Codex、OpenCode、Grok Build、Antigravity、Kiro、Pi、Muse Code、fx、GitHub Copilot，"and any [ACP](https://github.com/pingdotgg/t3code/blob/main/docs/user/providers-acp.md) agent"（`v0.1.18` 的 README；原来的 Cursor 集成[现在叫 Grok Build](https://github.com/pingdotgg/t3code/blob/v0.1.18/docs/user/cursor.md)）。GitHub Copilot 自 `v0.1.18`（2026-12-26）起内置，默认关闭 |
 | 模型与计费 | 用你自己的订阅或 key："T3 Code does not resell tokens." FAQ 对"How much does T3 Code cost?"的回答是"Nothing. You pay your own model/agent providers." 额外的 provider 实例可以用 API key 或 OpenRouter |
-| 默认模型 | T3 Code 会自己设定 Codex 的默认：`DEFAULT_MODEL = "gpt-6-astra"`，并把默认挪到账号里能用的 `gpt-6-astra`、`gpt-5.6-sol`、`gpt-5.6-terra` 中的第一个，三个都没有时才用 Codex 自己的默认。Claude 兜底用 `claude-opus-5-5`；其他 provider 沿用各自会话或账号的模型。源码里默认启用的 provider 实例是 Codex 和 Claude，其余八个 driver 默认关闭；之后新 thread 沿用"your last provider, model, and options"。后台文字任务（标题、commit、PR 文案）默认用 Codex 实例的 `gpt-6-luna`，推理强度 low |
+| 默认模型 | T3 Code 会自己设定 Codex 的默认：`DEFAULT_MODEL = "gpt-6.3-astra"`，并把默认挪到账号里能用的 `gpt-6.3-astra`、`gpt-6-astra`、`gpt-5.6-sol`、`gpt-5.6-terra` 中的第一个，四个都没有时才用 Codex 自己的默认。Claude 兜底用 `claude-opus-5-6`；其他 provider 沿用各自会话或账号的模型。源码里默认启用的 provider 实例是 Codex 和 Claude，其余八个 driver 默认关闭；之后新 thread 沿用"your last provider, model, and options"。后台文字任务（标题、commit、PR 文案）默认用 Codex 实例的 `gpt-6-luna`，推理强度 low |
 | 默认安全姿态 | 新 thread 默认 **Full access**（"Runs commands and edits without approval prompts"；源码里 `DEFAULT_RUNTIME_MODE = "full-access"`）。SECURITY.md：environment "is not a sandbox"，全权限会话"equals a shell as the server's OS user"，并且"is the default grant"。新装的后台服务"bind to localhost only" |
 | 最适合 | 已经在用 Claude Code 或 Codex（或两个都用）、想在自己的机器上用一个界面管并行 worktree thread、跨 agent 委派和手机审批的开发者 |
 | 主要代价 | 开箱模式就是不弹审批，审批得你自己打开；主机必须保持唤醒；版本还在 1.0 之前且发得很勤，好几项功能（workflows、linked environments、guest links）放在 Labs 里 |

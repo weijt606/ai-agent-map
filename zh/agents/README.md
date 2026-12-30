@@ -17,7 +17,7 @@
 | 前沿 agentic 模型 | [Claude Fable 5.2](claude-fable-5.md)、[Claude Opus 5](claude-opus-5.md)、[GPT-6 Astra](gpt-6-astra.md)、[GPT-5.5](gpt-5.5.md) | 在选要接入自己 agent 系统的模型，或在评估 Anthropic / OpenAI 系 agent 能力上限——天花板与其下的默认档是两个独立决策（Claude Code 的默认 Opus 9 月 22 日从 Opus 5 换成 Opus 5.5，12 月 21 日在多数方案上又换成 Opus 5.6） |
 | 开放权重 agentic 模型 | [Kimi K3](kimi-k3.md)、[GLM-5.3](glm-5.md)、[DeepSeek V4](deepseek-v4.md)、[Qwen3-Coder](qwen3-coder.md) | 想在自己托管、自己承担许可的权重上拿到前沿级能力的人；这几个之间，许可的差别比 benchmark 的差别更大 |
 | Agentic skills 框架 | [Superpowers](superpowers.md), [ECC](ecc.md), [gstack](gstack.md) | 想要一套方法论 + 可组合 skills 层、能接到 Claude Code、Codex、Cursor 等 agent 之上 |
-| 工作流 / orchestration layer | [oh-my-claudecode](oh-my-claudecode.md), [oh-my-codex](oh-my-codex.md), [Ruflo](ruflo.md), [Orca](orca.md), [Paperclip](paperclip.md), [T3 Code](t3-code.md), [Paseo](paseo.md), [herdr](herdr.md), [Paradev](paradev.md) | 已经在用 Claude Code 或 Codex，只想补强 teams、skills 和持久工作流（Ruflo 进一步推到跨机器联邦）；Orca 和 Paperclip 同时调度多个不同的 agent |
+| 工作流 / orchestration layer | [oh-my-claudecode](oh-my-claudecode.md), [oh-my-codex](oh-my-codex.md), [Ruflo](ruflo.md), [Orca](orca.md), [Paperclip](paperclip.md), [T3 Code](t3-code.md), [Paseo](paseo.md), [herdr](herdr.md), [Paradev](paradev.md), [Alma](alma.md) | 已经在用 Claude Code 或 Codex，只想补强 teams、skills 和持久工作流（Ruflo 进一步推到跨机器联邦）；Orca 和 Paperclip 同时调度多个不同的 agent |
 | 编辑器中心工作流 | [Grok Build 桌面版（原 Cursor）](cursor.md), [Devin Desktop](windsurf.md), [Google Antigravity](antigravity.md), [TRAE](trae.md), [Continue](continue.md) | 想让编辑器本身成为 agent 主表面 |
 | review-first 自动化 | [Cline](cline.md), [GitHub Copilot](github-copilot.md), [Automagik Genie](froge-code.md), [CoStrict](costrict.md), [Open Code Review](open-code-review.md) | 想把 review 和人工节奏留在核心（CoStrict 瞄准企业严格流程 + 私有化部署；Open Code Review 只做评审，为 CI 里的准确率调优） |
 | 通用自主 agent | [AutoGPT](autogpt.md), [Agent Zero](agent-zero.md), [BabyAGI](babyagi.md), [Julep](julep.md), [GenericAgent](generic-agent.md), [ml-intern](ml-intern.md), [WorkBuddy](workbuddy.md), [Kimi Work](kimi-work.md), [DeerFlow](deer-flow.md) | 想要通用自主任务执行（ml-intern 是 ML 工程取向的特化版） |
@@ -35,26 +35,27 @@
 
 它只是把最近一周 GitHub 快照里特别热的 agent 项目摆出来。顺序按 7 天增量；下面的 star 总数是这次更新目录时重新核对过的当前值。
 
-> **最后更新：** 2026-12-23 · **快照窗口：** 2026-12-16 → 2026-12-23（自上次更新以来的增量：**日历 7 天**，按抓取时间约 6.84 天，上个窗口 7.31 天；说明按实际时长）· **star 数：** 更新时点抓取
+> **最后更新：** 2026-12-30 · **快照窗口：** 2026-12-23 → 2026-12-30（自上次更新以来的增量：**日历 7 天**，按抓取时间约 6.60 天，上个窗口 6.84 天；说明按实际时长）· **star 数：** 更新时点抓取
 
 项目名链接指向上游 GitHub 仓库。本目录已收录的 profile，在"目录状态"列单独给出链接。
 
 | 排名 | 项目 | 当前 stars | 快照增量 | 目录状态 | 备注 |
 | --- | --- | --- | --- | --- | --- |
-| #1&#8288;（=） | [Orca](https://github.com/stablyai/orca) | 206.8k | +18,559 | [profile](orca.md) | **连续第六个窗口坐 #1**，持平（降 3%），只有 mattpocock/skills 的九连更长；**越过 20 万** |
-| #2&#8288;（=） | [T3 Code](https://github.com/pingdotgg/t3code) | 109.3k | +6,720 | [profile](t3-code.md) | 第三个可测窗口降 **17%**；**越过 10.5 万** |
-| #3&#8288;（=） | [mattpocock/skills](https://github.com/mattpocock/skills) | 355.8k | +6,612 | 候补（Skills 浪潮） | 涨 **17%**；领先 Superpowers 13,210；**越过 35.5 万** |
-| #4&#8288;（↑） | [Superpowers](https://github.com/obra/superpowers) | 342.6k | +3,597 | [profile](superpowers.md) | 持平（降 1%），没有提交；**越过 34 万** |
-| #5&#8288;（↓） | [ECC](https://github.com/affaan-m/ECC) | 327.2k | +3,371 | [profile](ecc.md) | 降 **11%**，连续第二个窗口放缓；396 个提交，没有发版；**越过 32.5 万** |
-| #6&#8288;（↑） | [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | 299.1k | +3,119 | [profile](deepseek-harness.md) | 持平（降 3%）；距 30 万还差 918 |
-| #7&#8288;（↑） | [Graphify](https://github.com/Graphify-Labs/graphify) | 164.2k | +2,563 | [profile](graphify.md) | 持平（降 4%）；两个版本 |
-| #8&#8288;（↑） | [anthropics/skills](https://github.com/anthropics/skills) | 211.1k | +2,485 | 候补（Skills 浪潮） | 持平（涨 4%）；一个提交；**越过 21 万** |
-| #9&#8288;（↓） | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | 275.6k | +2,184 | [profile](hermes-agent.md) | 降 **41%**，1.0 之后的跳涨还回一大半；**越过 27.5 万** |
-| #10&#8288;（新） | [OpenCode](https://github.com/anomalyco/opencode) | 235.5k | +1,978 | [profile](opencode.md) | 11-04 之后**第一次回榜**，涨 **33%**，`v2.6.0` 弃用 Electron；**越过 23.5 万** |
+| #1&#8288;（=） | [Orca](https://github.com/stablyai/orca) | 223.3k | +16,535 | [profile](orca.md) | **连续第七个窗口坐 #1**，持平（降 8%），只有 mattpocock/skills 的九连更长；**越过 22 万** |
+| #2&#8288;（=） | [T3 Code](https://github.com/pingdotgg/t3code) | 117.2k | +7,902 | [profile](t3-code.md) | 涨 **22%**，`v0.1.18` 把 Claude 默认换成 Opus 5.6；**越过 11.5 万** |
+| #3&#8288;（=） | [mattpocock/skills](https://github.com/mattpocock/skills) | 360.9k | +5,080 | 候补（Skills 浪潮） | 降 **20%**；领先 Superpowers 15,308；**越过 36 万** |
+| #4&#8288;（↑） | [ECC](https://github.com/affaan-m/ECC) | 331.8k | +4,602 | [profile](ecc.md) | 放缓两个窗口后涨 **41%**，没有发版；**越过 33 万** |
+| #5&#8288;（↑） | [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | 302.4k | +3,339 | [profile](deepseek-harness.md) | **越过 30 万**，涨 **11%**；六个预发布版 |
+| #6&#8288;（↓） | [Superpowers](https://github.com/obra/superpowers) | 345.6k | +2,982 | [profile](superpowers.md) | 降 **14%**，没有提交；**越过 34.5 万** |
+| #7&#8288;（↑） | [anthropics/skills](https://github.com/anthropics/skills) | 213.5k | +2,414 | 候补（Skills 浪潮） | 持平（涨 1%），没有提交 |
+| #8&#8288;（↓） | [Graphify](https://github.com/Graphify-Labs/graphify) | 166.6k | +2,335 | [profile](graphify.md) | 持平（降 6%）；六个版本；**越过 16.5 万** |
+| #9&#8288;（↑） | [OpenCode](https://github.com/anomalyco/opencode) | 237.7k | +2,173 | [profile](opencode.md) | 回榜第二个窗口，涨 **14%**；`v2.7.0` |
+| #10&#8288;（新） | [Open Code Review](https://github.com/alibaba/open-code-review) | 62.3k | +2,138 | [profile](open-code-review.md) | 11-25 之后**第一次回榜**，速度是上期的 3.2 倍，原因不明；**越过 6.2 万** |
 
 历史名次变化的趋势图见 [rankings/](../rankings/README.md)，那里还有按 star 总量排序的分类榜与垂类榜。
 
 **市场事件：**
+- **2026-12-23 → 12-30 —— Orca 连续第七个窗口坐 #1，DeepSeek Harness 越过 30 万，Open Code Review 回榜，Google 披露一起涉及 Gemini 代码的入侵** —— 日历 7 天，按抓取时间约 6.60 天对 6.84 天，所以比较按实际时长。**两期都可测的 79 个仓库里 37 个加速、42 个放缓**。前十持平，约 52,478/周。[Orca](orca.md) 持平（降 8%），约 17,530/周，越过 22 万；[T3 Code](t3-code.md) 涨 22%，越过 11.5 万。[mattpocock/skills](https://github.com/mattpocock/skills) 降 20%，领先 [Superpowers](superpowers.md)（降 14%）15,308；[ECC](ecc.md) 涨 41%。[DeepSeek Harness](deepseek-harness.md)（涨 11%，#5）越过 30 万。[Open Code Review](open-code-review.md)（#10）11-25 之后第一次回榜，速度是上期的 3.2 倍，原因不明；[Hermes Agent](hermes-agent.md) 以第 11 离榜。构成不变：skills 四席（全是通用集合，连续第十期），infra 三席，agent 三席。[jcode](jcode.md) 降 65%，上期的跳涨确认是尖峰。**模型层**：没看到新的旗舰语言模型；OpenAI 加了声音生成，GLM-5.4（已有模型）和 Hy4.1 flash 放出权重；Google 12 月 29 日说，Gemini 4 Hydrogen 和 Carbon 部分版本的代码被人从测试环境复制走；T3 Code `v0.1.18` 把 Claude 默认换成 Opus 5.6；上期漏记 Kimi K3.2 Flash（12 月 22 日）。新增一个 profile（[Alma](alma.md)）；四个仓库加入跟踪。安全公告：[Hermes Agent](hermes-agent.md)（五条，三条 High，1.1.0 起全部修复）。见 [market-events](../market-events.md)。
 - **2026-12-16 → 12-23 —— Orca 连续第六个窗口坐 #1，OpenCode 回榜，Hermes Agent 还回 1.0 之后跳涨的一大半，Claude Code 换用 Opus 5.6 和 Sonnet 5.6** —— 日历 7 天，按抓取时间约 6.84 天对 7.31 天，所以比较按实际时长。**两期都可测的 79 个仓库里 33 个加速、46 个放缓**。同口径看前十持平，约 52,386/周（降 5%）。[Orca](orca.md) 持平在约 18,994/周，越过 20 万；只有 mattpocock/skills 的九连更长。[T3 Code](t3-code.md) 守住 #2，但降 17%；[mattpocock/skills](https://github.com/mattpocock/skills) 涨 17%，领先 [Superpowers](superpowers.md) 13,210。[OpenCode](opencode.md)（涨 33%，#10）11-04 之后第一次回榜；[Hermes Agent](hermes-agent.md) 降 41%（#5 → #9）；[CLI-Anything](cli-anything.md) 离榜。构成：skills 四席（全是通用集合，连续第九期），infra 在连续四期四席之后降到三席，agent 三席。榜外 [jcode](jcode.md) 的速度是上期的 5.7 倍，没找到原因。**模型层：**[Claude Code](claude-code.md) `v2.1.354` 在 Claude Opus 5.6 和 Sonnet 5.6 发布当天（12 月 21 日）把它们设为多数方案的默认；Google 发布 Gemini Helium（12 月 18 日）；GPT-Ada 只对选定伙伴开放；Mistral 5 Flash Preview 开放权重（12 月 16 日）。Replit 收购 [Cline](cline.md)（12 月 16 日）。没有新 profile。安全公告：[LiteLLM](litellm.md)（27 条，两条 Critical）、[eve](eve.md)（Critical，0.83.0 修复）、[n8n](n8n.md)（七条）、[Hermes Agent](hermes-agent.md)（High，1.0.1 修复）和 [LangGraph](langgraph.md)（Low）。见 [market-events](../market-events.md)。
 - **2026-12-09 → 12-16 —— Orca 连续第五个窗口坐 #1，T3 Code 越过 10 万，Hermes Agent 发 1.0 后速度翻倍，Codex 把 GPT-6.3 Astra 设为默认** —— 日历 7 天，按抓取时间约 7.31 天对 5.70 天，所以比较按实际时长。**两期都有增量的 71 个仓库里 30 个加速、41 个放缓**（其中两个 star 变少）。上榜的还是上期那十个仓库，约 55,409/周，上期 50,937（涨 9%）。[Orca](orca.md) 涨 13% 到约 19,551/周；连坐五期超过 Hermes Agent 4 月的四连，只有 mattpocock/skills 的九连更长。[T3 Code](t3-code.md) 守住 #2（涨 18%），越过 10 万。[Hermes Agent](hermes-agent.md)（涨 109%，#10 → #5）和 [DeepSeek Harness](deepseek-harness.md)（涨 34%，#8 → #7）加速；[ECC](ecc.md) 在主分支重新有提交的窗口降 23%；[Superpowers](superpowers.md) 持平，发布 `v7.1.0`。构成：infra 四席（连续第四期），skills 四席（全是通用集合，连续第八期），agent 两席。12 月 9 日进入跟踪的八个仓库出了第一个增量，[CC Switch](cc-switch.md) 最高，第 11。[Understand Anything](understand-anything.md) 搬到 `KnowifyLab`。**模型层：**[Codex CLI](codex.md) `rust-v0.177.3` 在 GPT-6.3 Astra（12 月 11 日）发布当天把它设为默认；[Goose](goose.md) `v1.63.0` 把 Anthropic 默认换成 Sonnet 5.5；DeepSeek-V4.1-Flash-1214 开放权重（12 月 12 日）；Copilot 12 月 14 日下线五个模型，Kimi K3 改到 12 月 18 日。新 profile：[Skydive](openai-skydive.md)（OpenAI，12 月 14 日）；新的 Gemini agent 记在 [Gemini Task](gemini-task.md) 下。安全公告：[OpenCode](opencode.md)（High，2.2.6 修复）、[Paseo](paseo.md)（八条）、[ZeroClaw](zeroclaw.md)（High）和 [n8n](n8n.md)（八条）。见 [market-events](../market-events.md)。
 - **2026-12-03 → 12-09 —— Orca 连续第四个窗口坐 #1，T3 Code 第一个可测增量就拿 #2，Hermes Agent 到了 1.0，Codex 把一部分审批交给自动审查** —— 日历 6 天，按抓取时间约 5.70 天对 8.00 天，所以比较按实际时长（上一期的 7.71 天是时区算错，已在下面更正）。**两期都有增量的 61 个仓库里 19 个加速、42 个放缓。**同口径（把 T3 Code 换成上期就可测的下一个仓库）前十席持平，约 45,702/周；靠的是 [Orca](orca.md)，涨 23% 到约 17,322/周，其余九席降 10%。**Orca 连坐四期，追平 Hermes Agent 4 月那一轮。**[T3 Code](t3-code.md) 12 月 3 日起跟踪，拿到 #2，按覆盖缺口补上读。[mattpocock/skills](https://github.com/mattpocock/skills)（涨 17%）和 [ECC](ecc.md)（涨 12%）提速；[Superpowers](superpowers.md)（降 22%）和 [CLI-Anything](cli-anything.md)（降 50%）继续回落，三者都没有提交。[DeepSeek Harness](deepseek-harness.md) 跌到 #8，是它最低的名次；[Hermes Agent](hermes-agent.md) 回到 #10，并发布 `v1.0.0`。[Paperclip](paperclip.md) 和 addyosmani/agent-skills 离榜。结构：infra 四席（连续第三个窗口）、skills 四席、agent 两席。**模型层：**没有正式版换默认模型；[Codex CLI](codex.md) `rust-v0.175.0` 让符合条件的 OpenAI 会话默认用自动审批审查。上一期漏记了 Qwen4-35B-A3B 开放权重（12 月 3 日）。Copilot 12 月 14 日下线六个模型（12-16 更新：五个按 12 月 14 日下线，Kimi K3 改到 12 月 18 日）。Hermes Agent 发布一条 Medium 级公告，`0.23.4` 已修复。12 月 3 日收录的八个仓库进入跟踪。见[市场事件](../market-events.md)。
@@ -163,7 +164,7 @@
 | [Open Interpreter](open-interpreter.md) | runtime / tools | 是（Apache-2.0） | 从 Codex 分出来的编码 agent，面向低成本模型和开放模型 | 2026-12-27 按仓库 README 核验 |
 | [LiteLLM](litellm.md) | infrastructure | MIT，企业版目录除外 | 100+ LLM provider 的统一 API 网关 | 已核验 |
 | [Claude Code Router](claude-code-router.md) | infrastructure / 网关 | 是 | 带桌面控制面板的本地模型网关，把 Claude Code、Codex 等 agent 的请求在你的服务商之间路由；独立项目，不是 Anthropic 的 | 已对照 README、仓库内文档、默认配置源码和 v3.1.6 核验 |
-| [CC Switch](cc-switch.md) | infrastructure / 配置切换 | 是 | 给编码 CLI 切换供应商的桌面应用，可选本地代理，统一管理 MCP、skill 和提示词 | 已对照 README、SECURITY.md、CHANGELOG、源码和 v4.0.47 核验 |
+| [CC Switch](cc-switch.md) | infrastructure / 配置切换 | 是 | 给编码 CLI 切换供应商的桌面应用，可选本地代理，统一管理 MCP、skill 和提示词 | 已对照 README、SECURITY.md、CHANGELOG 和源码核验，最近一次对照 v4.0.65 |
 | [Pydantic AI](pydantic-ai.md) | platform | 是 | 类型安全 Python agent 框架，结构化输出 | 已核验 |
 | [Flowise](flowise.md) | runtime / tools | Apache-2.0，企业版代码除外；仓库已归档 | 拖拽式 LLM 应用和 agent 可视化构建器 | 已核验 |
 | [Automagik Genie](froge-code.md) | automation | 是 | 在 Claude Code 或 Codex 里完成规划、编写和独立评审 | 2026-12-27 已核验 |
@@ -188,6 +189,7 @@
 | [Paseo](paseo.md) | 多 agent 编排 | 是 | "agentic development environment"：一个 daemon 把你已有的编程 agent 放进各自的 worktree 并行跑，桌面、手机、网页、CLI 四端接入，agent 之间可跨 provider 互相委派 | 已对照仓库 README、文档、源码默认值和最新发布核实 |
 | [herdr](herdr.md) | 终端编排 | 是 | 一个 Rust 单文件的类 tmux 终端工作区，追踪每个 pane 里的 agent 是在工作、被卡住还是空闲，并提供 CLI 和 socket API 来启动、发 prompt、等待 agent | 已对照仓库 README、文档、源码默认值和最新发布核实 |
 | [Paradev](paradev.md) | 多 agent 编排 | 是 | 开源桌面工作区（原名 Superset），在并行 worktree 里跑 Claude Code、Codex 等 22 个 CLI agent；内置的 Claude Code 与 Codex 预设跳过权限确认 | 已对照 README、LICENSE、CLA、SECURITY.md、仓库内文档、源码默认值和 desktop-v2.0.13 核验 |
+| [Alma](alma.md) | 多 agent 编排 | 是 | 开源的电脑和手机应用，把 Claude Code、Codex、Pi 等 agent 显示成聊天，告诉你哪个在等你；也自带 agent。自带的 agent 在桌面端执行有风险的命令前会问，在服务器版默认直接执行 | 已对照 README、LICENSE、SECURITY.md、文档和提交 9589490 的源码默认值核实；没有实际运行 |
 | [Paperclip](paperclip.md) | 多 agent 编排 | 是 | 自托管控制平面，像管公司一样管 agent 团队：关联目标的工单、组织架构、预算、审批和定时 routine | 2026-10-28 对仓库 README、文档与 GitHub 元数据核验 |
 | [OpenHuman](openhuman.md) | 自托管 / 本地 runtime | 是 | 早期 beta 助手，连接 100 多个应用；记忆默认托管 | 2026-12-27 已核验 |
 | [CodeGraph](codegraph.md) | runtime / agent 上下文 | 是 | 为 Claude Code、Cursor、Codex CLI、opencode、Hermes Agent 服务的预索引代码知识图谱 + MCP server | 2026-05 trending 期间已核验 |
@@ -210,17 +212,17 @@
 | [QM](qm.md) | harness 框架 / 多人协作 | 是（MIT） | Y Combinator 的多人协作 agent，跑在 Slack 和 web：按人和按房间分作用域、自托管，用 Pi 运行 | 2026-12-28 按仓库核验 |
 | [Omnigent](omnigent.md) | harness 框架 / 元 harness | 是（Apache-2.0） | 元 harness，在一个会话里混用 Claude Code、Codex、Cursor、OpenCode、Hermes、Pi，带策略与云沙箱 | 已按仓库核验 |
 | [Langfuse](langfuse.md) | 观测 / 评估 | 开放内核（核心 MIT，`ee/` 为商业许可） | 开源的 agent 观测、评估与 prompt 管理（观察 agent，不运行 agent） | 已按仓库核验 |
-| [ChatGPT dots](chatgpt-dots.md) | 个人 agent | 否 | OpenAI 放在 ChatGPT 里的常驻 agent——GPT-6 Astra、自己的云电脑，可在 Slack、Teams 和电话里找到；仅限 Pro，欧洲不可用 | 2026-10-21 按一手页面核验 |
-| [Skydive](openai-skydive.md) | 个人 agent | 否 | OpenAI 在 macOS 版 ChatGPT 桌面应用里的实时电脑操作——当着你的面操作你自己的 Mac，可用语音或文字随时纠正；欧洲经济区、英国、瑞士以外的 Pro，以及 Business Premium | 2026-12-16 按一手页面核验 |
-| [Gemini Task](gemini-task.md) | 个人 agent | 否 | Gemini 应用的 agent 模式（原 Spark）——在 Google Workspace 与 Chrome 里定时干活，公开列出确认清单 | 2026-10-21 按一手页面核验 |
-| [Claude（Cowork）](claude-cowork.md) | 个人 agent | 否 | Cowork 已并入 Claude 应用——任务可定时、在隔离的云端会话里持续运行，三种命名清楚的审批模式 | 2026-10-21 按一手页面核验 |
-| [Claude Duet](claude-duet.md) | 个人 agent | 否 | Anthropic 独立的主动型 agent 应用：早间简报、每隔几小时查一次你的账号、自己的虚拟机，发送、付款、签字、删除前都要你批准；美国候补名单 | 2026-10-28 按一手页面核验 |
+| [ChatGPT dots](chatgpt-dots.md) | 个人 agent | 否 | OpenAI 放在 ChatGPT 里的常驻 agent——GPT-6 Astra、自己的云电脑，可在 Slack、邮件和电话里找到；Plus、Pro、Business 可用，含欧洲 | 2026-12-30 按一手页面核验 |
+| [Skydive](openai-skydive.md) | 个人 agent | 否 | OpenAI 在 macOS 和 Windows 版 ChatGPT 桌面应用里的实时电脑操作——当着你的面操作你自己的电脑，可用语音或文字随时纠正；欧洲经济区、英国、瑞士以外的 Pro，以及 Business Premium | 2026-12-30 按一手页面核验 |
+| [Gemini Task](gemini-task.md) | 个人 agent | 否 | Gemini 应用的 agent 模式（原 Spark）——在 Google Workspace 与 Chrome 里定时干活，公开列出确认清单 | 2026-12-30 按一手页面核验 |
+| [Claude（Cowork）](claude-cowork.md) | 个人 agent | 否 | Cowork 已并入 Claude 应用——任务可定时、在隔离的云端会话里持续运行，三种命名清楚的审批模式 | 2026-12-30 按一手页面核验 |
+| [Claude Duet](claude-duet.md) | 个人 agent | 否 | Anthropic 独立的主动型 agent 应用：早间简报、每隔几小时查一次你的账号、自己的虚拟机，设计上会在重要操作前先问你，但不保证每次都问；欧洲经济区、英国、瑞士不可用 | 2026-12-30 按一手页面核验 |
 | [Muse（Meta）](meta-muse.md) | 个人 agent | 否 | Meta 在自家应用和 WhatsApp 里的跑腿 agent——专属云端虚拟机、一次性卡号付款，已在美国、欧盟、英国、印度、日本等地开放 | 2026-12-28 按一手页面核验 |
 | [Instinct](instinct.md) | 个人 agent | 否 | 独立公司做的个人 agent，在 iMessage、RCS、Telegram、Signal 或自家应用里发消息、打电话就能用——预订、下单、付账单，并称购买前会先问你；默认用于训练，可退出 | 2026-12-28 按一手页面核验 |
-| [Grok Bot](grok-bot.md) | 个人 agent | 否 | SpaceX 的一组常驻 Bot，共用 Grok Build（原 Cursor）云上的一台电脑，可按计划重跑保存的技能 | 2026-10-21 按一手页面核验 |
-| [Cue（Manus）](manus-cue.md) | 个人 agent | 否 | Manus 的个人 agent 应用，每个 agent 都有自己的邮箱、电话、钱包和电脑；邀请制抢先体验 | 2026-10-21 按一手页面核验 |
-| [豆包](doubao.md) | 个人 agent | 否 | 字节跳动的助手，带工作任务模式，以及在合作手机上操作其他应用的系统级手机助手（Beta） | 2026-10-21 按一手页面核验 |
-| [千问 App](qwen-app.md) | 个人 agent | 否 | 阿里的消费级应用变成了跑腿 agent——成品交付、定时任务、外卖、酒店和政务 | 2026-10-21 按一手页面核验 |
+| [Grok Bot](grok-bot.md) | 个人 agent | 否 | SpaceX 的一组常驻 Bot，共用 Grok Build（原 Cursor）云上的一台电脑，可按计划重跑保存的技能 | 2026-12-30 按一手页面核验 |
+| [Cue（Manus）](manus-cue.md) | 个人 agent | 否 | Manus 的个人 agent 应用，每个 agent 都有自己的邮箱、电话、钱包和电脑；邀请制抢先体验 | 2026-12-30 按一手页面核验 |
+| [豆包](doubao.md) | 个人 agent | 否 | 字节跳动的助手，带工作任务模式，以及在合作手机上操作其他应用的系统级手机助手（Beta） | 2026-12-30 按一手页面核验 |
+| [千问 App](qwen-app.md) | 个人 agent | 否 | 阿里的消费级应用变成了跑腿 agent——成品交付、定时任务、外卖、酒店和政务 | 2026-12-30 按一手页面核验 |
 | [AutoGLM](autoglm.md) | 个人 agent | 部分（框架） | 智谱的手机操作 agent：一个在云手机上干活的免费应用，加上能操作你自己手机的 Apache-2.0 框架 Open-AutoGLM | 2026-10-21 按一手页面核验 |
 | [元宝](yuanbao.md) | 个人 agent | 否 | 腾讯的免费助手，Hy3 Agent 功能交付办公文件——WorkBuddy 同一模型家族的消费级那一端 | 2026-10-21 按一手页面核验 |
 | [Today](today-ai.md) | 个人 agent | 否 | 主打记忆与主动帮助的个人 AI 助理：早晚间简报、定时任务、云端电脑和 Chrome 插件；关键步骤由你确认；中国版 + 国际版 | 2026-10-31 按一手页面核验 |

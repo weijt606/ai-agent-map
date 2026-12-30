@@ -13,9 +13,9 @@
 | 厂商 | SpaceX，品牌名 SpaceXSI（之前叫 xAI） |
 | 路线 | 消费级个人 agent |
 | 开源 | 否 |
-| 形态 | 桌面应用（macOS、Windows、Linux）、移动应用（iPhone、iPad、Android）；也可在 X 上 `@bot`，但尚未覆盖所有地区 |
+| 形态 | 桌面应用（macOS、Windows、Linux）、移动应用（iPhone、iPad、Apple Watch、Android）；也能在 Slack 里用，在 Microsoft Teams 里要通过共享的 Team Bot；可在 X 上 `@bot`，但尚未覆盖所有地区 |
 | 状态 | **2026-08-11** 起 beta；9 月 3 日推出企业版 |
-| 在哪里跑 | **你所有的 Bot 共用一台云端电脑**（文件、浏览器会话、应用登录都共享），**在 Grok Build（原 Cursor）的云上**，位于**美国** |
+| 在哪里跑 | **你所有的 Bot 共用一台云端电脑**（文件、浏览器会话、应用登录都共享），**在 Grok Build（原 Cursor）的云上**，位于**美国**。只有你允许，Bot 才会在你自己的电脑上运行命令 |
 | 模型 | 不由你选——"Grok Bot manages model selection"，没有模型选择器；每个请求发往"a first-party SpaceXSI model or a third-party model"（安全页，2026-11-11 核对；原先写的是 Cursor 负责模型选择） |
 | 使用条件 | 2026-10-12 起包含在 X Subscription 的 **Premium、Super、Ultra**，Plus 不含 |
 | 最适合 | 需要几个各管一摊、能在群聊里协作的常驻 agent |
@@ -40,7 +40,7 @@
 
 ## 权限与数据
 
-Bot 以登录成员的身份行事，没有自己的凭证。需要审批的动作会展示拟执行的操作及其输入，你可以选 **Allow once**（允许一次）、**Always allow**（保存为匹配规则）或 **Deny**（拒绝）。训练方面："开启 Privacy Mode 时，客户数据不会用于训练"——这个承诺绑定在 Privacy Mode 上，不是无条件的。
+个人 Bot 以登录成员的身份行事，除了一个邮箱地址，没有自己的账号（[安全页](https://docs.grok.com/grok-bot/security.md)）。共享的 Team Bot 是例外，还能用所有者或管理者添加的连接器和密钥。需要审批的动作会展示拟执行的操作及其输入，你可以选 **Allow once**（允许一次）、**Always allow**（保存为匹配规则）或 **Deny**（拒绝）。训练方面："开启 Privacy Mode 时，客户数据不会用于训练"——这个承诺绑定在 Privacy Mode 上，不是无条件的。
 
 ## 结论
 

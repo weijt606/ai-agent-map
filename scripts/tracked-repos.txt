@@ -86,3 +86,7 @@ ParadevAI/Paradev
 elie222/rakazo
 n8n-io/nod
 NanmiCoder/cc-haha
+openai/openai-agents-python
+google/adk-python
+mastra-ai/mastra
+yetone/alma

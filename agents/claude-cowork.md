@@ -6,7 +6,7 @@
 
 One-line take: Anthropic's personal agent is no longer a separate product — **Cowork merged into the Claude app on Sept 16 2026**, so the same Claude that chats now takes a task, schedules it, keeps working in an isolated cloud session after you close your laptop, and drives Chrome through Claude in Chrome — with three named approval modes you pick per task.
 
-> **Update, Oct 28 2026:** Cowork is no longer Anthropic's *only* consumer agent. On Oct 21 Anthropic opened a waitlisted research preview of **[Claude Duet](claude-duet.md)**, a separate app (US only during the preview; on Pro, Max and Ultra per its help page, corrected 2026-11-03) in which Claude works as a proactive agent on its own virtual machine with a browser, built around Opus 5.5, asking approval before it sends, pays, signs or deletes. Anthropic says it lives apart from the main Claude app "for now". See the [personal agents](../comparisons/personal-agents.md#recent-changes) log.
+> **Update, Oct 28 2026, revised Dec 30:** Cowork is no longer Anthropic's *only* consumer agent. On Oct 21 Anthropic opened a preview of **[Claude Duet](claude-duet.md)**, a separate app in which Claude works as a proactive agent on its own virtual machine with a browser. It left preview on Dec 10 and is now on Pro, Max, Ultra and Team, outside the EEA, the UK and Switzerland. It lives in its own app, apart from the main Claude app. See the [personal agents](../comparisons/personal-agents.md#recent-changes) log.
 
 ## Quick Read
 
@@ -15,11 +15,11 @@ One-line take: Anthropic's personal agent is no longer a separate product — **
 | Vendor | Anthropic |
 | Route | Consumer personal agent |
 | Open source | No |
-| Form factor | The Claude app on desktop (macOS, Windows), web and mobile; **Claude in Chrome** extension for browser actions |
-| Status | Cowork GA on desktop **Apr 9 2026**; web and mobile with remote sessions (beta) **July 7**; Claude in Chrome GA on every paid plan **Aug 26**; Cowork and chat merged **Sept 16**, rolling out to Pro and Max first, Team and Free later |
+| Form factor | The Claude app on desktop (macOS, Windows, Linux in beta), web and mobile; **Claude in Chrome** extension for browser actions |
+| Status | Cowork GA on desktop **Apr 9 2026**; web and mobile with remote sessions (beta) **July 7**; Claude in Chrome GA on every paid plan **Aug 26**; Cowork and chat merged **Sept 16**, rolling out to Pro and Max first. Cowork is on every paid plan; the merged experience is on Pro, Max and Ultra, and on Team and Enterprise where it is turned on ([checked 2026-12-30](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork)) |
 | Where it runs | Cloud tasks run "in an isolated, temporary environment on Anthropic's servers", created for that session; computer use on your own machine is also available |
 | Model | Anthropic's current models (see [Opus 5](claude-opus-5.md), [benchmarks & billing](../comparisons/benchmarks-and-billing.md)) |
-| Access | Paid plans: **Pro** and **Max** |
+| Access | Paid plans: **Pro**, **Max**, **Ultra**, **Team** and **Enterprise** |
 | Best for | Chatting and delegating in one app, with work that continues after you close the laptop |
 | Main cost | When it uses your own computer there is no sandbox, so you have to choose the approval mode with care |
 | Official page | https://claude.com/resources/articles/cowork-is-now-claude |
@@ -34,13 +34,13 @@ The map profiles Anthropic's coding agent ([Claude Code](claude-code.md)) and it
 
 ## When Not To Pick It
 
-- You are on Team or Free and need it now: the merged experience reaches Pro and Max first.
+- You are on Free: Cowork is on paid plans.
 - You want the agent to be contained when it uses your own computer. Anthropic says plainly that computer use "has no sandbox between Claude and what's on your screen".
 - You want it to run in other Chromium browsers or on mobile browsers: Claude in Chrome does not.
 
 ## Permissions And Data
 
-Three approval modes: **Manually approve**, **Automatically approve** (Claude still reviews each action for safety before it runs) and **Skip all approvals** (nothing checks its actions). In every mode it asks before permanently deleting files. Anthropic recommends manual approval for sensitive files, new tools and anything hard to undo, such as sending messages or making purchases. In Chrome, a safety classifier validates each action before it runs. Memory works across chat and Cowork (since Aug 25 2026), is listed item by item under Settings → Memory where you can edit or delete it, keeps topics such as health or beliefs out unless you turn on sensitive topics, and is on by default for Free, Pro and Max. Training on consumer plans is your choice: if you allow it, data is retained for five years; if not, the 30-day retention period continues.
+Three approval modes: **Manually approve**, **Automatically approve** (an automated check screens actions for safety) and **Skip all approvals** (nothing checks its actions). Connector settings change this: in Auto, most connector tools you set to "Always allow" run without that check, and a tool set to "Always ask" (rolling out) asks even in Skip. By default it asks before permanently deleting files in folders you connected. In the new Claude experience the choice is Auto, "rolling out as the default on Pro, Max, Ultra, and Team plans", or Manual, the default on Enterprise except in the Chrome side panel: check which one you are on. Anthropic recommends manual approval for sensitive files, new tools and anything hard to undo, such as sending messages or making purchases. In Chrome, a safety classifier validates each action before it runs. Memory works across chat and Cowork (since Aug 25 2026), is listed item by item under Settings → Memory where you can edit or delete it, keeps topics such as health or beliefs out unless you turn on sensitive topics, and is on by default for Free, Pro and Max. Training on consumer plans is your choice: if you allow it, data is retained for five years; if not, the 30-day retention period continues.
 
 ## Bottom Line
 

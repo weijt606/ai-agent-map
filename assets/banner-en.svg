@@ -32,7 +32,7 @@
 <text x="154" y="75" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">Cline</text>
 <text x="154" y="94" font-size="15" font-weight="400" fill="#4a4946" text-anchor="middle">GitHub Copilot</text>
 <circle cx="64" cy="226" r="17" fill="#fff" stroke="#0b0b0b" stroke-width="4"/>
-<text x="64" y="232" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">9</text>
+<text x="64" y="232" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="middle">10</text>
 <text x="94" y="213" font-size="17" font-weight="700" fill="#0b0b0b" text-anchor="start">Orchestration</text>
 <text x="94" y="232" font-size="15" font-weight="400" fill="#4a4946" text-anchor="start">oh-my-claudecode</text>
 <text x="94" y="251" font-size="15" font-weight="400" fill="#4a4946" text-anchor="start">oh-my-codex</text>
@@ -100,7 +100,7 @@
 <rect x="456" y="262" width="368" height="136" rx="26" fill="#0b0b0b" stroke="#fff" stroke-width="6"/>
 <text x="640" y="334" font-size="54" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="-1.5">AI Agent Map</text>
 <text x="640" y="369" font-size="18" font-weight="500" fill="#d5d7dc" text-anchor="middle">Start here. Pick the one that fits.</text>
-<text x="46" y="418" font-size="18" font-weight="700" fill="#0b0b0b" text-anchor="start">121 profiles · 16 routes · 5 decisions</text>
+<text x="46" y="418" font-size="18" font-weight="700" fill="#0b0b0b" text-anchor="start">122 profiles · 16 routes · 5 decisions</text>
 <text x="46" y="444" font-size="15" font-weight="400" fill="#4a4946" text-anchor="start">Number in a station = profiles</text>
 <text x="46" y="467" font-size="15" font-weight="400" fill="#4a4946" text-anchor="start">Updated 2026-12-23</text>
 <rect x="972" y="200" width="268" height="166" rx="10" fill="#16181d"/>

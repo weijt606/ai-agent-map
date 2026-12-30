@@ -730,5 +730,14 @@
     "profile": "agents/mastra.md",
     "scope": "in",
     "tracked": false
+  },
+  "yetone/alma": {
+    "display": "Alma",
+    "category": "infra",
+    "vertical": null,
+    "group": "orchestration",
+    "profile": "agents/alma.md",
+    "scope": "in",
+    "tracked": false
   }
 }

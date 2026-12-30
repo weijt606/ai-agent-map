@@ -73,7 +73,7 @@ README 的标语是"the runtime your coding agents live on."文档说得更直�
 
 ## 和本地图其他条目的关系
 
-herdr 和 [Orca](orca.md) 在同一条赛道上：两者都不自带 agent，都把你已有的 CLI agent 并排跑起来并追踪哪个需要你。Orca 的做法是一个围绕 git worktree 搭建的桌面应用，带 diff 审阅、浏览器和手机伴侣 app；herdr 的做法是一个终端复用器，带持久 pane、SSH 机器和可以让 agent 来驱动的 CLI/socket API。[Paperclip](paperclip.md) 在更高一层，给 agent 角色、工单、预算、例行任务和审批。[Ruflo](ruflo.md) 在 Claude Code 之上做 swarm 和记忆；herdr 既不加记忆也不加 swarm 模型，保持与 agent 无关。
+herdr 和 [Orca](orca.md) 在同一条赛道上：两者都不自带 agent，都把你已有的 CLI agent 并排跑起来并追踪哪个需要你。Orca 的做法是一个围绕 git worktree 搭建的桌面应用，带 diff 审阅、浏览器和手机伴侣 app；herdr 的做法是一个终端复用器，带持久 pane、SSH 机器和可以让 agent 来驱动的 CLI/socket API。[Paperclip](paperclip.md) 在更高一层，给 agent 角色、工单、预算、例行任务和审批。[Ruflo](ruflo.md) 在 Claude Code 之上做 swarm 和记忆；herdr 既不加记忆也不加 swarm 模型，保持与 agent 无关。另一位开发者做的 [Alma](alma.md) 可以把 Herdr TUI 里的 agent 显示成电脑和手机上的聊天。
 
 ## 结论
 

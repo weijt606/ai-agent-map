@@ -122,9 +122,10 @@ QM 和 Omnigent 打分面很宽，因为它们补的正是单循环 harness 刻�
 | [Paseo](../agents/paseo.md) | ◐ | ● | ○ | ● | ● | ◐ | ◐ | ● | ● |
 | [herdr](../agents/herdr.md) | ○ | ◐ | ○ | ● | ● | ○ | ○ | ◐ | ● |
 | [Paradev](../agents/paradev.md) | ◐ | ● | ○ | ● | ● | ◐ | ◐ | ● | ◐ |
+| [Alma](../agents/alma.md) | ● | ● | ◐ | ● | ● | ◐ | ◐ | ● | ● |
 | [Paperclip](../agents/paperclip.md) | ◐ | ◐ | ○ | ● | ● | ◐ | ● | ◐ | ● |
 
-看点：**编排**就是它们存在的理由。oh-my-claudecode、oh-my-codex 和 Ruflo 给基座 agent 加上 teams、skills 和持久工作流，其中 Ruflo 在多机联邦上走得最远。Orca 和 Paperclip 则横跨许多不同的 agent：Orca 是并行 worktree 的工作台，它的 bot 现在是 README 主打的功能，补上了**调度**（●）和自己的记忆（◐）；审批给 ◐，因为它启动 agent 时默认关掉权限确认（2026-12-23 重新打分），Paperclip 是带工单、预算和 routine 的受治理组织（**调度** ●；审批给 ◐，因为它驱动的 harness 默认全自动）。[T3 Code](../agents/t3-code.md)、[Paseo](../agents/paseo.md) 和 [herdr](../agents/herdr.md) 同样驱动你已有的 agent。T3 Code 和 Paseo 从一个 server 或 daemon 出发，配桌面、网页和手机客户端；T3 Code 的审批是 ◐，因为新 thread 默认 Full access，Paseo 的是 ◐，因为策略取决于各 provider 自己的模式。herdr 是终端那一端：类 tmux 的工作区加 CLI 和 socket API，审批是 ○，因为决定留在各 agent 自己的界面里，调度是 ○。 [Paradev](../agents/paradev.md)（原名 Superset）和 Orca 是同一种并行 worktree 桌面形态。审批给 ◐，因为内置的 Claude Code 与 Codex 预设带着跳过权限的参数启动，聊天默认 Full access；部署控制给 ◐，因为远程访问、手机端、自动化和云端工作区都走厂商的付费套餐。
+看点：**编排**就是它们存在的理由。oh-my-claudecode、oh-my-codex 和 Ruflo 给基座 agent 加上 teams、skills 和持久工作流，其中 Ruflo 在多机联邦上走得最远。Orca 和 Paperclip 则横跨许多不同的 agent：Orca 是并行 worktree 的工作台，它的 bot 现在是 README 主打的功能，补上了**调度**（●）和自己的记忆（◐）；审批给 ◐，因为它启动 agent 时默认关掉权限确认（2026-12-23 重新打分），Paperclip 是带工单、预算和 routine 的受治理组织（**调度** ●；审批给 ◐，因为它驱动的 harness 默认全自动）。[T3 Code](../agents/t3-code.md)、[Paseo](../agents/paseo.md) 和 [herdr](../agents/herdr.md) 同样驱动你已有的 agent。T3 Code 和 Paseo 从一个 server 或 daemon 出发，配桌面、网页和手机客户端；T3 Code 的审批是 ◐，因为新 thread 默认 Full access，Paseo 的是 ◐，因为策略取决于各 provider 自己的模式。herdr 是终端那一端：类 tmux 的工作区加 CLI 和 socket API，审批是 ○，因为决定留在各 agent 自己的界面里，调度是 ○。 [Paradev](../agents/paradev.md)（原名 Superset）和 Orca 是同一种并行 worktree 桌面形态。审批给 ◐，因为内置的 Claude Code 与 Codex 预设带着跳过权限的参数启动，聊天默认 Full access；部署控制给 ◐，因为远程访问、手机端、自动化和云端工作区都走厂商的付费套餐。[Alma](../agents/alma.md) 把运行在 herdr 软件里的 agent 显示成电脑和手机上的聊天，还自带一个 agent，所以**工具使用**是 ●。审批给 ◐：它自己的 agent 在桌面端执行有风险的命令前会问，但改文件、浏览器和 MCP 工具、子 agent 和定时任务不问，在 Alma Server 上默认什么都不问。记忆给 ◐，因为只有 Alma 自己的 agent 用得到。
 
 ## 自建框架
 

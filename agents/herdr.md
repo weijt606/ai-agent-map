@@ -73,7 +73,7 @@ Low to start: `curl -fsSL https://herdr.dev/install.sh | sh`, `brew install herd
 
 ## Relationship To The Rest Of This Map
 
-herdr sits in the same lane as [Orca](orca.md): neither ships an agent, both run the CLI agents you already have side by side and track which one needs you. Orca does it as a desktop app built around git worktrees, with diff review, a browser and a phone companion; herdr does it as a terminal multiplexer, with persistent panes, SSH machines and a CLI/socket API that agents can drive. [Paperclip](paperclip.md) works a layer higher, giving agents roles, tickets, budgets, routines and approvals. [Ruflo](ruflo.md) builds swarms and memory on top of Claude Code; herdr adds neither memory nor a swarm model and stays agent-agnostic.
+herdr sits in the same lane as [Orca](orca.md): neither ships an agent, both run the CLI agents you already have side by side and track which one needs you. Orca does it as a desktop app built around git worktrees, with diff review, a browser and a phone companion; herdr does it as a terminal multiplexer, with persistent panes, SSH machines and a CLI/socket API that agents can drive. [Paperclip](paperclip.md) works a layer higher, giving agents roles, tickets, budgets, routines and approvals. [Ruflo](ruflo.md) builds swarms and memory on top of Claude Code; herdr adds neither memory nor a swarm model and stays agent-agnostic. [Alma](alma.md), by another developer, can show the agents in Herdr TUI as chats on a computer or phone.
 
 ## Bottom Line
 

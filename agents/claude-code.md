@@ -28,6 +28,7 @@ One-line take: Claude Code is Anthropic's coding agent. It works mainly in your 
 - You only want detached background execution and later review.
 - You need a fully open-source self-hosted stack.
 - You do not want to manage permissions, tools, or local environment behavior.
+- You expect to be asked before each action without changing a setting. From v2.1.283, terminal and VS Code sessions [start in auto mode](https://code.claude.com/docs/en/permission-modes), where a classifier model reviews actions instead of you; Manual mode asks first.
 
 ## Capability Shape
 

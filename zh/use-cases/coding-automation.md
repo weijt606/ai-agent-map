@@ -4,9 +4,20 @@
 [![EN](https://img.shields.io/badge/EN-English-2563eb?style=for-the-badge&labelColor=1d4ed8)](../../use-cases/coding-automation.md)
 [![主页](https://img.shields.io/badge/%E8%BF%94%E5%9B%9E-%E4%B8%BB%E9%A1%B5-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-这个页面不回答“agent 能不能写代码”。
+**没有对所有人都最好的编码 agent，最适合你工作方式的，才是对你最好的**。下表为六种常见情况各给一个起点，并写明理由和代价。
 
-现在这个问题已经不重要了。真正重要的是：你的代码工作流更适合哪一种 operating model。
+## 哪个适合你
+
+| 你的情况 | 先看 | 理由 | 代价 | 也可以比较 |
+| --- | --- | --- | --- | --- |
+| 在终端里一起改代码 | [Claude Code](../agents/claude-code.md) | 直接在你的本地仓库里工作，终端和 IDE 都能用 | 不开源；围绕 Claude 模型；新版本启动时默认由分类器而不是你来审查操作，想逐项确认要切到 Manual 模式 | [Codex CLI](../agents/codex.md)、[OpenCode](../agents/opencode.md) |
+| 要开源，还要自选模型 | [OpenCode](../agents/opencode.md) | MIT 许可证，不绑定模型厂商 | 模型要自己选、自己配置；它的 README 仍把桌面版标为测试版 | [Pi](../agents/pi.md)、[Goose](../agents/goose.md) |
+| 把明确的任务派出去，过后再检查 | [Codex](../agents/codex.md) | 留下日志和测试结果供你检查 | 除 CLI 外不开源；云端任务不适合离线或严格自托管 | [GitHub Copilot](../agents/github-copilot.md)、[Devin](../agents/devin.md)，两者同样把任务交到云端 |
+| 从搭环境到验证都交出去 | [Devin](../agents/devin.md) | 由厂商托管，从搭环境到验证一条流程做完 | 不开源；云端 agent 不能自托管；目标不清楚时不合适；结果仍要你审查 | [Codex](../agents/codex.md)、[OpenHands](../agents/openhands.md)（可自托管） |
+| 主要在编辑器里工作 | [Grok Build 桌面版（原 Cursor）](../agents/cursor.md) | 本地编辑、云端 agent 和代码审查在一个产品里 | 不开源；云端 agent 和它的代码审查需要 Premium 及以上，或旧的付费套餐；即使用自己的 API key，请求也会经过它的服务器 | [Devin Desktop](../agents/windsurf.md)、[GitHub Copilot](../agents/github-copilot.md) |
+| 重要操作都要先批准 | [Cline](../agents/cline.md) | 开源；读取、编辑、命令、浏览器和 MCP 可以分别设置要不要批准 | 要先设置：按扩展的代码，默认跑命令会问你，改文件不会；CLI 默认全部自动批准。2026 年 12 月被 Replit 收购，已停止注册新的 Cline 账号，要用自己的模型 key 或本地模型 | [Claude Code](../agents/claude-code.md) 的 Manual 模式、[Goose](../agents/goose.md) 的 Manual Approval 模式，两者同样要自己打开 |
+
+这些起点是编辑判断：对应产品的档案写明它适合这种情况，其他产品也可能同样适合你。这不是排名，我们也没有把这些产品放在一起实测。如果还没想好需要哪一类 agent，先看[哪个 AI agent 最好？](which-ai-agent-is-best.md)
 
 ## 先看结论
 
@@ -29,8 +40,7 @@
 | 我要 Anthropic 的后台 / 定时 / 管理式路径 | [Claude Managed Agents](../agents/claude-managed-agents.md) |
 | 我要一个覆盖本地编码、后台 agent 和集成的 AI 编辑器 | [Grok Build 桌面版（原 Cursor）](../agents/cursor.md) |
 | 我要一个专用 AI 编辑器，还能跑本地和云端 agent（原 Windsurf） | [Devin Desktop](../agents/windsurf.md) |
-| 我要开源编辑器扩展，模型完全由我自己选 | [Continue](../agents/continue.md) |
-| 我要编辑器内强审批、强控制 | [Cline](../agents/cline.md) |
+| 我要在编辑器里按操作类型设置批准 | [Cline](../agents/cline.md) |
 | 我要企业标准化 AI 编码，带评审和私有化部署 | [CoStrict](../agents/costrict.md) |
 | 我要 CI 里可复现、行级精确的代码评审，又不想付通用 agent 的 token 账 | [Open Code Review](../agents/open-code-review.md) |
 | 我要把好几个 harness 收到同一套审批和花费策略下 | [Omnigent](../agents/omnigent.md) |
@@ -60,7 +70,7 @@
 | --- | --- | --- |
 | 本地协作型 | [Claude Code](../agents/claude-code.md), [Aider](../agents/aider.md), [Kimi Code](../agents/kimi-code.md), [MiMoCode](../agents/mimocode.md), [CodeWhale](../agents/codewhale.md), [OpenCode](../agents/opencode.md), [Gemini CLI](../agents/gemini-cli.md) / [Google Antigravity](../agents/antigravity.md), [Qwen Code](../agents/qwen-code.md), [CodeBuddy](../agents/codebuddy.md), [Grok Build 终端版](../agents/grok-build.md), [ZCode](../agents/zcode.md) | 边聊边做，节奏快，操作感强 |
 | 底层 agent 之上的工作流层 | [oh-my-claudecode](../agents/oh-my-claudecode.md), [oh-my-codex](../agents/oh-my-codex.md), [Ruflo](../agents/ruflo.md), [Orca](../agents/orca.md), [Paperclip](../agents/paperclip.md) | 保留 Claude Code 或 Codex 作为执行引擎，再往上叠可复用 orchestration（Orca 和 Paperclip 同时调度多个不同的 agent） |
-| 编辑器中心工作流 | [Grok Build 桌面版（原 Cursor）](../agents/cursor.md), [Devin Desktop](../agents/windsurf.md), [Continue](../agents/continue.md), [Google Antigravity](../agents/antigravity.md) | 编辑器本身就是选型的一部分 |
+| 编辑器中心工作流 | [Grok Build 桌面版（原 Cursor）](../agents/cursor.md), [Devin Desktop](../agents/windsurf.md), [Google Antigravity](../agents/antigravity.md) | 编辑器本身就是选型的一部分 |
 | 云端委派型 | [Codex](../agents/codex.md), [Devin](../agents/devin.md) | 先交任务，再回来 review |
 | 管理式后台路径 | [Claude Managed Agents](../agents/claude-managed-agents.md) | 更偏定时、后台、程序化 Anthropic 工作流 |
 | review-first 自动化 | [Cline](../agents/cline.md), [GitHub Copilot](../agents/github-copilot.md), [Automagik Genie](../agents/froge-code.md), [CoStrict](../agents/costrict.md), [Open Code Review](../agents/open-code-review.md) | 让 agent 很强，但把合并和节奏留给人（Open Code Review 是纯评审那一端——只留评论，从不落改动） |
@@ -100,9 +110,9 @@
 | oh-my-codex | 给 Codex 带来更清晰的 clarify-plan-execute operating model | 配置更多、流程更重，而且最佳路径通常离不开 tmux |
 | Grok Build 桌面版（原 Cursor） | 一个打磨完整的表面把编辑、委派、集成都串起来 | 产品边界更宽，而且闭源属性很明确 |
 | GitHub Copilot | 本地、CLI、cloud 都能串起来 | 最佳体验更依赖 VS Code / GitHub |
-| Cline | 编辑器内强能力 + 强审批 | 高频审批会带来摩擦 |
+| Cline | 编辑器内工作，可按操作类型设置批准 | 默认改文件前不询问；2026 年 12 月起归 Replit |
 | Devin Desktop（原 Windsurf） | 编辑器加一个统一列表，管理本地、第三方和 Devin 云端 agent | 闭源，有用量限制，扩展默认来自 Open VSX |
-| Continue | 开源、模型完全自由、支持团队配置共享 | 模型配置自己管——上手门槛比开箱即用产品高 |
+| Continue | 开源，模型自选 | 已停止维护；已被 Cursor 收购 |
 | OpenHands | 一个自托管界面管理多个 coding agent，还能做自动化 | 后端要自己跑，默认 npm 安装没有隔离 |
 | Devin | 托管式执行很直接 | 自定义和控制边界更少 |
 | Goose | 开源本地 agent，加 extensions、MCP 和共享配置 | 产品边界比纯 coding 更宽 |

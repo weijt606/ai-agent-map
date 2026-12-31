@@ -8,6 +8,24 @@
 
 > **最近复核：** 2026-12-30（读不到的页面见下方记录）· 下面每条事实都来自厂商自己的页面、帮助中心或应用商店页面，标注 *媒体* 的除外。格子里写 **?** 表示厂商没有一手文档说明——不代表产品没有这个能力。
 
+## 哪个适合你
+
+**没有对所有人都最好的个人 agent，要看你想交出去什么，以及你能接受谁看到数据**。先查地区：比如 Gemini Task 和 Claude Duet 在欧洲经济区、英国和瑞士都不能用。
+
+| 你的情况 | 先看 | 理由 | 代价 | 也可以比较 |
+| --- | --- | --- | --- | --- |
+| 预订、账单、购物等杂事 | [Muse](../agents/meta-muse.md) | 在自己的云端电脑上填表、预订、购物；Meta 称每次购买都需要你批准 | 默认用对话训练；在多数地区，对有其他 Meta 账号资料的新用户，还默认把兴趣摘要传给 Instagram 和 Facebook；Meta 在运行服务需要时可以接触你的数据 | [Instinct](../agents/instinct.md)（最近一次报道时仍需邀请，*媒体*）、[Gemini Task](../agents/gemini-task.md) |
+| 连续几周跟进一件事 | [ChatGPT dots](../agents/chatgpt-dots.md) | OpenAI 的说法是，它会留意变化，把要决定的事带给你 | Free 和 Go 不能用；会用到你的 ChatGPT 记忆和你启用的每个插件；个人方案的内容可能用于训练，除非你关闭 | [Claude Duet](../agents/claude-duet.md)（付费方案；欧洲经济区、英国、瑞士不能用） |
+| 要多个分工不同的助手 | [Grok Bot](../agents/grok-bot.md) | 多个 Bot 可以互相发消息、交接任务 | 以测试版推出；需要 The X Subscription 的 Premium 及以上方案，或部分旧方案；不能选模型，云端电脑在美国；只有打开 Privacy Mode 才排除用你的数据训练 | [Cue](../agents/manus-cue.md)（需邀请） |
+| 提问和交办办公任务用同一个应用 | [Claude（Cowork）](../agents/claude-cowork.md) | 在云端会话里跑的任务，合上电脑后可以继续 | 只有付费方案能用；要用到你的文件或屏幕的任务，电脑得开着，而且操作屏幕时没有沙箱；你允许时，对话会用于训练 | [ChatGPT dots](../agents/chatgpt-dots.md)、[WorkBuddy](../agents/workbuddy.md)（分中国版和国际版） |
+| 日常都在 Gmail 和 Google 文档里 | [Gemini Task](../agents/gemini-task.md) | Google 把它和自家应用直接连在一起 | 欧洲经济区、英国、瑞士、尼日利亚不能用；只支持个人账号；必须一直开启 History，部分对话会由人工审阅；对话是否用于训练由一项设置决定 | [Claude Duet](../agents/claude-duet.md)（付费方案；欧洲经济区、英国、瑞士同样不能用） |
+| 在中国，想要办公成品和定时任务 | [豆包](../agents/doubao.md) | 工作任务模式能交付办公文件，也能定时运行 | 个人版内容可能用于训练，除非你关闭；手机助手已于 2026 年 12 月 14 日停止代为操作应用（*媒体*） | [千问](../agents/qwen-app.md)、[元宝](../agents/yuanbao.md)（可交付办公文件；没有找到定时任务的官方说明） |
+| 想自己运行 | [Hermes Agent](../agents/hermes-agent.md) | 开源、可自托管，有长期记忆 | 模型、权限和记忆都要自己管 | [OpenClaw](../agents/openclaw.md) |
+
+这里的闭源产品大多会视设置把你的内容用于训练，开始用之前先查这项设置，细节见下面的第三个问题。
+
+这些起点是编辑判断：对应产品的档案写明它适合这种情况，其他产品也可能同样适合你。这不是排名，我们也没有把这些产品放在一起实测。依据是厂商自己的页面，标注之处另有媒体报道。
+
 ## 为什么这里没有热度排名
 
 本地图的其他部分用 GitHub star 给开源项目排名，这是任何人都能核对的公开数字。闭源消费级产品没有对应的东西：下载量、月活和应用商店排名要么是二手转述，要么口径不一，要么根本不公布。用它们拼出来的排名看着精确，实际上是编的。所以本页只做**收录和比较**，变化体现在页面底部的"最近变化"记录里。
@@ -27,7 +45,7 @@
 | [Instinct](../agents/instinct.md) | Spear Street Technology（独立公司） | iMessage、RCS、Telegram、Signal、电话；iPhone 和 Android 应用；WhatsApp 仅限英国、欧洲经济区、以色列、土耳其、巴西 | iPhone 应用 2026-12-16 发布；截至 12 月 11 日仍需邀请（*媒体*） | 厂商只说“手机和电脑”，没说在哪里 | 没有公布；第三方大模型 | 美国、英国、加拿大、印度、日本等地的 App Store；我们查的八个欧盟区没有 |
 | [Grok Bot](../agents/grok-bot.md) | SpaceX（之前叫 xAI） | 桌面 + 移动应用、Apple Watch；Slack；Microsoft Teams（仅 Team Bot）；X 上 `@bot` | 2026-08-11 起 Beta | Grok Build（原 Cursor）云上一台共享云电脑，位于美国；你允许时可用你的电脑 | 由 Grok Bot 选择，无选择器 | 算力在美国 |
 | [Cue](../agents/manus-cue.md) | Manus | 网页、macOS、Windows、iOS、Android；Apple Messages 和 WhatsApp | 抢先体验，仅限邀请 | 每个 agent 一台电脑 | ? | ? |
-| [豆包](../agents/doubao.md) | 字节跳动 | 应用（手机、PC、网页）；合作手机上的系统服务 | 已上线；手机操作为 Beta（2026-09-14，*媒体*） | 字节跳动的云电脑或你自己的电脑；**你手机的系统层** | 豆包模型 | 中国 |
+| [豆包](../agents/doubao.md) | 字节跳动 | 应用（手机、PC、网页） | 已上线；手机操作 2026-09-14 起为 Beta，2026-12-14 已下线（*媒体*） | 字节跳动的云电脑或你自己的电脑 | 豆包模型 | 中国 |
 | [千问 App](../agents/qwen-app.md) | 阿里巴巴 | 应用（手机、PC）、网页 | 已上线 | 阿里服务及合作服务；PC 版在你自己的电脑上 | 千问 | 中国 |
 | [AutoGLM](../agents/autoglm.md) | 智谱 | 应用；开源框架 | 应用最近更新 2026-07-09 | 云手机 + 云电脑；或经 ADB/HDC 操作你的手机 | AutoGLM-Phone-9B | 中国（应用） |
 | [元宝](../agents/yuanbao.md) | 腾讯 | 应用 | Agent 功能自 2026-07-06 | 腾讯服务 | 上线时为 Hy3；App Store 更新说明称 Hy4 已上线（2026-11-06） | 中国 |
@@ -48,24 +66,25 @@
 | [Instinct](../agents/instinct.md) | ● | ? | ○ | ? | ○ | ? | ◐ | — |
 | [Grok Bot](../agents/grok-bot.md) | ● | ◐ | ● | ◐ | ● | ● | ◐ | — |
 | [Cue](../agents/manus-cue.md) | ● | ? | ◐ | ○ | ◐ | ● | ◐ | — |
-| [豆包](../agents/doubao.md) | ◐ | ● | ● | ● | ◐ | ? | ◐ | — |
+| [豆包](../agents/doubao.md) | ◐ | ● | ● | ◐ | ◐ | ? | ◐ | — |
 | [千问 App](../agents/qwen-app.md) | ● | ● | ● | ◐ | ◐ | ? | ? | — |
 | [AutoGLM](../agents/autoglm.md) | ● | ○ | ? | ● | ? | ? | ? | ● |
 | [元宝](../agents/yuanbao.md) | ○ | ● | ? | — | ? | ? | ? | — |
 | [Today](../agents/today-ai.md) | ◐ | ◐ | ● | ◐ | ● | ? | ◐ | — |
 
-几个难打的格子是怎么打的：**你的设备**只有在 agent 操作你手里那部手机上的应用（豆包的系统服务；AutoGLM 的开源框架）或实时操作你的整个桌面时（Skydive）才给 ●，能用你的电脑或浏览器给 ◐，只在厂商机器上干活给 ○。**审批控制**在厂商写明了逐动作确认规则或分级授权时给 ●（dots 的自动审查与自定义规则、Gemini 的确认清单、Claude 的三种模式、Duet 在重要操作前先问你，并有禁止清单，但定时任务不一定会问、Muse 的 Sentinel），有控制但不完整或较粗时给 ◐（Grok Bot 的 Auto Review 不覆盖所有副作用；Cue 的预算与逐笔付款确认；Instinct 说敏感操作和购买前会先问你，但我们没有找到操作清单或逐项规则的说明；豆包在电脑上有三种授权模式和高风险确认，手机上只靠应用级 SAEP 声明；Today 只写了提交表单、下单、付款等"关键步骤"由你确认或接手，可随时接管或停止）。
+几个难打的格子是怎么打的：**你的设备**只有在 agent 操作你手里那部手机上的应用（AutoGLM 的开源框架）或实时操作你的整个桌面时（Skydive）才给 ●，能用你的电脑或浏览器给 ◐，只在厂商机器上干活给 ○。**审批控制**在厂商写明了逐动作确认规则或分级授权时给 ●（dots 的自动审查与自定义规则、Gemini 的确认清单、Claude 的三种模式、Duet 在重要操作前先问你，并有禁止清单，但定时任务不一定会问、Muse 的 Sentinel），有控制但不完整或较粗时给 ◐（Grok Bot 的 Auto Review 不覆盖所有副作用；Cue 的预算与逐笔付款确认；Instinct 说敏感操作和购买前会先问你，但我们没有找到操作清单或逐项规则的说明；豆包在电脑上有三种授权模式和高风险确认；Today 只写了提交表单、下单、付款等"关键步骤"由你确认或接手，可随时接管或停止）。
 
 ## 决定大多数选择的三个问题
 
 1. **它用谁的身份办事？** 这里几乎每个 agent 都以你的身份登录。ChatGPT dots 和 Grok Bot 还可以有自己的邮箱地址。[Cue](../agents/manus-cue.md) 给每个 agent 自己的邮箱、电话号码和钱包——对你的账号暴露更少，对它联系的人暴露更多。
-2. **它在谁的机器上干活？** 厂商的云电脑（dots、Duet、Muse、Grok Bot、Cue、AutoGLM 应用、Today），你的浏览器或电脑（Skydive、Gemini、Claude、Duet 的 Mac 应用、dots 连接的电脑、Mac 上的 Muse、电脑上的豆包和千问、Today 的 Chrome 插件），还是你手机的操作系统（豆包）。离你的设备越近，你交出去的权限越大。
-3. **厂商看不看得到、拿不拿去训练？** 默认设置下，Muse 的运营方能接触你的数据，对话也会用于训练，除非你关闭；Claude 是否训练由你选，保留期是 5 年对 30 天；个人方案的 ChatGPT dots、Cue 和豆包可能用你的内容训练，除非你关掉；Grok Bot 只在 Privacy Mode 下不训练；Gemini Task 要求开启 History（原名"保留活动记录"）；Today 两个版本都写明不用可识别的用户内容训练面向公众的基础模型，中国版数据原则上存在中国大陆，实时语音可能在新加坡处理、需另行同意。好几个产品根本没写这一点——把"没写"也当成一个答案。
+2. **它在谁的机器上干活？** 厂商的云电脑（dots、Duet、Muse、Grok Bot、Cue、AutoGLM 应用、Today），你的浏览器或电脑（Skydive、Gemini、Claude、Duet 的 Mac 应用、dots 连接的电脑、Mac 上的 Muse、电脑上的豆包和千问、Today 的 Chrome 插件），还是你自己的手机（AutoGLM 的开源框架）。离你的设备越近，你交出去的权限越大。
+3. **厂商看不看得到、拿不拿去训练？** 默认设置下，Muse 的运营方能接触你的数据，对话也会用于训练，除非你关闭；Claude 是否训练由你选，保留期是 5 年对 30 天；个人方案的 ChatGPT dots、Cue 和豆包可能用你的内容训练，除非你关掉；Grok Bot 只在 Privacy Mode 下不训练；Gemini Task 要求开启 History（原名"保留活动记录"），对话是否用于训练另由一项设置决定；Today 两个版本都写明不用可识别的用户内容训练面向公众的基础模型，中国版数据原则上存在中国大陆，实时语音可能在新加坡处理、需另行同意。好几个产品根本没写这一点——把"没写"也当成一个答案。
 
 ## 最近变化
 
 新的在前。本记录随每周更新刷新；已注明日期的条目不改写。
 
+- **2026-12-31** —— **豆包手机助手不再代为操作应用。** IT之家和财联社报道了团队公告：系统级智能体服务（包括替你点击和滑动）已于 12 月 14 日 22 点在努比亚 M153 和 NaviX Ultra 两款手机上下线，豆包应用和语音助手仍能用。我们没有找到公告原文。本页 12 月 30 日漏了这件事。“你的设备”由 ● 改为 ◐，因为应用仍可在你的电脑上执行任务。页面开头新增的表格已对照厂商页面核对，其他行没有重读。
 - **2026-12-30** —— **除下文注明的以外整页重读，八行已经过时。** **[Claude Duet](../agents/claude-duet.md)** 12 月 10 日结束研究预览，不用再排候补，Pro、Max、Ultra、Team 可用，欧洲经济区、英国、瑞士除外；12 月 21 日起，聊天和你发起的任务可以自己选模型。它的介绍文章现在写明"won't always ask first"（不一定先问），比如跑定时任务时，所以本页不再说它每次都等你批准。**[ChatGPT dots](../agents/chatgpt-dots.md)** 12 月 2 日起向 Plus 逐步开放，欧洲经济区、英国、瑞士的 Pro 用户也能用了；12 月 8 日起可以有自己的邮箱地址（先是 Pro 和 Business，Plus 12 月 15 日起逐步开放）。OpenAI 的 dots 页面不再列出 Microsoft Teams。**[Gemini Task](../agents/gemini-task.md)** 在"190+ countries"免费，按套餐跑在 Gemini Helium、Neon 或 Carbon 上；欧洲经济区、英国、瑞士、尼日利亚仍不可用。**[Skydive](../agents/openai-skydive.md)** 12 月 18 日上了 Windows。**[Grok Bot](../agents/grok-bot.md)** 也能在 Slack 里用，在 Microsoft Teams 里要通过共享的 Team Bot。**[Claude（Cowork）](../agents/claude-cowork.md)** 已覆盖所有付费套餐。能力格：Duet（Mac 应用）和 Grok Bot（你允许时可在你的电脑上运行命令）、千问（PC 版在你的电脑上执行任务）的"你的设备"由 ○ 改为 ◐；豆包和千问的隐私政策写明了记忆功能，"记忆"由 **?** 改为 ◐。dots、Cue 和豆包的训练条款也找到了。Muse、Instinct、AutoGLM、元宝没找到变化。读不到的有 x.ai/news、help.x.com，以及豆包手机助手、元宝、AutoGLM 只靠脚本渲染的官网；AutoGLM 的模型、记忆和审批条款没有重新核对。
 - **2026-12-28** —— **收录 [Instinct](../agents/instinct.md)**，本页第十四个 agent：独立公司做的个人 agent，在 iMessage、RCS、Telegram、Signal、电话和自家应用里用。它的 App Store 页面说敏感操作和购买前总会先问你，条款则不保证这些确认能防止出错。训练默认开启，可以退出。其余 agent 没有因此复核。
 - **2026-12-28** —— **对照 Meta 自己的页面重读了 Muse。** 它已在英国（11 月 24 日）、欧盟（12 月 7 日）和印度（12 月 16 日，先上 iPhone）开放，Meta 的商业页面还列出另外 16 个国家和地区。Muse Charm（12 月 3 日）是专为它做的设备，Muse Network（12 月 21 日）能把互相信任的人的 Muse 连起来。这次更正：对话默认用于训练，可以关闭，此前本地图写的是 Meta 没有说明；1Password 已经可用。交付成品和定时由 **?** 改为 ●，多 agent 由 **?** 改为 ◐（它会自己启动子 agent），你的设备由 ○ 改为 ◐（能操作 Mac）。这次只重读了 Muse。

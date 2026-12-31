@@ -4,34 +4,33 @@
 [![EN](https://img.shields.io/badge/EN-English-2563eb?style=for-the-badge&labelColor=1d4ed8)](../../agents/continue.md)
 [![主页](https://img.shields.io/badge/%E8%BF%94%E5%9B%9E-%E4%B8%BB%E9%A1%B5-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-一句话：Continue 是一个开源 IDE 扩展，支持接入任意模型（云端或本地），在 VS Code 或 JetBrains 里实现补全、对话、编辑和 agentic 工作流。
+一句话：Continue 是一个开源编码助手，可在 VS Code、JetBrains 和终端里使用，模型自己选。它已经停止维护：被 Cursor 收购，仓库只读，所以不建议现在开始用。
+
+> **已停止维护（2026-12-31 核对）**：[README](https://github.com/continuedev/continue) 写明仓库“is no longer actively maintained and is read-only for all users”（不再积极维护，对所有用户只读），2.0.0 是最后一个版本。[官网](https://continue.dev)写明 Continue 已被 Cursor 收购。Cursor 后来改名为 [Grok Build 桌面版](cursor.md)。下面的能力表描述的是停止维护之前的产品。
 
 ## 一眼判断
 
 | 项目 | 结论 |
 | --- | --- |
-| 厂商 | Continue Dev, Inc. |
+| 厂商 | Continue Dev, Inc.，已被 Cursor 收购 |
+| 状态 | 已停止维护，2.0.0 是最后一个版本 |
 | 路线 | 开源编辑器中心 AI 助手 |
 | 是否开源 | 是，Apache 2.0 |
-| 最适合 | 想自选模型、想本地/私有部署、想在团队内统一 assistant 配置又不想被厂商绑定的团队 |
-| 主要代价 | 模型配置自己负责——上手门槛比开箱即用产品更高 |
+| 最适合 | 已经在用、并接受它不再更新的人 |
+| 主要代价 | 项目不再提供修复和安全更新，模型也要自己配置 |
 | 官网 | https://continue.dev |
 | GitHub 仓库 | https://github.com/continuedev/continue |
 
 ## 什么时候选它
 
-- 你想完全控制 coding assistant 用哪个模型——云端 API、本地 Ollama、自托管端点都行。
-- 你在 VS Code 或 JetBrains 里工作，想要一个 GitHub Copilot 或 Grok Build（原 Cursor）的开源替代。
-- 你的团队需要通过 Continue Hub 共享和分发统一的 assistant 配置。
-- 你在意数据隐私，想让所有推理都在本地跑，不把代码发给第三方。
-- 你想要基于源码控制规则的 AI PR 检查，作为 GitHub status check 运行。
+- 你已经在用，它还能满足需要，并且你接受没有人再维护它。
+- 你想自己 fork：代码以 Apache 2.0 开源。
 
 ## 什么时候别选
 
-- 你想要零配置、开箱即用。Copilot 或 Grok Build（原 Cursor）更简单。
-- 你想要一个独立的 AI 原生 IDE，而不是一个扩展。看 [Grok Build 桌面版（原 Cursor）](cursor.md) 或 [Devin Desktop](windsurf.md)（原 Windsurf）。
-- 你想要最打磨的多文件编辑体验。Grok Build（原 Cursor）的专用编辑器更集成。
-- 你需要终端优先或 CLI agent 工作流。看 Claude Code 或 Aider。
+- 你现在正要选工具。想要编辑器里的开源助手，可以比较 [Cline](cline.md)，也先看看它自己换了东家的情况。
+- 你需要安全修复或对新模型的支持。
+- 你想要团队服务。依赖它的托管部分之前，先确认还在不在运行。
 
 ## 能力侧写
 
@@ -44,12 +43,12 @@
 | 模型灵活性 | 很强 | 云端、本地、自托管——任意 provider |
 | 团队配置 | 强 | Hub 和 Mission Control 统一分发 assistant 设置 |
 | CI 集成 | 中 | 通过 markdown 规则做 PR 检查 |
-| 独立 runtime | 无 | 纯扩展，依赖 VS Code 或 JetBrains |
+| 独立 runtime | 有限 | 有 CLI，主要形态是 VS Code 和 JetBrains 扩展 |
 
 ## 使用代价
 
-复杂度 Medium。工具本身免费，但模型层由你自己负责——选 provider、管 API key 或本地 GPU 资源、配置 assistant。有现成基础设施的团队会觉得很轻松；只想快速写代码的个人可能觉得配置成本不值得，不如直接买订阅产品。
+选 provider、管 key 或本地 GPU、配置 assistant 都由你负责。项目已经停止，编辑器或模型变化导致它不能用的风险也由你承担。
 
 ## 最后一句
 
-对模型层不想被锁定的团队，Continue 是一个很强的开源选择。代价很清楚：你拿到了完全控制权，但配置和模型成本也归你。
+Continue 曾让人用自选模型搭配开源助手。代码还在，但项目已经结束，现在不适合作为起点。

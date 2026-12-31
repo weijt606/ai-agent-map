@@ -92,7 +92,7 @@ QM and Omnigent score wide because they add the layer the single-loop harnesses 
 | [Open Code Review](../agents/open-code-review.md) | ● | — | — | ● | ◐ | ◐ | ○ | ● | ● |
 | [Automagik Genie](../agents/froge-code.md) | ● | ● | ○ | ● | ◐ | ● | — | ○ | ◐ |
 
-Standouts: Cline and CoStrict make **human approval** the whole point; CoStrict and Open Code Review are the two ● on **deployment control** (private, on-prem for CoStrict); CoStrict, Open Code Review and Automagik Genie take ● on **orchestration** (for CoStrict, a standardized requirement→review workflow).
+Standouts: Cline and CoStrict take ● on **human approval** (Cline for its separate approval settings, which you have to set up: by default it does not ask before file edits); Continue is no longer maintained *(both checked 2026-12-31)*; CoStrict and Open Code Review are the two ● on **deployment control** (private, on-prem for CoStrict); CoStrict, Open Code Review and Automagik Genie take ● on **orchestration** (for CoStrict, a standardized requirement→review workflow).
 
 [Open Code Review](../agents/open-code-review.md) is the odd shape in this group and worth reading carefully: it scores **—** on code execution and memory because it never runs your code and keeps no state beyond a resumable session, and only **◐** on human approval — not because humans are sidelined, but because it has no approval gate to offer: it comments and stops. Its **orchestration** ● is unusual for a review tool and is the actual product — deterministic file selection, bundling into concurrent sub-agents, and rule matching wrapped around the model. Its **delivery surfaces** ● covers a CLI, four CI systems, and plugins for Claude Code, Codex, Cursor, and OpenCode.
 

@@ -35,7 +35,7 @@ One-line take: Task is the agent mode of the Gemini app — introduced at I/O as
 ## When Not To Pick It
 
 - You are in the EEA, Switzerland, the UK or Nigeria, or on a work account.
-- You do not want activity retained: History must be on.
+- You do not want activity retained: History must be on. Google also says "a subset of chats are reviewed by human reviewers" ([privacy hub](https://support.google.com/gemini/answer/13594961)); whether your chats train its models is a separate control.
 - You want it to finish purchases or enter payment details unattended. By design it hands those steps back to you.
 
 ## Permissions And Data

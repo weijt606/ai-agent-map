@@ -83,7 +83,7 @@ Muse Code **没有公开仓库**，所以不进本地图的榜单。
 | [Grok Build 桌面版（原 Cursor）](../agents/cursor.md) | 订阅 / 席位；新套餐里其他厂商的模型从预付余额扣 | SpaceX |
 | [GitHub Copilot](../agents/github-copilot.md) | 订阅 / 席位；随 GitHub Enterprise 提供时从第一个请求起计量（2026-10-28） | GitHub |
 | [Devin](../agents/devin.md) | 托管席位 + 用量 | Cognition |
-| [Aider](../agents/aider.md)、[Cline](../agents/cline.md)、[Continue](../agents/continue.md) | **开源，自带 key** | 直接付模型 provider |
+| [Aider](../agents/aider.md)、[Cline](../agents/cline.md)、[Continue](../agents/continue.md)（已停止维护） | **开源，自带 key** | 直接付模型 provider |
 | [Pi](../agents/pi.md)、[jcode](../agents/jcode.md)、[OpenHands](../agents/openhands.md) | **开源 harness，自带 provider** | 直接付模型 provider |
 | [Kimi Code](../agents/kimi-code.md)、[MiMoCode](../agents/mimocode.md)、[CodeWhale](../agents/codewhale.md) | 开源，厂商模型 | Moonshot / 小米 API；CodeWhale 任意 provider（默认 DeepSeek） |
 | Muse Code（Meta）——*不在本图跟踪范围；无公开仓库* | 订阅计划（Everyday、High、Power、Maximum） + API token | Meta |

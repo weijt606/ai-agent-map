@@ -18,7 +18,7 @@
 | 开放权重 agentic 模型 | [Kimi K3](kimi-k3.md)、[GLM-5.3](glm-5.md)、[DeepSeek V4](deepseek-v4.md)、[Qwen3-Coder](qwen3-coder.md) | 想在自己托管、自己承担许可的权重上拿到前沿级能力的人；这几个之间，许可的差别比 benchmark 的差别更大 |
 | Agentic skills 框架 | [Superpowers](superpowers.md), [ECC](ecc.md), [gstack](gstack.md) | 想要一套方法论 + 可组合 skills 层、能接到 Claude Code、Codex、Cursor 等 agent 之上 |
 | 工作流 / orchestration layer | [oh-my-claudecode](oh-my-claudecode.md), [oh-my-codex](oh-my-codex.md), [Ruflo](ruflo.md), [Orca](orca.md), [Paperclip](paperclip.md), [T3 Code](t3-code.md), [Paseo](paseo.md), [herdr](herdr.md), [Paradev](paradev.md), [Alma](alma.md) | 已经在用 Claude Code 或 Codex，只想补强 teams、skills 和持久工作流（Ruflo 进一步推到跨机器联邦）；Orca 和 Paperclip 同时调度多个不同的 agent |
-| 编辑器中心工作流 | [Grok Build 桌面版（原 Cursor）](cursor.md), [Devin Desktop](windsurf.md), [Google Antigravity](antigravity.md), [TRAE](trae.md), [Continue](continue.md) | 想让编辑器本身成为 agent 主表面 |
+| 编辑器中心工作流 | [Grok Build 桌面版（原 Cursor）](cursor.md), [Devin Desktop](windsurf.md), [Google Antigravity](antigravity.md), [TRAE](trae.md), [Continue](continue.md)（已停止维护） | 想让编辑器本身成为 agent 主表面 |
 | review-first 自动化 | [Cline](cline.md), [GitHub Copilot](github-copilot.md), [Automagik Genie](froge-code.md), [CoStrict](costrict.md), [Open Code Review](open-code-review.md) | 想把 review 和人工节奏留在核心（CoStrict 瞄准企业严格流程 + 私有化部署；Open Code Review 只做评审，为 CI 里的准确率调优） |
 | 通用自主 agent | [AutoGPT](autogpt.md), [Agent Zero](agent-zero.md), [BabyAGI](babyagi.md), [Julep](julep.md), [GenericAgent](generic-agent.md), [ml-intern](ml-intern.md), [WorkBuddy](workbuddy.md), [Kimi Work](kimi-work.md), [DeerFlow](deer-flow.md) | 想要通用自主任务执行（ml-intern 是 ML 工程取向的特化版） |
 | 自建系统 | [LangChain](langchain.md), [LangGraph](langgraph.md), [CrewAI](crewai.md), [LlamaIndex](llamaindex.md), [Haystack](haystack.md), [Semantic Kernel](semantic-kernel.md), [DSPy](dspy.md), [Pydantic AI](pydantic-ai.md), [eve](eve.md), [Microsoft Agent Framework](microsoft-agent-framework.md), [OpenAI Agents SDK](openai-agents-sdk.md), [Google ADK](google-adk.md), [Mastra](mastra.md) | 想自己搭 agent system（eve 和 Mastra 还自带渠道、定时、沙箱和审批） |
@@ -112,7 +112,7 @@
 | [oh-my-codex](oh-my-codex.md) | multi-agent | 是 | Codex CLI 之上的工作流和 orchestration layer | 已核验 |
 | [Grok Build 桌面版（原 Cursor）](cursor.md) | platform | 否 | 覆盖本地编码、集成和后台 agent 的 AI 编辑器 | 已核验 |
 | [GitHub Copilot](github-copilot.md) | platform | 否 | VS Code / GitHub 里的多表面 agent 平台 | 已核验 |
-| [Cline](cline.md) | execution | 是 | approval-first 编辑器内 coding agent | 已核验 |
+| [Cline](cline.md) | execution | 是 | 编辑器内 coding agent，可设置哪些操作要批准 | 已核验 |
 | [Devin Desktop](windsurf.md) | platform | 否 | 原 Windsurf（2026-06-02 改名）：从 VS Code 派生的编辑器，自带 Devin Local agent，可通过 ACP 接入第三方 agent，并能连接云端 Devin | 2026-12-27 按 Cognition 官方文档、博客与更新日志核验 |
 | [Google Antigravity](antigravity.md) | platform | 否 | 谷歌的 agent 优先平台：agent 桌面应用、`agy` CLI、独立 IDE、六款编辑器扩展共用一套 harness；免费档按周封顶，付费档可用 Claude，配额不公布数字 | 2026-10-30 按谷歌官方文档、定价页与博客核验 |
 | [TRAE](trae.md) | platform | 否（另有 MIT 研究型 CLI：`bytedance/trae-agent`） | 字节跳动的 AI IDE：IDE 与 SOLO 模式，Agent 窗口跑并行、云端和定时任务，另有网页端和移动端；国际版与国内版的模型各自独立；CLI 只在国内版企业旗舰版 | 2026-10-30 按 docs.trae.ai、docs.trae.cn、定价页与隐私政策核验 |
@@ -125,7 +125,7 @@
 | [OpenClaw](openclaw.md) | platform | 是 | 多渠道、多设备、本地优先 runtime | 已核验 |
 | [LangChain](langchain.md) | platform | 是 | 快速搭自定义 agent 的高层框架 | 已核验 |
 | [LangGraph](langgraph.md) | platform | 是 | 长期运行、有状态 agent workflow 的底层框架 | 已核验 |
-| [Continue](continue.md) | platform | 是 | 支持自选模型的开源 IDE 扩展 | 已核验 |
+| [Continue](continue.md) | platform | 是；已停止维护 | 支持自选模型的开源 IDE 扩展，已被 Cursor 收购 | 2026-12-31 已核验 |
 | [Claude Fable 5.2](claude-fable-5.md) | model / agentic | 否 | Anthropic 的 Mythos 级天花板——Claude 系 agent 在 Opus 之上的按额度档 | 已按发布、恢复公告与 Claude Code changelog 核验 |
 | [Claude Opus 5](claude-opus-5.md) | model / agentic | 否 | 天花板之下的 Opus 档；9 月 22 日之前是 Claude Code 的默认 Opus，此后由 Opus 5.5 接替（12 月 21 日起多数方案的默认是 Opus 5.6 和 Sonnet 5.6） | 已按发布公告与一手价格页核验 |
 | [GPT-6 Astra](gpt-6-astra.md) | model / agentic | 否 | OpenAI 当前的前沿模型；公开版本在网安上受限 | 已按一手价格页与 Codex release note 核验；官方发布页无法直接抓取 |
@@ -221,7 +221,7 @@
 | [Instinct](instinct.md) | 个人 agent | 否 | 独立公司做的个人 agent，在 iMessage、RCS、Telegram、Signal 或自家应用里发消息、打电话就能用——预订、下单、付账单，并称购买前会先问你；默认用于训练，可退出 | 2026-12-28 按一手页面核验 |
 | [Grok Bot](grok-bot.md) | 个人 agent | 否 | SpaceX 的一组常驻 Bot，共用 Grok Build（原 Cursor）云上的一台电脑，可按计划重跑保存的技能 | 2026-12-30 按一手页面核验 |
 | [Cue（Manus）](manus-cue.md) | 个人 agent | 否 | Manus 的个人 agent 应用，每个 agent 都有自己的邮箱、电话、钱包和电脑；邀请制抢先体验 | 2026-12-30 按一手页面核验 |
-| [豆包](doubao.md) | 个人 agent | 否 | 字节跳动的助手，带工作任务模式，以及在合作手机上操作其他应用的系统级手机助手（Beta） | 2026-12-30 按一手页面核验 |
+| [豆包](doubao.md) | 个人 agent | 否 | 字节跳动的助手，工作任务模式能交付办公文件、运行定时任务；操作手机应用的服务已于 2026 年 12 月下线（据媒体报道） | 2026-12-30 按一手页面核验；下线信息来自媒体，2026-12-31 |
 | [千问 App](qwen-app.md) | 个人 agent | 否 | 阿里的消费级应用变成了跑腿 agent——成品交付、定时任务、外卖、酒店和政务 | 2026-12-30 按一手页面核验 |
 | [AutoGLM](autoglm.md) | 个人 agent | 部分（框架） | 智谱的手机操作 agent：一个在云手机上干活的免费应用，加上能操作你自己手机的 Apache-2.0 框架 Open-AutoGLM | 2026-10-21 按一手页面核验 |
 | [元宝](yuanbao.md) | 个人 agent | 否 | 腾讯的免费助手，Hy3 Agent 功能交付办公文件——WorkBuddy 同一模型家族的消费级那一端 | 2026-10-21 按一手页面核验 |

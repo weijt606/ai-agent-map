@@ -36,7 +36,7 @@
 
 - **你是在选编码 agent。** 面向仓库的活，本地图上其他任何条目都是更好的起点——包括腾讯自己的 [CodeBuddy](codebuddy.md)，它和 WorkBuddy 共用一个账号和同一份 credit 余额。
 - **你在意能不能读懂它做了什么。** 闭源、且带授权访问本地文件运行，和这里那些开源 harness 是本质不同的治理位置。这是实打实的取舍，不是形式问题——日志不归你的时候会失去什么，见[观测与评估](../comparisons/observability-and-evals.md)。
-- 你要在中国大陆平台之外用它。集成、模型选择和支持都是为那个市场建的。
+- 你在中国大陆以外，又需要这里写到的集成。国际版已于 2026 年 5 月推出（[TechNode](https://technode.com/2026/08/05/tencent-rolls-out-hy3-in-workbuddys-international-edition-with-limited-time-free-access/)，*媒体*）；本档案主要描述中国版，请先确认国际版提供什么。
 - 你需要模型透明：产品界面允许在多个大模型之间切换，但某一步具体由谁执行，产品页并没有钉死。
 
 ## 能力形状

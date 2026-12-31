@@ -4,34 +4,33 @@
 [![EN](https://img.shields.io/badge/EN-CURRENT-2563eb?style=for-the-badge&labelColor=1d4ed8)](continue.md)
 [![Home](https://img.shields.io/badge/HOME-README-0d9488?style=for-the-badge&labelColor=0f766e)](../README.md)
 
-One-line take: Continue is the open-source IDE extension that lets you bring any model — cloud or local — into VS Code or JetBrains for autocomplete, chat, editing, and agentic workflows.
+One-line take: Continue is an open-source coding assistant for VS Code, JetBrains and the terminal that works with the model you choose. It is no longer maintained: Cursor acquired it and the repo is read-only, so do not start with it.
+
+> **No longer maintained (checked 2026-12-31):** the [README](https://github.com/continuedev/continue) says the repository "is no longer actively maintained and is read-only for all users", under a "Final 2.0.0 Release". The [website](https://continue.dev) says "Continue was acquired by Cursor". Cursor itself has since been renamed the [Grok Build desktop app](cursor.md). The capability table below describes the product before that.
 
 ## Quick Read
 
 | Item | Conclusion |
 | --- | --- |
-| Vendor | Continue Dev, Inc. |
+| Vendor | Continue Dev, Inc., acquired by Cursor |
+| Status | No longer maintained; 2.0.0 is the final release |
 | Route | Open-source editor-centric AI assistant |
 | Open source | Yes, Apache 2.0 |
-| Best for | Teams that want model freedom, local/private hosting, or enterprise-wide assistant config without vendor lock-in |
-| Main cost | You own model setup — configuration overhead is higher than turnkey alternatives |
+| Best for | People who already use it and accept that it gets no more updates |
+| Main cost | No further fixes or security updates from the project, and you set up the model yourself |
 | Official website | https://continue.dev |
 | GitHub repo | https://github.com/continuedev/continue |
 
 ## When To Pick It
 
-- You want full control over which model powers your coding assistant — cloud APIs, local Ollama, or self-hosted endpoints.
-- You work in VS Code or JetBrains and want an open-source alternative to GitHub Copilot or Grok Build (formerly Cursor).
-- Your team needs to share and distribute custom assistant configs through Continue Hub.
-- You care about data privacy and want to run everything locally without sending code to third-party APIs.
-- You want AI-powered PR checks that run as GitHub status checks via source-controlled rules.
+- You already use it, it still works for you, and you accept that nobody is maintaining it.
+- You want to fork it: the code is open under Apache 2.0.
 
 ## When Not To Pick It
 
-- You want a plug-and-play experience with zero configuration. Copilot or Grok Build (formerly Cursor) are simpler to start with.
-- You want a standalone AI-native IDE, not an extension. Look at [Grok Build desktop app (formerly Cursor)](cursor.md) or [Devin Desktop](windsurf.md) (formerly Windsurf) instead.
-- You want the most polished multi-file editing UX out of the box. The purpose-built editor in Grok Build (formerly Cursor) is more integrated.
-- You need terminal-first or CLI agent workflows. Look at Claude Code or Aider instead.
+- You are choosing a tool now. For an open-source assistant in your editor, compare [Cline](cline.md), and read about its own change of owner first.
+- You need security fixes or support for new models.
+- You want a team service. Check whether the hosted parts still run before you rely on them.
 
 ## Capability Shape
 
@@ -44,12 +43,12 @@ One-line take: Continue is the open-source IDE extension that lets you bring any
 | Model flexibility | Very strong | Cloud, local, or self-hosted — any provider |
 | Team config | Strong | Hub and Mission Control for distributing assistant settings |
 | CI integration | Medium | PR checks via markdown rules |
-| Standalone runtime | None | Extension only, requires VS Code or JetBrains |
+| Standalone runtime | Limited | A CLI exists; the main surfaces are the VS Code and JetBrains extensions |
 
 ## Operating Cost
 
-Complexity is Medium. The tool itself is free, but you own the model layer — that means choosing a provider, managing API keys or local GPU resources, and configuring the assistant. Teams with existing infrastructure will find this easy; individuals who just want coding help may find the setup overhead not worth it compared to a subscription product.
+You choose the provider, manage keys or local GPUs, and configure the assistant. Since the project has stopped, you also carry the risk that editor or model changes break it.
 
 ## Bottom Line
 
-Continue is a strong open-source option for teams that want a coding assistant without vendor lock-in on the model layer. The trade-off is clear: you get full control, but you also own the configuration and model cost.
+Continue gave people an open-source assistant with their own choice of model. The code is still there, but the project has ended, so it is a poor starting point today.

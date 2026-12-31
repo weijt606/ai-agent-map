@@ -16,4 +16,5 @@ This directory is organized around the problem in front of you, not around produ
 
 ## Available Now
 
+- [Which AI agent is best?](which-ai-agent-is-best.md) — five questions to find the one that fits you
 - [How to choose an agent for coding automation](coding-automation.md)

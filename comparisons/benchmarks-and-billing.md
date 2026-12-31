@@ -83,7 +83,7 @@ Four things this tier changes:
 | [Grok Build desktop app (formerly Cursor)](../agents/cursor.md) | Subscription / seat; other vendors' models from prepaid credit on the new plans | SpaceX |
 | [GitHub Copilot](../agents/github-copilot.md) | Subscription / seat; where Copilot comes with GitHub Enterprise, metered from the first request (Oct 28 2026) | GitHub |
 | [Devin](../agents/devin.md) | Managed seat + usage | Cognition |
-| [Aider](../agents/aider.md), [Cline](../agents/cline.md), [Continue](../agents/continue.md) | **Open source, bring your own key** | The model provider directly |
+| [Aider](../agents/aider.md), [Cline](../agents/cline.md), [Continue](../agents/continue.md) (no longer maintained) | **Open source, bring your own key** | The model provider directly |
 | [Pi](../agents/pi.md), [jcode](../agents/jcode.md), [OpenHands](../agents/openhands.md) | **Open source harness, BYO provider** | The model provider directly |
 | [Kimi Code](../agents/kimi-code.md), [MiMoCode](../agents/mimocode.md), [CodeWhale](../agents/codewhale.md) | Open source, vendor models | Moonshot / Xiaomi APIs; CodeWhale any provider (DeepSeek default) |
 | Muse Code (Meta) — *not tracked on this map; no public repository* | Subscription plans (Everyday, High, Power, Maximum) + API tokens | Meta |

@@ -10,7 +10,7 @@
 	<a href="https://aiagentmap.dev/en/"><img src="assets/banner-en.svg" alt="AI Agent Map drawn as a transit diagram: five colored lines, one per decision, radiate from a central title; each station is a route with its profile count and up to two sample projects, beside a board of this week's top star gains" width="100%" /></a>
 </p>
 
-AI Agent Map is a practical, visual-first guide for comparing mainstream AI agents, agent platforms, runtimes, and orchestration tools.
+AI Agent Map helps you find the AI agent that fits your needs. Compare agents and tools side by side, and see who each one suits and who should skip it.
 
 The goal is simple: help readers get to a sensible shortlist faster.
 

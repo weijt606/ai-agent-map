@@ -10,7 +10,7 @@
 	<a href="https://aiagentmap.dev/zh/"><img src="../assets/banner-zh.svg" alt="画成地铁线路图的 AI Agent Map：五条彩色线路从中央标题向外发散，对应五类决策，每个站是一条路线，标有收录项目数和最多两个代表项目，旁边的发车牌是本周涨星最快的项目" width="100%" /></a>
 </p>
 
-AI Agent Map 是一个更偏实用、偏可视化的仓库，用来横向比较主流 AI agent、agent 平台、runtime 和 orchestration 工具。
+AI Agent Map 帮你找到适合自己的 AI agent：横向对比各种 agent 和工具，看清每一个适合谁、不适合谁。
 
 目标很简单：帮读者更快得到一个靠谱的 shortlist。
 

@@ -14,7 +14,7 @@
 | --- | --- |
 | 厂商 | Cline（2026-12-16 起归 Replit） |
 | 路线 | 编辑器内 coding agent，可设置批准 |
-| 是否开源 | 是 |
+| 是否开源 | 是，[Apache-2.0](https://github.com/cline/cline/blob/HEAD/LICENSE) |
 | 最适合 | 强控制、本地编辑器工作流 |
 | 主要代价 | 要自己设置哪些操作需要批准，每次批准都会打断工作 |
 | 官网 | https://docs.cline.bot/ |

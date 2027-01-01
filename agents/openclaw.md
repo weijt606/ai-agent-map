@@ -12,7 +12,7 @@ One-line take: OpenClaw is an open-source agent platform you host yourself. It c
 | --- | --- |
 | Vendor | OpenClaw Foundation (independent nonprofit) |
 | Route | Self-hosted runtime / gateway |
-| Open source | Yes |
+| Open source | Yes, [MIT](https://github.com/openclaw/openclaw/blob/HEAD/LICENSE) |
 | Best for | Channels, devices, tools, and long-running assistants |
 | Main cost | Many routing, permission, security, and ops decisions |
 | Official website | https://openclaw.ai |

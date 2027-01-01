@@ -24,7 +24,7 @@
 
 ## 它是什么
 
-README 直接写了它要解决的问题："AI coding tools like Claude Code, Codex, and Gemini CLI each have their own configuration format. Switching API providers means hand-editing JSON, TOML, YAML, or `.env` files, and MCP, Skills, and prompts have to be maintained separately in every tool." 它给的答案是："pick a preset, enter your key, and switch in one click."
+README 的 "Why CC Switch?" 一节讲的是一个常见的麻烦：每个 AI 编码工具的配置格式都不一样。换服务商要手改配置文件，MCP、skills 和提示词也要在每个工具里各维护一份。它给的答案是："pick a preset, enter your key, and switch in one click."
 
 它有三种连接模式：
 

@@ -24,7 +24,7 @@ One-line take: CC Switch is an open-source desktop app that manages the config f
 
 ## What It Is
 
-The README states the problem it solves: "AI coding tools like Claude Code, Codex, and Gemini CLI each have their own configuration format. Switching API providers means hand-editing JSON, TOML, YAML, or `.env` files, and MCP, Skills, and prompts have to be maintained separately in every tool." Its answer: "pick a preset, enter your key, and switch in one click."
+The README's "Why CC Switch?" section describes a common annoyance: each AI coding tool keeps its settings in its own format. Changing provider means editing config files by hand, and MCP servers, skills and prompts must be kept up to date in each tool separately. Its answer: "pick a preset, enter your key, and switch in one click."
 
 It has three connection modes:
 

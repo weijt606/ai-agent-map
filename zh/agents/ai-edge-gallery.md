@@ -12,7 +12,7 @@
 | --- | --- |
 | 厂商 | Google AI Edge |
 | 路线 | 端侧本地 assistant 沙盒 |
-| 是否开源 | 是 |
+| 是否开源 | 是，[Apache-2.0](https://github.com/google-ai-edge/gallery/blob/HEAD/LICENSE) |
 | 最适合 | 想在手机或平板上尝试本地模型、agent skills、多模态输入和私有 on-device actions |
 | 主要代价 | 它主要是移动端沙盒（Android 12+、iOS 17+），另有早期 macOS 版本，不在代码自动化的主路径上 |
 | 官网 | https://developers.google.com/edge |

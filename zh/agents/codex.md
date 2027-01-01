@@ -12,7 +12,7 @@
 | --- | --- |
 | 厂商 | OpenAI |
 | 路线 | ChatGPT 应用内的 coding agent 表面（云端 + 桌面），外加开源的 Codex CLI |
-| 是否开源 | 否，但 Codex CLI 开源 |
+| 是否开源 | 否，但 Codex CLI 开源（[Apache-2.0](https://github.com/openai/codex/blob/HEAD/LICENSE)） |
 | 最适合 | 异步任务、隔离环境、日志证据、并行委派 |
 | 主要代价 | 委派-review 的节奏不如本地 agent 即时，且产品表面仍在快速变化 |
 | 官网 | https://developers.openai.com/codex |

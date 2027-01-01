@@ -12,7 +12,7 @@
 | --- | --- |
 | 厂商 | Agentic AI Foundation，前身为 Block 主导项目 |
 | 路线 | 跨 desktop、CLI 和 ACP 的可扩展本地 agent |
-| 是否开源 | 是 |
+| 是否开源 | 是，[Apache-2.0](https://github.com/aaif-goose/goose/blob/HEAD/LICENSE) |
 | 最适合 | 既需要代码能力，也需要 extensions、MCP 和共享 desktop / CLI 配置的本地 agent 工作流 |
 | 主要代价 | provider 配置、扩展权限管理，以及它的产品边界不只在 coding 上 |
 | 官网 | https://goose-docs.ai/ |

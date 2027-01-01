@@ -14,7 +14,7 @@ One-line take: Cline is an open-source coding agent for your editor. You decide 
 | --- | --- |
 | Vendor | Cline (owned by Replit since Dec 16 2026) |
 | Route | Editor-native coding agent with approval settings |
-| Open source | Yes |
+| Open source | Yes, [Apache-2.0](https://github.com/cline/cline/blob/HEAD/LICENSE) |
 | Best for | High-control local editor workflows |
 | Main cost | You have to set the approvals you want, and each one interrupts the work |
 | Official website | https://docs.cline.bot/ |

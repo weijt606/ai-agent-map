@@ -12,7 +12,7 @@
 | --- | --- |
 | 厂商 | Aider-AI |
 | 路线 | 终端优先的 AI 结对编程 agent |
-| 是否开源 | 是 |
+| 是否开源 | 是，[Apache-2.0](https://github.com/Aider-AI/aider/blob/HEAD/LICENSE.txt) |
 | 最适合 | 以仓库为中心、强调 git review loop 的本地编码工作流 |
 | 主要代价 | API key、模型选择和终端使用习惯都是 operating model 的一部分 |
 | 维护状态 | 停滞：2026 年 5 月之后没有新提交，最近一次 PyPI 发布在 2026 年 2 月；官方没有宣布停止维护 |

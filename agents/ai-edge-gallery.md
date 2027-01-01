@@ -12,7 +12,7 @@ One-line take: AI Edge Gallery is better understood as an on-device local assist
 | --- | --- |
 | Vendor | Google AI Edge |
 | Route | On-device local assistant sandbox |
-| Open source | Yes |
+| Open source | Yes, [Apache-2.0](https://github.com/google-ai-edge/gallery/blob/HEAD/LICENSE) |
 | Best for | Trying local mobile models, agent skills, multimodal inputs, and private on-device actions |
 | Main cost | It is mainly a mobile sandbox (Android 12+, iOS 17+) with an early macOS build, so it is off the direct path for coding automation |
 | Official website | https://developers.google.com/edge |

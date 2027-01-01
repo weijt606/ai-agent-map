@@ -23,7 +23,7 @@ One-line take: CowAgent is a self-hosted personal agent, formerly `chatgpt-on-we
 
 ## What It Is
 
-The README opens with: *"**CowAgent** is your own open-source AI agent. It runs on your computer, phone and server, plans and completes tasks proactively with tools, skills and MCP, and builds up memory and knowledge through long-term memory, a knowledge base and self-evolution. Your data is stored locally and synced across devices. It's also an open, extensible Agent Harness."* The architecture is one pipeline: "messages flow in through **Channels**; the **Agent Core** plans and reasons over memory, knowledge, and the available tools and skills; **Models** generate the response, which is sent back through the originating channel."
+The README introduces CowAgent as "your own open-source AI agent" for computer, phone and server. It works through tasks with tools, skills and MCP, and keeps long-term memory and a knowledge base. The README says data is stored locally and synced across devices. The architecture is one pipeline: a message arrives through a channel, the agent core plans with memory, knowledge, tools and skills, a model writes the answer, and it goes back through the same channel.
 
 Around that loop it puts:
 

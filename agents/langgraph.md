@@ -12,7 +12,7 @@ One-line take: LangGraph is for teams that already know they need durable, state
 | --- | --- |
 | Vendor | LangChain |
 | Route | Low-level orchestration framework |
-| Open source | Yes |
+| Open source | Yes, [MIT](https://github.com/langchain-ai/langgraph/blob/HEAD/LICENSE) |
 | Best for | Durable state, approval steps, and recoverable workflows |
 | Main cost | Highest design and operations burden |
 | Official website | https://docs.langchain.com/oss/python/langgraph/overview |

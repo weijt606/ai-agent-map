@@ -12,7 +12,7 @@ One-line take: Agent Zero is a self-hosted, general-purpose agent with its own L
 | --- | --- |
 | Vendor | Jan Tomasek / agent0ai |
 | Route | General-purpose autonomous agent framework |
-| Open source | Yes |
+| Open source | Yes, [MIT](https://github.com/agent0ai/agent-zero/blob/HEAD/LICENSE) |
 | Best for | Developers who want an autonomous agent with a full Linux workspace and their own choice of model |
 | Main cost | Self-hosted only, no enterprise support, requires tuning for precise outputs |
 | Official website | https://www.agent-zero.ai |

@@ -12,7 +12,7 @@
 | --- | --- |
 | 厂商 | Jan Tomasek / agent0ai |
 | 路线 | 通用自主 agent 框架 |
-| 是否开源 | 是 |
+| 是否开源 | 是，[MIT](https://github.com/agent0ai/agent-zero/blob/HEAD/LICENSE) |
 | 最适合 | 想要一个自带完整 Linux 工作环境、模型可以自己选的自主 agent 的开发者 |
 | 主要代价 | 只能自托管，无企业支持，需要调优才能得到精确输出 |
 | 官网 | https://www.agent-zero.ai |

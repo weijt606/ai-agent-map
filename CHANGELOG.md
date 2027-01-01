@@ -4,6 +4,14 @@
 
 Structural milestones of the map, newest first. The heat tables are refreshed every Wednesday; those routine updates are recorded in the git history and in the "Market events" timeline in [agents/README.md](agents/README.md), not here.
 
+## 2027-01-01 — Licences, trademarks and quotations
+
+- The [README](README.md#third-party-content-and-trademarks) now says what this repository's MIT License covers and what it does not: third-party names, trademarks, logos and quoted text. It also says that this map is not affiliated with the projects it describes.
+- [CONTRIBUTING](CONTRIBUTING.md#legal-and-copyright-guardrails) says that contributions are released under the MIT License, and how to quote and credit third-party material.
+- Fourteen profiles now name the licence in the "Open source" row and link to it.
+- The longest README and guide quotations in five profiles are replaced with our own summaries. Two translated quotations in the Today profile are marked as our translation, and the Chinese DeepSeek Harness quotations now use the project's own Chinese text.
+- Two old illustrations that showed vendor logos are removed. No page used them.
+
 ## 2027-01-01 — New profile: RocketRide
 
 [RocketRide](agents/rocketride.md) is an open-source engine for AI pipelines and agents with a visual builder. The map now has 123 profiles.

@@ -380,7 +380,7 @@ OpenAI 于 2026 年 8 月 21 日宣布 **Codex 活跃用户 2000 万**。
 
 ## 2026-08-13 —— DeepSeek 开源了一个没有内核的 harness
 
-**DeepSeek 于 2026-08-13 以 MIT 发布 [`deepseek-ai/deepseek-harness`](https://github.com/deepseek-ai/deepseek-harness)**，形态是 developer preview。它的组织思想是**一切皆插件**——而且连循环也算在内。引自项目自己的架构文档：*"产品的每一部分都是插件，包括模型适配层、工具注册表、会话日志，以及 agent 循环本身，因此每一部分都可以从配置里替换。没有需要打补丁的特权内核。"* 底下的内核是 [Cordis](https://github.com/cordiverse/cordis)；组合方式是一叠 bundle 加上有序的 patch 文件，`dsh --profile web --dump-config` 会打印这台机器实际启动的那棵树。
+**DeepSeek 于 2026-08-13 以 MIT 发布 [`deepseek-ai/deepseek-harness`](https://github.com/deepseek-ai/deepseek-harness)**，形态是 developer preview。它的组织思想是**一切皆插件**——而且连循环也算在内。引自项目自己的架构文档：*"产品的每一部分都是插件，包括模型适配器、工具注册表、会话日志，以及 agent loop（智能体循环）本身，因此每个都可以从配置替换。"*，并且*"不存在需要打补丁的特权内核"*。底下的内核是 [Cordis](https://github.com/cordiverse/cordis)；组合方式是一叠 bundle 加上有序的 patch 文件，`dsh --profile web --dump-config` 会打印这台机器实际启动的那棵树。
 
 它交付的是完整产品而不是一个库：本地 Web UI（`npx @deepseek-ai/dsh web`，端口 3080）、headless 一次性运行器、带 TypeScript 与 Python 客户端的 JSON-RPC SDK，以及供自动化用的 ACP server。采纳速度极端——发布后**24 天内 21.4 万 star、2.51 万 fork**。
 

@@ -12,7 +12,7 @@
 | --- | --- |
 | 厂商 | Nous Research |
 | 路线 | 自托管多 agent / 长期工作环境 |
-| 是否开源 | 是 |
+| 是否开源 | 是，[MIT](https://github.com/NousResearch/hermes-agent/blob/HEAD/LICENSE) |
 | 最适合 | 需要 memory、skills、delegation、消息渠道 |
 | 主要代价 | 需要持续管理权限、工具和记忆 |
 | 官网 | https://hermesagent.com/ |

@@ -63,6 +63,10 @@ If a mapping is still uncertain, mark it as provisional in the page and in the i
 - Do not use vendor logos in banners or comparison art by default.
 - Prefer original diagrams, original illustrations, and plain text labels.
 - Use trademarked product names only to identify the product, not to imply endorsement or partnership.
+- Quote only when the exact words matter. Keep it short, name the source, and mark your own translations.
+- If you include third-party code, text or images, name the source and license, and follow its terms.
+
+By contributing, you confirm that you have the right to submit your work and agree that it is released under this repository's [MIT License](LICENSE).
 
 ## Recommended Contribution Flow
 

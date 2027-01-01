@@ -12,7 +12,7 @@
 | --- | --- |
 | 厂商 | OpenClaw Foundation（独立非营利组织） |
 | 路线 | 自托管 runtime / gateway |
-| 是否开源 | 是 |
+| 是否开源 | 是，[MIT](https://github.com/openclaw/openclaw/blob/HEAD/LICENSE) |
 | 最适合 | 消息渠道、设备、工具、长期运行型助手 |
 | 主要代价 | 路由、安全、权限和运维决策很多 |
 | 官网 | https://openclaw.ai |

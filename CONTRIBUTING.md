@@ -14,7 +14,7 @@ You do not have to write a page. [Open the suggestion form](https://github.com/w
 
 What happens next: a maintainer checks the official sources, then adds a full profile, adds a short mention, or declines. Listing is free. Payment does not buy a listing, a better assessment or a higher rank. Not every suggestion is added, and there is no fixed reply time.
 
-To correct a page, use the [correction form](https://github.com/weijt606/ai-agent-map/issues/new?template=correction.yml). Both forms are public, so leave out personal data and anything confidential.
+To correct a page, use the [correction form](https://github.com/weijt606/ai-agent-map/issues/new?template=correction.yml). For an idea, a question or a problem with the website, use the [question form](https://github.com/weijt606/ai-agent-map/issues/new?template=question.yml). All three forms are public, so leave out personal data and anything confidential. For rights claims and private matters, use the [contact form](https://aiagentmap.dev/en/contact/) on the website.
 
 ## What To Contribute
 

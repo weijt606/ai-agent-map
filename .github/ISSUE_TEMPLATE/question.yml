@@ -1,0 +1,44 @@
+name: Idea, question or website problem / 建议、提问或网站问题
+description: About the map or aiagentmap.dev itself. / 关于本项目或 aiagentmap.dev 网站本身。
+title: "Question: "
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is public. Please leave out personal data and anything confidential. For help using a listed product, please ask its own team.
+
+        本表单的内容是公开的，请不要填写个人信息或保密内容。所列产品的使用问题，请联系该产品的团队。
+  - type: dropdown
+    id: topic
+    attributes:
+      label: What is it about? / 关于什么？
+      options:
+        - An idea for the map or website / 对内容或网站的建议
+        - A question / 提问
+        - Something on the website does not work or looks wrong / 网站功能或显示有问题
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your idea, question or problem / 你的建议、问题或遇到的情况
+      description: For a website problem, say what you did, what happened, and your browser and device. / 网站问题请写明做了什么、出现了什么，以及浏览器和设备。
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page link, if any / 相关页面链接（如有）
+      placeholder: https://aiagentmap.dev/
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit / 提交前确认
+      options:
+        - label: I looked for an existing issue (optional). / 我查过是否已有相同 issue（选填）。
+          required: false
+        - label: This contains no personal data, credentials or confidential material. / 内容不含个人信息、密钥或保密内容。
+          required: true

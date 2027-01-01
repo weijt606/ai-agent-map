@@ -1,6 +1,7 @@
 name: Suggest an agent / 推荐一个 agent
 description: Suggest a project for the map. Makers are welcome. / 推荐一个项目，欢迎作者自荐。
 title: "Suggest: "
+labels: [enhancement]
 body:
   - type: markdown
     attributes:
@@ -49,3 +50,12 @@ body:
         - I am paid to promote it / 我收费推广它
     validations:
       required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit / 提交前确认
+      options:
+        - label: I searched existing issues and found no duplicate. / 我搜过已有 issue，没有重复。
+          required: true
+        - label: This contains no personal data, credentials or confidential material. / 内容不含个人信息、密钥或保密内容。
+          required: true

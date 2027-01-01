@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="486" viewBox="0 0 920 486" font-family="system-ui, -apple-system, sans-serif">
 <rect width="920" height="486" rx="10" fill="#fcfcfb" stroke="rgba(11,11,11,0.10)"/>
 <text x="26" y="28" font-size="16" font-weight="700" fill="#0b0b0b">每一类 agent 强在哪里</text>
-<text x="26" y="47" font-size="12" fill="#52514e">数字 = 该项打 ●（核心强项）的项目数 · 颜色越深 = 占该组比例越高 · 共 96 个打分项目</text>
+<text x="26" y="47" font-size="12" fill="#52514e">数字 = 该项打 ●（核心强项）的项目数 · 颜色越深 = 占该组比例越高 · 共 97 个打分项目</text>
 <text x="238" y="83" font-size="12" fill="#52514e" text-anchor="end">项目数</text>
 <text x="286.5" y="83" font-size="12" font-weight="600" fill="#0b0b0b" text-anchor="middle">工具调用</text>
 <text x="357.5" y="83" font-size="12" font-weight="600" fill="#0b0b0b" text-anchor="middle">代码执行</text>
@@ -79,16 +79,16 @@
 <rect x="749" y="262" width="69" height="32" rx="3" fill="#cce3fd"/><text x="783.5" y="283" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">2</text>
 <rect x="820" y="262" width="69" height="32" rx="3" fill="#1757ac"/><text x="854.5" y="283" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">13</text>
 <text x="26" y="317" font-size="13" font-weight="600" fill="#0b0b0b">运行时 &amp; 上下文</text>
-<text x="238" y="317" font-size="13" fill="#52514e" text-anchor="end">14</text>
-<rect x="252" y="296" width="69" height="32" rx="3" fill="#9dc8f7"/><text x="286.5" y="317" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">4</text>
+<text x="238" y="317" font-size="13" fill="#52514e" text-anchor="end">15</text>
+<rect x="252" y="296" width="69" height="32" rx="3" fill="#9dc8f7"/><text x="286.5" y="317" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">5</text>
 <rect x="323" y="296" width="69" height="32" rx="3" fill="#cce3fd"/><text x="357.5" y="317" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">1</text>
 <rect x="394" y="296" width="69" height="32" rx="3" fill="#9dc8f7"/><text x="428.5" y="317" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">5</text>
-<rect x="465" y="296" width="69" height="32" rx="3" fill="#cce3fd"/><text x="499.5" y="317" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">2</text>
+<rect x="465" y="296" width="69" height="32" rx="3" fill="#cce3fd"/><text x="499.5" y="317" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">3</text>
 <rect x="536" y="296" width="69" height="32" rx="3" fill="#f1f0ec"/><text x="570.5" y="317" font-size="13" font-weight="600" fill="#52514e" text-anchor="middle">0</text>
 <rect x="607" y="296" width="69" height="32" rx="3" fill="#f1f0ec"/><text x="641.5" y="317" font-size="13" font-weight="600" fill="#52514e" text-anchor="middle">0</text>
 <rect x="678" y="296" width="69" height="32" rx="3" fill="#cce3fd"/><text x="712.5" y="317" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">1</text>
 <rect x="749" y="296" width="69" height="32" rx="3" fill="#cce3fd"/><text x="783.5" y="317" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">1</text>
-<rect x="820" y="296" width="69" height="32" rx="3" fill="#1757ac"/><text x="854.5" y="317" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">13</text>
+<rect x="820" y="296" width="69" height="32" rx="3" fill="#1757ac"/><text x="854.5" y="317" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">14</text>
 <text x="26" y="351" font-size="13" font-weight="600" fill="#0b0b0b">自托管 &amp; 自主</text>
 <text x="238" y="351" font-size="13" fill="#52514e" text-anchor="end">21</text>
 <rect x="252" y="330" width="69" height="32" rx="3" fill="#1757ac"/><text x="286.5" y="351" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">20</text>
@@ -112,16 +112,16 @@
 <rect x="749" y="364" width="69" height="32" rx="3" fill="#f1f0ec"/><text x="783.5" y="385" font-size="13" font-weight="600" fill="#52514e" text-anchor="middle">0</text>
 <rect x="820" y="364" width="69" height="32" rx="3" fill="#1757ac"/><text x="854.5" y="385" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">1</text>
 <text x="26" y="429" font-size="13" font-weight="700" fill="#0b0b0b">全部打分项目</text>
-<text x="238" y="429" font-size="13" fill="#52514e" text-anchor="end">96</text>
-<rect x="252" y="408" width="69" height="32" rx="3" fill="#2370cd"/><text x="286.5" y="429" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">70</text>
+<text x="238" y="429" font-size="13" fill="#52514e" text-anchor="end">97</text>
+<rect x="252" y="408" width="69" height="32" rx="3" fill="#2370cd"/><text x="286.5" y="429" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">71</text>
 <rect x="323" y="408" width="69" height="32" rx="3" fill="#6aabf1"/><text x="357.5" y="429" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">50</text>
 <rect x="394" y="408" width="69" height="32" rx="3" fill="#cce3fd"/><text x="428.5" y="429" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">13</text>
-<rect x="465" y="408" width="69" height="32" rx="3" fill="#6aabf1"/><text x="499.5" y="429" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">42</text>
+<rect x="465" y="408" width="69" height="32" rx="3" fill="#6aabf1"/><text x="499.5" y="429" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">43</text>
 <rect x="536" y="408" width="69" height="32" rx="3" fill="#9dc8f7"/><text x="570.5" y="429" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">29</text>
 <rect x="607" y="408" width="69" height="32" rx="3" fill="#cce3fd"/><text x="641.5" y="429" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">14</text>
 <rect x="678" y="408" width="69" height="32" rx="3" fill="#cce3fd"/><text x="712.5" y="429" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">16</text>
 <rect x="749" y="408" width="69" height="32" rx="3" fill="#9dc8f7"/><text x="783.5" y="429" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">34</text>
-<rect x="820" y="408" width="69" height="32" rx="3" fill="#2370cd"/><text x="854.5" y="429" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">67</text>
+<rect x="820" y="408" width="69" height="32" rx="3" fill="#2370cd"/><text x="854.5" y="429" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">68</text>
 <text x="252" y="469" font-size="12" fill="#52514e">占该组比例</text>
 <rect x="352" y="458" width="14" height="14" rx="2" fill="#f1f0ec"/><text x="371" y="469" font-size="12" fill="#52514e">0</text>
 <rect x="400" y="458" width="14" height="14" rx="2" fill="#cce3fd"/><text x="419" y="469" font-size="12" fill="#52514e">1–20%</text>

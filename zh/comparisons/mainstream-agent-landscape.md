@@ -71,6 +71,7 @@
 | [Google ADK](../agents/google-adk.md) | agent 开发框架 | Google Cloud 或自己的容器 | 图形工作流，协调者带子 agent | 用 Google Cloud 的团队，或后端用 Java、Go、Kotlin | 托管的记忆服务在 Google Cloud 上；各语言功能不一样 |
 | [Mastra](../agents/mastra.md) | agent 开发框架 | 你的 TypeScript 应用或独立服务器 | 工作流加带记忆的 agent | TypeScript 网页产品 | 默认上报使用数据；权限管理需要商业许可 |
 | [Flowise](../agents/flowise.md) | 可视化 LLM 应用构建器 | 自托管 | 拖拽可视化 | 已有部署、愿意自己维护分支的团队 | 2026 年 8 月已停止维护；复杂流程在规模化时变脆弱 |
+| [RocketRide](../agents/rocketride.md) | 流水线和 agent 引擎 | 本地引擎、自己的服务器或 RocketRide Cloud | 由应用调用或定时运行的流水线 | 想把文档处理、检索和 agent 放进同一个服务的开发者 | 要多运行一个引擎；不能暂停等人，停止后不能接着跑 |
 | [Automagik Genie](../agents/froge-code.md) | review-first 工作流 | 在 Claude Code 或 Codex 里 | 规划、编写、评审，再由人合并 | 值得先规划、再独立评审的改动 | 每次改动都多花步骤、时间和 token |
 | [OpenHuman](../agents/openhuman.md) | 连接很多应用的个人助手 | 桌面、终端或服务器；默认用托管服务 | 常驻 | 想让一个助手连上邮件、日历、笔记和聊天的人 | 早期 beta；默认托管记忆、关闭审批 |
 | [CodeGraph](../agents/codegraph.md) | Agent 上下文基础设施 | 本地 MCP server + SQLite | 一次索引 + 文件实时 watch | 给 Claude Code、Cursor、Codex CLI、opencode、Hermes Agent 做代码问答 | 多了一层索引；只在中到大仓库回本 |

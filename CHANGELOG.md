@@ -4,6 +4,14 @@
 
 Structural milestones of the map, newest first. The heat tables are refreshed every Wednesday; those routine updates are recorded in the git history and in the "Market events" timeline in [agents/README.md](agents/README.md), not here.
 
+## 2027-01-01 — New profile: RocketRide
+
+[RocketRide](agents/rocketride.md) is an open-source engine for AI pipelines and agents with a visual builder. The map now has 123 profiles.
+
+- It joins the runtime and tools group and the [capability matrix](capabilities/matrix.md).
+- Someone who makes it or works for its maker suggested it through an issue. The profile was written independently, from the docs, security advisories and source code; it was read, not run.
+- The profile explains a critical security problem fixed in server 3.7.0, and a key setting that 4.0 renames and the current docs already use.
+
 ## 2026-12-31 — New guide: Which AI agent is best?
 
 [Which AI agent is best?](use-cases/which-ai-agent-is-best.md) explains why a ranking cannot answer that, and gives five questions and a way to compare candidates.

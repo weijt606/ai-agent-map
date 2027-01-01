@@ -1,18 +1,20 @@
 name: Correct a page / 更正页面
 description: Report something wrong or out of date. / 报告错误或过期的内容。
 title: "Correction: "
+labels: [bug]
 body:
   - type: markdown
     attributes:
       value: |
-        This form is public. Please leave out personal data and anything confidential.
+        This form is public. Please leave out personal data and anything confidential. For rights claims, use the [private contact form](https://aiagentmap.dev/en/contact/).
 
-        本表单的内容是公开的，请不要填写个人信息或保密内容。
+        本表单的内容是公开的，请不要填写个人信息或保密内容。权利主张请用[不公开的联系表单](https://aiagentmap.dev/zh/contact/)。
   - type: input
     id: page
     attributes:
       label: Which page? / 哪个页面？
-      placeholder: Link or project name / 链接或项目名
+      description: The full link is best. Links from aiagentmap.dev usually fill this in for you. / 最好贴完整链接；从 aiagentmap.dev 点进来时通常已填好。
+      placeholder: https://aiagentmap.dev/en/agents/
     validations:
       required: true
   - type: textarea
@@ -37,3 +39,12 @@ body:
         - "Yes / 是"
     validations:
       required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit / 提交前确认
+      options:
+        - label: I looked for an existing issue (optional). / 我查过是否已有相同 issue（选填）。
+          required: false
+        - label: This contains no personal data, credentials or confidential material. / 内容不含个人信息、密钥或保密内容。
+          required: true

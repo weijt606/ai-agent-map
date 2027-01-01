@@ -1,1 +1,11 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
+contact_links:
+  - name: Privacy, rights or anything confidential (private form)
+    url: https://aiagentmap.dev/en/contact/
+    about: Issues are public. Use the contact form on our website for rights claims and personal or confidential matters.
+  - name: 隐私、权利主张或保密内容（不公开的表单）
+    url: https://aiagentmap.dev/zh/contact/
+    about: issue 是公开的。涉及权利主张、个人信息或保密内容，请用网站的联系表单。
+  - name: What we add, and how we decide / 收录标准和处理流程
+    url: https://aiagentmap.dev/en/submit/
+    about: Worth a read before you suggest an agent. / 推荐 agent 前可以先看，页面右上角可切换中文。

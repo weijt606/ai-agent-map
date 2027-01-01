@@ -149,6 +149,34 @@ changes actually touch them — see step 5.
    scripts/weekly-update.sh publish "<msg>" --refetch
    ```
 
+## Sources, quotations and licences (every time)
+
+Applies to news, market events, profiles, comparisons and guides, and to
+projects suggested through an issue. Check each point before publishing.
+
+- **Source.** Every claim links to its source, the official one where it exists.
+  Name the original author; if the link is a repost, name that platform too. No rumours.
+- **Own words.** Summarize. Do not republish or translate whole articles without
+  written permission, and do not follow the original sentence by sentence.
+- **Quotations.** Only when the exact words matter: short, in the original
+  language, in quotation marks, with the source. Mark a translation as ours. If
+  the project publishes its own version in that language, use that text instead,
+  and say so if it is abridged. When a report relays what someone said
+  elsewhere, say that it is relayed and do not put our translation in quotation marks.
+- **Outlet terms.** Read a publication's own reprint rules before citing it for
+  the first time. If a site refuses automated access, do not work around it:
+  open it by hand or use another source.
+- **Licence.** Read the LICENSE file itself. In new and edited profiles, name the
+  licence in the "Open source" row (the "Licence" row on model pages), link to
+  it, and say which parts are not open.
+- **Third-party material.** No vendor logos, screenshots or media images unless
+  their licence or written permission clearly allows it. Copied code or text
+  keeps its copyright and licence notice, with the source named.
+- **Objections.** If a rights claim looks valid, take the content down first,
+  then check. Otherwise check, then correct or remove what is justified. Date
+  the correction and do not repeat personal data in it. Leave legal letters and
+  requests to publish a reply to the maintainer.
+
 ## What validation checks (`scripts/validate.py`)
 
 - Internal markdown links resolve to real files.
@@ -164,6 +192,8 @@ changes actually touch them — see step 5.
 - All seven chart families in assets/ match what their scripts would render now.
 - Route counts in `render-route-map.py` equal the profiles linked in the home
   pages' route tables; EN and zh capability matrices carry the same marks.
+- Every profile that calls its project open source names the licence, in both
+  languages.
 - No leftover TODO/FIXME/PLACEHOLDER markers (warning only).
 
 ## Commit message convention

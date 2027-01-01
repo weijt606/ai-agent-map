@@ -361,6 +361,15 @@
     "profile": "agents/flowise.md",
     "scope": "in"
   },
+  "rocketride-org/rocketride-server": {
+    "display": "RocketRide",
+    "category": "infra",
+    "vertical": null,
+    "group": "workflow",
+    "profile": "agents/rocketride.md",
+    "scope": "in",
+    "tracked": false
+  },
   "yc-software/qm": {
     "display": "QM",
     "category": "agent",

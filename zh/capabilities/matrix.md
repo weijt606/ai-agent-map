@@ -163,6 +163,7 @@ QM 和 Omnigent 打分面很宽，因为它们补的正是单循环 harness 刻�
 | [Letta (MemGPT)](../agents/memgpt.md) | ◐ | ○ | [●](memory-records.md#letta-memgpt) | ◐ | ◐ | ○ | ○ | — | ● |
 | [Open Interpreter](../agents/open-interpreter.md) | ● | ● | ○ | ○ | ◐ | ◐ | ○ | ◐ | ● |
 | [Flowise](../agents/flowise.md) | ● | ◐ | ◐ | ● | ◐ | ○ | ◐ | ◐ | ● |
+| [RocketRide](../agents/rocketride.md) | ● | ◐ | ○ | ● | ◐ | ○ | ◐ | ◐ | ● |
 | [LiteLLM](../agents/litellm.md) | — | — | — | ○ | — | — | — | — | ● |
 | [Claude Code Router](../agents/claude-code-router.md) | ◐ | — | — | ○ | ○ | ○ | — | ◐ | ● |
 | [CC Switch](../agents/cc-switch.md) | ○ | — | — | ○ | — | — | — | ○ | ● |
@@ -174,7 +175,7 @@ QM 和 Omnigent 打分面很宽，因为它们补的正是单循环 harness 刻�
 | [Understand Anything](../agents/understand-anything.md) | ◐ | — | [◐](memory-records.md#understand-anything) | — | ○ | — | — | ● | ● |
 | [CLI-Anything](../agents/cli-anything.md) | ● | ◐ | — | — | — | — | — | ◐ | ● |
 
-看点：这组是黏合层，所以形状很偏。n8n 在**调度**（事件/cron 触发）上领先；Letta 是自编辑**记忆**的参照；CodeGraph、Graft 和 Graphify 的"记忆"主要是代码地图（上下文，不是对话）——它们差在存储形态而不是记什么：CodeGraph 用 MCP 供一份 SQLite 索引，Graft 写成 agent 当文件读的互链 markdown，另外还会存下关于过往决定的短笔记，Graphify 写出一份团队可带 union 合并驱动提交的 `graph.json`，并经可选的语义那一遍覆盖文档与媒体；claude-mem 记的是会话历史而不是代码，部署给 ◐ 是因为写笔记那一步要用模型，默认是远程模型；LiteLLM 是纯网关——唯一真正的列是**部署控制**。[Langfuse](../agents/langfuse.md) 在这里几乎什么都不得分，而这是设计使然：它*观察* agent 而不行动，所以它真正的列是**部署控制**（自托管免费不限量）和**人工审批**（标注队列、LLM-as-a-judge 评审）——见[观测与评估](../comparisons/observability-and-evals.md)。 2026-12-03 新加的几行里，[Understand Anything](../agents/understand-anything.md) 是唯一一个把给人看的 dashboard 当招牌的上下文层（**交互面** ●），图谱由宿主 agent 自己的模型来写；[Claude Code Router](../agents/claude-code-router.md) 是面向 agent 的 LiteLLM：一个本地桌面网关，按 profile 启动具体的 agent，再把它们的请求在服务商之间路由；[CC Switch](../agents/cc-switch.md) 在一个桌面应用里改写各编码 CLI 的供应商配置，和 LiteLLM 一样主要得分在**部署控制**。
+看点：这组是黏合层，所以形状很偏。n8n 在**调度**（事件/cron 触发）上领先；Letta 是自编辑**记忆**的参照；CodeGraph、Graft 和 Graphify 的"记忆"主要是代码地图（上下文，不是对话）——它们差在存储形态而不是记什么：CodeGraph 用 MCP 供一份 SQLite 索引，Graft 写成 agent 当文件读的互链 markdown，另外还会存下关于过往决定的短笔记，Graphify 写出一份团队可带 union 合并驱动提交的 `graph.json`，并经可选的语义那一遍覆盖文档与媒体；claude-mem 记的是会话历史而不是代码，部署给 ◐ 是因为写笔记那一步要用模型，默认是远程模型；LiteLLM 是纯网关——唯一真正的列是**部署控制**。[Langfuse](../agents/langfuse.md) 在这里几乎什么都不得分，而这是设计使然：它*观察* agent 而不行动，所以它真正的列是**部署控制**（自托管免费不限量）和**人工审批**（标注队列、LLM-as-a-judge 评审）——见[观测与评估](../comparisons/observability-and-evals.md)。 2026-12-03 新加的几行里，[Understand Anything](../agents/understand-anything.md) 是唯一一个把给人看的 dashboard 当招牌的上下文层（**交互面** ●），图谱由宿主 agent 自己的模型来写；[Claude Code Router](../agents/claude-code-router.md) 是面向 agent 的 LiteLLM：一个本地桌面网关，按 profile 启动具体的 agent，再把它们的请求在服务商之间路由；[CC Switch](../agents/cc-switch.md) 在一个桌面应用里改写各编码 CLI 的供应商配置，和 LiteLLM 一样主要得分在**部署控制**。2027-01-01 新加的 [RocketRide](../agents/rocketride.md) 形状接近 Flowise：**编排**靠流水线拿到 ●；**人工审批**是 ○，因为运行中不能暂停等人；**记忆**是 ○，因为没有内置的对话存储。
 
 ## 自托管、多渠道 & 自主
 

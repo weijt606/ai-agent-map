@@ -12,7 +12,7 @@ One-line take: oh-my-codex is a stronger operating layer for Codex CLI, not a se
 | --- | --- |
 | Vendor | Yeachan Heo and contributors |
 | Route | Workflow / orchestration layer for Codex CLI |
-| Open source | Yes |
+| Open source | Yes, [MIT](https://github.com/Yeachan-Heo/oh-my-codex/blob/HEAD/LICENSE) |
 | Best for | Codex users who want reusable skills, team execution, hooks, and persistent runtime state |
 | Main cost | You are adding more ceremony, setup, and runtime concepts on top of Codex rather than simplifying the stack |
 | Official website | https://oh-my-codex.dev |

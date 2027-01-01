@@ -12,7 +12,7 @@
 | --- | --- |
 | 厂商 | LangChain |
 | 路线 | 高层 agent 框架 |
-| 是否开源 | 是 |
+| 是否开源 | 是，[MIT](https://github.com/langchain-ai/langchain/blob/HEAD/LICENSE) |
 | 最适合 | 快速做自定义 agent 原型 |
 | 主要代价 | 复杂 workflow 往往还是要下沉到更底层 |
 | 官网 | https://docs.langchain.com/oss/python/langchain/overview |

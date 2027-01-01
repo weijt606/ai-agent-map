@@ -23,7 +23,7 @@
 
 ## 它是什么
 
-README 开头这样写：*"**CowAgent** is your own open-source AI agent. It runs on your computer, phone and server, plans and completes tasks proactively with tools, skills and MCP, and builds up memory and knowledge through long-term memory, a knowledge base and self-evolution. Your data is stored locally and synced across devices. It's also an open, extensible Agent Harness."* 架构上是一条管线："messages flow in through **Channels**; the **Agent Core** plans and reasons over memory, knowledge, and the available tools and skills; **Models** generate the response, which is sent back through the originating channel."
+README 把 CowAgent 介绍为 "your own open-source AI agent"，可以在电脑、手机和服务器上用。它用工具、skills 和 MCP 完成任务，并保留长期记忆和知识库。README 说数据存在本地，并在设备之间同步。架构上是一条管线：消息从某个渠道进来，agent 核心结合记忆、知识、工具和 skills 做规划，模型写出回答，再从同一个渠道发回去。
 
 围绕这个循环，它配了：
 

@@ -12,7 +12,7 @@
 | --- | --- |
 | 厂商 | Yeachan Heo 与贡献者社区 |
 | 路线 | 面向 Codex CLI 的工作流 / orchestration layer |
-| 是否开源 | 是 |
+| 是否开源 | 是，[MIT](https://github.com/Yeachan-Heo/oh-my-codex/blob/HEAD/LICENSE) |
 | 最适合 | 已经在用 Codex，希望补上可复用 skills、team execution、hooks 和持久运行状态 |
 | 主要代价 | 它不是在“简化 Codex”，而是在 Codex 之上再加一层更厚的工作流与 runtime 概念 |
 | 官网 | https://oh-my-codex.dev |

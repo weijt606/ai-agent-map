@@ -46,7 +46,7 @@ The mobile tab bar is Chat, Today, Memories, Tasks, plus a fifth tab called Spar
 
 ## Permissions And Data
 
-**Training.** China privacy policy (updated and effective 2026-10-25): "unless we clearly state otherwise and obtain your consent as required by law, we will not use user content that can identify you to train public-facing foundation models"; anonymized data may be used for security, reliability and quality analysis. International privacy policy (updated 2026-08-31): AI providers are not permitted to use your identifiable chat content, attachments or health data to train their public foundation models.
+**Training.** China privacy policy (updated and effective 2026-10-25): "unless we clearly state otherwise and obtain your consent as required by law, we will not use user content that can identify you to train public-facing foundation models" (our translation); anonymized data may be used for security, reliability and quality analysis. International privacy policy (updated 2026-08-31): AI providers are not permitted to use your identifiable chat content, attachments or health data to train their public foundation models.
 
 **Where data lives.** China edition: personal information is "in principle stored within mainland China"; real-time voice conversation "may use Alibaba Cloud's real-time voice model service located in Singapore", which needs your separate consent first. Before anything is sent to a third-party AI provider, the app shows what is sent, to whom and why, and asks for explicit consent; decline and the AI features that depend on it stop working. Internationally, data may be processed outside your country.
 
@@ -54,7 +54,7 @@ The mobile tab bar is Chat, Today, Memories, Tasks, plus a fifth tab called Spar
 
 **Device permissions.** On Android, the China edition can, with your item-by-item consent, read SMS, read and write contacts and calendars, read and clear other apps' notifications, read app usage time and access all files. The Chrome extension sends page content, screenshots, URLs and relevant history or bookmark results to Today for processing; disconnecting it "does not automatically delete data already sent".
 
-**Approvals.** China App Store description: "You can watch the process and take over or stop at any time. For key steps such as submitting forms, placing orders or paying, you confirm or finish them yourself." The extension listing suggests stating boundaries in the task, e.g. "fill in this sign-up form, but don't submit it yet".
+**Approvals.** China App Store description: "You can watch the process and take over or stop at any time. For key steps such as submitting forms, placing orders or paying, you confirm or finish them yourself." (our translation) The extension listing suggests stating boundaries in the task, e.g. "fill in this sign-up form, but don't submit it yet".
 
 ## Bottom Line
 

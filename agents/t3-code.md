@@ -25,7 +25,7 @@ One-line take: T3 Code is an open-source control plane for the coding agents you
 
 ## What It Is
 
-The README opens with: *"The open-source control plane for coding agents."* and *"T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone."* The user guide splits it into a host and clients: "A T3 Code **server** runs on the machine that holds your code and provider CLIs (your laptop, desktop, workstation, or VPS). Your desktop app, browser, and phone are **clients** connected to one or more environments."
+The README opens with: *"The open-source control plane for coding agents."* and *"T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone."* The user guide splits it into a host and clients: the server runs on the machine with your code and agent CLIs, and the desktop app, browser and phone connect to one or more such machines.
 
 The FAQ draws the line against harnesses: "A harness turns an LLM into an agent (tools, execution loop, and results)—like Claude Code's Agent SDK or Codex App Server. T3 Code drives those harnesses through one fast interface; it does not work without at least one installed agent."
 

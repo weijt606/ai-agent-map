@@ -12,7 +12,7 @@ One-line take: LangChain is not a ready-made agent. It is a higher-level assembl
 | --- | --- |
 | Vendor | LangChain |
 | Route | High-level agent framework |
-| Open source | Yes |
+| Open source | Yes, [MIT](https://github.com/langchain-ai/langchain/blob/HEAD/LICENSE) |
 | Best for | Fast prototyping of custom agents |
 | Main cost | Complex workflows often still push downward into lower-level orchestration |
 | Official website | https://docs.langchain.com/oss/python/langchain/overview |

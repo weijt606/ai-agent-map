@@ -13,7 +13,7 @@
 | 厂商 | ZeroClaw Labs。README 写明原作者为 @theonlyhennygod、项目负责人为 @JordanTheJet，并称项目"Built and maintained by the community" |
 | 路线 | 自托管 / 本地 runtime |
 | 仓库 | [`zeroclaw-labs/zeroclaw`](https://github.com/zeroclaw-labs/zeroclaw)：Rust，截至 2026-11-27 共 33,639 star（仓库创建于 2026-02-13）。GitHub 显示的许可证是 Apache-2.0；仓库同时带 `LICENSE-MIT` 和 `LICENSE-APACHE`，README 写的是"Dual-licensed: MIT OR Apache 2.0. You may choose either." |
-| 是否开源 | 是。较大的改动走 RFC 流程，贡献者要签 CLA，并且"AI-assisted PRs are welcome"。ZeroClaw 的名称和 logo 是 ZeroClaw Labs 的商标 |
+| 是否开源 | 是，[MIT](https://github.com/zeroclaw-labs/zeroclaw/blob/HEAD/LICENSE-MIT) 或 [Apache-2.0](https://github.com/zeroclaw-labs/zeroclaw/blob/HEAD/LICENSE-APACHE)。较大的改动走 RFC 流程，贡献者要签 CLA，并且"AI-assisted PRs are welcome"。ZeroClaw 的名称和 logo 是 ZeroClaw Labs 的商标 |
 | 形态 | 一个二进制（`zeroclaw`），包含 daemon、HTTP/WebSocket gateway 与 Web 管理面板（`http://127.0.0.1:42617`）、`zerocode` 终端界面、聊天渠道，以及面向编辑器的 ACP；`zeroclaw service install` 会把它注册为 systemd、launchctl 或 Windows Service |
 | 模型与计费 | 自带 provider：Anthropic、OpenAI、Ollama，"or any OpenAI-compatible endpoint"，支持 fallback 链和路由。文档写了 OpenAI Codex（读取 Codex CLI 的 `auth.json`）和 Claude Max（`claude setup-token`）的订阅登录方式。文档自称"Not a SaaS. There's no hosted version, no account system, no billing." |
 | 默认模型 | 你选之前没有：`zeroclaw quickstart` 里的 **Model provider** 一步是必填的，负责设定 provider、它的 key 或 endpoint，以及模型。文档自己的示例用的是 `gpt-5.4` 和 `claude-sonnet-4-5` |
@@ -24,7 +24,7 @@
 
 ## 它是什么
 
-README 这样描述它："an agent runtime — a single Rust binary you configure and run. It talks to LLM providers (Anthropic, OpenAI, Ollama, and ~20 others), reaches the world through 30+ channels (Discord, Telegram, Matrix, email, voice, webhooks, your own CLI), and acts through tools (shell, browser, HTTP, hardware, custom MCP servers). Everything runs on your machine, with your keys, in your workspace." 文档还说明了它不是什么："Not a framework. You don't build apps on top of ZeroClaw. You configure it and connect channels."
+README 这样描述它："an agent runtime — a single Rust binary you configure and run"。你给它接上模型服务商（Anthropic、OpenAI、Ollama，另有约 20 家可选），再从 30 多种渠道里选用，例如 Discord、Telegram、邮件或命令行。它的工具包括 shell、浏览器、网络请求、硬件和你自己的 MCP server。它在你的机器上运行，用你自己的 key。文档还说明了它不是什么："Not a framework. You don't build apps on top of ZeroClaw. You configure it and connect channels."
 
 围绕这个 runtime，它配了：
 

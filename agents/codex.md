@@ -12,7 +12,7 @@ One-line take: Codex is the "delegate and review" coding agent that, since July 
 | --- | --- |
 | Vendor | OpenAI |
 | Route | Coding agent surface inside the ChatGPT app (cloud + desktop), plus the open-source Codex CLI |
-| Open source | No, except for Codex CLI |
+| Open source | No, except for Codex CLI ([Apache-2.0](https://github.com/openai/codex/blob/HEAD/LICENSE)) |
 | Best for | Async tasks, isolated execution, review evidence, and parallel delegation |
 | Main cost | A delegate-and-review rhythm that is less immediate than local agents, on a product surface that keeps shifting |
 | Official website | https://developers.openai.com/codex |

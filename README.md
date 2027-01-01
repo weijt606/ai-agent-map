@@ -357,3 +357,13 @@ If you are still deciding where to begin, use one of these quick routes and then
 ## Disclaimer
 
 Star counts and 7-day gains are point-in-time GitHub snapshots taken when the repo is updated; numbers shift quickly between weekly refreshes and small rounding differences are expected. Project descriptions, vendors, and capability summaries reflect public information at the time of writing and may change as projects evolve, get acquired, or pivot. This map is selection guidance — not endorsement, financial advice, or a production-readiness guarantee. Verify against each project's own docs before committing to a choice.
+
+## Third-Party Content And Trademarks
+
+The [MIT License](LICENSE) covers this repository's own content, including its text, images, data files and scripts. It does not cover third-party product names, trademarks and logos, or text quoted from other sources. Those belong to their owners.
+
+Names are used only to identify the products. Unless stated otherwise, this map is not affiliated with, partnered with or endorsed by the companies and projects it describes.
+
+Each project has its own license. Check it in the project's repository before you use or copy anything. Some quotations appear in translation: unless the source provides its own version, the translation is ours, and the original applies.
+
+If something infringes your rights, or you object to how we describe you or your project, use the [contact form](https://aiagentmap.dev/en/contact/). GitHub issues are public.

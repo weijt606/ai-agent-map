@@ -12,7 +12,7 @@
 | --- | --- |
 | 厂商 | Yeachan Heo 与贡献者社区 |
 | 路线 | 面向 Claude Code 的工作流 / orchestration layer |
-| 是否开源 | 是 |
+| 是否开源 | 是，[MIT](https://github.com/Yeachan-Heo/oh-my-claudecode/blob/HEAD/LICENSE) |
 | 最适合 | 想在 Claude Code 里加入 teams、可复用 skills、持久执行模式和跨 provider advisor flow |
 | 主要代价 | 你仍然要以 Claude Code 为基础表面，而且这层工作流会比原生 Claude Code 更重 |
 | 官网 | https://oh-my-claudecode.dev |

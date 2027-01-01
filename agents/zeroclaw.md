@@ -13,7 +13,7 @@ One-line take: ZeroClaw is a self-hosted agent runtime shipped as a single Rust 
 | Vendor | ZeroClaw Labs. The README credits original creator @theonlyhennygod and project lead @JordanTheJet, and calls it "Built and maintained by the community" |
 | Route | Self-hosted / local runtime |
 | Repository | [`zeroclaw-labs/zeroclaw`](https://github.com/zeroclaw-labs/zeroclaw): Rust, 33,639 stars as of 2026-11-27 (repo created 2026-02-13). GitHub reports the license as Apache-2.0; the repo ships both `LICENSE-MIT` and `LICENSE-APACHE` and the README says "Dual-licensed: MIT OR Apache 2.0. You may choose either." |
-| Open source | Yes. Larger changes go through an RFC process, contributors sign a CLA, and "AI-assisted PRs are welcome". The ZeroClaw name and logo are trademarks of ZeroClaw Labs |
+| Open source | Yes, [MIT](https://github.com/zeroclaw-labs/zeroclaw/blob/HEAD/LICENSE-MIT) or [Apache-2.0](https://github.com/zeroclaw-labs/zeroclaw/blob/HEAD/LICENSE-APACHE). Larger changes go through an RFC process, contributors sign a CLA, and "AI-assisted PRs are welcome". The ZeroClaw name and logo are trademarks of ZeroClaw Labs |
 | Form factor | One binary (`zeroclaw`) with a daemon, an HTTP/WebSocket gateway and web dashboard (`http://127.0.0.1:42617`), the `zerocode` terminal interface, chat channels and ACP for editors; `zeroclaw service install` registers it with systemd, launchctl or Windows Service |
 | Models and billing | Bring your own provider: Anthropic, OpenAI, Ollama, "or any OpenAI-compatible endpoint", with fallback chains and routing. Subscription sign-in is documented for OpenAI Codex (the Codex CLI's `auth.json`) and Claude Max (`claude setup-token`). The docs say it is "Not a SaaS. There's no hosted version, no account system, no billing." |
 | Default model | None until you choose one: the **Model provider** step in `zeroclaw quickstart` is required and sets the provider, its key or endpoint, and the model. The docs' own examples use `gpt-5.4` and `claude-sonnet-4-5` |
@@ -24,7 +24,7 @@ One-line take: ZeroClaw is a self-hosted agent runtime shipped as a single Rust 
 
 ## What It Is
 
-The README describes it as "an agent runtime — a single Rust binary you configure and run. It talks to LLM providers (Anthropic, OpenAI, Ollama, and ~20 others), reaches the world through 30+ channels (Discord, Telegram, Matrix, email, voice, webhooks, your own CLI), and acts through tools (shell, browser, HTTP, hardware, custom MCP servers). Everything runs on your machine, with your keys, in your workspace." The docs add what it is not: "Not a framework. You don't build apps on top of ZeroClaw. You configure it and connect channels."
+The README describes it as "an agent runtime — a single Rust binary you configure and run". You connect it to a model provider (Anthropic, OpenAI, Ollama or one of about 20 others) and to any of its 30-plus channels, such as Discord, Telegram, email or the command line. Its tools cover the shell, a browser, web requests, hardware and your own MCP servers. It runs on your machine with your own keys. The docs add what it is not: "Not a framework. You don't build apps on top of ZeroClaw. You configure it and connect channels."
 
 Around that runtime it puts:
 

@@ -12,7 +12,7 @@
 | --- | --- |
 | 厂商 | LangChain |
 | 路线 | 底层 orchestration 框架 |
-| 是否开源 | 是 |
+| 是否开源 | 是，[MIT](https://github.com/langchain-ai/langgraph/blob/HEAD/LICENSE) |
 | 最适合 | 持久化、有状态、审批流、恢复能力 |
 | 主要代价 | 设计和运维成本最高 |
 | 官网 | https://docs.langchain.com/oss/python/langgraph/overview |

@@ -25,7 +25,7 @@ One-line take: Claude Code Router (CCR) is a local model gateway with a desktop 
 
 ## What It Is
 
-The README: "Claude Code Router (CCR) is a local model gateway and control plane for coding agents. It gives [the supported agents] **one stable local endpoint**, while you manage the providers, models, accounts, routing rules, and tools behind it from one place." The flow is agent → CCR on `:3456` → "Profiles · Routing · Credentials · Tools · Logs" → selected provider, model and account.
+The README calls it "a local model gateway and control plane for coding agents". Your agents always connect to the same local address; providers, models, accounts, routing rules and tools are managed in one place behind it. The flow is agent → CCR on `:3456` → "Profiles · Routing · Credentials · Tools · Logs" → selected provider, model and account.
 
 The v3 line (GitHub Releases start at v3.0.0 on 2026-06-25) is a different product from the config-file router that older blog posts describe. Configuration now lives in a SQLite database (`~/.claude-code-router/config.sqlite`), and a legacy `config.json` is "read only once as a migration source".
 

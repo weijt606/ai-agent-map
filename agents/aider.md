@@ -12,7 +12,7 @@ One-line take: Aider is for people who want terminal-first AI pair programming t
 | --- | --- |
 | Vendor | Aider-AI |
 | Route | Terminal-first AI pair programming agent |
-| Open source | Yes |
+| Open source | Yes, [Apache-2.0](https://github.com/Aider-AI/aider/blob/HEAD/LICENSE.txt) |
 | Best for | Repo-centric local coding with git-centered review loops |
 | Main cost | API keys, model choice, and terminal ergonomics are part of the operating model |
 | Maintenance | Inactive: no commits since May 2026, and the last PyPI release was in February 2026. No shutdown has been announced |

@@ -25,7 +25,7 @@
 
 ## 它是什么
 
-README："Claude Code Router (CCR) is a local model gateway and control plane for coding agents. It gives [the supported agents] **one stable local endpoint**, while you manage the providers, models, accounts, routing rules, and tools behind it from one place." 链路是 agent → `:3456` 上的 CCR →"Profiles · Routing · Credentials · Tools · Logs"→ 选中的服务商、模型和账号。
+README 称它是 "a local model gateway and control plane for coding agents"。各个 agent 始终连同一个本地地址，背后的服务商、模型、账号、路由规则和工具在一处统一管理。链路是 agent → `:3456` 上的 CCR →"Profiles · Routing · Credentials · Tools · Logs"→ 选中的服务商、模型和账号。
 
 v3 这条线（GitHub Releases 从 2026-06-25 的 v3.0.0 开始）和老博客里讲的那个靠配置文件的 router 已经是两样东西。配置现在存在 SQLite 数据库里（`~/.claude-code-router/config.sqlite`），老的 `config.json`"read only once as a migration source"。
 

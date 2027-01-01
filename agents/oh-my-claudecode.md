@@ -12,7 +12,7 @@ One-line take: oh-my-claudecode is best understood as a workflow and orchestrati
 | --- | --- |
 | Vendor | Yeachan Heo and contributors |
 | Route | Workflow / orchestration layer for Claude Code |
-| Open source | Yes |
+| Open source | Yes, [MIT](https://github.com/Yeachan-Heo/oh-my-claudecode/blob/HEAD/LICENSE) |
 | Best for | Teams, reusable skills, persistent execution modes, and cross-provider advisory workflows inside Claude Code |
 | Main cost | You still need Claude Code as the base surface, and the added workflow layer can be heavier than plain Claude Code |
 | Official website | https://oh-my-claudecode.dev |

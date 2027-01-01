@@ -12,7 +12,7 @@ One-line take: Hermes Agent is an open-source personal agent from Nous Research.
 | --- | --- |
 | Vendor | Nous Research |
 | Route | Self-hosted multi-agent working environment |
-| Open source | Yes |
+| Open source | Yes, [MIT](https://github.com/NousResearch/hermes-agent/blob/HEAD/LICENSE) |
 | Best for | Memory, skills, delegation, messaging, and long-lived workflows |
 | Main cost | Permissions, tools, and memory need ongoing curation |
 | Official website | https://hermesagent.com/ |

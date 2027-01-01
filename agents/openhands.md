@@ -12,7 +12,7 @@ One-line take: OpenHands is now Agent Canvas, a self-hosted control center that 
 | --- | --- |
 | Vendor | OpenHands |
 | Route | Self-hosted control center for coding agents, with its own open-source agent |
-| Open source | Yes |
+| Open source | Yes, [MIT](https://github.com/OpenHands/OpenHands/blob/HEAD/LICENSE) |
 | Best for | People who want one self-hosted browser UI for several coding agents, plus scheduled or event-driven automations |
 | Main cost | You run the backend, configure models, and decide how far the agent is isolated from your files |
 | Official website | https://openhands.dev/ |

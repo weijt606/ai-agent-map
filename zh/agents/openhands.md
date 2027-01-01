@@ -12,7 +12,7 @@
 | --- | --- |
 | 厂商 | OpenHands |
 | 路线 | 自托管的 coding agent 控制台，自带一个开源 agent |
-| 是否开源 | 是 |
+| 是否开源 | 是，[MIT](https://github.com/OpenHands/OpenHands/blob/HEAD/LICENSE) |
 | 最适合 | 想用一个自托管网页界面管理多个 coding agent，并按时间或事件自动触发任务的人 |
 | 主要代价 | 后端要自己运行，模型要自己配置，agent 和本机文件隔离到什么程度也要自己决定 |
 | 官网 | https://openhands.dev/ |

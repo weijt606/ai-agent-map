@@ -12,7 +12,7 @@ One-line take: Goose is closer to an extensible on-machine agent environment tha
 | --- | --- |
 | Vendor | Agentic AI Foundation, formerly a Block-led project |
 | Route | Extensible local agent across desktop, CLI, and ACP |
-| Open source | Yes |
+| Open source | Yes, [Apache-2.0](https://github.com/aaif-goose/goose/blob/HEAD/LICENSE) |
 | Best for | Local agent workflows that need code plus extensions, MCP, and shared desktop / CLI config |
 | Main cost | Provider setup, extension permissions, and the product boundary is broader than coding alone |
 | Official website | https://goose-docs.ai/ |

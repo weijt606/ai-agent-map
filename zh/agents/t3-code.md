@@ -25,7 +25,7 @@
 
 ## 它是什么
 
-README 开头这样写：*"The open-source control plane for coding agents."* 以及 *"T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone."* 用户指南把它分成主机和客户端："A T3 Code **server** runs on the machine that holds your code and provider CLIs (your laptop, desktop, workstation, or VPS). Your desktop app, browser, and phone are **clients** connected to one or more environments."
+README 开头这样写：*"The open-source control plane for coding agents."* 以及 *"T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone."* 用户指南把它分成主机和客户端：server 跑在存放代码和 agent CLI 的那台机器上，桌面应用、浏览器和手机可以连接一台或多台这样的机器。
 
 FAQ 划清了它和 harness 的界线："A harness turns an LLM into an agent (tools, execution loop, and results)—like Claude Code's Agent SDK or Codex App Server. T3 Code drives those harnesses through one fast interface; it does not work without at least one installed agent."
 

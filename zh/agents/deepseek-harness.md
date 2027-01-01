@@ -23,7 +23,7 @@
 
 本地图的 [harness 路线](../comparisons/agent-harness-frameworks.md)此前有三种形态：你 fork 下来自己拥有的循环（[Pi](pi.md)、[jcode](jcode.md)）、驱动其他循环的 meta-harness（[Omnigent](omnigent.md)），以及部署起来用 HTTP 调用的 harness（[TrueForge](trueforge.md)）。`dsh` 是第四种：**一个没有内核可 fork 的 harness。**
 
-它建在 [Cordis](https://github.com/cordiverse/cordis) 上——一个插件内核，插件向共享 context 贡献服务、类型化事件和可回滚的 effect。项目自己的架构文档说得很直白：*"产品的每一部分都是插件，包括模型适配层、工具注册表、会话日志，以及 agent 循环本身，因此每一部分都可以从配置里替换。没有需要打补丁的特权内核。"*
+它建在 [Cordis](https://github.com/cordiverse/cordis) 上——一个插件内核，插件向共享 context 贡献服务、类型化事件和可回滚的 effect。项目自己的架构文档说得很直白：*"产品的每一部分都是插件，包括模型适配器、工具注册表、会话日志，以及 agent loop（智能体循环）本身，因此每个都可以从配置替换。"*，并且*"不存在需要打补丁的特权内核"*。
 
 ## 什么时候选它
 
@@ -34,7 +34,7 @@
 
 ## 什么时候不选它
 
-- **你需要 API 稳定。** README 的原话：*"DeepSeek Harness 处于 developer preview 且在快速迭代。一定会有破坏兼容性的变更。"* 插件契约明确尚未冻结。
+- **你需要 API 稳定。** README 的原话：*"DeepSeek Harness 处于开发者预览阶段，正在快速迭代。未来将出现破坏兼容性的变更。"* 插件契约明确尚未冻结。
 - 你想今天就上手、不想先想架构。profile / bundle / patch 这套分层模型确实比单文件循环要多学一些，它自己的文档甚至建议你用一个 agent 去探索这份代码。
 - 你要的是带支持合同的托管产品——这是一个仓库，不是一项服务。
 - 你希望只能走厂商自己的模型。事实上不是，但周边生态（文档、插件 topic、Discord）由 DeepSeek 运营。

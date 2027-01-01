@@ -41,7 +41,7 @@ Cognition says plans and access stay the same, and that settings, extensions and
 
 ## When Not To Pick It
 
-- You need open source. Look at [Continue](continue.md) or [Cline](cline.md).
+- You need open source. Look at [Cline](cline.md).
 - Your workflow depends on Cascade memories or workflows. They have to move to rules and skills. Cognition shipped a migration wizard for this; we could not confirm that it is still in the current version.
 - You depend on extensions that exist only in Microsoft's marketplace. Check Open VSX first.
 - You mainly work in JetBrains IDEs. The old plugin is no longer the recommended path.

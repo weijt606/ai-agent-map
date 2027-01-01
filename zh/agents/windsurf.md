@@ -41,7 +41,7 @@ Cognition 表示原有套餐和权限不变，设置、扩展和快捷键可以�
 
 ## 什么时候别选
 
-- 你需要开源方案。看 [Continue](continue.md) 或 [Cline](cline.md)。
+- 你需要开源方案。看 [Cline](cline.md)。
 - 你的工作依赖 Cascade 的记忆或工作流。这些要迁移成规则和 skills。Cognition 提供过迁移向导，但我们没能确认当前版本是否还有。
 - 你依赖只在微软扩展市场才有的扩展。先到 Open VSX 查一下有没有。
 - 你主要用 JetBrains 的 IDE。旧插件已经不是官方推荐的方式。

@@ -4,6 +4,13 @@
 
 Structural milestones of the map, newest first. The heat tables are refreshed every Wednesday; those routine updates are recorded in the git history and in the "Market events" timeline in [agents/README.md](agents/README.md), not here.
 
+## 2026-12-31 — New guide: Which AI agent is best?
+
+[Which AI agent is best?](use-cases/which-ai-agent-is-best.md) explains why a ranking cannot answer that, and gives five questions and a way to compare candidates.
+
+- The [coding guide](use-cases/coding-automation.md) and the [personal agents comparison](comparisons/personal-agents.md) now open with a table of common situations: where to start, why, the trade-off and what else to compare. These are editorial starting points, not a ranking.
+- **Corrected while checking them:** [Continue](agents/continue.md) is no longer maintained, and [Doubao](agents/doubao.md)'s phone assistant stopped operating apps on December 14 (media reports). Both had been described as current. [Cline](agents/cline.md) was described as asking before every important action; its current defaults do not ask before file edits.
+
 ## 2026-12-30 — New profile: Alma
 
 [Alma](agents/alma.md) shows the coding agents you already run as chats on your computer and phone, and has an agent of its own. The map now has 122 profiles.

@@ -37,7 +37,7 @@
 | [oh-my-codex](../agents/oh-my-codex.md) | 工作流 / orchestration layer | Codex CLI、本地终端、tmux | 本地工作流标准化 | 已经在用 Codex，想补上 teams、hooks 和持久会话状态 | 流程会更厚，而且最好跑在 macOS / Linux + tmux |
 | [Grok Build 桌面版（原 Cursor）](../agents/cursor.md) | AI 编辑器 / agent 平台 | 编辑器、cloud、web、mobile；CLI 需另外安装 | 编辑器中心，可延伸后台委派 | 想把编码和委派收进一个打磨完整的表面 | 产品边界很宽，可能超过一些团队真实需要 |
 | [GitHub Copilot](../agents/github-copilot.md) | agent 平台 | VS Code、本地 CLI、cloud、GitHub | 本地到云端切换 | 已经工作在 VS Code / GitHub 生态里 | 最佳体验更依赖生态绑定 |
-| [Cline](../agents/cline.md) | approval-first coding agent | 编辑器、本地终端 | 强审批、强控制 | 想让 agent 很强，但每一步都可把关 | 审批频率会带来摩擦 |
+| [Cline](../agents/cline.md) | 可设置批准的编辑器 coding agent | 编辑器、本地终端 | 按操作类型设置批准 | 想自己决定哪些操作要等批准的人 | 默认改文件前不询问，要先设置 |
 | [CoStrict](../agents/costrict.md) | 企业 review-first coding agent | VS Code、JetBrains、CLI、私有化部署 | 标准化流程 + 评审关卡 | 需要可审计 AI 编码、代码评审、本地隔离的企业 | 严格流程对单人/快速迭代是负担 |
 | [Devin Desktop](../agents/windsurf.md) | AI 原生 IDE | 专用编辑器和本地环境 | 编辑器中心、顺滑 in-flow | 想在一个应用里写代码、并行跑本地 agent、跟进 Devin 云端会话（原 Windsurf） | 闭源，有用量限制，扩展默认来自 Open VSX |
 | [OpenHands](../agents/openhands.md) | 自托管 agent 控制台 | 自托管、cloud、enterprise | 灵活切换 | 想用一个界面管理多个 coding agent、并做自动化的人 | 后端要自己跑，隔离方式要自己定 |
@@ -50,7 +50,7 @@
 | [OpenClaw](../agents/openclaw.md) | runtime / gateway | 本地优先 self-hosted | 常驻运行型 | 需要渠道、设备、工具和 runtime 控制面 | 对纯 coding 工作偏重 |
 | [LangChain](../agents/langchain.md) | 高层框架 | 开源库 | 快速搭建型 | 想快速做自定义 agent 原型 | 精细状态控制不如更底层框架 |
 | [LangGraph](../agents/langgraph.md) | 底层 orchestration 框架 | 开源库 | 平台建设型 | 需要持久化、有状态、可恢复 workflow | 设计和运维成本最高 |
-| [Continue](../agents/continue.md) | 开源编辑器 AI 扩展 | VS Code、JetBrains | 编辑器中心、自选模型 | 想要模型自由和开源 IDE 助手的团队 | 模型配置和管理由你自己负责 |
+| [Continue](../agents/continue.md) | 开源编辑器 AI 扩展，已停止维护 | VS Code、JetBrains、CLI | 编辑器中心、自选模型 | 已经在用它的人 | 不会再更新：已被 Cursor 收购，仓库只读 |
 | [AutoGPT](../agents/autogpt.md) | 自主 agent 平台 | 云平台或自托管 Docker | 自主循环执行 | 可视化 agent 搭建，带市场和多模型支持 | 可靠性仍在追赶；自主循环 token 消耗很快 |
 | [CrewAI](../agents/crewai.md) | 多 agent 编排框架 | 本地或 CrewAI Cloud | 角色型 crew 协作 | 按角色分工快速搭多 agent 原型 | 每多一个 agent，token 花费就更高；固定步骤顺序要用 Flows |
 | [LlamaIndex](../agents/llamaindex.md) | 数据优先 RAG 与 agent 框架 | 本地或 LlamaCloud | 数据摄取和检索优先 | 需要 agent 基于文档、数据库和 API 推理的应用 | 不是通用 agent 编排器 |

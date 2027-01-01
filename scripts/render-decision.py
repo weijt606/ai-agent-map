@@ -74,8 +74,9 @@ ROW = 46
 def check_picks():
     for pre in ("", "zh/"):
         with open(os.path.join(ROOT, pre, "use-cases", "coding-automation.md"), encoding="utf-8") as fh:
-            # Quick Start is the first section; the home pages promise every pick is linked there
-            guide = fh.read().split("\n## ")[1]
+            # the home pages promise every pick is linked in this section
+            head = "先看结论" if pre else "Quick Start"
+            guide = next((x for x in fh.read().split("\n## ") if x.startswith(head + "\n")), "")
         for _name, slug in (p for row in PICKS for p in row):
             if not os.path.exists(os.path.join(ROOT, pre, "agents", slug + ".md")):
                 raise SystemExit(f"decision chart pick has no profile: {pre}agents/{slug}.md")

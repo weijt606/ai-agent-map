@@ -92,7 +92,7 @@ QM 和 Omnigent 打分面很宽，因为它们补的正是单循环 harness 刻�
 | [Open Code Review](../agents/open-code-review.md) | ● | — | — | ● | ◐ | ◐ | ○ | ● | ● |
 | [Automagik Genie](../agents/froge-code.md) | ● | ● | ○ | ● | ◐ | ● | — | ○ | ◐ |
 
-看点：Cline 和 CoStrict 把**人工审批**当作全部重点；**部署控制**拿 ● 的是 CoStrict 和 Open Code Review 两个（CoStrict 是私有化、本地部署）；**编排**拿 ● 的是 CoStrict、Open Code Review 和 Automagik Genie（CoStrict 靠的是需求→评审的标准化流程）。
+看点：**人工审批**拿 ● 的是 Cline 和 CoStrict（Cline 靠的是可以分别设置的批准开关，要自己设置，默认改文件前不询问）；Continue 已停止维护（*两项均为 2026-12-31 核对*）；**部署控制**拿 ● 的是 CoStrict 和 Open Code Review 两个（CoStrict 是私有化、本地部署）；**编排**拿 ● 的是 CoStrict、Open Code Review 和 Automagik Genie（CoStrict 靠的是需求→评审的标准化流程）。
 
 [Open Code Review](../agents/open-code-review.md) 在这一组里形状特别，值得仔细读：它在代码执行和记忆上是 **—**，因为它从不运行你的代码，除了可续跑的会话之外也不保留状态；人工审批只给 **◐**，不是因为把人晾在一边，而是因为它根本没有"审批闸口"可给——它只留评论然后停下。它的**编排** ● 对一个评审工具来说很反常，而这恰恰就是产品本身：确定性的文件选择、打包成并发子 agent、以及包在模型外面的规则匹配。它的**交付表面** ● 覆盖一个 CLI、四套 CI 系统，以及 Claude Code、Codex、Cursor、OpenCode 的插件。
 

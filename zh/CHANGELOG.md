@@ -4,6 +4,13 @@
 
 记录本仓库的结构性里程碑，新的在前。热度表每周三例行刷新，例行更新见 git 历史和 [agents/README.md](agents/README.md) 的"市场事件"时间线，不在此处逐条记录。
 
+## 2026-12-31 — 新指南：哪个 AI agent 最好？
+
+[哪个 AI agent 最好？](use-cases/which-ai-agent-is-best.md)说明为什么榜单回答不了这个问题，并给出五个问题和比较候选的办法。
+
+- [编码指南](use-cases/coding-automation.md)和[个人 agent 对比](comparisons/personal-agents.md)的开头新增常见情况表：先看哪个、理由、代价，以及还可以比较什么。这些是编辑给出的起点，不是排名。
+- **核对时更正：** [Continue](agents/continue.md) 已停止维护；据媒体报道，[豆包](agents/doubao.md)的手机助手已于 12 月 14 日停止操作应用。此前两处都写成现状。[Cline](agents/cline.md) 此前写成重要操作都会先问，而它现在的默认设置改文件前不询问。
+
 ## 2026-12-30 — 新档案：Alma
 
 [Alma](agents/alma.md) 把你已经在用的编码 agent 显示成电脑和手机上的聊天，也自带一个 agent。本图现有 122 份档案。

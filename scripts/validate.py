@@ -20,6 +20,8 @@ Checks, in order:
      scripts/catalog.json entry, and both trend SVGs carry the latest date.
   5c. Every core (●) memory mark in capabilities/matrix.md links to a complete
      evidence record that agrees with it, in both languages.
+  5d. Every profile that calls its project open source names the licence, in
+     both languages.
   6. No leftover TODO/PLACEHOLDER/FIXME markers in tracked markdown
      (warning only).
 
@@ -423,6 +425,30 @@ def check_memory_records():
 PLACEHOLDER_RE = re.compile(r"\b(TODO|FIXME|PLACEHOLDER|XXX|TBD)\b")
 
 
+OPEN_ROW_RE = re.compile(r"^\|\s*(?:Open source|是否开源|开源)\s*\|\s*(.+?)\s*\|\s*$", re.M)
+LICENCE_ROW_RE = re.compile(r"^\|[ \t]*(?:Licen[cs]e|许可证?)[ \t]*\|[ \t]*[^|\s]", re.M)
+# Chinese text may touch the name, so \b does not work here. The second branch is for
+# named licences such as "Sustainable Use License".
+LICENCE_NAME_RE = re.compile(
+    r"(?<![A-Za-z])(?:MIT|Apache|BSD|[AL]?GPL(?:v?\d)?|MPL|Mozilla Public|ISC|Polyform|Elastic|BUSL|EUPL|CC[- ]BY|CC0|Unlicense)(?![A-Za-z])"
+    r"|[A-Z][\w.-]* (?:Source |Use |Community |Public )*Licen[cs]e\b")
+
+
+def check_licence_named():
+    """A bare "Yes" does not tell a reader what they may do with the code."""
+    for base in ("agents", "zh/agents"):
+        for path in md_files(os.path.join(ROOT, base)):
+            with open(path, encoding="utf-8") as fh:
+                text = fh.read()
+            row = OPEN_ROW_RE.search(text)
+            if not row or LICENCE_NAME_RE.search(row.group(1)) or LICENCE_ROW_RE.search(text):
+                continue
+            # A plain "No" needs no licence; "No, except for ..." does.
+            if re.match(r"(?:\*\*)?(?:No\b(?!,? (?:except|but))|否(?!，(?:但|除)))", row.group(1)):
+                continue
+            errors.append(f"[licence] {os.path.relpath(path, ROOT)}: says open source but names no licence")
+
+
 def check_placeholders():
     for path in md_files(ROOT):
         rel = os.path.relpath(path, ROOT)
@@ -441,6 +467,7 @@ def main():
     check_rendered()
     check_matrix_parity()
     check_memory_records()
+    check_licence_named()
     check_placeholders()
 
     for w in warnings:

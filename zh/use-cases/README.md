@@ -18,3 +18,4 @@
 
 - [哪个 AI agent 最好？](which-ai-agent-is-best.md)——用五个问题找到适合你的那个
 - [如何选择用于代码自动化的 agent](coding-automation.md)
+- [用 agent 做营销与增长](marketing-and-growth.md)——SEO、内容、广告和销售，分清 agent、应用和 skill

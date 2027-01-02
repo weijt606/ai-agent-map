@@ -1,0 +1,461 @@
+{
+ "checked": "2027-01-02",
+ "zones": {
+  "skills": [
+   {
+    "id": "coding",
+    "items": [
+     "obra/superpowers",
+     "mattpocock/skills",
+     "addyosmani/agent-skills",
+     "garrytan/gstack",
+     "affaan-m/ECC"
+    ]
+   },
+   {
+    "id": "design",
+    "items": [
+     "pbakaus/impeccable",
+     "Leonxlnx/taste-skill",
+     "nextlevelbuilder/ui-ux-pro-max-skill",
+     "Nutlope/hallmark",
+     "emilkowalski/skills"
+    ]
+   },
+   {
+    "id": "writing",
+    "items": [
+     "anthropics/skills",
+     "blader/humanizer",
+     "cathrynlavery/diagram-design",
+     "obsidianmd/obsidian-skills"
+    ]
+   },
+   {
+    "id": "research",
+    "items": [
+     "K-Dense-AI/scientific-agent-skills",
+     "Imbad0202/academic-research-skills",
+     "Orchestra-Research/AI-Research-SKILLs"
+    ]
+   },
+   {
+    "id": "growth",
+    "items": [
+     "coreyhaines31/marketingskills",
+     "AgriciDaniel/claude-seo",
+     "AgriciDaniel/claude-ads"
+    ]
+   },
+   {
+    "id": "security",
+    "items": [
+     "cloudflare/security-audit-skill"
+    ]
+   },
+   {
+    "id": "tools",
+    "items": [
+     "vercel-labs/skills",
+     "NVIDIA/SkillSpector"
+    ]
+   }
+  ]
+ },
+ "items": {
+  "obra/superpowers": {
+   "name": "Superpowers",
+   "stars": 347302,
+   "updated": "2026-12-12",
+   "licence": "MIT",
+   "licence_path": "LICENSE",
+   "scripts": true,
+   "account": "none",
+   "zh": {
+    "what": "一套从想清楚需求、写计划、先写测试到审查的开发流程，agent 会按步骤走。",
+    "know": "会装启动钩子，每次会话都会加载它的规则。想完全自己掌控流程的人可能觉得管得多。可选的可视化功能会从官网加载带版本号的图标，可以关闭。"
+   },
+   "en": {
+    "what": "A development process the agent follows step by step: clarify, plan, write tests first, review.",
+    "know": "Installs a start-up hook, so its rules load in every session. It may feel heavy if you want full control of the process. An optional visual feature loads a logo from the maker's site that reports the version; you can turn it off."
+   }
+  },
+  "mattpocock/skills": {
+   "name": "mattpocock/skills",
+   "stars": 365904,
+   "updated": "2027-01-02",
+   "licence": "MIT",
+   "licence_path": "LICENSE",
+   "scripts": true,
+   "account": "none",
+   "zh": {
+    "what": "几十个小而独立的工程 skill，可以只挑几个用。适合不想被整套流程管着的人。",
+    "know": "插件和手动复制两种装法只选一种，两种都装会重复。"
+   },
+   "en": {
+    "what": "Dozens of small, separate engineering skills. Take only the ones you want, without adopting a whole process.",
+    "know": "Install it as a plugin or copy the files, not both, or every skill appears twice."
+   }
+  },
+  "addyosmani/agent-skills": {
+   "name": "addyosmani/agent-skills",
+   "stars": 128049,
+   "updated": "2026-12-30",
+   "licence": "MIT",
+   "licence_path": "LICENSE",
+   "scripts": true,
+   "account": "none",
+   "zh": {
+    "what": "按需求、计划、编码、测试、审查、上线分阶段的工程 skill，用斜杠命令触发。",
+    "know": "覆盖面广，先从一两个命令用起。"
+   },
+   "en": {
+    "what": "Engineering skills arranged by stage, from spec and plan to test, review and release, started with slash commands.",
+    "know": "It covers a lot of ground, so begin with one or two commands."
+   }
+  },
+  "garrytan/gstack": {
+   "name": "gstack",
+   "stars": 147029,
+   "updated": "2027-01-02",
+   "licence": "MIT",
+   "licence_path": "LICENSE",
+   "scripts": true,
+   "account": "none",
+   "zh": {
+    "what": "侧重代码审查、测试和发布把关，适合已经在用 Claude Code 或 Codex 的人。",
+    "know": "安装时会加两个钩子，浏览器功能要另外选装。新安装可能默认发送匿名使用统计（欧洲会先询问），可以关闭。"
+   },
+   "en": {
+    "what": "Focused on review, testing and release checks, for people who already use Claude Code or Codex.",
+    "know": "Setup adds two hooks; browser skills are an optional extra. New installs may send anonymous usage counts by default (it asks first in Europe), and you can turn this off."
+   }
+  },
+  "affaan-m/ECC": {
+   "name": "ECC",
+   "stars": 333534,
+   "updated": "2027-01-02",
+   "licence": "MIT",
+   "licence_path": "LICENSE",
+   "scripts": true,
+   "account": "opt",
+   "zh": {
+    "what": "大而全：规划、测试、审查、钩子和配置安全扫描都有。",
+    "know": "内容很多，还带钩子和 MCP 配置，建议只装需要的部分。README 里有赞助商和推广链接。"
+   },
+   "en": {
+    "what": "The all-in-one option: planning, testing, review, hooks and a security scan of your setup.",
+    "know": "Very large, with hooks and MCP settings included. Install only the parts you need. The README carries sponsors and affiliate links."
+   }
+  },
+  "pbakaus/impeccable": {
+   "name": "Impeccable",
+   "stars": 135418,
+   "updated": "2027-01-02",
+   "licence": "Apache-2.0",
+   "licence_path": "LICENSE",
+   "scripts": true,
+   "account": "none",
+   "zh": {
+    "what": "检查并改进界面设计，有固定规则找出常见的 AI 味。适合已经有页面、想改好的人。",
+    "know": "首次从官网获取设计方向前会先问你；另外每天检查更新。匿名统计和更新检查都可以关闭。"
+   },
+   "en": {
+    "what": "Reviews and improves an interface, with fixed rules that spot common signs of AI-made design. Best when you already have a page to fix.",
+    "know": "Asks before it first fetches design directions from its website, and checks for updates daily. Both the anonymous statistics and the update check can be turned off."
+   }
+  },
+  "Leonxlnx/taste-skill": {
+   "name": "Taste Skill",
+   "stars": 136554,
+   "updated": "2026-12-25",
+   "licence": "MIT",
+   "licence_path": "LICENSE",
+   "scripts": true,
+   "account": "none",
+   "zh": {
+    "what": "从一份简单说明开始做网站、作品集或仪表盘：选布局、写文案，再到浏览器里检查。",
+    "know": "README 里有赞助商和一个推广链接。"
+   },
+   "en": {
+    "what": "Starts from a short brief and builds a site, portfolio or dashboard: layout, copy, then a check in the browser.",
+    "know": "The README carries sponsors and an affiliate link."
+   }
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "name": "UI UX Pro Max",
+   "stars": 178406,
+   "updated": "2027-01-02",
+   "licence": "MIT",
+   "licence_path": "LICENSE",
+   "scripts": true,
+   "account": "none",
+   "zh": {
+    "what": "先按你的行业和产品生成一套配色、字体和组件规则，再动手做页面。",
+    "know": "需要 Python 3。"
+   },
+   "en": {
+    "what": "Generates colours, type and component rules for your kind of product before any page is built.",
+    "know": "Needs Python 3."
+   }
+  },
+  "Nutlope/hallmark": {
+   "name": "Hallmark",
+   "stars": 74335,
+   "updated": "2026-11-11",
+   "licence": "MIT",
+   "licence_path": "LICENSE",
+   "scripts": true,
+   "account": "none",
+   "zh": {
+    "what": "从现成主题里挑一种风格做网页，再逐项检查，避免千篇一律。",
+    "know": "浏览器检查要另外安装 Chrome 和 puppeteer-core。"
+   },
+   "en": {
+    "what": "Builds a page from a catalogue of themes, then checks it against a list of generic habits.",
+    "know": "The browser checks need Chrome and puppeteer-core installed separately."
+   }
+  },
+  "emilkowalski/skills": {
+   "name": "emilkowalski/skills",
+   "stars": 70108,
+   "updated": "2027-01-01",
+   "licence": "MIT",
+   "licence_path": "LICENSE",
+   "scripts": false,
+   "account": "none",
+   "zh": {
+    "what": "专注动效和界面细节：该不该动、用什么曲线、手势怎么做。",
+    "know": "面向已经会写前端的人，不负责整体视觉风格。"
+   },
+   "en": {
+    "what": "About motion and interface detail: whether something should move, which curve to use, how gestures behave.",
+    "know": "Meant for people who already write front-end code. It does not set an overall visual style."
+   }
+  },
+  "anthropics/skills": {
+   "name": "anthropics/skills",
+   "stars": 214485,
+   "updated": "2026-12-22",
+   "licence": "Apache-2.0",
+   "licence_path": "",
+   "scripts": true,
+   "account": "none",
+   "zh": {
+    "what": "Anthropic 官方示例，包括读写 Word、PDF、PPT 和 Excel 的 skill，也适合拿来学怎么写。",
+    "know": "许可证放在各个文件夹里，多数是 Apache-2.0，个别文件夹没有写明，用之前先看一眼。",
+    "licence": "多为 Apache-2.0（见各文件夹）"
+   },
+   "en": {
+    "what": "Anthropic's own examples, including skills for Word, PDF, PowerPoint and Excel files. Also good for learning how skills are written.",
+    "know": "Licences sit in each folder. Most are Apache-2.0, but at least one folder states none, so check before you use it.",
+    "licence": "Mostly Apache-2.0 (see each folder)"
+   }
+  },
+  "blader/humanizer": {
+   "name": "Humanizer",
+   "stars": 86717,
+   "updated": "2026-12-30",
+   "licence": "MIT",
+   "licence_path": "LICENSE",
+   "scripts": false,
+   "account": "none",
+   "zh": {
+    "what": "改写英文里的 AI 腔，让文字更像本人写的。",
+    "know": "针对英文。改完要核对事实和语气。"
+   },
+   "en": {
+    "what": "Rewrites English text that sounds machine-made so it reads like you.",
+    "know": "Made for English. Check facts and tone after the rewrite."
+   }
+  },
+  "cathrynlavery/diagram-design": {
+   "name": "Diagram Design",
+   "stars": 85199,
+   "updated": "2026-12-31",
+   "licence": "MIT",
+   "licence_path": "LICENSE",
+   "scripts": true,
+   "account": "none",
+   "zh": {
+    "what": "用一句话描述，生成架构图、流程图等，输出单个网页文件。",
+    "know": "会在本机运行 Python 脚本；联网行为写在它的隐私说明里。"
+   },
+   "en": {
+    "what": "Describe a diagram in a sentence and get an architecture chart, flow chart or similar as one web page file.",
+    "know": "Runs Python scripts on your computer. Its privacy file lists what goes over the network."
+   }
+  },
+  "obsidianmd/obsidian-skills": {
+   "name": "Obsidian Skills",
+   "stars": 60464,
+   "updated": "2026-12-14",
+   "licence": "MIT",
+   "licence_path": "LICENSE",
+   "scripts": false,
+   "account": "none",
+   "zh": {
+    "what": "让 agent 正确读写 Obsidian 的笔记、数据库视图和白板文件。Obsidian 官方出品。",
+    "know": "agent 能改你的笔记，先备份。"
+   },
+   "en": {
+    "what": "Teaches an agent to read and write Obsidian notes, database views and canvases correctly. Made by Obsidian.",
+    "know": "The agent can change your notes, so back them up first."
+   }
+  },
+  "K-Dense-AI/scientific-agent-skills": {
+   "name": "Scientific Agent Skills",
+   "stars": 62448,
+   "updated": "2026-12-28",
+   "licence": "MIT",
+   "licence_path": "LICENSE.md",
+   "scripts": true,
+   "account": "opt",
+   "zh": {
+    "what": "覆盖生物、化学、医学影像等领域的科研 skill，数量很多。",
+    "know": "只装你那个领域的。依赖要另外安装，有些互相冲突。"
+   },
+   "en": {
+    "what": "A large set of research skills for biology, chemistry, medical imaging and other fields.",
+    "know": "Install only your field. Dependencies are separate, and some conflict with each other."
+   }
+  },
+  "Imbad0202/academic-research-skills": {
+   "name": "Academic Research Skills",
+   "stars": 62423,
+   "updated": "2027-01-02",
+   "licence": "CC BY-NC 4.0",
+   "licence_path": "LICENSE",
+   "scripts": true,
+   "account": "none",
+   "zh": {
+    "what": "写论文的全流程：查资料、写作、审稿、修改，每一步都停下来等你决定。",
+    "know": "许可证不允许商用。"
+   },
+   "en": {
+    "what": "The whole path of an academic paper: research, writing, review and revision, pausing for your decision at each stage.",
+    "know": "The licence does not allow commercial use."
+   }
+  },
+  "Orchestra-Research/AI-Research-SKILLs": {
+   "name": "AI Research Skills",
+   "stars": 15586,
+   "updated": "2026-06-16",
+   "licence": "MIT",
+   "licence_path": "LICENSE",
+   "scripts": true,
+   "account": "opt",
+   "zh": {
+    "what": "面向做 AI 研究的人：训练、微调、评测和论文写作。",
+    "know": "主分支最近一次更新是 2026 年 6 月，工具版本可能已经变了。"
+   },
+   "en": {
+    "what": "For people doing AI research: training, fine-tuning, evaluation and paper writing.",
+    "know": "The main branch was last updated in June 2026, so tool versions may have moved on."
+   }
+  },
+  "cloudflare/security-audit-skill": {
+   "name": "Cloudflare security-audit",
+   "stars": 91915,
+   "updated": "2026-12-17",
+   "licence": "MIT",
+   "licence_path": "LICENSE",
+   "scripts": true,
+   "account": "none",
+   "zh": {
+    "what": "让 agent 审查整个代码库或一次改动；另有更深入的模式，会在沙箱里复现问题。Cloudflare 出品。",
+    "know": "官方建议放在一次性容器里运行。只审查你有权检查的代码。"
+   },
+   "en": {
+    "what": "Has an agent audit a whole codebase or a single change. A deeper optional mode reproduces findings in a sandbox. Made by Cloudflare.",
+    "know": "Cloudflare advises running it in a disposable container. Audit only code you are allowed to test."
+   }
+  },
+  "vercel-labs/skills": {
+   "name": "skills CLI",
+   "stars": 46178,
+   "updated": "2026-12-29",
+   "licence": "MIT",
+   "licence_path": "LICENSE",
+   "scripts": true,
+   "account": "none",
+   "zh": {
+    "what": "一条命令，把 skill 装到 Claude Code、Codex、Cursor 等几十种 agent。Vercel 出品。",
+    "know": "默认发送匿名使用统计，可以关闭。它负责安装，不代表内容安全。",
+    "name": "skills 命令行"
+   },
+   "en": {
+    "what": "One command installs a skill into Claude Code, Codex, Cursor and dozens of other agents. Made by Vercel.",
+    "know": "Sends anonymous usage statistics unless you turn them off. It installs skills; that does not make them safe."
+   }
+  },
+  "NVIDIA/SkillSpector": {
+   "name": "SkillSpector",
+   "stars": 31611,
+   "updated": "2026-12-31",
+   "licence": "Apache-2.0",
+   "licence_path": "LICENSE",
+   "scripts": true,
+   "account": "opt",
+   "zh": {
+    "what": "安装前扫描 skill，找出可疑指令、数据外传等风险。NVIDIA 出品。",
+    "know": "默认还会请大模型分析，要先配置模型服务，文件内容会发过去。可以关掉大模型分析，但默认仍可能把依赖名称和版本发给 OSV.dev 查漏洞。没报问题不等于安全。"
+   },
+   "en": {
+    "what": "Scans a skill before you install it for suspicious instructions, data leaks and similar risks. Made by NVIDIA.",
+    "know": "By default it also asks a language model, which needs a provider set up and receives file contents. You can turn the model off, though dependency names and versions may still go to OSV.dev to check for known flaws. A clean result is not proof of safety."
+   }
+  },
+  "coreyhaines31/marketingskills": {
+   "name": "Marketing Skills",
+   "stars": 70733,
+   "updated": "2026-12-29",
+   "licence": "MIT",
+   "licence_path": "LICENSE",
+   "scripts": true,
+   "account": "opt",
+   "zh": {
+    "what": "综合营销工具箱：文案、转化、SEO、数据分析和广告。先填一份产品说明，其他 skill 都会参考它。",
+    "know": "README 里有付费合作伙伴，推荐的工具可以自己换。"
+   },
+   "en": {
+    "what": "A general marketing toolbox: copy, conversion, SEO, analytics and ads. You describe your product once and the other skills refer to it.",
+    "know": "The README lists paying partners. You can use other tools instead."
+   }
+  },
+  "AgriciDaniel/claude-seo": {
+   "name": "Claude SEO",
+   "stars": 37537,
+   "updated": "2027-01-01",
+   "licence": "MIT",
+   "licence_path": "LICENSE",
+   "scripts": true,
+   "account": "opt",
+   "zh": {
+    "what": "检查网站的技术、内容和 AI 搜索情况，再排出修改的先后。",
+    "know": "为 Claude Code 开发，Codex 支持有限，且未经测试。和 DataForSEO 有付费合作，不接也能用。"
+   },
+   "en": {
+    "what": "Audits a site's technical set-up, content and AI search readiness, then ranks the fixes.",
+    "know": "Built for Claude Code, with limited, untested Codex support. It has a paid partnership with DataForSEO but works without it."
+   }
+  },
+  "AgriciDaniel/claude-ads": {
+   "name": "Paid Ads (Claude Ads)",
+   "stars": 12250,
+   "updated": "2026-12-13",
+   "licence": "MIT",
+   "licence_path": "LICENSE",
+   "scripts": true,
+   "account": "opt",
+   "zh": {
+    "what": "读广告账户导出的数据，找出浪费和问题，覆盖 Google、Meta 等 12 个平台。",
+    "know": "README 说默认只读，改账户前要你批准。先用导出文件试，不必连账户。"
+   },
+   "en": {
+    "what": "Reads exported ad account data and finds waste and faults, across 12 platforms including Google and Meta.",
+    "know": "The README says it is read-only by default and asks before changing an account. Try it with exported files first."
+   }
+  }
+ }
+}

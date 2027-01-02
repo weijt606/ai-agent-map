@@ -106,6 +106,12 @@ changes actually touch them — see step 5.
    - **Model-layer event** (new model/tier, new benchmark number recorded in
      market-events) → refresh the affected rows in
      `comparisons/benchmarks-and-billing.md` ×2.
+   - **Every refresh: `scripts/skills.json`** → update `stars` and `updated` (date
+     of the last commit on the default branch, not `pushed_at`, which also counts
+     other branches), recheck the licence, and set `checked`. Reread a README when
+     a project changed hands, went quiet or was renamed. Check the vendor pages
+     behind `use-cases/marketing-and-growth.md` ×2 at least once a month and then
+     change its "checked on" date.
    - **Route or profile-count change** (new profile, new/renamed route) → update
      the data block in `scripts/render-route-map.py` (names, "+N" counts — they
      must keep summing to the home page's profile total). `publish` regenerates

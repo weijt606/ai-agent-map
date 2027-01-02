@@ -4,6 +4,11 @@
 
 记录本仓库的结构性里程碑，新的在前。热度表每周三例行刷新，例行更新见 git 历史和 [agents/README.md](agents/README.md) 的"市场事件"时间线，不在此处逐条记录。
 
+## 2027-01-02 — 营销指南和精选 skill 清单
+
+- 新增指南：[用 agent 做营销与增长](use-cases/marketing-and-growth.md)。覆盖 SEO、内容、广告、应用商店和销售，每一项都写明是 agent、应用、skill 还是官方连接。
+- [scripts/skills.json](../scripts/skills.json) 收录 23 个按用途挑选的 skill，写明许可证、是否带脚本，以及安装前要知道什么。网站的 Skills 页读取这份数据。
+
 ## 2027-01-01 — 许可证、商标和引文
 
 - [README](README.md#第三方内容与商标) 写明本仓库的 MIT 许可证适用于什么、不包括什么：第三方的名称、商标、logo 和引用的原文不在其中。同时说明本仓库与所介绍的项目没有隶属关系。

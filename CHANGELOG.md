@@ -4,6 +4,11 @@
 
 Structural milestones of the map, newest first. The heat tables are refreshed every Wednesday; those routine updates are recorded in the git history and in the "Market events" timeline in [agents/README.md](agents/README.md), not here.
 
+## 2027-01-02 — Marketing guide and a picked list of skills
+
+- New guide: [AI agents for marketing and growth](use-cases/marketing-and-growth.md). It covers SEO, content, ads, app stores and sales, and says for each entry whether it is an agent, an app, a skill or an official connector.
+- [scripts/skills.json](scripts/skills.json) holds 23 skills picked by use, each with its licence, whether it includes scripts, and what to know before installing. The website's Skills page reads it.
+
 ## 2027-01-01 — Licences, trademarks and quotations
 
 - The [README](README.md#third-party-content-and-trademarks) now says what this repository's MIT License covers and what it does not: third-party names, trademarks, logos and quoted text. It also says that this map is not affiliated with the projects it describes.

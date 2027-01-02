@@ -18,3 +18,4 @@ This directory is organized around the problem in front of you, not around produ
 
 - [Which AI agent is best?](which-ai-agent-is-best.md) — five questions to find the one that fits you
 - [How to choose an agent for coding automation](coding-automation.md)
+- [AI agents for marketing and growth](marketing-and-growth.md) — SEO, content, ads and sales, with agents, apps and skills told apart
